@@ -1,0 +1,116 @@
+import { createClient } from "@/lib/supabase/server";
+import { redirect } from "next/navigation";
+import { format } from "date-fns";
+import { es } from "date-fns/locale";
+import StreakBadge from "@/components/StreakBadge";
+import XPBar from "@/components/XPBar";
+import { Trophy, CheckCircle, Calendar } from "lucide-react";
+
+function getLevel(xp: number) {
+  return Math.floor(xp / 100) + 1;
+}
+
+export default async function ProfilePage() {
+  const supabase = await createClient();
+
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  const { data: profile } = await supabase
+    .from("profiles")
+    .select("*")
+    .eq("id", user.id)
+    .single();
+
+  const { data: completedChallenges } = await supabase
+    .from("user_challenges")
+    .select("*, challenges(title, difficulty, xp_reward)")
+    .eq("user_id", user.id)
+    .order("completed_at", { ascending: false })
+    .limit(10);
+
+  const totalCompleted = completedChallenges?.length ?? 0;
+  const totalXP = profile?.xp ?? 0;
+  const level = getLevel(totalXP);
+
+  const difficultyLabel: Record<string, string> = {
+    basico: "Básico",
+    intermedio: "Intermedio",
+    avanzado: "Avanzado",
+  };
+
+  return (
+    <div className="max-w-2xl mx-auto px-4 py-8">
+      {/* Avatar y nombre */}
+      <div className="bg-[#1A1A2E] rounded-3xl p-6 text-white mb-6">
+        <div className="flex items-center gap-4 mb-6">
+          <div className="w-16 h-16 rounded-full bg-[#00C853] flex items-center justify-center text-2xl font-bold">
+            {profile?.full_name?.charAt(0).toUpperCase() ?? "?"}
+          </div>
+          <div>
+            <h1 className="font-display font-bold text-xl">{profile?.full_name}</h1>
+            <p className="text-gray-400 text-sm">@{profile?.username}</p>
+          </div>
+          <div className="ml-auto">
+            <StreakBadge streak={profile?.streak ?? 0} size="md" />
+          </div>
+        </div>
+        <XPBar xp={totalXP} />
+      </div>
+
+      {/* Stats */}
+      <div className="grid grid-cols-3 gap-4 mb-8">
+        {[
+          { icon: <Trophy className="w-5 h-5 text-[#FF6D00]" />, value: level, label: "Nivel" },
+          { icon: <CheckCircle className="w-5 h-5 text-[#00C853]" />, value: totalCompleted, label: "Retos" },
+          { icon: <Calendar className="w-5 h-5 text-blue-500" />, value: `${profile?.streak ?? 0}🔥`, label: "Racha" },
+        ].map((stat) => (
+          <div key={stat.label} className="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm text-center">
+            <div className="flex justify-center mb-2">{stat.icon}</div>
+            <div className="font-display font-bold text-2xl text-gray-900">{stat.value}</div>
+            <div className="text-gray-400 text-xs mt-0.5">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+
+      {/* Historial */}
+      <section>
+        <h2 className="font-display font-bold text-lg text-gray-900 mb-4">
+          Historial de retos
+        </h2>
+
+        {completedChallenges && completedChallenges.length > 0 ? (
+          <div className="flex flex-col gap-3">
+            {completedChallenges.map((uc) => (
+              <div
+                key={uc.id}
+                className="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm flex items-center gap-3"
+              >
+                <div className="w-9 h-9 rounded-xl bg-green-100 flex items-center justify-center shrink-0">
+                  <CheckCircle className="w-5 h-5 text-[#00C853]" />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <p className="font-semibold text-gray-900 text-sm truncate">
+                    {(uc.challenges as { title: string } | null)?.title ?? "Reto"}
+                  </p>
+                  <p className="text-gray-400 text-xs mt-0.5">
+                    {difficultyLabel[(uc.challenges as { difficulty: string } | null)?.difficulty ?? "basico"]} ·{" "}
+                    {format(new Date(uc.completed_at), "d MMM yyyy", { locale: es })}
+                  </p>
+                </div>
+                <div className="text-[#FF6D00] font-bold text-sm shrink-0">
+                  +{(uc.challenges as { xp_reward: number } | null)?.xp_reward ?? 0} XP
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div className="bg-white rounded-2xl p-8 border border-gray-100 text-center">
+            <p className="text-gray-400 text-sm">Aún no has completado ningún reto.</p>
+            <p className="text-gray-500 text-xs mt-1">¡Ve al inicio y empieza hoy!</p>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}
