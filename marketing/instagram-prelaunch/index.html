@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinStreak — Estrategia de Marketing Instagram (Pre-Lanzamiento)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#0E0E1C;color:#F0F0F5;line-height:1.55}
+  .hero{padding:80px 60px 60px;background:linear-gradient(135deg,#1A1A2E,#0E0E1C);border-bottom:2px solid #00C853;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,#00C85360,transparent 70%);border-radius:50%}
+  .hero::after{content:'';position:absolute;bottom:-100px;left:-100px;width:400px;height:400px;background:radial-gradient(circle,#FF6D0040,transparent 70%);border-radius:50%}
+  .hero-content{position:relative;z-index:1;max-width:1200px;margin:0 auto}
+  .logo-wrap{display:inline-flex;align-items:center;gap:14px;margin-bottom:32px}
+  .logo-bolt{width:60px;height:60px;background:#00C853;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:32px;color:#fff;font-weight:900}
+  .logo-name{font-size:32px;font-weight:800;letter-spacing:-1px}
+  h1{font-size:64px;font-weight:900;line-height:1.05;letter-spacing:-2px;margin-bottom:24px;background:linear-gradient(90deg,#fff,#56FF78);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .hero-sub{font-size:22px;color:#A0A0B4;max-width:780px;margin-bottom:40px}
+  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:900px}
+  .stat{padding:24px;background:rgba(255,255,255,0.04);border-radius:16px;border:1px solid rgba(0,200,83,0.2)}
+  .stat-num{font-size:48px;font-weight:900;color:#00C853}
+  .stat-lbl{font-size:14px;color:#A0A0B4;margin-top:6px}
+  .nav-toc{padding:40px 60px;background:#14142A;border-bottom:1px solid #2A2A45;position:sticky;top:0;z-index:100;backdrop-filter:blur(20px)}
+  .nav-toc-content{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px}
+  .nav-toc strong{color:#00C853;margin-right:12px}
+  .nav-toc a{color:#A0A0B4;text-decoration:none;padding:6px 12px;border-radius:999px;transition:all 0.2s}
+  .nav-toc a:hover{background:#00C853;color:#fff}
+  section{padding:60px;max-width:1200px;margin:0 auto}
+  section h2.section-title{font-size:36px;margin-bottom:32px;font-weight:800;letter-spacing:-1px}
+  section h2.section-title::before{content:'▸';color:#00C853;margin-right:14px}
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:40px}
+  .pillar{padding:28px;background:#14142A;border-radius:18px;border-left:4px solid #00C853}
+  .pillar:nth-child(2){border-color:#FF6D00}
+  .pillar:nth-child(3){border-color:#FFC832}
+  .pillar:nth-child(4){border-color:#3FA9FF}
+  .pillar h3{font-size:18px;margin-bottom:8px;color:#fff}
+  .pillar p{color:#A0A0B4;font-size:14px;line-height:1.6}
+  .pillar .pillar-pct{font-size:32px;font-weight:900;color:#00C853;display:block;margin-bottom:8px}
+  .pillar:nth-child(2) .pillar-pct{color:#FF6D00}
+  .pillar:nth-child(3) .pillar-pct{color:#FFC832}
+  .pillar:nth-child(4) .pillar-pct{color:#3FA9FF}
+  table.calendar{width:100%;border-collapse:collapse;margin-bottom:40px;font-size:13px}
+  table.calendar th,table.calendar td{padding:14px 10px;border:1px solid #2A2A45;vertical-align:top;min-height:90px}
+  table.calendar th{background:#14142A;color:#A0A0B4;text-transform:uppercase;letter-spacing:1px;font-size:11px}
+  .wk-cell{background:#14142A;color:#00C853;font-weight:800;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;letter-spacing:2px}
+  .post-cell{background:linear-gradient(135deg,rgba(0,200,83,0.10),rgba(255,109,0,0.08));position:relative}
+  .post-cell a{color:#fff;text-decoration:none;display:block;font-size:13px;line-height:1.4}
+  .post-cell strong{color:#00C853;font-size:18px}
+  .post-cell span{color:#A0A0B4;font-size:11px;display:block;margin-top:4px;text-transform:uppercase}
+  .post-cell small{color:#FF6D00;font-weight:700}
+  .empty-cell{background:#0E0E1C;color:#3A3A55;text-align:center;font-size:18px}
+  .post{padding:60px;border-top:2px dashed #2A2A45;background:#0E0E1C}
+  .post:nth-child(odd){background:#11112A}
+  .post-header{display:grid;grid-template-columns:140px 1fr;gap:32px;margin-bottom:36px;align-items:start}
+  .post-num{font-size:120px;font-weight:900;background:linear-gradient(135deg,#00C853,#56FF78);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;letter-spacing:-6px}
+  .post-meta h2{font-size:32px;font-weight:800;margin:14px 0;letter-spacing:-1px}
+  .badges{display:flex;gap:8px;flex-wrap:wrap}
+  .badge{padding:6px 14px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:1px;color:#fff;text-transform:uppercase}
+  .badge.ghost{background:transparent;color:#A0A0B4;border:1px solid #2A2A45}
+  .trans{color:#A0A0B4;font-size:14px;font-style:italic;margin-top:8px;line-height:1.7}
+  .trans strong{color:#FF6D00;font-style:normal}
+  .slides-strip{display:flex;gap:14px;overflow-x:auto;padding:14px 0 24px 0;margin-bottom:32px;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#00C853 #14142A}
+  .slides-strip::-webkit-scrollbar{height:8px}
+  .slides-strip::-webkit-scrollbar-track{background:#14142A;border-radius:4px}
+  .slides-strip::-webkit-scrollbar-thumb{background:#00C853;border-radius:4px}
+  .slide{flex:0 0 280px;position:relative;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 12px 32px -12px rgba(0,200,83,0.4)}
+  .slide img{width:100%;height:auto;display:block}
+  .slide-num{position:absolute;top:10px;right:10px;background:rgba(0,0,0,0.7);color:#fff;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:1px;backdrop-filter:blur(10px)}
+  .post-body{display:grid;grid-template-columns:2fr 1fr;gap:24px}
+  .copy-block,.hashtags{background:#14142A;padding:24px;border-radius:14px;border:1px solid #2A2A45}
+  .copy-block h3,.hashtags h3{font-size:14px;color:#A0A0B4;margin-bottom:14px;text-transform:uppercase;letter-spacing:1.5px}
+  .copy{font-size:15px;color:#E8E8F0;line-height:1.65;white-space:pre-wrap;font-family:'Inter',monospace}
+  .copy-btn{margin-top:16px;background:#00C853;color:#fff;border:none;padding:10px 20px;border-radius:999px;font-weight:700;cursor:pointer;font-size:13px;transition:all 0.2s}
+  .copy-btn:hover{background:#00A844;transform:translateY(-1px)}
+  .copy-btn.done{background:#FF6D00}
+  .hashtags code{display:block;font-family:'Inter',monospace;font-size:13px;color:#56FF78;line-height:1.7;padding:14px;background:#0E0E1C;border-radius:8px;border:1px solid #2A2A45;word-break:break-word}
+  footer{padding:60px;text-align:center;color:#3A3A55;border-top:1px solid #2A2A45;background:#0E0E1C}
+  footer strong{color:#00C853}
+  @media(max-width:1024px){
+    .hero h1{font-size:42px}
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    .pillars{grid-template-columns:1fr 1fr}
+    .post-header{grid-template-columns:1fr}
+    .post-num{font-size:80px}
+    .post-body{grid-template-columns:1fr}
+    section,.post,.hero,.nav-toc{padding-left:24px;padding-right:24px}
+    table.calendar{font-size:11px}
+    table.calendar th,table.calendar td{padding:8px 6px}
+  }
+</style></head><body>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="logo-wrap">
+      <div class="logo-bolt">⚡</div>
+      <div class="logo-name">FinStreak</div>
+    </div>
+    <h1>Estrategia de Instagram<br>Pre-Lanzamiento</h1>
+    <p class="hero-sub">Plan de 4 semanas con 15 publicaciones diseñadas para generar hype, construir lista de espera y dar a conocer la app a la audiencia 18-34. Cada post es un carrusel multi-slide con copy, hashtags y horario sugerido — listo para subir.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">15</div><div class="stat-lbl">publicaciones</div></div>
+      <div class="stat"><div class="stat-num">68</div><div class="stat-lbl">slides totales</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-lbl">semanas</div></div>
+      <div class="stat"><div class="stat-num">1.000</div><div class="stat-lbl">objetivo waitlist</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-toc">
+  <div class="nav-toc-content">
+    <strong>Saltar a:</strong>
+    <a href="#estrategia">Estrategia</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#post-1">#01 Teaser</a>
+    <a href="#post-2">#02 Interés</a>
+    <a href="#post-3">#03 Mentiras</a>
+    <a href="#post-4">#04 Inflación</a>
+    <a href="#post-5">#05 Quiz</a>
+    <a href="#post-6">#06 Hábito</a>
+    <a href="#post-7">#07 REVEAL</a>
+    <a href="#post-8">#08 Carta</a>
+    <a href="#post-9">#09 Reto €1</a>
+    <a href="#post-10">#10 Misión</a>
+    <a href="#post-11">#11 Vs Banco</a>
+    <a href="#post-12">#12 -7 días</a>
+    <a href="#post-13">#13 Testimonios</a>
+    <a href="#post-14">#14 -1 día</a>
+    <a href="#post-15">#15 LIVE</a>
+  </div>
+</nav>
+
+<section id="estrategia">
+  <h2 class="section-title">Estrategia & Pilares de Contenido</h2>
+  <p style="color:#A0A0B4;margin-bottom:32px;max-width:920px">Audiencia mix Gen Z + Millennial (18-34). Tono: divertido pero útil, motivador sin ser agresivo, gamificado pero serio cuando hace falta. Estructura del feed equilibrada en 4 pilares para no quemar al usuario con CTAs.</p>
+  <div class="pillars">
+    <div class="pillar">
+      <span class="pillar-pct">33%</span>
+      <h3>Hype / Teaser</h3>
+      <p>Misterio, countdown, sneak peeks. Generan expectativa antes del reveal. Posts 1, 12, 14, 15.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-pct">27%</span>
+      <h3>Valor educativo</h3>
+      <p>Datos, cálculos, mitos desmontados. Aportan utilidad y posicionan a la marca como autoridad. Posts 2, 4, 9.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-pct">20%</span>
+      <h3>Verdades incómodas</h3>
+      <p>Provocación + storytelling para parar el scroll y generar engagement (comentarios, shares, saves). Posts 3, 8, 11.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-pct">20%</span>
+      <h3>Producto + Comunidad</h3>
+      <p>Reveal, mockups, testimonios, propósito. Lo que cierra el deseo en pre-lanzamiento. Posts 5, 6, 7, 10, 13.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:40px;font-size:20px;margin-bottom:14px">📌 Reglas de oro del feed</h3>
+  <ul style="color:#E8E8F0;line-height:2;list-style:none;padding-left:0">
+    <li><strong style="color:#00C853">·</strong> 3 publicaciones a la semana (lunes, miércoles, viernes) + extra los fines de semana cuando hay urgencia.</li>
+    <li><strong style="color:#00C853">·</strong> Horarios óptimos: <strong>19:00-20:30</strong> entre semana, <strong>11:00-13:00</strong> los domingos.</li>
+    <li><strong style="color:#00C853">·</strong> Cada post es <strong>carrusel</strong> — multiplican retención 2.5× vs imagen única.</li>
+    <li><strong style="color:#00C853">·</strong> Primera slide SIEMPRE con hook (pregunta/dato shock/visual contraintuitivo).</li>
+    <li><strong style="color:#00C853">·</strong> Última slide SIEMPRE con CTA explícito (waitlist / save / share / etiquetar).</li>
+    <li><strong style="color:#00C853">·</strong> Mantener 5-8 hashtags primarios (no más). Mezclar marca (#FinStreak) + nicho + tendencia.</li>
+    <li><strong style="color:#00C853">·</strong> Stories diarias (no parte de este plan) repostean el carrusel + behind-the-scenes.</li>
+  </ul>
+</section>
+
+<section id="calendario">
+  <h2 class="section-title">Calendario Editorial · 4 semanas</h2>
+  
+    <table class="calendar">
+      <thead><tr><th>Semana</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th><th>Sábado</th><th>Domingo</th></tr></thead>
+      <tbody>
+    <tr><td class="wk-cell">SEMANA 1</td><td class="post-cell"><a href="#post-1"><strong>#01</strong><br><span>TEASER</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-2"><strong>#02</strong><br><span>VALOR EDUCATIVO</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-3"><strong>#03</strong><br><span>VERDADES INCÓMODAS</span><br><small>20:00</small></a></td><td class="empty-cell">—</td><td class="empty-cell">—</td></tr><tr><td class="wk-cell">SEMANA 2</td><td class="post-cell"><a href="#post-4"><strong>#04</strong><br><span>DOLOR + DATO</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-5"><strong>#05</strong><br><span>ENGAGEMENT</span><br><small>20:00</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-6"><strong>#06</strong><br><span>PSICOLOGÍA + HÁBITO</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="empty-cell">—</td></tr><tr><td class="wk-cell">SEMANA 3</td><td class="post-cell"><a href="#post-7"><strong>#07</strong><br><span>REVEAL PRODUCTO</span><br><small>19:00</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-8"><strong>#08</strong><br><span>STORYTELLING</span><br><small>20:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-9"><strong>#09</strong><br><span>RETO ACTIVABLE</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-10"><strong>#10</strong><br><span>PROPÓSITO DE MARCA</span><br><small>11:00</small></a></td></tr><tr><td class="wk-cell">SEMANA 4</td><td class="post-cell"><a href="#post-11"><strong>#11</strong><br><span>POSICIONAMIENTO</span><br><small>19:30</small></a></td><td class="post-cell"><a href="#post-12"><strong>#12</strong><br><span>URGENCIA -7</span><br><small>19:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-13"><strong>#13</strong><br><span>PRUEBA SOCIAL</span><br><small>20:30</small></a></td><td class="empty-cell">—</td><td class="post-cell"><a href="#post-14"><strong>#14</strong><br><span>URGENCIA -1</span><br><small>12:00</small></a></td><td class="post-cell"><a href="#post-15"><strong>#15</strong><br><span>LANZAMIENTO</span><br><small>10:00</small></a></td></tr></tbody></table>
+</section>
+
+<section style="padding-bottom:0">
+  <h2 class="section-title">Las 15 Publicaciones</h2>
+  <p style="color:#A0A0B4;max-width:920px">Cada bloque incluye el carrusel completo (desliza horizontalmente para ver las slides), el copy listo para pegar, los hashtags principales y notas sobre la transición visual entre slides.</p>
+</section>
+
+
+<article class="post" id="post-1">
+  <header class="post-header">
+    <div class="post-num">#01</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">TEASER</span>
+        <span class="badge ghost">Semana 1 · Lunes · 19:30</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>Teaser misterioso: revela el logo en 5 slides</h2>
+      <p class="trans"><strong>Transición:</strong> Zoom progresivo: punto verde → relámpago a medias → llama → logo pleno. Cada slide amplía y añade luz.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_01/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_01/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_01/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_01/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_01/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Algo se está cocinando.<br><br>Y va a cambiar la forma en la que tu generación entiende el dinero.<br><br>73% de los jóvenes admite que no sabe qué hacer con su sueldo. El sistema no te enseñó porque no le interesa que lo entiendas.<br><br>Nosotros sí.<br><br>⚡ FinStreak — próximamente<br>Activa el recordatorio para no perderte el lanzamiento.<br><br>#FinStreak #FinanzasPersonales #EducaciónFinanciera #InversiónParaPrincipiantes #LibertadFinanciera</div>
+      <button class="copy-btn" data-copy="1">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#FinStreak #FinanzasPersonales #EducaciónFinanciera #DineroJoven #Inversion101</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-2">
+  <header class="post-header">
+    <div class="post-num">#02</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">VALOR EDUCATIVO</span>
+        <span class="badge ghost">Semana 1 · Miércoles · 19:30</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>Interés compuesto: Ana vs. Luis (la moraleja viral)</h2>
+      <p class="trans"><strong>Transición:</strong> Comparativa visual con tarjetas que mantienen su posición. Slide 2 introduce ambas, slide 3 revela el ganador, slide 4 cierra con la conclusión.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_02/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_02/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_02/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_02/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_02/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Ana metió la mitad de dinero que Luis. Pero acabó con 30.000€ MÁS.<br><br>¿Cómo? Empezó 10 años antes.<br><br>El interés compuesto es un superpoder, pero solo funciona si le das tiempo. Cada año que esperas para empezar te cuesta más caro que cualquier crisis.<br><br>Guarda este post para tu yo de mañana.<br><br>#FinStreak #InterésCompuesto #InversiónParaPrincipiantes #FinanzasPersonales #EducaciónFinanciera</div>
+      <button class="copy-btn" data-copy="2">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#InterésCompuesto #InversiónParaPrincipiantes #DineroJoven #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-3">
+  <header class="post-header">
+    <div class="post-num">#03</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">VERDADES INCÓMODAS</span>
+        <span class="badge ghost">Semana 1 · Viernes · 20:00</span>
+        <span class="badge ghost">6 slides</span>
+      </div>
+      <h2>5 mentiras sobre el dinero — formato lista numerada con cards</h2>
+      <p class="trans"><strong>Transición:</strong> Cada slide muestra un número gigante diferente (01-05) en el mismo punto y cambia el contenido. Sensación de continuidad numérica.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/6</span><img src="posts/post_03/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/6</span><img src="posts/post_03/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/6</span><img src="posts/post_03/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/6</span><img src="posts/post_03/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/6</span><img src="posts/post_03/slide_5.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">6/6</span><img src="posts/post_03/slide_6.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">5 mentiras que te han contado sobre el dinero.<br><br>Tu yo de 30 años te lo agradecerá si las desmontas hoy.<br><br>Comenta cuál te ha hecho más click. La que más se repite la analizaremos en el próximo post.<br><br>#FinStreak #MentirasFinancieras #EducaciónFinanciera #LibertadFinanciera #DineroJoven</div>
+      <button class="copy-btn" data-copy="3">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#MentirasFinancieras #EducaciónFinanciera #LibertadFinanciera #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-4">
+  <header class="post-header">
+    <div class="post-num">#04</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">DOLOR + DATO</span>
+        <span class="badge ghost">Semana 2 · Lunes · 19:30</span>
+        <span class="badge ghost">4 slides</span>
+      </div>
+      <h2>Tu cuenta corriente está perdiendo dinero (inflación)</h2>
+      <p class="trans"><strong>Transición:</strong> Cards con el balance que decrece año tras año. Color va degradando de verde a rojo.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/4</span><img src="posts/post_04/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/4</span><img src="posts/post_04/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/4</span><img src="posts/post_04/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/4</span><img src="posts/post_04/slide_4.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Si tienes 5.000€ parados en el banco, en 5 años habrás perdido 920€. Sin tocar nada.<br><br>La inflación es el ladrón silencioso que no necesita una contraseña para entrar a tu cuenta.<br><br>FinStreak te enseña en 5 minutos al día cómo proteger tu dinero — sin necesidad de ser experto.<br><br>#FinStreak #Inflación #FinanzasPersonales #ProtegeTuDinero #InversiónSegura</div>
+      <button class="copy-btn" data-copy="4">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#Inflación #ProtegeTuDinero #FinanzasPersonales #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-5">
+  <header class="post-header">
+    <div class="post-num">#05</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">ENGAGEMENT</span>
+        <span class="badge ghost">Semana 2 · Miércoles · 20:00</span>
+        <span class="badge ghost">6 slides</span>
+      </div>
+      <h2>Quiz de 4 preguntas + revelación final</h2>
+      <p class="trans"><strong>Transición:</strong> Cada pregunta mantiene la estructura (#1, #2, #3...) y se revela respuesta colectiva al final. Genera ENGAGEMENT (comentarios con puntuación).</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/6</span><img src="posts/post_05/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/6</span><img src="posts/post_05/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/6</span><img src="posts/post_05/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/6</span><img src="posts/post_05/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/6</span><img src="posts/post_05/slide_5.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">6/6</span><img src="posts/post_05/slide_6.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">¿Cuántas aciertas? Cuenta tus puntos y suéltalas en comentarios.<br><br>0–1: empezando (perfecto, justo aquí ayudamos)<br>2–3: vas bien<br>4: bonus<br>5: te quiero en mi equipo<br><br>🔁 Comparte con el amigo o amiga que necesita esto. Le va a salir más rentable que su última cita.<br><br>#FinStreak #QuizFinanciero #EducaciónFinanciera #FinanzasParaPrincipiantes</div>
+      <button class="copy-btn" data-copy="5">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#QuizFinanciero #EducaciónFinanciera #FinanzasParaPrincipiantes #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-6">
+  <header class="post-header">
+    <div class="post-num">#06</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">PSICOLOGÍA + HÁBITO</span>
+        <span class="badge ghost">Semana 2 · Viernes · 19:30</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>Tu cerebro en una racha de 30 días — la ciencia detrás</h2>
+      <p class="trans"><strong>Transición:</strong> Cada slide usa una llama y un día específico (1, 7, 21, 30). Llama crece con el día.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_06/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_06/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_06/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_06/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_06/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">La ciencia respalda lo que ya intuíamos: si haces lo mismo durante 30 días, tu cerebro se reprograma.<br><br>Día 1: dopamina. Día 7: hábito. Día 21: nuevas conexiones. Día 30: identidad.<br><br>Por eso FinStreak no te abruma con cursos largos. Solo te pide aparecer 5 minutos. Cada día. Como cuando entrenas.<br><br>🔥 ¿Listo para empezar tu primera racha?<br><br>#FinStreak #HábitosFinancieros #Neurociencia #ConstruyeRiqueza #DisciplinaFinanciera</div>
+      <button class="copy-btn" data-copy="6">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#HábitosFinancieros #ConstruyeRiqueza #DisciplinaFinanciera #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-7">
+  <header class="post-header">
+    <div class="post-num">#07</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">REVEAL PRODUCTO</span>
+        <span class="badge ghost">Semana 3 · Lunes · 19:00</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>¡PRESENTACIÓN OFICIAL! Logo + qué es FinStreak + mockup + features</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1 logo grande → slide 2 features → slide 3 mockup del móvil → slide 4 features detalladas → slide 5 CTA waitlist.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_07/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_07/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_07/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_07/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_07/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Te presentamos FinStreak.<br><br>Duolingo te enseñó inglés. Strava te hizo correr. Nosotros vamos a hacer que entender de dinero sea igual de adictivo.<br><br>⚡ Retos diarios de 5 minutos<br>🔥 Racha que no quieres perder<br>👥 Compite con tus amigos<br>💯 Gratis para empezar<br><br>Lista de espera abierta — solo 1.000 plazas con beneficios de fundador. Link en bio.<br><br>#FinStreak #LanzamientoApp #FinTechSpain #EducaciónFinanciera #DuolingoFinanciero</div>
+      <button class="copy-btn" data-copy="7">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#LanzamientoApp #FinTechSpain #DuolingoFinanciero #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-8">
+  <header class="post-header">
+    <div class="post-num">#08</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">STORYTELLING</span>
+        <span class="badge ghost">Semana 3 · Miércoles · 20:30</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>'Querida yo de hace 3 años' — carta abierta emocional</h2>
+      <p class="trans"><strong>Transición:</strong> Cada slide es una pieza de la carta con la marca de comillas constante en la esquina. El '— Tu yo del futuro' aparece igual al final de cada slide.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_08/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_08/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_08/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_08/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_08/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Si pudieras enviarte una carta a tu yo de hace 3 años, ¿qué le dirías sobre el dinero?<br><br>Esto es lo que nos gustaría que alguien nos hubiera dicho. Quizá llegas a tiempo a alguien que lo necesita.<br><br>Etiqueta a esa persona.<br><br>#FinStreak #YoDelFuturo #FinanzasReales #EducaciónFinanciera</div>
+      <button class="copy-btn" data-copy="8">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#YoDelFuturo #FinanzasReales #EducaciónFinanciera #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-9">
+  <header class="post-header">
+    <div class="post-num">#09</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">RETO ACTIVABLE</span>
+        <span class="badge ghost">Semana 3 · Viernes · 19:30</span>
+        <span class="badge ghost">5 slides</span>
+      </div>
+      <h2>Reto del €1 al día durante 30 días — gancho de viralización</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1: €1 GIGANTE → slide 2: cálculo mes 1 / año 1 → slide 3: gráfica 30 años → slide 4: moraleja → slide 5: CTA reto.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/5</span><img src="posts/post_09/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/5</span><img src="posts/post_09/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/5</span><img src="posts/post_09/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/5</span><img src="posts/post_09/slide_4.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">5/5</span><img src="posts/post_09/slide_5.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Reto: 1€ al día durante 30 días.<br><br>Mes 1: 30€. Suficiente para una cena rica.<br>Año 1: 365€. Una semana de vacaciones.<br>30 años invirtiéndolos al 7%: ~37.000€. (Sí, con un café al día).<br><br>🔥 Comparte y etiqueta a quien va a hacer este reto contigo. Foto de tu calendario marcado el día 30 con el hashtag #30DiasFinStreak. Subimos a stories a los que lo cumplan.<br><br>#FinStreak #30DiasFinStreak #RetoFinanciero #InterésCompuesto #AhorroDiario</div>
+      <button class="copy-btn" data-copy="9">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#30DiasFinStreak #RetoFinanciero #AhorroDiario #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-10">
+  <header class="post-header">
+    <div class="post-num">#10</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">PROPÓSITO DE MARCA</span>
+        <span class="badge ghost">Semana 3 · Domingo · 11:00</span>
+        <span class="badge ghost">4 slides</span>
+      </div>
+      <h2>Por qué construimos FinStreak — visión y misión</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1 introducción → slide 2 problema → slide 3 convicción → slide 4 invitación con el logo en el centro.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/4</span><img src="posts/post_10/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/4</span><img src="posts/post_10/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/4</span><img src="posts/post_10/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/4</span><img src="posts/post_10/slide_4.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">No construimos otra app financiera. Construimos un cambio cultural.<br><br>Si Duolingo pudo hacer que millones de personas estudiaran inglés por puro hábito, podemos hacer lo mismo con el dinero.<br><br>No es magia. Es psicología + diseño + matemática + comunidad.<br><br>Y queremos hacerlo contigo dentro.<br><br>#FinStreak #PorQuéEstamosAquí #EducaciónFinancieraParaTodos #Misión</div>
+      <button class="copy-btn" data-copy="10">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#PorQuéEstamosAquí #Misión #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-11">
+  <header class="post-header">
+    <div class="post-num">#11</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">POSICIONAMIENTO</span>
+        <span class="badge ghost">Semana 4 · Lunes · 19:30</span>
+        <span class="badge ghost">4 slides</span>
+      </div>
+      <h2>FinStreak vs. la app de tu banco — comparativa directa</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 2: lista con ✕ rojos. Slide 3: misma estructura pero con ✓ dorados. Slide 4: veredicto.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/4</span><img src="posts/post_11/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/4</span><img src="posts/post_11/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/4</span><img src="posts/post_11/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/4</span><img src="posts/post_11/slide_4.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Tu banco te enseña lo que ya pasó.<br>Nosotros te enseñamos qué hacer mañana.<br><br>No te juzgamos por gastar. Te entrenamos para decidir mejor.<br><br>Una mira tu pasado. La otra te construye un futuro.<br><br>⚡ FinStreak — disponible muy pronto.<br><br>#FinStreak #FinanzasInteligentes #VsBanco #FinTechSpain</div>
+      <button class="copy-btn" data-copy="11">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#FinanzasInteligentes #VsBanco #FinTechSpain #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-12">
+  <header class="post-header">
+    <div class="post-num">#12</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">URGENCIA -7</span>
+        <span class="badge ghost">Semana 4 · Martes · 19:30</span>
+        <span class="badge ghost">3 slides</span>
+      </div>
+      <h2>Cuenta atrás -7. Beneficios de los 1.000 founders.</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1 contador GIGANTE -7 → slide 2 los 4 perks (con iconos) → slide 3 CTA.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/3</span><img src="posts/post_12/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/3</span><img src="posts/post_12/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/3</span><img src="posts/post_12/slide_3.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">7 días.<br><br>Después se cierra la lista anticipada y los beneficios de fundador desaparecen para siempre:<br><br>🏆 Acceso 1 semana antes<br>🔓 Gratis de por vida (primeros 1.000)<br>💎 Insignia exclusiva 'Founder'<br>🎯 Plan personalizado a tu nivel<br><br>Las plazas se llenan rápido. Link en bio.<br><br>#FinStreak #LastChance #FoundersOnly #BetaCerrada</div>
+      <button class="copy-btn" data-copy="12">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#FoundersOnly #BetaCerrada #UrgenciaFinanciera #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-13">
+  <header class="post-header">
+    <div class="post-num">#13</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">PRUEBA SOCIAL</span>
+        <span class="badge ghost">Semana 4 · Jueves · 20:30</span>
+        <span class="badge ghost">4 slides</span>
+      </div>
+      <h2>Testimonios de 3 beta-testers con detalles realistas</h2>
+      <p class="trans"><strong>Transición:</strong> Cada slide es una cita estilo card pero con misma estructura visual: comilla gigante de color, body, divider naranja, handle + bio.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/4</span><img src="posts/post_13/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/4</span><img src="posts/post_13/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/4</span><img src="posts/post_13/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/4</span><img src="posts/post_13/slide_4.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Los primeros 87 testers ya están usando FinStreak. Esto es lo que están diciendo.<br><br>★★★★★ 4.9/5 en feedback de beta privada.<br><br>Si quieres ser de las primeras 1.000 personas en tener acceso completo: link en bio.<br><br>#FinStreak #Testimonios #BetaUsers #ComunidadFinStreak</div>
+      <button class="copy-btn" data-copy="13">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#Testimonios #BetaUsers #ComunidadFinStreak #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-14">
+  <header class="post-header">
+    <div class="post-num">#14</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#FF6D00">URGENCIA -1</span>
+        <span class="badge ghost">Semana 4 · Sábado · 12:00</span>
+        <span class="badge ghost">3 slides</span>
+      </div>
+      <h2>Última llamada antes del lanzamiento. -1 día.</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1 -1 GIGANTE → slide 2 contador de plazas restantes → slide 3 llama + CTA final.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/3</span><img src="posts/post_14/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/3</span><img src="posts/post_14/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/3</span><img src="posts/post_14/slide_3.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">Mañana abrimos la app al público. Y 127 plazas anticipadas pasan a estar cerradas para siempre.<br><br>Si dudaste, este es el momento.<br>Si te lo guardaste para "luego", luego es ahora.<br><br>🔥 Última llamada. Link en bio.<br><br>#FinStreak #UltimaOportunidad #LanzamientoMañana</div>
+      <button class="copy-btn" data-copy="14">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#UltimaOportunidad #LanzamientoMañana #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<article class="post" id="post-15">
+  <header class="post-header">
+    <div class="post-num">#15</div>
+    <div class="post-meta">
+      <div class="badges">
+        <span class="badge" style="background:#00C853">LANZAMIENTO</span>
+        <span class="badge ghost">Semana 4 · Domingo · 10:00</span>
+        <span class="badge ghost">4 slides</span>
+      </div>
+      <h2>ESTAMOS LIVE. Tu primera racha empieza hoy.</h2>
+      <p class="trans"><strong>Transición:</strong> Slide 1 LIVE explosivo → slide 2 los 3 pasos → slide 3 share storie + hashtag → slide 4 'tu día 1 empieza hoy' con badge.</p>
+    </div>
+  </header>
+  <div class="slides-strip">
+    <div class="slide"><span class="slide-num">1/4</span><img src="posts/post_15/slide_1.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">2/4</span><img src="posts/post_15/slide_2.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">3/4</span><img src="posts/post_15/slide_3.jpg" loading="lazy"></div>
+<div class="slide"><span class="slide-num">4/4</span><img src="posts/post_15/slide_4.jpg" loading="lazy"></div>
+  </div>
+  <div class="post-body">
+    <div class="copy-block">
+      <h3>📝 Copy / Caption</h3>
+      <div class="copy">🔥 ESTAMOS LIVE.<br><br>FinStreak ya está disponible en iOS y Android. Tu primera racha empieza en el momento que descargues la app.<br><br>Tres pasos:<br>01 – Descarga (gratis, sin tarjeta)<br>02 – Elige tu nivel<br>03 – Empieza tu primer reto<br><br>📲 Link en bio.<br><br>📸 Sube una storie con tu primera racha y etiquétanos en @finstreak.app — repostamos a los primeros del Día 1.<br><br>#FinStreakDay1 #LanzamientoFinStreak #Día1 #PrimerRacha</div>
+      <button class="copy-btn" data-copy="15">Copiar caption</button>
+    </div>
+    <div class="hashtags">
+      <h3>🔖 Hashtags primarios</h3>
+      <code>#FinStreakDay1 #LanzamientoFinStreak #Día1 #FinStreak</code>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <p style="font-size:18px;margin-bottom:14px">⚡ <strong>FinStreak</strong> — Estrategia de Instagram Pre-Lanzamiento</p>
+  <p>Plan generado para audiencia mix Gen Z + Millennial (18-34) · 4 semanas · 15 publicaciones · 68 slides · objetivo: 1.000 personas en lista de espera.</p>
+  <p style="margin-top:14px">Todos los carruseles están en la carpeta <code>posts/post_NN/slide_X.jpg</code> listos para subir directamente.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn=>{
+  btn.addEventListener('click', async ()=>{
+    const n = btn.dataset.copy;
+    const post = document.getElementById('post-'+n);
+    const text = post.querySelector('.copy').innerText;
+    try { await navigator.clipboard.writeText(text);
+      btn.textContent='✓ Copiado'; btn.classList.add('done');
+      setTimeout(()=>{btn.textContent='Copiar caption'; btn.classList.remove('done')},2000);
+    } catch(e){ alert('Selecciona el texto manualmente'); }
+  });
+});
+</script>
+</body></html>

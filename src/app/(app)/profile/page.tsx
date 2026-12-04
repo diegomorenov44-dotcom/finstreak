@@ -12,16 +12,10 @@ function getLevel(xp: number) {
 
 export default async function ProfilePage() {
   const supabase = await createClient();
-
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("*")
-    .eq("id", user.id)
-    .single();
-
+  const { data: profile } = await supabase.from("profiles").select("*").eq("id", user.id).single();
   const { data: completedChallenges } = await supabase
     .from("user_challenges")
     .select("*, challenges(title, difficulty, xp_reward)")
@@ -42,9 +36,9 @@ export default async function ProfilePage() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
       {/* Avatar y nombre */}
-      <div className="bg-[#1A1A2E] rounded-3xl p-6 text-white mb-6">
+      <div className="bg-[#0d1117] rounded-3xl p-6 text-white mb-6 border border-white/5">
         <div className="flex items-center gap-4 mb-6">
-          <div className="w-16 h-16 rounded-full bg-[#00C853] flex items-center justify-center text-2xl font-bold">
+          <div className="w-16 h-16 rounded-full bg-[#00C853] flex items-center justify-center text-2xl font-bold shadow-lg shadow-[#00C853]/30">
             {profile?.full_name?.charAt(0).toUpperCase() ?? "?"}
           </div>
           <div>
@@ -65,35 +59,35 @@ export default async function ProfilePage() {
           { icon: <CheckCircle className="w-5 h-5 text-[#00C853]" />, value: totalCompleted, label: "Retos" },
           { icon: <Calendar className="w-5 h-5 text-blue-500" />, value: `${profile?.streak ?? 0}🔥`, label: "Racha" },
         ].map((stat) => (
-          <div key={stat.label} className="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm text-center">
+          <div key={stat.label} className="rounded-2xl p-4 border shadow-sm text-center"
+            style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
             <div className="flex justify-center mb-2">{stat.icon}</div>
-            <div className="font-display font-bold text-2xl text-gray-900">{stat.value}</div>
-            <div className="text-gray-400 text-xs mt-0.5">{stat.label}</div>
+            <div className="font-display font-bold text-2xl" style={{ color: "var(--text-main)" }}>
+              {stat.value}
+            </div>
+            <div className="text-xs mt-0.5" style={{ color: "var(--text-faint)" }}>{stat.label}</div>
           </div>
         ))}
       </div>
 
       {/* Historial */}
       <section>
-        <h2 className="font-display font-bold text-lg text-gray-900 mb-4">
+        <h2 className="font-display font-bold text-lg mb-4" style={{ color: "var(--text-main)" }}>
           Historial de retos
         </h2>
-
         {completedChallenges && completedChallenges.length > 0 ? (
           <div className="flex flex-col gap-3">
             {completedChallenges.map((uc) => (
-              <div
-                key={uc.id}
-                className="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm flex items-center gap-3"
-              >
+              <div key={uc.id} className="rounded-2xl p-4 border shadow-sm flex items-center gap-3"
+                style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
                 <div className="w-9 h-9 rounded-xl bg-green-100 flex items-center justify-center shrink-0">
                   <CheckCircle className="w-5 h-5 text-[#00C853]" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <p className="font-semibold text-gray-900 text-sm truncate">
+                  <p className="font-semibold text-sm truncate" style={{ color: "var(--text-main)" }}>
                     {(uc.challenges as { title: string } | null)?.title ?? "Reto"}
                   </p>
-                  <p className="text-gray-400 text-xs mt-0.5">
+                  <p className="text-xs mt-0.5" style={{ color: "var(--text-faint)" }}>
                     {difficultyLabel[(uc.challenges as { difficulty: string } | null)?.difficulty ?? "basico"]} ·{" "}
                     {format(new Date(uc.completed_at), "d MMM yyyy", { locale: es })}
                   </p>
@@ -105,9 +99,10 @@ export default async function ProfilePage() {
             ))}
           </div>
         ) : (
-          <div className="bg-white rounded-2xl p-8 border border-gray-100 text-center">
-            <p className="text-gray-400 text-sm">Aún no has completado ningún reto.</p>
-            <p className="text-gray-500 text-xs mt-1">¡Ve al inicio y empieza hoy!</p>
+          <div className="rounded-2xl p-8 border text-center"
+            style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
+            <p className="text-sm" style={{ color: "var(--text-muted)" }}>Aún no has completado ningún reto.</p>
+            <p className="text-xs mt-1" style={{ color: "var(--text-faint)" }}>¡Ve al inicio y empieza hoy!</p>
           </div>
         )}
       </section>

@@ -5,7 +5,7 @@ import { es } from "date-fns/locale";
 import ChallengeCard from "@/components/ChallengeCard";
 import StreakBadge from "@/components/StreakBadge";
 import XPBar from "@/components/XPBar";
-import { Trophy, Flame } from "lucide-react";
+import { Trophy, Flame, Target } from "lucide-react";
 
 export default async function DashboardPage() {
   const supabase = await createClient();
@@ -13,40 +13,45 @@ export default async function DashboardPage() {
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("*")
-    .eq("id", user.id)
-    .single();
+  const [
+    { data: profile },
+    { data: completedIds },
+    { data: habitLogs },
+  ] = await Promise.all([
+    supabase.from("profiles").select("*").eq("id", user.id).single(),
+    supabase.from("user_challenges").select("challenge_id").eq("user_id", user.id),
+    supabase.from("habit_logs").select("challenge_id, value").eq("user_id", user.id),
+  ]);
 
   const today = format(new Date(), "yyyy-MM-dd");
+  const completedSet = new Set((completedIds ?? []).map((c) => c.challenge_id));
+
+  const habitProgressMap: Record<string, number> = {};
+  for (const log of habitLogs ?? []) {
+    habitProgressMap[log.challenge_id] = (habitProgressMap[log.challenge_id] ?? 0) + Number(log.value);
+  }
 
   const { data: todayChallenge } = await supabase
     .from("challenges")
     .select("*, categories(*)")
     .eq("scheduled_date", today)
-    .single();
-
-  const { data: completedToday } = await supabase
-    .from("user_challenges")
-    .select("challenge_id")
-    .eq("user_id", user.id)
-    .eq("challenge_id", todayChallenge?.id ?? "")
+    .eq("type", "quiz")
     .maybeSingle();
 
   const { data: recentChallenges } = await supabase
     .from("challenges")
     .select("*, categories(*)")
+    .eq("type", "quiz")
+    .not("scheduled_date", "is", null)
     .neq("scheduled_date", today)
     .order("scheduled_date", { ascending: false })
     .limit(5);
 
-  const { data: completedIds } = await supabase
-    .from("user_challenges")
-    .select("challenge_id")
-    .eq("user_id", user.id);
-
-  const completedSet = new Set((completedIds ?? []).map((c) => c.challenge_id));
+  const { data: habitChallenges } = await supabase
+    .from("challenges")
+    .select("*, categories(*)")
+    .eq("type", "habit")
+    .order("created_at", { ascending: true });
 
   const todayLabel = format(new Date(), "EEEE d 'de' MMMM", { locale: es });
 
@@ -55,8 +60,8 @@ export default async function DashboardPage() {
       {/* Header */}
       <div className="flex items-center justify-between mb-8">
         <div>
-          <p className="text-gray-500 text-sm capitalize">{todayLabel}</p>
-          <h1 className="font-display font-bold text-2xl text-gray-900">
+          <p className="text-sm capitalize" style={{ color: "var(--text-muted)" }}>{todayLabel}</p>
+          <h1 className="font-display font-bold text-2xl" style={{ color: "var(--text-main)" }}>
             ¡Hola, {profile?.full_name?.split(" ")[0] ?? "crack"}! 👋
           </h1>
         </div>
@@ -64,7 +69,8 @@ export default async function DashboardPage() {
       </div>
 
       {/* XP Bar */}
-      <div className="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 mb-6">
+      <div className="rounded-2xl p-5 shadow-sm border mb-6"
+        style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
         <XPBar xp={profile?.xp ?? 0} />
       </div>
 
@@ -72,28 +78,51 @@ export default async function DashboardPage() {
       <section className="mb-8">
         <div className="flex items-center gap-2 mb-4">
           <Flame className="w-5 h-5 text-[#FF6D00] fill-[#FF6D00]" />
-          <h2 className="font-display font-bold text-lg text-gray-900">Reto del día</h2>
+          <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
+            Reto del día
+          </h2>
         </div>
-
         {todayChallenge ? (
-          <ChallengeCard
-            challenge={todayChallenge}
-            completed={!!completedToday}
-          />
+          <ChallengeCard challenge={todayChallenge} completed={completedSet.has(todayChallenge.id)} />
         ) : (
-          <div className="bg-white rounded-2xl p-8 border border-gray-200 text-center">
-            <p className="text-gray-400 text-sm">No hay reto programado para hoy.</p>
-            <p className="text-gray-500 text-xs mt-1">¡Vuelve mañana!</p>
+          <div className="rounded-2xl p-8 border text-center"
+            style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-mid)" }}>
+            <p className="text-sm" style={{ color: "var(--text-muted)" }}>No hay reto programado para hoy.</p>
+            <p className="text-xs mt-1" style={{ color: "var(--text-faint)" }}>¡Vuelve mañana!</p>
           </div>
         )}
       </section>
+
+      {/* Retos de hábitos */}
+      {habitChallenges && habitChallenges.length > 0 && (
+        <section className="mb-8">
+          <div className="flex items-center gap-2 mb-4">
+            <Target className="w-5 h-5 text-purple-500" />
+            <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
+              Retos de hábitos
+            </h2>
+          </div>
+          <div className="flex flex-col gap-3">
+            {habitChallenges.map((challenge) => (
+              <ChallengeCard
+                key={challenge.id}
+                challenge={challenge}
+                completed={completedSet.has(challenge.id)}
+                habitProgress={habitProgressMap[challenge.id] ?? 0}
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Retos anteriores */}
       {recentChallenges && recentChallenges.length > 0 && (
         <section>
           <div className="flex items-center gap-2 mb-4">
             <Trophy className="w-5 h-5 text-[#00C853]" />
-            <h2 className="font-display font-bold text-lg text-gray-900">Retos anteriores</h2>
+            <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
+              Retos anteriores
+            </h2>
           </div>
           <div className="flex flex-col gap-3">
             {recentChallenges.map((challenge) => (

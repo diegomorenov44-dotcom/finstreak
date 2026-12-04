@@ -27,7 +27,20 @@ export interface Challenge {
   xp_reward: number;
   scheduled_date: string | null;
   created_at: string;
+  type: "quiz" | "habit";
+  habit_target: number | null;
+  habit_unit: string | null;
+  habit_duration_days: number | null;
   categories?: Category;
+}
+
+export interface HabitLog {
+  id: string;
+  user_id: string;
+  challenge_id: string;
+  value: number;
+  logged_at: string;
+  notes: string | null;
 }
 
 export interface Question {

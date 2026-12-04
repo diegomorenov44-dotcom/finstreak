@@ -1,20 +1,69 @@
 @import "tailwindcss";
 
-:root {
-  --primary: #00C853;
-  --accent: #FF6D00;
-  --dark: #1A1A2E;
-}
+/* Dark mode using .dark class (next-themes) */
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --font-sans: var(--font-inter);
   --font-display: var(--font-poppins);
 }
 
+/* ── Light theme variables ── */
+:root {
+  --primary: #00C853;
+  --accent: #FF6D00;
+  --dark: #1A1A2E;
+
+  --app-bg: #f4f6fb;
+  --card-bg: #ffffff;
+  --subtle-bg: #f1f5f9;
+  --text-main: #111827;
+  --text-secondary: #374151;
+  --text-muted: #6b7280;
+  --text-faint: #9ca3af;
+  --border-light: #f0f2f7;
+  --border-mid: #e2e8f0;
+}
+
+/* ── Dark theme variables ── */
+html.dark {
+  --app-bg: #080c14;
+  --card-bg: #111827;
+  --subtle-bg: #1a2235;
+  --text-main: #f1f5f9;
+  --text-secondary: #e2e8f0;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+  --border-light: rgba(255,255,255,0.06);
+  --border-mid: rgba(255,255,255,0.11);
+}
+
 body {
   font-family: var(--font-inter), system-ui, sans-serif;
+  background-color: var(--app-bg);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--font-poppins), system-ui, sans-serif;
+}
+
+/* ── Finance chart animation (landing hero) ── */
+@keyframes drawChart {
+  from { stroke-dashoffset: 1200; }
+  to   { stroke-dashoffset: 0; }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(1.6); }
+}
+@keyframes float-up {
+  0%   { opacity: 0; transform: translateY(0); }
+  20%  { opacity: 0.7; }
+  100% { opacity: 0; transform: translateY(-80px); }
+}
+@keyframes blink-bar {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 0.8; }
 }
