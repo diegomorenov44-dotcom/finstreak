@@ -13,45 +13,35 @@ export default async function DashboardPage() {
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
+  const today = format(new Date(), "yyyy-MM-dd");
+
   const [
     { data: profile },
     { data: completedIds },
     { data: habitLogs },
+    { data: todayChallenge },
+    { data: recentChallenges },
+    { data: habitChallenges },
   ] = await Promise.all([
     supabase.from("profiles").select("*").eq("id", user.id).single(),
     supabase.from("user_challenges").select("challenge_id").eq("user_id", user.id),
     supabase.from("habit_logs").select("challenge_id, value").eq("user_id", user.id),
+    supabase.from("challenges").select("*, categories(*)")
+      .eq("scheduled_date", today).eq("type", "quiz").maybeSingle(),
+    supabase.from("challenges").select("*, categories(*)")
+      .eq("type", "quiz").not("scheduled_date", "is", null)
+      .neq("scheduled_date", today)
+      .order("scheduled_date", { ascending: false }).limit(5),
+    supabase.from("challenges").select("*, categories(*)")
+      .eq("type", "habit").order("created_at", { ascending: true }),
   ]);
 
-  const today = format(new Date(), "yyyy-MM-dd");
   const completedSet = new Set((completedIds ?? []).map((c) => c.challenge_id));
 
   const habitProgressMap: Record<string, number> = {};
   for (const log of habitLogs ?? []) {
     habitProgressMap[log.challenge_id] = (habitProgressMap[log.challenge_id] ?? 0) + Number(log.value);
   }
-
-  const { data: todayChallenge } = await supabase
-    .from("challenges")
-    .select("*, categories(*)")
-    .eq("scheduled_date", today)
-    .eq("type", "quiz")
-    .maybeSingle();
-
-  const { data: recentChallenges } = await supabase
-    .from("challenges")
-    .select("*, categories(*)")
-    .eq("type", "quiz")
-    .not("scheduled_date", "is", null)
-    .neq("scheduled_date", today)
-    .order("scheduled_date", { ascending: false })
-    .limit(5);
-
-  const { data: habitChallenges } = await supabase
-    .from("challenges")
-    .select("*, categories(*)")
-    .eq("type", "habit")
-    .order("created_at", { ascending: true });
 
   const todayLabel = format(new Date(), "EEEE d 'de' MMMM", { locale: es });
 
