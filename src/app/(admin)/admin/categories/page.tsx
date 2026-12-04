@@ -22,6 +22,7 @@ export default function CategoriesPage() {
     setLoading(false);
   }
 
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- carga inicial
   useEffect(() => { load(); }, []);
 
   async function handleAdd() {

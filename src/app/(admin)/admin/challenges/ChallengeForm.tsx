@@ -244,7 +244,7 @@ export default function ChallengeForm({ categories, challenge, questions: initia
                 min={1} className={inputClass} />
             </div>
           </div>
-          <p className="text-gray-400 text-xs">Para retos de una sola acción usa: Meta = 1, Unidad = "acción"</p>
+          <p className="text-gray-400 text-xs">Para retos de una sola acción usa: Meta = 1, Unidad = &quot;acción&quot;</p>
         </div>
       )}
 

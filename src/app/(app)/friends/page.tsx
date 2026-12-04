@@ -44,6 +44,7 @@ export default async function FriendsPage() {
       .select("id, username, full_name, xp, streak")
       .in("id", friendIds);
 
+    // eslint-disable-next-line react-hooks/purity -- server component, se ejecuta por petición
     const oneWeekAgo = new Date(Date.now() - 7 * 86400000).toISOString();
     const { data: weeklyData } = await supabase
       .from("user_challenges")
