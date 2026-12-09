@@ -3,7 +3,7 @@
   "n": 7,
   "titulo": "La renta: tu primera declaración",
   "nivel": "intermedio",
-  "horas": 9,
+  "horas": 1.03,
   "objetivos": [
     "Explicar qué es el IRPF, qué es el ejercicio fiscal y cuándo se presenta la declaración",
     "Decidir si estás obligado a declarar con los límites de la campaña de Renta 2025 (22.000 € con un pagador; 15.876 € con dos o más si el segundo y siguientes suman más de 1.500 €)",
@@ -17,7 +17,7 @@
     {
       "id": "m07-l01",
       "titulo": "Qué es el IRPF y qué es «hacer la renta»",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -42,7 +42,7 @@
     {
       "id": "m07-l02",
       "titulo": "Ejercicio fiscal y campaña: qué año declaras y cuándo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -67,7 +67,7 @@
     {
       "id": "m07-l03",
       "titulo": "¿Estoy obligado a declarar? La regla general",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -92,7 +92,7 @@
     {
       "id": "m07-l04",
       "titulo": "Dos pagadores: el límite baja a 15.876 €",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -117,7 +117,7 @@
     {
       "id": "m07-l05",
       "titulo": "Otros casos y por qué te puede interesar declarar aunque no estés obligado",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -142,7 +142,7 @@
     {
       "id": "m07-l06",
       "titulo": "Práctica: ¿tengo que declarar? Cinco perfiles",
-      "minutos": 20,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -172,7 +172,7 @@
     {
       "id": "m07-l07",
       "titulo": "Menores de 18: ¿yo también?",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -197,7 +197,7 @@
     {
       "id": "m07-l08",
       "titulo": "El calendario de la campaña",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -222,7 +222,7 @@
     {
       "id": "m07-l09",
       "titulo": "Cómo entras: Cl@ve, certificado o número de referencia",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -247,7 +247,7 @@
     {
       "id": "m07-l10",
       "titulo": "Datos fiscales y borrador: qué sabe Hacienda de ti",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -272,7 +272,7 @@
     {
       "id": "m07-l11",
       "titulo": "Renta WEB: cómo es el recorrido",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -297,7 +297,7 @@
     {
       "id": "m07-l12",
       "titulo": "Práctica: tu recorrido por la Renta WEB con datos ficticios",
-      "minutos": 25,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 50,
       "bloques": [
@@ -327,7 +327,7 @@
     {
       "id": "m07-l13",
       "titulo": "Rendimientos del trabajo: de tu bruto a lo que tributa",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -352,7 +352,7 @@
     {
       "id": "m07-l14",
       "titulo": "Gastos deducibles del trabajo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -377,7 +377,7 @@
     {
       "id": "m07-l15",
       "titulo": "Práctica: de tu nómina a tu retención",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -411,7 +411,7 @@
     {
       "id": "m07-l16",
       "titulo": "Retenciones y pagos a cuenta: por qué sale a devolver o a pagar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -436,7 +436,7 @@
     {
       "id": "m07-l17",
       "titulo": "El mínimo personal y familiar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -461,7 +461,7 @@
     {
       "id": "m07-l18",
       "titulo": "De los ingresos al resultado: el esquema",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -486,7 +486,7 @@
     {
       "id": "m07-l19",
       "titulo": "Prácticas y becas: cómo cuentan en la renta",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -511,7 +511,7 @@
     {
       "id": "m07-l20",
       "titulo": "Caso: Dani, prácticas y contrato en el mismo año",
-      "minutos": 25,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 55,
       "bloques": [
@@ -536,7 +536,7 @@
     {
       "id": "m07-l21",
       "titulo": "Deducciones: qué son y quién las pone",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -561,7 +561,7 @@
     {
       "id": "m07-l22",
       "titulo": "El alquiler en la renta",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -586,7 +586,7 @@
     {
       "id": "m07-l23",
       "titulo": "Práctica: busca las deducciones de tu comunidad",
-      "minutos": 25,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 50,
       "bloques": [
@@ -616,7 +616,7 @@
     {
       "id": "m07-l24",
       "titulo": "Intereses, dividendos y ventas de inversiones en la renta",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -641,7 +641,7 @@
     {
       "id": "m07-l25",
       "titulo": "A pagar o a devolver: qué hacer con el resultado",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -666,7 +666,7 @@
     {
       "id": "m07-l26",
       "titulo": "Errores típicos y cómo corregirlos",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -691,7 +691,7 @@
     {
       "id": "m07-l27",
       "titulo": "Estafas de la campaña de la renta",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -716,7 +716,7 @@
     {
       "id": "m07-l28",
       "titulo": "Caso: la primera declaración de Marta",
-      "minutos": 35,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 70,
       "bloques": [
@@ -741,7 +741,7 @@
     {
       "id": "m07-l29",
       "titulo": "Reto: simulacro de declaración con datos ficticios",
-      "minutos": 40,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 85,
       "bloques": [
@@ -775,7 +775,7 @@
     {
       "id": "m07-l30",
       "titulo": "Repaso y compromiso del módulo 7",
-      "minutos": 20,
+      "minutos": 2,
       "tipo": "reto",
       "xp": 40,
       "bloques": [

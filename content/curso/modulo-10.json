@@ -3,7 +3,7 @@
   "n": 10,
   "titulo": "Inflación e interés compuesto",
   "nivel": "intermedio",
-  "horas": 7,
+  "horas": 1.13,
   "objetivos": [
     "Explicar qué es la inflación y cómo calcula el INE el IPC (cesta, ponderaciones, tasa anual)",
     "Leer el último dato oficial de inflación y distinguir tasa de diciembre, media anual y subyacente",
@@ -19,7 +19,7 @@
     {
       "id": "m10-l01",
       "titulo": "100 € de hoy no son 100 € de mañana",
-      "minutos": 11,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 22,
       "bloques": [
@@ -44,7 +44,7 @@
     {
       "id": "m10-l02",
       "titulo": "Qué es la inflación",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -69,7 +69,7 @@
     {
       "id": "m10-l03",
       "titulo": "El IPC: cómo lo mide el INE",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -94,7 +94,7 @@
     {
       "id": "m10-l04",
       "titulo": "El dato oficial: qué dijo el INE de 2025",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -119,7 +119,7 @@
     {
       "id": "m10-l05",
       "titulo": "El IPC no es tu inflación",
-      "minutos": 8,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 16,
       "bloques": [
@@ -144,7 +144,7 @@
     {
       "id": "m10-l06",
       "titulo": "Poder adquisitivo: lo que de verdad compras",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -169,7 +169,7 @@
     {
       "id": "m10-l07",
       "titulo": "Práctica: calcula tu inflación personal",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -199,7 +199,7 @@
     {
       "id": "m10-l08",
       "titulo": "Tipo nominal y tipo real",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -224,7 +224,7 @@
     {
       "id": "m10-l09",
       "titulo": "Cuenta corriente frente a inflación",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -249,7 +249,7 @@
     {
       "id": "m10-l10",
       "titulo": "Caso: los 3.000 € de Lucía",
-      "minutos": 25,
+      "minutos": 3,
       "tipo": "caso",
       "xp": 60,
       "bloques": [
@@ -279,7 +279,7 @@
     {
       "id": "m10-l11",
       "titulo": "Interés simple",
-      "minutos": 8,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 16,
       "bloques": [
@@ -304,7 +304,7 @@
     {
       "id": "m10-l12",
       "titulo": "Interés compuesto: intereses sobre intereses",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -329,7 +329,7 @@
     {
       "id": "m10-l13",
       "titulo": "Práctica: simple frente a compuesto con la calculadora",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -363,7 +363,7 @@
     {
       "id": "m10-l14",
       "titulo": "Capitalización, TIN y TAE",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -388,7 +388,7 @@
     {
       "id": "m10-l15",
       "titulo": "La regla del 72",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -413,7 +413,7 @@
     {
       "id": "m10-l16",
       "titulo": "Práctica: la regla del 72 frente al cálculo exacto",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -442,7 +442,7 @@
     {
       "id": "m10-l17",
       "titulo": "El tiempo como multiplicador",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -467,7 +467,7 @@
     {
       "id": "m10-l18",
       "titulo": "Empezar pronto o empezar con más",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -492,7 +492,7 @@
     {
       "id": "m10-l19",
       "titulo": "Aportar poco cada año",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -517,7 +517,7 @@
     {
       "id": "m10-l20",
       "titulo": "Práctica: tres escenarios con la calculadora",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 45,
       "bloques": [
@@ -551,7 +551,7 @@
     {
       "id": "m10-l21",
       "titulo": "Comisiones: el 1 % que no se ve",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -576,7 +576,7 @@
     {
       "id": "m10-l22",
       "titulo": "Impuestos, inflación y ganancia real",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -601,7 +601,7 @@
     {
       "id": "m10-l23",
       "titulo": "El interés compuesto en contra: las deudas",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -626,7 +626,7 @@
     {
       "id": "m10-l24",
       "titulo": "Práctica: cuánto crece una deuda sin pagar",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -660,7 +660,7 @@
     {
       "id": "m10-l25",
       "titulo": "Duplicar una deuda: regla del 72 y revolving",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -685,7 +685,7 @@
     {
       "id": "m10-l26",
       "titulo": "Pagar deuda cara te ahorra intereses sin riesgo",
-      "minutos": 8,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 16,
       "bloques": [
@@ -710,7 +710,7 @@
     {
       "id": "m10-l27",
       "titulo": "Si tienes 16 o 17 años",
-      "minutos": 8,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 16,
       "bloques": [
@@ -735,7 +735,7 @@
     {
       "id": "m10-l28",
       "titulo": "SÍ es / NO es: mitos del interés compuesto",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -760,7 +760,7 @@
     {
       "id": "m10-l29",
       "titulo": "Caso: Nora y Dani, quién empieza antes",
-      "minutos": 25,
+      "minutos": 3,
       "tipo": "caso",
       "xp": 60,
       "bloques": [
@@ -790,7 +790,7 @@
     {
       "id": "m10-l30",
       "titulo": "Reto: tu simulación de tres escenarios",
-      "minutos": 30,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 70,
       "bloques": [
@@ -824,7 +824,7 @@
     {
       "id": "m10-l31",
       "titulo": "Repaso del módulo",
-      "minutos": 20,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 45,
       "bloques": [

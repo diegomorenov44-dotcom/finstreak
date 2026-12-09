@@ -3,7 +3,7 @@
   "n": 8,
   "titulo": "Deuda y crédito",
   "nivel": "intermedio",
-  "horas": 8,
+  "horas": 1.12,
   "objetivos": [
     "Calcular el coste total de un préstamo (lo que devuelves menos lo que recibes) y compararlo con otra oferta",
     "Distinguir TIN y TAE y elegir entre dos ofertas usando la TAE y las comisiones",
@@ -18,7 +18,7 @@
     {
       "id": "m08-l01",
       "titulo": "Qué es deber dinero y por qué existe el crédito",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -43,7 +43,7 @@
     {
       "id": "m08-l02",
       "titulo": "Deuda buena y deuda mala",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -68,7 +68,7 @@
     {
       "id": "m08-l03",
       "titulo": "Cuánta deuda es demasiada: tu ratio de endeudamiento",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -93,7 +93,7 @@
     {
       "id": "m08-l04",
       "titulo": "TIN y TAE: dos números, dos cosas distintas",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -118,7 +118,7 @@
     {
       "id": "m08-l05",
       "titulo": "Práctica: compara tres ofertas de préstamo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -143,7 +143,7 @@
     {
       "id": "m08-l06",
       "titulo": "El interés compuesto en tu contra",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -172,7 +172,7 @@
     {
       "id": "m08-l07",
       "titulo": "Práctica con la calculadora: cuánto cuesta deber",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -206,7 +206,7 @@
     {
       "id": "m08-l08",
       "titulo": "El préstamo personal: qué mirar antes de firmar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -231,7 +231,7 @@
     {
       "id": "m08-l09",
       "titulo": "Práctica: lee una oferta de préstamo como un profesional",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -256,7 +256,7 @@
     {
       "id": "m08-l10",
       "titulo": "Tarjetas: débito, crédito y pago aplazado",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -281,7 +281,7 @@
     {
       "id": "m08-l11",
       "titulo": "Tarjeta revolving: cómo funciona la trampa",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -306,7 +306,7 @@
     {
       "id": "m08-l12",
       "titulo": "Revolving y usura: lo que ha dicho el Tribunal Supremo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -331,7 +331,7 @@
     {
       "id": "m08-l13",
       "titulo": "Práctica: simula una revolving y verás cómo crece",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -360,7 +360,7 @@
     {
       "id": "m08-l14",
       "titulo": "«Compra ahora, paga después»",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -385,7 +385,7 @@
     {
       "id": "m08-l15",
       "titulo": "Caso: el móvil de Hugo a 24 plazos",
-      "minutos": 25,
+      "minutos": 3,
       "tipo": "caso",
       "xp": 60,
       "bloques": [
@@ -415,7 +415,7 @@
     {
       "id": "m08-l16",
       "titulo": "Microcréditos y créditos rápidos",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -440,7 +440,7 @@
     {
       "id": "m08-l17",
       "titulo": "El descubierto y las tarjetas de tienda",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -465,7 +465,7 @@
     {
       "id": "m08-l18",
       "titulo": "El scoring: por qué te prestan o no",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -490,7 +490,7 @@
     {
       "id": "m08-l19",
       "titulo": "La CIRBE: el registro del Banco de España",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -515,7 +515,7 @@
     {
       "id": "m08-l20",
       "titulo": "Ficheros de morosos: ASNEF y compañía",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -540,7 +540,7 @@
     {
       "id": "m08-l21",
       "titulo": "Reto: pide tu informe CIRBE",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 60,
       "bloques": [
@@ -570,7 +570,7 @@
     {
       "id": "m08-l22",
       "titulo": "Deuda antes de los 18",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -595,7 +595,7 @@
     {
       "id": "m08-l23",
       "titulo": "Avalar a otros: cuándo es mala idea",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -620,7 +620,7 @@
     {
       "id": "m08-l24",
       "titulo": "Si no llegas: primeros pasos",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -645,7 +645,7 @@
     {
       "id": "m08-l25",
       "titulo": "Método bola de nieve",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -670,7 +670,7 @@
     {
       "id": "m08-l26",
       "titulo": "Método avalancha",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -695,7 +695,7 @@
     {
       "id": "m08-l27",
       "titulo": "Práctica: ordena cuatro deudas",
-      "minutos": 20,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 50,
       "bloques": [
@@ -720,7 +720,7 @@
     {
       "id": "m08-l28",
       "titulo": "Reclamar y evitar estafas de deuda",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -745,7 +745,7 @@
     {
       "id": "m08-l29",
       "titulo": "Reto: tu mapa de deudas",
-      "minutos": 30,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 90,
       "bloques": [
@@ -775,7 +775,7 @@
     {
       "id": "m08-l30",
       "titulo": "Caso: Lucía y sus tres deudas",
-      "minutos": 25,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 60,
       "bloques": [
@@ -800,7 +800,7 @@
     {
       "id": "m08-l31",
       "titulo": "Repaso: deuda y crédito",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 50,
       "bloques": [

@@ -3,7 +3,7 @@
   "n": 21,
   "titulo": "Pensiones y largo plazo",
   "nivel": "avanzado",
-  "horas": 5,
+  "horas": 0.85,
   "objetivos": [
     "Explicar con tus palabras cómo funciona el sistema público de reparto y qué es el Fondo de Reserva",
     "Enumerar los requisitos generales de la pensión contributiva de jubilación (años cotizados y edad) con la cifra de 2026 y su fuente",
@@ -18,7 +18,7 @@
     {
       "id": "m13-l01",
       "titulo": "Por qué hablar de jubilación a los 20",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -43,7 +43,7 @@
     {
       "id": "m13-l02",
       "titulo": "El sistema público: reparto",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -68,7 +68,7 @@
     {
       "id": "m13-l03",
       "titulo": "Cotizar: quién paga qué",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -93,7 +93,7 @@
     {
       "id": "m13-l04",
       "titulo": "La pensión contributiva de jubilación: requisitos",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -118,7 +118,7 @@
     {
       "id": "m13-l05",
       "titulo": "La edad de jubilación en 2026",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -143,7 +143,7 @@
     {
       "id": "m13-l06",
       "titulo": "La base reguladora: de qué parte tu pensión",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -168,7 +168,7 @@
     {
       "id": "m13-l07",
       "titulo": "El porcentaje y el tope",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -193,7 +193,7 @@
     {
       "id": "m13-l08",
       "titulo": "Práctica: calcula una pensión de ejemplo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -223,7 +223,7 @@
     {
       "id": "m13-l09",
       "titulo": "El MEI: una cotización para el futuro",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -248,7 +248,7 @@
     {
       "id": "m13-l10",
       "titulo": "La vida laboral: tu historial en la Seguridad Social",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -273,7 +273,7 @@
     {
       "id": "m13-l11",
       "titulo": "Cómo consultar tu vida laboral",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -298,7 +298,7 @@
     {
       "id": "m13-l12",
       "titulo": "Práctica: lee una vida laboral ficticia",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -328,7 +328,7 @@
     {
       "id": "m13-l13",
       "titulo": "Cotizar al empezar: prácticas, becas y primeros trabajos",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -353,7 +353,7 @@
     {
       "id": "m13-l14",
       "titulo": "¿Habrá pensión para mí?",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -378,7 +378,7 @@
     {
       "id": "m13-l15",
       "titulo": "Planes de pensiones: individuales y de empleo",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -403,7 +403,7 @@
     {
       "id": "m13-l16",
       "titulo": "El límite de aportación y la reducción en el IRPF",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -428,7 +428,7 @@
     {
       "id": "m13-l17",
       "titulo": "Liquidez: cuándo puedes sacar el dinero",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -453,7 +453,7 @@
     {
       "id": "m13-l18",
       "titulo": "Fiscalidad al rescatar",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -478,7 +478,7 @@
     {
       "id": "m13-l19",
       "titulo": "Práctica: tu jubilación a 25 años vista",
-      "minutos": 13,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 30,
       "bloques": [
@@ -512,7 +512,7 @@
     {
       "id": "m13-l20",
       "titulo": "Caso: Irene empieza a los 25, Pablo a los 35",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "caso",
       "xp": 45,
       "bloques": [
@@ -542,7 +542,7 @@
     {
       "id": "m13-l21",
       "titulo": "Independencia financiera: una idea, no una promesa",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -567,7 +567,7 @@
     {
       "id": "m13-l22",
       "titulo": "Si tienes 16 o 17 años",
-      "minutos": 8,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 16,
       "bloques": [
@@ -592,7 +592,7 @@
     {
       "id": "m13-l23",
       "titulo": "Reto: tu objetivo de jubilación a largo plazo",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 45,
       "bloques": [
@@ -626,7 +626,7 @@
     {
       "id": "m13-l24",
       "titulo": "Repaso del módulo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [

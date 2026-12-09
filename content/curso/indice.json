@@ -1,7 +1,7 @@
 {
   "id": "finanzas-para-empezar",
   "titulo": "Finanzas para Empezar",
-  "horas_totales": 99.7,
+  "horas_totales": 45.81,
   "modulos": [
     {
       "id": "m01",
@@ -56,7 +56,7 @@
       "n": 7,
       "titulo": "La renta: tu primera declaración",
       "nivel": "intermedio",
-      "horas": 9,
+      "horas": 1.03,
       "archivo": "modulo-07.json"
     },
     {
@@ -64,7 +64,7 @@
       "n": 8,
       "titulo": "Deuda y crédito",
       "nivel": "intermedio",
-      "horas": 8,
+      "horas": 1.12,
       "archivo": "modulo-08.json"
     },
     {
@@ -72,7 +72,7 @@
       "n": 9,
       "titulo": "Alquilar e independizarte",
       "nivel": "intermedio",
-      "horas": 8,
+      "horas": 1.1,
       "archivo": "modulo-09.json"
     },
     {
@@ -80,7 +80,7 @@
       "n": 10,
       "titulo": "Inflación e interés compuesto",
       "nivel": "intermedio",
-      "horas": 7,
+      "horas": 1.13,
       "archivo": "modulo-10.json"
     },
     {
@@ -88,7 +88,7 @@
       "n": 11,
       "titulo": "Invertir paso a paso",
       "nivel": "avanzado",
-      "horas": 12,
+      "horas": 1.67,
       "archivo": "modulo-11.json"
     },
     {
@@ -128,7 +128,7 @@
       "n": 20,
       "titulo": "Pedir una hipoteca",
       "nivel": "avanzado",
-      "horas": 9,
+      "horas": 1.33,
       "archivo": "modulo-12.json"
     },
     {
@@ -136,7 +136,7 @@
       "n": 21,
       "titulo": "Pensiones y largo plazo",
       "nivel": "avanzado",
-      "horas": 5,
+      "horas": 0.85,
       "archivo": "modulo-13.json"
     },
     {
@@ -144,7 +144,7 @@
       "n": 26,
       "titulo": "Proyecto final: tu plan financiero",
       "nivel": "avanzado",
-      "horas": 5,
+      "horas": 0.88,
       "archivo": "modulo-14.json"
     }
   ]

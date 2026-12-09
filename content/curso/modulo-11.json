@@ -3,7 +3,7 @@
   "n": 11,
   "titulo": "Invertir paso a paso",
   "nivel": "avanzado",
-  "horas": 12,
+  "horas": 1.67,
   "objetivos": [
     "Calcular cuánto poder adquisitivo pierde un ahorro parado con una inflación dada y explicar el coste de no invertir",
     "Comprobar los tres requisitos previos (fondo de emergencia, deudas caras, horizonte) y decidir si estás listo con un semáforo escrito",
@@ -22,7 +22,7 @@
     {
       "id": "m11-l01",
       "titulo": "Por qué invertir: la inflación y el coste de no invertir",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -47,7 +47,7 @@
     {
       "id": "m11-l02",
       "titulo": "Antes de invertir: fondo de emergencia, deudas y horizonte",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -72,7 +72,7 @@
     {
       "id": "m11-l03",
       "titulo": "Si tienes 16 o 17 años: tu camino hasta los 18",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -97,7 +97,7 @@
     {
       "id": "m11-l04",
       "titulo": "Práctica: tu semáforo antes de invertir",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -127,7 +127,7 @@
     {
       "id": "m11-l05",
       "titulo": "El interés compuesto a largo plazo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -156,7 +156,7 @@
     {
       "id": "m11-l06",
       "titulo": "Riesgo y rentabilidad: dos caras de la misma moneda",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -181,7 +181,7 @@
     {
       "id": "m11-l07",
       "titulo": "Los riesgos que no ves: inflación, liquidez, concentración y divisa",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -206,7 +206,7 @@
     {
       "id": "m11-l08",
       "titulo": "El horizonte temporal: para cuándo es este dinero",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -231,7 +231,7 @@
     {
       "id": "m11-l09",
       "titulo": "Diversificar: no pongas todos los huevos en el mismo sitio",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -256,7 +256,7 @@
     {
       "id": "m11-l10",
       "titulo": "Práctica: aportaciones periódicas con la calculadora",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -290,7 +290,7 @@
     {
       "id": "m11-l11",
       "titulo": "Caso: Ana y Marcos, la diferencia de empezar 10 años antes",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 42,
       "bloques": [
@@ -315,7 +315,7 @@
     {
       "id": "m11-l12",
       "titulo": "Acciones: ser dueño de una parte pequeña de una empresa",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -340,7 +340,7 @@
     {
       "id": "m11-l13",
       "titulo": "Bonos y renta fija: prestar dinero a cambio de intereses",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -365,7 +365,7 @@
     {
       "id": "m11-l14",
       "titulo": "Qué es un fondo de inversión",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -390,7 +390,7 @@
     {
       "id": "m11-l15",
       "titulo": "Qué es un ETF",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -415,7 +415,7 @@
     {
       "id": "m11-l16",
       "titulo": "Indexar: qué es un índice y por qué copiarlo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -440,7 +440,7 @@
     {
       "id": "m11-l17",
       "titulo": "Comisiones y TER: el coste que se lleva parte de tu resultado",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -465,7 +465,7 @@
     {
       "id": "m11-l18",
       "titulo": "Práctica: cuánto te cuesta una comisión a 30 años",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -499,7 +499,7 @@
     {
       "id": "m11-l19",
       "titulo": "Réplica física y sintética: cómo copia un ETF al índice",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -524,7 +524,7 @@
     {
       "id": "m11-l20",
       "titulo": "Fondos y ETF en España: traspasos sin tributar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -549,7 +549,7 @@
     {
       "id": "m11-l21",
       "titulo": "Lee un producto antes de comprarlo: el documento de datos fundamentales",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -574,7 +574,7 @@
     {
       "id": "m11-l22",
       "titulo": "Práctica: lee una ficha ficticia",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -604,7 +604,7 @@
     {
       "id": "m11-l23",
       "titulo": "Volatilidad y caídas históricas, con datos",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -629,7 +629,7 @@
     {
       "id": "m11-l24",
       "titulo": "Caso: simulacro de una caída del 30 %",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 42,
       "bloques": [
@@ -659,7 +659,7 @@
     {
       "id": "m11-l25",
       "titulo": "Aportaciones periódicas o de golpe: sin fórmula mágica",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -684,7 +684,7 @@
     {
       "id": "m11-l26",
       "titulo": "Los sesgos del inversor: tu cerebro juega en tu contra",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -709,7 +709,7 @@
     {
       "id": "m11-l27",
       "titulo": "Pánico y FOMO: los dos errores contrarios",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -734,7 +734,7 @@
     {
       "id": "m11-l28",
       "titulo": "Reto: escribe tu política de inversión antes de invertir",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "reto",
       "xp": 45,
       "bloques": [
@@ -764,7 +764,7 @@
     {
       "id": "m11-l29",
       "titulo": "Por qué el day trading no funciona (para casi nadie)",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -789,7 +789,7 @@
     {
       "id": "m11-l30",
       "titulo": "CFD y apalancamiento: ganar o perder más rápido",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -814,7 +814,7 @@
     {
       "id": "m11-l31",
       "titulo": "Finfluencers, chiringuitos y señales de alarma",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -839,7 +839,7 @@
     {
       "id": "m11-l32",
       "titulo": "Cripto: un activo especulativo (educación, no recomendación)",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -864,7 +864,7 @@
     {
       "id": "m11-l33",
       "titulo": "MiCA: la regulación europea de los criptoactivos",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -889,7 +889,7 @@
     {
       "id": "m11-l34",
       "titulo": "Práctica: tu checklist de riesgo para cualquier activo especulativo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -919,7 +919,7 @@
     {
       "id": "m11-l35",
       "titulo": "Cómo se llega a una inversión: el intermediario, en abstracto",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -944,7 +944,7 @@
     {
       "id": "m11-l36",
       "titulo": "Primer filtro: ¿está registrado en la CNMV?",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -969,7 +969,7 @@
     {
       "id": "m11-l37",
       "titulo": "FOGAIN y custodia: qué te cubre y qué no",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -994,7 +994,7 @@
     {
       "id": "m11-l38",
       "titulo": "Práctica: tu tabla de criterios para comparar intermediarios",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -1024,7 +1024,7 @@
     {
       "id": "m11-l39",
       "titulo": "Fiscalidad: cómo tributa lo que ganas invirtiendo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1049,7 +1049,7 @@
     {
       "id": "m11-l40",
       "titulo": "Práctica: calcula el impuesto de una ganancia ficticia",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
@@ -1079,7 +1079,7 @@
     {
       "id": "m11-l41",
       "titulo": "Compensar pérdidas, orden FIFO y regla de los dos meses",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1104,7 +1104,7 @@
     {
       "id": "m11-l42",
       "titulo": "Dividendos, obligaciones informativas y papeles que guardar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1129,7 +1129,7 @@
     {
       "id": "m11-l43",
       "titulo": "Asignación de activos y perfil de riesgo",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1154,7 +1154,7 @@
     {
       "id": "m11-l44",
       "titulo": "La cartera 60/40: un ejemplo clásico (no una recomendación)",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1179,7 +1179,7 @@
     {
       "id": "m11-l45",
       "titulo": "Rebalancear y errores típicos del principiante",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 36,
       "bloques": [
@@ -1204,7 +1204,7 @@
     {
       "id": "m11-l46",
       "titulo": "Caso: la cartera didáctica de Lucía",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "caso",
       "xp": 42,
       "bloques": [
@@ -1229,7 +1229,7 @@
     {
       "id": "m11-l47",
       "titulo": "Reto: tu plan de inversión en papel",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 45,
       "bloques": [
@@ -1263,7 +1263,7 @@
     {
       "id": "m11-l48",
       "titulo": "Repaso final: el orden correcto de los pasos",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 40,
       "bloques": [

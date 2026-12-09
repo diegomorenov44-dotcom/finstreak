@@ -3,7 +3,7 @@
   "n": 9,
   "titulo": "Alquilar e independizarte",
   "nivel": "intermedio",
-  "horas": 8,
+  "horas": 1.1,
   "objetivos": [
     "Montar un presupuesto de emancipación con alquiler, suministros, comida, transporte y ahorro, y comprobar si encaja en tu neto",
     "Calcular el dinero de entrada (fianza, primera mensualidad, garantía adicional) y tu colchón antes de firmar",
@@ -19,7 +19,7 @@
     {
       "id": "m09-l01",
       "titulo": "¿Estás listo para independizarte?",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -44,7 +44,7 @@
     {
       "id": "m09-l02",
       "titulo": "El mapa de gastos de independizarte",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -69,7 +69,7 @@
     {
       "id": "m09-l03",
       "titulo": "Cuánto alquiler puedes pagar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -94,7 +94,7 @@
     {
       "id": "m09-l04",
       "titulo": "Práctica: tu 50/30/20 con alquiler",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -123,7 +123,7 @@
     {
       "id": "m09-l05",
       "titulo": "El dinero de entrada",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -148,7 +148,7 @@
     {
       "id": "m09-l06",
       "titulo": "La fianza según la LAU",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -173,7 +173,7 @@
     {
       "id": "m09-l07",
       "titulo": "Garantías adicionales: aval, depósito y límites",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -198,7 +198,7 @@
     {
       "id": "m09-l08",
       "titulo": "Práctica: calcula tu entrada y tu colchón",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -227,7 +227,7 @@
     {
       "id": "m09-l09",
       "titulo": "Buscar piso con cabeza",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -252,7 +252,7 @@
     {
       "id": "m09-l10",
       "titulo": "¿Quién paga la agencia?",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -277,7 +277,7 @@
     {
       "id": "m09-l11",
       "titulo": "El contrato: cláusulas que debes entender",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -302,7 +302,7 @@
     {
       "id": "m09-l12",
       "titulo": "Duración y prórrogas",
-      "minutos": 15,
+      "minutos": 3,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -327,7 +327,7 @@
     {
       "id": "m09-l13",
       "titulo": "Irte antes de tiempo: el desistimiento",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -352,7 +352,7 @@
     {
       "id": "m09-l14",
       "titulo": "Actualización de la renta: el IRAV",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -377,7 +377,7 @@
     {
       "id": "m09-l15",
       "titulo": "Zonas tensionadas",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -402,7 +402,7 @@
     {
       "id": "m09-l16",
       "titulo": "Práctica: ¿se puede subir la renta?",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
@@ -427,7 +427,7 @@
     {
       "id": "m09-l17",
       "titulo": "Suministros y gastos de la casa",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -452,7 +452,7 @@
     {
       "id": "m09-l18",
       "titulo": "Seguros del piso",
-      "minutos": 10,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 20,
       "bloques": [
@@ -477,7 +477,7 @@
     {
       "id": "m09-l19",
       "titulo": "Derechos y deberes del inquilino",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -502,7 +502,7 @@
     {
       "id": "m09-l20",
       "titulo": "Si tienes 16 o 17 años",
-      "minutos": 12,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 24,
       "bloques": [
@@ -527,7 +527,7 @@
     {
       "id": "m09-l21",
       "titulo": "Ayudas al alquiler para jóvenes",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -552,7 +552,7 @@
     {
       "id": "m09-l22",
       "titulo": "Reto: busca la convocatoria de tu comunidad",
-      "minutos": 20,
+      "minutos": 2,
       "tipo": "reto",
       "xp": 60,
       "bloques": [
@@ -582,7 +582,7 @@
     {
       "id": "m09-l23",
       "titulo": "Compartir piso: qué contrato firmas",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -607,7 +607,7 @@
     {
       "id": "m09-l24",
       "titulo": "Compartir piso: dinero y convivencia",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -632,7 +632,7 @@
     {
       "id": "m09-l25",
       "titulo": "Estafas de alquiler: las señales",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -657,7 +657,7 @@
     {
       "id": "m09-l26",
       "titulo": "Estafas de alquiler: casos típicos y qué hacer",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -682,7 +682,7 @@
     {
       "id": "m09-l27",
       "titulo": "Caso: el piso de Irene, Marcos y Sofía",
-      "minutos": 25,
+      "minutos": 3,
       "tipo": "caso",
       "xp": 60,
       "bloques": [
@@ -712,7 +712,7 @@
     {
       "id": "m09-l28",
       "titulo": "Checklist antes de firmar",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -737,7 +737,7 @@
     {
       "id": "m09-l29",
       "titulo": "Entrar y salir bien: inventario y fianza",
-      "minutos": 15,
+      "minutos": 2,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
@@ -762,7 +762,7 @@
     {
       "id": "m09-l30",
       "titulo": "Reto: tu presupuesto de independencia",
-      "minutos": 35,
+      "minutos": 3,
       "tipo": "reto",
       "xp": 105,
       "bloques": [
@@ -796,7 +796,7 @@
     {
       "id": "m09-l31",
       "titulo": "Repaso: alquilar e independizarte",
-      "minutos": 20,
+      "minutos": 3,
       "tipo": "practica",
       "xp": 50,
       "bloques": [

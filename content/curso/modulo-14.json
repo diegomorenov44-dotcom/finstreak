@@ -3,7 +3,7 @@
   "n": 26,
   "titulo": "Proyecto final: tu plan financiero",
   "nivel": "avanzado",
-  "horas": 5,
+  "horas": 0.88,
   "objetivos": [
     "Calcular tu patrimonio neto y tu tasa de ahorro a partir de tus datos reales o de un caso ficticio",
     "Escribir tres objetivos SMART con cifra, plazo y fecha, ordenados por corto, medio y largo plazo",
@@ -16,170 +16,623 @@
   ],
   "lecciones": [
     {
-      "id": "m14-l01", "titulo": "Qué vas a construir", "minutos": 10, "tipo": "leccion", "xp": 20,
+      "id": "m14-l01",
+      "titulo": "Qué vas a construir",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 20,
       "bloques": [
-        {"tipo": "texto", "md": "## Un plan en una hoja\nEste módulo no tiene teoría nueva: es un **proyecto**. Al terminar tendrás **tu plan financiero personal** en una o dos hojas.\n\n### Las 10 partes\n1. Foto de partida (patrimonio neto, ingresos y gastos).\n2. Diagnóstico.\n3. Objetivos SMART.\n4. Presupuesto.\n5. Fondo de emergencia.\n6. Plan de deudas.\n7. Ahorro automático.\n8. Proyección a largo plazo.\n9. Plan de inversión conceptual y calendario fiscal.\n10. Revisión anual y checklist.\n\n### Cómo trabajar\n→ Una parte por lección, con tus **datos reales** o con los de un caso ficticio si prefieres no usar los tuyos.\n→ Anota todo en un mismo documento.\n→ Las cifras son tuyas: nadie te dice qué hacer, tú decides.\n\n### Importante\nEs un ejercicio **educativo**. No es asesoramiento personalizado ni recomienda productos. Si algún día quieres asesoramiento sobre inversiones, hazlo con un profesional autorizado."},
-        {"tipo": "quiz", "pregunta": "¿Qué es este módulo?", "opciones": ["Un examen de memoria", "Un proyecto guiado donde construyes tu propio plan financiero", "Un listado de productos recomendados", "Una predicción de tu patrimonio futuro"], "correcta": 1, "explicacion": "Es un proyecto práctico: usas lo aprendido para armar tu plan. No hay productos ni predicciones."}
+        {
+          "tipo": "texto",
+          "md": "## Un plan en una hoja\nEste módulo no tiene teoría nueva: es un **proyecto**. Al terminar tendrás **tu plan financiero personal** en una o dos hojas.\n\n### Las 10 partes\n1. Foto de partida (patrimonio neto, ingresos y gastos).\n2. Diagnóstico.\n3. Objetivos SMART.\n4. Presupuesto.\n5. Fondo de emergencia.\n6. Plan de deudas.\n7. Ahorro automático.\n8. Proyección a largo plazo.\n9. Plan de inversión conceptual y calendario fiscal.\n10. Revisión anual y checklist.\n\n### Cómo trabajar\n→ Una parte por lección, con tus **datos reales** o con los de un caso ficticio si prefieres no usar los tuyos.\n→ Anota todo en un mismo documento.\n→ Las cifras son tuyas: nadie te dice qué hacer, tú decides.\n\n### Importante\nEs un ejercicio **educativo**. No es asesoramiento personalizado ni recomienda productos. Si algún día quieres asesoramiento sobre inversiones, hazlo con un profesional autorizado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué es este módulo?",
+          "opciones": [
+            "Un examen de memoria",
+            "Un proyecto guiado donde construyes tu propio plan financiero",
+            "Un listado de productos recomendados",
+            "Una predicción de tu patrimonio futuro"
+          ],
+          "correcta": 1,
+          "explicacion": "Es un proyecto práctico: usas lo aprendido para armar tu plan. No hay productos ni predicciones."
+        }
       ]
     },
     {
-      "id": "m14-l02", "titulo": "Foto de partida: tu patrimonio neto", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l02",
+      "titulo": "Foto de partida: tu patrimonio neto",
+      "minutos": 2,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Dónde estás hoy\n**Patrimonio neto = lo que tienes (activos) − lo que debes (pasivos)**. Lo viste en el módulo 1.\n\n### Ejemplo\n→ Activos: ahorro 2.500 € + móvil 700 € = **3.200 €**.\n→ Deudas: 400 €.\n→ Patrimonio neto: **2.800 €**.\n\n### Tu parte\n1. Lista tus **activos**: dinero en cuentas, efectivo, cosas con valor de reventa realista.\n2. Lista tus **deudas**: lo que debes a quien sea.\n3. Resta.\n\n### Qué hacer con el resultado\nSea cual sea, es tu **punto de partida**, no un juicio. Un patrimonio neto cercano a cero a los 20 años es muy habitual.\n\n### Si prefieres no usar datos reales\nUsa los del ejemplo o inventa unos parecidos. Lo importante es **hacer el proceso**.\n\n### Si tienes 16 o 17 años\nCuenta lo que es tuyo (tu hucha, tu cuenta supervisada por un tutor) y lo que debes a familia o amigos."},
-        {"tipo": "quiz", "pregunta": "Tienes 1.800 € ahorrados y un portátil valorado en 500 €, y debes 300 €. ¿Cuál es tu patrimonio neto?", "opciones": ["2.600 €", "2.300 €", "1.800 €", "2.000 €"], "correcta": 3, "explicacion": "Activos: 1.800 + 500 = 2.300 €. Menos la deuda de 300 €, el patrimonio neto es 2.000 €."},
-        {"tipo": "reto", "enunciado": "Calcula tu patrimonio neto.", "accion": "Haz una lista de activos y otra de deudas, resta y apunta la cifra y la fecha en la primera línea de tu plan."}
+        {
+          "tipo": "texto",
+          "md": "## Dónde estás hoy\n**Patrimonio neto = lo que tienes (activos) − lo que debes (pasivos)**. Lo viste en el módulo 1.\n\n### Ejemplo\n→ Activos: ahorro 2.500 € + móvil 700 € = **3.200 €**.\n→ Deudas: 400 €.\n→ Patrimonio neto: **2.800 €**.\n\n### Tu parte\n1. Lista tus **activos**: dinero en cuentas, efectivo, cosas con valor de reventa realista.\n2. Lista tus **deudas**: lo que debes a quien sea.\n3. Resta.\n\n### Qué hacer con el resultado\nSea cual sea, es tu **punto de partida**, no un juicio. Un patrimonio neto cercano a cero a los 20 años es muy habitual.\n\n### Si prefieres no usar datos reales\nUsa los del ejemplo o inventa unos parecidos. Lo importante es **hacer el proceso**.\n\n### Si tienes 16 o 17 años\nCuenta lo que es tuyo (tu hucha, tu cuenta supervisada por un tutor) y lo que debes a familia o amigos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 1.800 € ahorrados y un portátil valorado en 500 €, y debes 300 €. ¿Cuál es tu patrimonio neto?",
+          "opciones": [
+            "2.600 €",
+            "2.300 €",
+            "1.800 €",
+            "2.000 €"
+          ],
+          "correcta": 3,
+          "explicacion": "Activos: 1.800 + 500 = 2.300 €. Menos la deuda de 300 €, el patrimonio neto es 2.000 €."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Calcula tu patrimonio neto.",
+          "accion": "Haz una lista de activos y otra de deudas, resta y apunta la cifra y la fecha en la primera línea de tu plan."
+        }
       ]
     },
     {
-      "id": "m14-l03", "titulo": "Foto de partida: ingresos y gastos reales", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l03",
+      "titulo": "Foto de partida: ingresos y gastos reales",
+      "minutos": 2,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Lo que entra y lo que sale\nPara decidir hay que ver **lo que pasa de verdad**, no lo que crees que pasa.\n\n### Pasos\n1. Mira los **últimos 3 meses** de tu cuenta o de tu hoja de gastos (módulo 2).\n2. Suma **todos tus ingresos** de cada mes (sueldo, beca, ayuda, trabajos sueltos).\n3. Clasifica tus gastos: **fijos** (alquiler, móvil, transporte), **variables** (comida, ocio) y **hormiga** (módulo 1).\n4. Calcula la **media mensual** de cada bloque.\n\n### Ejemplo\nIngresos medios: **900 €**. Gastos fijos: **350 €**. Variables: **300 €**. Hormiga: **70 €**. Total gastos: **720 €**. Queda: **180 €**.\n\n### Sin juzgar\nSi no tienes registro, empieza hoy y usa estimaciones honestas esta primera vez. Un gasto que no apuntas es un gasto que no puedes decidir.\n\n### Si tienes 16 o 17 años\nTus ingresos pueden ser la paga o un trabajo de verano. Haz la misma cuenta con lo que te llega."},
-        {"tipo": "quiz", "pregunta": "Ingresos medios de 900 €, gastos fijos de 350 €, variables de 300 € y hormiga de 70 €. ¿Cuánto te queda al mes?", "opciones": ["180 €", "250 €", "550 €", "70 €"], "correcta": 0, "explicacion": "Gastos totales: 350 + 300 + 70 = 720 €. 900 − 720 = 180 € al mes."},
-        {"tipo": "reto", "enunciado": "Saca tu media de ingresos y gastos.", "accion": "Con tus últimos 3 meses, calcula la media de ingresos, de gastos fijos, variables y hormiga, y apunta cuánto te queda cada mes."}
+        {
+          "tipo": "texto",
+          "md": "## Lo que entra y lo que sale\nPara decidir hay que ver **lo que pasa de verdad**, no lo que crees que pasa.\n\n### Pasos\n1. Mira los **últimos 3 meses** de tu cuenta o de tu hoja de gastos (módulo 2).\n2. Suma **todos tus ingresos** de cada mes (sueldo, beca, ayuda, trabajos sueltos).\n3. Clasifica tus gastos: **fijos** (alquiler, móvil, transporte), **variables** (comida, ocio) y **hormiga** (módulo 1).\n4. Calcula la **media mensual** de cada bloque.\n\n### Ejemplo\nIngresos medios: **900 €**. Gastos fijos: **350 €**. Variables: **300 €**. Hormiga: **70 €**. Total gastos: **720 €**. Queda: **180 €**.\n\n### Sin juzgar\nSi no tienes registro, empieza hoy y usa estimaciones honestas esta primera vez. Un gasto que no apuntas es un gasto que no puedes decidir.\n\n### Si tienes 16 o 17 años\nTus ingresos pueden ser la paga o un trabajo de verano. Haz la misma cuenta con lo que te llega."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresos medios de 900 €, gastos fijos de 350 €, variables de 300 € y hormiga de 70 €. ¿Cuánto te queda al mes?",
+          "opciones": [
+            "180 €",
+            "250 €",
+            "550 €",
+            "70 €"
+          ],
+          "correcta": 0,
+          "explicacion": "Gastos totales: 350 + 300 + 70 = 720 €. 900 − 720 = 180 € al mes."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Saca tu media de ingresos y gastos.",
+          "accion": "Con tus últimos 3 meses, calcula la media de ingresos, de gastos fijos, variables y hormiga, y apunta cuánto te queda cada mes."
+        }
       ]
     },
     {
-      "id": "m14-l04", "titulo": "Diagnóstico: tasa de ahorro y fugas", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l04",
+      "titulo": "Diagnóstico: tasa de ahorro y fugas",
+      "minutos": 2,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Qué te dicen tus números\n**Tasa de ahorro = ahorro mensual ÷ ingresos mensuales × 100**\n\n### Ejemplo\nIngresos 900 €, ahorro 180 €: 180 ÷ 900 = **20 %**.\n\n### Tres preguntas de diagnóstico\n1. ¿Qué **porcentaje** de tu ingreso se queda como ahorro? Si es 0 o negativo, hay que mirar fugas.\n2. ¿Qué gasto **te sorprendió** al sumarlo? (suscripciones, comida fuera, pequeños pagos).\n3. ¿Qué gasto **no te aporta** lo que cuesta, sin culpa, solo con honestidad?\n\n### Qué hacer\nEscribe **dos hallazgos** en tu plan: uno que te gusta (algo que haces bien) y uno a mejorar.\n\n### Referencia, no obligación\nNo hay una tasa de ahorro «correcta» para todos. Mucha gente se marca un porcentaje como objetivo (módulo 2), pero depende de tus ingresos y tu etapa vital."},
-        {"tipo": "quiz", "pregunta": "Ingresos de 1.200 € y ahorro de 180 € al mes. ¿Cuál es tu tasa de ahorro?", "opciones": ["8 %", "12 %", "15 %", "18 %"], "correcta": 2, "explicacion": "180 ÷ 1.200 = 0,15, es decir, el 15 %."},
-        {"tipo": "reto", "enunciado": "Escribe tu diagnóstico.", "accion": "Calcula tu tasa de ahorro y anota un hallazgo que te gusta y otro a mejorar."}
+        {
+          "tipo": "texto",
+          "md": "## Qué te dicen tus números\n**Tasa de ahorro = ahorro mensual ÷ ingresos mensuales × 100**\n\n### Ejemplo\nIngresos 900 €, ahorro 180 €: 180 ÷ 900 = **20 %**.\n\n### Tres preguntas de diagnóstico\n1. ¿Qué **porcentaje** de tu ingreso se queda como ahorro? Si es 0 o negativo, hay que mirar fugas.\n2. ¿Qué gasto **te sorprendió** al sumarlo? (suscripciones, comida fuera, pequeños pagos).\n3. ¿Qué gasto **no te aporta** lo que cuesta, sin culpa, solo con honestidad?\n\n### Qué hacer\nEscribe **dos hallazgos** en tu plan: uno que te gusta (algo que haces bien) y uno a mejorar.\n\n### Referencia, no obligación\nNo hay una tasa de ahorro «correcta» para todos. Mucha gente se marca un porcentaje como objetivo (módulo 2), pero depende de tus ingresos y tu etapa vital."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresos de 1.200 € y ahorro de 180 € al mes. ¿Cuál es tu tasa de ahorro?",
+          "opciones": [
+            "8 %",
+            "12 %",
+            "15 %",
+            "18 %"
+          ],
+          "correcta": 2,
+          "explicacion": "180 ÷ 1.200 = 0,15, es decir, el 15 %."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Escribe tu diagnóstico.",
+          "accion": "Calcula tu tasa de ahorro y anota un hallazgo que te gusta y otro a mejorar."
+        }
       ]
     },
     {
-      "id": "m14-l05", "titulo": "Objetivos SMART", "minutos": 15, "tipo": "leccion", "xp": 30,
+      "id": "m14-l05",
+      "titulo": "Objetivos SMART",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {"tipo": "texto", "md": "## Un objetivo que se puede comprobar\n«Quiero ahorrar más» no sirve: no sabes cuándo lo has conseguido. Un objetivo **SMART** es:\n\n→ **S**pecific (específico): qué exactamente.\n→ **M**easurable (medible): con una cifra.\n→ **A**chievable (alcanzable): realista con tus ingresos.\n→ **R**elevant (relevante): importante para ti.\n→ **T**ime-bound (con fecha): para cuándo.\n\n### Ejemplo\n«Ahorrar **1.800 €** para mi fondo de emergencia en **12 meses**, apartando **150 € al mes**, para tener un colchón de 3 meses de gastos esenciales.»\n\n### Cómo comprobarlo\n¿Tiene cifra? ¿Tiene fecha? ¿Cabe en tu presupuesto? Si falla una, reescríbelo.\n\n### Tu parte\nEscribe **tres objetivos** con este formato. Uno será de **corto plazo** (menos de 1 año), otro de **medio** (1-5 años) y otro de **largo** (más de 5), que ordenaremos en la siguiente lección."},
-        {"tipo": "quiz", "pregunta": "¿Cuál de estos objetivos es SMART?", "opciones": ["Ahorrar 1.800 € en 12 meses apartando 150 € al mes para mi fondo de emergencia", "Quiero ahorrar más dinero", "Voy a controlar mis gastos", "Ser más responsable con el dinero"], "correcta": 0, "explicacion": "Tiene una cifra, un plazo, un método (150 € al mes) y un motivo. Los demás son deseos sin medida ni fecha."}
+        {
+          "tipo": "texto",
+          "md": "## Un objetivo que se puede comprobar\n«Quiero ahorrar más» no sirve: no sabes cuándo lo has conseguido. Un objetivo **SMART** es:\n\n→ **S**pecific (específico): qué exactamente.\n→ **M**easurable (medible): con una cifra.\n→ **A**chievable (alcanzable): realista con tus ingresos.\n→ **R**elevant (relevante): importante para ti.\n→ **T**ime-bound (con fecha): para cuándo.\n\n### Ejemplo\n«Ahorrar **1.800 €** para mi fondo de emergencia en **12 meses**, apartando **150 € al mes**, para tener un colchón de 3 meses de gastos esenciales.»\n\n### Cómo comprobarlo\n¿Tiene cifra? ¿Tiene fecha? ¿Cabe en tu presupuesto? Si falla una, reescríbelo.\n\n### Tu parte\nEscribe **tres objetivos** con este formato. Uno será de **corto plazo** (menos de 1 año), otro de **medio** (1-5 años) y otro de **largo** (más de 5), que ordenaremos en la siguiente lección."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estos objetivos es SMART?",
+          "opciones": [
+            "Ahorrar 1.800 € en 12 meses apartando 150 € al mes para mi fondo de emergencia",
+            "Quiero ahorrar más dinero",
+            "Voy a controlar mis gastos",
+            "Ser más responsable con el dinero"
+          ],
+          "correcta": 0,
+          "explicacion": "Tiene una cifra, un plazo, un método (150 € al mes) y un motivo. Los demás son deseos sin medida ni fecha."
+        }
       ]
     },
     {
-      "id": "m14-l06", "titulo": "Ordena tus objetivos por plazo", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l06",
+      "titulo": "Ordena tus objetivos por plazo",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Corto, medio y largo\nNo puedes hacerlo todo a la vez con 900 € al mes. **Ordenar** es decidir.\n\n### Los tres plazos\n→ **Corto** (menos de 1 año): fondo de emergencia, pagar una deuda cara, un viaje.\n→ **Medio** (1 a 5 años): una entrada, estudios, un coche, independizarte.\n→ **Largo** (más de 5 años): jubilación, patrimonio, comprar vivienda.\n\n### Reglas de orden (criterios, no recetas)\n→ Primero lo que **protege**: fondo de emergencia y deudas caras.\n→ Después lo que **te acerca a lo que quieres** a medio plazo.\n→ El largo plazo **no se abandona**: se empieza con poco y constante.\n\n### Ejemplo con 180 € al mes\n→ 100 € a fondo de emergencia hasta llegar a la meta.\n→ 50 € a un objetivo de medio plazo.\n→ 30 € a largo plazo.\n\n### Tu parte\nAsigna a cada objetivo SMART una cuota mensual y comprueba que la **suma no supera** lo que te queda cada mes."},
-        {"tipo": "quiz", "pregunta": "Tienes una deuda cara y ningún fondo de emergencia. ¿Qué criterio de orden resulta más prudente?", "opciones": ["Empezar por el objetivo de largo plazo que más ilusión te haga", "Protegerte primero: fondo de emergencia y deuda cara, sin abandonar el largo plazo", "No ordenar nada y repartir al azar", "Olvidar la deuda hasta tener ahorros altos"], "correcta": 1, "explicacion": "Lo que protege va primero (fondo y deudas caras). El largo plazo se mantiene con una cuota pequeña y constante."},
-        {"tipo": "reto", "enunciado": "Ordena tus tres objetivos.", "accion": "Pon tus tres objetivos SMART en orden y asigna a cada uno una cuota mensual que, sumada, no supere lo que te queda cada mes."}
+        {
+          "tipo": "texto",
+          "md": "## Corto, medio y largo\nNo puedes hacerlo todo a la vez con 900 € al mes. **Ordenar** es decidir.\n\n### Los tres plazos\n→ **Corto** (menos de 1 año): fondo de emergencia, pagar una deuda cara, un viaje.\n→ **Medio** (1 a 5 años): una entrada, estudios, un coche, independizarte.\n→ **Largo** (más de 5 años): jubilación, patrimonio, comprar vivienda.\n\n### Reglas de orden (criterios, no recetas)\n→ Primero lo que **protege**: fondo de emergencia y deudas caras.\n→ Después lo que **te acerca a lo que quieres** a medio plazo.\n→ El largo plazo **no se abandona**: se empieza con poco y constante.\n\n### Ejemplo con 180 € al mes\n→ 100 € a fondo de emergencia hasta llegar a la meta.\n→ 50 € a un objetivo de medio plazo.\n→ 30 € a largo plazo.\n\n### Tu parte\nAsigna a cada objetivo SMART una cuota mensual y comprueba que la **suma no supera** lo que te queda cada mes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes una deuda cara y ningún fondo de emergencia. ¿Qué criterio de orden resulta más prudente?",
+          "opciones": [
+            "Empezar por el objetivo de largo plazo que más ilusión te haga",
+            "Protegerte primero: fondo de emergencia y deuda cara, sin abandonar el largo plazo",
+            "No ordenar nada y repartir al azar",
+            "Olvidar la deuda hasta tener ahorros altos"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo que protege va primero (fondo y deudas caras). El largo plazo se mantiene con una cuota pequeña y constante."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Ordena tus tres objetivos.",
+          "accion": "Pon tus tres objetivos SMART en orden y asigna a cada uno una cuota mensual que, sumada, no supere lo que te queda cada mes."
+        }
       ]
     },
     {
-      "id": "m14-l07", "titulo": "Presupuesto 50/30/20 a tu medida", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l07",
+      "titulo": "Presupuesto 50/30/20 a tu medida",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## De la regla a tu realidad\nLa **regla 50/30/20** (módulo 2) reparte tu ingreso neto: **50 %** necesidades, **30 %** deseos, **20 %** ahorro y deuda.\n\n### Ejemplo con 1.200 € netos\n→ 50 %: **600 €**.\n→ 30 %: **360 €**.\n→ 20 %: **240 €**.\n\n### Adáptala\nLos porcentajes son un **punto de partida**, no una ley:\n→ Si vives con tu familia, tus necesidades pesan menos y puedes ahorrar más.\n→ Si pagas alquiler, quizá las necesidades superan el 50 %: ajusta deseos primero.\n→ Si tus ingresos son irregulares (módulo 2), calcula sobre tu **ingreso mínimo habitual**.\n\n### Tu parte\nAbre la calculadora, introduce tu ingreso neto y compara el reparto teórico con tus gastos reales de la lección 3. Anota **qué categoría** se desvía más y por qué.\n\nLa calculadora es una referencia educativa, no una norma."},
-        {"tipo": "calculadora", "id": "50-30-20"},
-        {"tipo": "quiz", "pregunta": "Con 1.000 € netos y la regla 50/30/20, ¿cuánto corresponde a ahorro y deuda?", "opciones": ["100 €", "300 €", "500 €", "200 €"], "correcta": 3, "explicacion": "El 20 % de 1.000 € son 200 €. El 50 % (500 €) son necesidades y el 30 % (300 €), deseos."},
-        {"tipo": "reto", "enunciado": "Monta tu presupuesto.", "accion": "Con la calculadora 50/30/20, introduce tu ingreso neto, compara con tus gastos reales y escribe tu reparto final para cada categoría."}
+        {
+          "tipo": "texto",
+          "md": "## De la regla a tu realidad\nLa **regla 50/30/20** (módulo 2) reparte tu ingreso neto: **50 %** necesidades, **30 %** deseos, **20 %** ahorro y deuda.\n\n### Ejemplo con 1.200 € netos\n→ 50 %: **600 €**.\n→ 30 %: **360 €**.\n→ 20 %: **240 €**.\n\n### Adáptala\nLos porcentajes son un **punto de partida**, no una ley:\n→ Si vives con tu familia, tus necesidades pesan menos y puedes ahorrar más.\n→ Si pagas alquiler, quizá las necesidades superan el 50 %: ajusta deseos primero.\n→ Si tus ingresos son irregulares (módulo 2), calcula sobre tu **ingreso mínimo habitual**.\n\n### Tu parte\nAbre la calculadora, introduce tu ingreso neto y compara el reparto teórico con tus gastos reales de la lección 3. Anota **qué categoría** se desvía más y por qué.\n\nLa calculadora es una referencia educativa, no una norma."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "50-30-20"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 1.000 € netos y la regla 50/30/20, ¿cuánto corresponde a ahorro y deuda?",
+          "opciones": [
+            "100 €",
+            "300 €",
+            "500 €",
+            "200 €"
+          ],
+          "correcta": 3,
+          "explicacion": "El 20 % de 1.000 € son 200 €. El 50 % (500 €) son necesidades y el 30 % (300 €), deseos."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Monta tu presupuesto.",
+          "accion": "Con la calculadora 50/30/20, introduce tu ingreso neto, compara con tus gastos reales y escribe tu reparto final para cada categoría."
+        }
       ]
     },
     {
-      "id": "m14-l08", "titulo": "Tu fondo de emergencia: la cifra", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l08",
+      "titulo": "Tu fondo de emergencia: la cifra",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Cuánto y para cuándo\nEl **fondo de emergencia** (módulo 4) es dinero **disponible** para imprevistos: no se invierte ni se usa para caprichos.\n\n### La cuenta\n**Gastos esenciales mensuales × meses de colchón**.\n→ Muchas personas se marcan entre **3 y 6 meses**, según la estabilidad de sus ingresos.\n\n### Ejemplo\nGastos esenciales: **800 €**.\n→ 3 meses: **2.400 €**.\n→ 6 meses: **4.800 €**.\nSi apartas 150 € al mes, llegar a 2.400 € lleva **16 meses**.\n\n### Tu parte\n1. Calcula tus **gastos esenciales** (vivienda, comida, transporte, suministros, deudas mínimas).\n2. Usa la calculadora con 3 y 6 meses.\n3. Elige un **primer hito** (por ejemplo, 1 mes) y una fecha.\n\n### Dónde guardarlo\nEn algo **líquido y sin riesgo** (módulos 3 y 4). Sin recomendar ningún producto.\n\nEs una referencia común, no una norma. Cada situación es distinta."},
-        {"tipo": "calculadora", "id": "fondo-emergencia"},
-        {"tipo": "quiz", "pregunta": "Gastos esenciales de 800 € y objetivo de 3 meses. ¿Cuánto debería tener tu fondo?", "opciones": ["800 €", "1.600 €", "2.400 €", "4.800 €"], "correcta": 2, "explicacion": "800 € × 3 meses = 2.400 €. Con 6 meses serían 4.800 €."},
-        {"tipo": "reto", "enunciado": "Define tu cifra y tu primer hito.", "accion": "Calcula tus gastos esenciales, usa la calculadora a 3 y 6 meses, y escribe tu primer hito con fecha."}
+        {
+          "tipo": "texto",
+          "md": "## Cuánto y para cuándo\nEl **fondo de emergencia** (módulo 4) es dinero **disponible** para imprevistos: no se invierte ni se usa para caprichos.\n\n### La cuenta\n**Gastos esenciales mensuales × meses de colchón**.\n→ Muchas personas se marcan entre **3 y 6 meses**, según la estabilidad de sus ingresos.\n\n### Ejemplo\nGastos esenciales: **800 €**.\n→ 3 meses: **2.400 €**.\n→ 6 meses: **4.800 €**.\nSi apartas 150 € al mes, llegar a 2.400 € lleva **16 meses**.\n\n### Tu parte\n1. Calcula tus **gastos esenciales** (vivienda, comida, transporte, suministros, deudas mínimas).\n2. Usa la calculadora con 3 y 6 meses.\n3. Elige un **primer hito** (por ejemplo, 1 mes) y una fecha.\n\n### Dónde guardarlo\nEn algo **líquido y sin riesgo** (módulos 3 y 4). Sin recomendar ningún producto.\n\nEs una referencia común, no una norma. Cada situación es distinta."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "fondo-emergencia"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Gastos esenciales de 800 € y objetivo de 3 meses. ¿Cuánto debería tener tu fondo?",
+          "opciones": [
+            "800 €",
+            "1.600 €",
+            "2.400 €",
+            "4.800 €"
+          ],
+          "correcta": 2,
+          "explicacion": "800 € × 3 meses = 2.400 €. Con 6 meses serían 4.800 €."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Define tu cifra y tu primer hito.",
+          "accion": "Calcula tus gastos esenciales, usa la calculadora a 3 y 6 meses, y escribe tu primer hito con fecha."
+        }
       ]
     },
     {
-      "id": "m14-l09", "titulo": "Tu plan de deudas", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l09",
+      "titulo": "Tu plan de deudas",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Ordena lo que debes\nSi no tienes deudas, esta lección es un repaso: apunta «sin deudas» y sigue.\n\n### Paso 1: la lista\nPara cada deuda, apunta **saldo**, **TAE** y **cuota mínima** (módulo 8).\n\n### Paso 2: elige método\n→ **Avalancha**: pagas primero la de **mayor TAE**. Ahorra más intereses.\n→ **Bola de nieve**: pagas primero la de **menor saldo**. Da victorias rápidas y motiva.\n\n### Ejemplo\nAna debe una tarjeta de 600 € al 22 % de TAE y un préstamo de 1.000 € al 8 %.\n→ **Avalancha**: la tarjeta primero (22 %, la TAE más alta).\n→ **Bola de nieve**: también la tarjeta (600 €, el saldo menor).\n→ Aquí ambos métodos coinciden. Si no coincidieran, elegirías el que mejor sepas mantener.\n\n### Mientras tanto\nSigue pagando el **mínimo** del resto y no acumules nuevas deudas caras.\n\n### Tu parte\nEscribe tu lista, elige un método y fija **cuánto extra** puedes destinar al mes.\n\nCifras de ejemplo."},
-        {"tipo": "quiz", "pregunta": "Con el método avalancha, ¿qué deuda se paga primero con el dinero extra?", "opciones": ["La que tenga mayor TAE", "La de menor saldo", "La más antigua", "La que menos te moleste"], "correcta": 0, "explicacion": "La avalancha prioriza la TAE más alta porque es la que más intereses genera. La de menor saldo es el criterio de la bola de nieve."},
-        {"tipo": "reto", "enunciado": "Haz tu lista de deudas.", "accion": "Apunta saldo, TAE y cuota de cada deuda, elige avalancha o bola de nieve y escribe cuánto extra aportarás al mes."}
+        {
+          "tipo": "texto",
+          "md": "## Ordena lo que debes\nSi no tienes deudas, esta lección es un repaso: apunta «sin deudas» y sigue.\n\n### Paso 1: la lista\nPara cada deuda, apunta **saldo**, **TAE** y **cuota mínima** (módulo 8).\n\n### Paso 2: elige método\n→ **Avalancha**: pagas primero la de **mayor TAE**. Ahorra más intereses.\n→ **Bola de nieve**: pagas primero la de **menor saldo**. Da victorias rápidas y motiva.\n\n### Ejemplo\nAna debe una tarjeta de 600 € al 22 % de TAE y un préstamo de 1.000 € al 8 %.\n→ **Avalancha**: la tarjeta primero (22 %, la TAE más alta).\n→ **Bola de nieve**: también la tarjeta (600 €, el saldo menor).\n→ Aquí ambos métodos coinciden. Si no coincidieran, elegirías el que mejor sepas mantener.\n\n### Mientras tanto\nSigue pagando el **mínimo** del resto y no acumules nuevas deudas caras.\n\n### Tu parte\nEscribe tu lista, elige un método y fija **cuánto extra** puedes destinar al mes.\n\nCifras de ejemplo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con el método avalancha, ¿qué deuda se paga primero con el dinero extra?",
+          "opciones": [
+            "La que tenga mayor TAE",
+            "La de menor saldo",
+            "La más antigua",
+            "La que menos te moleste"
+          ],
+          "correcta": 0,
+          "explicacion": "La avalancha prioriza la TAE más alta porque es la que más intereses genera. La de menor saldo es el criterio de la bola de nieve."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz tu lista de deudas.",
+          "accion": "Apunta saldo, TAE y cuota de cada deuda, elige avalancha o bola de nieve y escribe cuánto extra aportarás al mes."
+        }
       ]
     },
     {
-      "id": "m14-l10", "titulo": "Ahorro automático: págate a ti primero", "minutos": 15, "tipo": "reto", "xp": 35,
+      "id": "m14-l10",
+      "titulo": "Ahorro automático: págate a ti primero",
+      "minutos": 3,
+      "tipo": "reto",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Quitar la decisión del medio\nLa fuerza de voluntad se agota. Un **ahorro automático** no depende de ella.\n\n### Cómo funciona\n→ Programas una **transferencia periódica** a una cuenta de ahorro separada.\n→ La fecha es **el día que cobras** (o un día después).\n→ Lo que queda es lo que puedes gastar.\n\n### Ejemplo\n**100 € al mes**, el día 1. Al año: **1.200 €**, sin pensarlo.\n\n### Consejos prácticos\n→ Empieza con una cantidad **que no te duela**; la subes después.\n→ Pon la cuenta de ahorro **separada** de la del día a día (módulo 4).\n→ Revisa que la transferencia **sale** los primeros meses.\n→ Si un mes aprietas, **baja la cantidad**, no canceles el hábito.\n\n### Tu parte\nElige una cantidad, una fecha y un destino (fondo de emergencia, objetivo). Si tienes 18 años o más, puedes programarlo; si eres menor, hazlo con tu tutor o simplemente aparta el dinero cuando te llegue.\n\nSin recomendar ninguna cuenta ni producto concreto."},
-        {"tipo": "quiz", "pregunta": "¿Cuándo es mejor programar una transferencia de ahorro?", "opciones": ["El mismo día que cobras o justo después", "El último día del mes con lo que sobre", "Solo cuando te acuerdes", "El día que la cuenta tenga más saldo"], "correcta": 0, "explicacion": "Al programar el ahorro justo al cobrar, ahorras primero y gastas lo que queda. Esperar a «lo que sobre» suele dejar la cuenta a cero."},
-        {"tipo": "reto", "enunciado": "Programa tu ahorro automático.", "accion": "Elige cantidad, día de cobro y destino; si puedes, programa la transferencia (con tu tutor si eres menor) o pon una alarma mensual para apartar el dinero."}
+        {
+          "tipo": "texto",
+          "md": "## Quitar la decisión del medio\nLa fuerza de voluntad se agota. Un **ahorro automático** no depende de ella.\n\n### Cómo funciona\n→ Programas una **transferencia periódica** a una cuenta de ahorro separada.\n→ La fecha es **el día que cobras** (o un día después).\n→ Lo que queda es lo que puedes gastar.\n\n### Ejemplo\n**100 € al mes**, el día 1. Al año: **1.200 €**, sin pensarlo.\n\n### Consejos prácticos\n→ Empieza con una cantidad **que no te duela**; la subes después.\n→ Pon la cuenta de ahorro **separada** de la del día a día (módulo 4).\n→ Revisa que la transferencia **sale** los primeros meses.\n→ Si un mes aprietas, **baja la cantidad**, no canceles el hábito.\n\n### Tu parte\nElige una cantidad, una fecha y un destino (fondo de emergencia, objetivo). Si tienes 18 años o más, puedes programarlo; si eres menor, hazlo con tu tutor o simplemente aparta el dinero cuando te llegue.\n\nSin recomendar ninguna cuenta ni producto concreto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuándo es mejor programar una transferencia de ahorro?",
+          "opciones": [
+            "El mismo día que cobras o justo después",
+            "El último día del mes con lo que sobre",
+            "Solo cuando te acuerdes",
+            "El día que la cuenta tenga más saldo"
+          ],
+          "correcta": 0,
+          "explicacion": "Al programar el ahorro justo al cobrar, ahorras primero y gastas lo que queda. Esperar a «lo que sobre» suele dejar la cuenta a cero."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Programa tu ahorro automático.",
+          "accion": "Elige cantidad, día de cobro y destino; si puedes, programa la transferencia (con tu tutor si eres menor) o pon una alarma mensual para apartar el dinero."
+        }
       ]
     },
     {
-      "id": "m14-l11", "titulo": "Tu ingreso neto de verdad", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l11",
+      "titulo": "Tu ingreso neto de verdad",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Del bruto al neto\nTodo tu plan descansa en un número: **lo que realmente cobras cada mes**. Si trabajas por cuenta ajena, es tu **neto** (módulo 6).\n\n### Pasos\n1. Mira tu **nómina** y localiza bruto, deducciones y neto.\n2. Si todavía no cobras nómina, usa la **calculadora de nómina neta** con un bruto de ejemplo.\n3. Comprueba si tienes **pagas extra** y si están prorrateadas.\n4. Apunta tu **neto mensual medio**.\n\n### Por qué importa\nSi planificas con el bruto, tu presupuesto **no cuadrará**: te faltarán los descuentos. La diferencia entre bruto y neto la verás en la calculadora.\n\n### Ojo con las cifras\nLas bases, tipos y retenciones **cambian cada año**. La calculadora es educativa y orientativa: tu nómina real manda. Para cifras vigentes, consulta la Seguridad Social y la AEAT.\n\n### Si tienes 16 o 17 años\nSi no trabajas, practica con un bruto de ejemplo para saber cómo se lee."},
-        {"tipo": "calculadora", "id": "nomina-neta"},
-        {"tipo": "quiz", "pregunta": "¿Por qué debes planificar tu presupuesto con el sueldo neto y no con el bruto?", "opciones": ["Porque el neto siempre es mayor", "Porque el bruto no existe", "Porque el neto es lo que no se declara", "Porque el neto es lo que realmente llega a tu cuenta tras las deducciones"], "correcta": 3, "explicacion": "El neto es el dinero que recibes después de cotizaciones y retenciones. Planificar con el bruto te haría contar con un dinero que no cobras."},
-        {"tipo": "reto", "enunciado": "Fija tu neto de referencia.", "accion": "Con tu nómina o con la calculadora de nómina neta, apunta tu neto mensual medio en tu plan."}
+        {
+          "tipo": "texto",
+          "md": "## Del bruto al neto\nTodo tu plan descansa en un número: **lo que realmente cobras cada mes**. Si trabajas por cuenta ajena, es tu **neto** (módulo 6).\n\n### Pasos\n1. Mira tu **nómina** y localiza bruto, deducciones y neto.\n2. Si todavía no cobras nómina, usa la **calculadora de nómina neta** con un bruto de ejemplo.\n3. Comprueba si tienes **pagas extra** y si están prorrateadas.\n4. Apunta tu **neto mensual medio**.\n\n### Por qué importa\nSi planificas con el bruto, tu presupuesto **no cuadrará**: te faltarán los descuentos. La diferencia entre bruto y neto la verás en la calculadora.\n\n### Ojo con las cifras\nLas bases, tipos y retenciones **cambian cada año**. La calculadora es educativa y orientativa: tu nómina real manda. Para cifras vigentes, consulta la Seguridad Social y la AEAT.\n\n### Si tienes 16 o 17 años\nSi no trabajas, practica con un bruto de ejemplo para saber cómo se lee."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "nomina-neta"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué debes planificar tu presupuesto con el sueldo neto y no con el bruto?",
+          "opciones": [
+            "Porque el neto siempre es mayor",
+            "Porque el bruto no existe",
+            "Porque el neto es lo que no se declara",
+            "Porque el neto es lo que realmente llega a tu cuenta tras las deducciones"
+          ],
+          "correcta": 3,
+          "explicacion": "El neto es el dinero que recibes después de cotizaciones y retenciones. Planificar con el bruto te haría contar con un dinero que no cobras."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Fija tu neto de referencia.",
+          "accion": "Con tu nómina o con la calculadora de nómina neta, apunta tu neto mensual medio en tu plan."
+        }
       ]
     },
     {
-      "id": "m14-l12", "titulo": "El tiempo a tu favor: proyección a largo plazo", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l12",
+      "titulo": "El tiempo a tu favor: proyección a largo plazo",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Ver lo que hace el tiempo\nEl **interés compuesto** (módulo 10) hace que lo que ahorras crezca con el tiempo, **si hay rentabilidad**.\n\n### Ejemplo (supuesto)\n**100 € al mes** durante **20 años** a un **5 % anual** supuesto:\n→ Aportado: **24.000 €**.\n→ Acumulado: **unos 41.100 €**.\n\n### Dos cautelas\n→ El 5 % es un **supuesto de cálculo**, no una promesa. La rentabilidad real puede ser mayor, menor o negativa en algunos años. **No garantiza resultados futuros.**\n→ Mira siempre el **poder adquisitivo**: con inflación, 41.100 € dentro de 20 años compran menos que hoy.\n\n### Tu parte\nUsa la calculadora con tu cuota de largo plazo (lección 6), probando tres tipos: 2 %, 4 % y 6 %. Apunta lo **aportado** y lo **acumulado** en cada caso.\n\n### Para qué sirve\nNo para predecir, sino para **entender el efecto del tiempo y de la constancia**.\n\nSupuestos de cálculo, sin impuestos ni comisiones."},
-        {"tipo": "calculadora", "id": "interes-compuesto"},
-        {"tipo": "quiz", "pregunta": "En el ejemplo de 100 € al mes durante 20 años, ¿cuánto se ha aportado en total?", "opciones": ["12.000 €", "41.100 €", "2.400 €", "24.000 €"], "correcta": 3, "explicacion": "100 € × 12 meses × 20 años = 24.000 €. Los 41.100 € incluyen el efecto del interés compuesto supuesto."},
-        {"tipo": "reto", "enunciado": "Haz tu proyección.", "accion": "Con la calculadora, simula tu cuota de largo plazo a 2 %, 4 % y 6 % durante 20 años y anota aportado y acumulado."}
+        {
+          "tipo": "texto",
+          "md": "## Ver lo que hace el tiempo\nEl **interés compuesto** (módulo 10) hace que lo que ahorras crezca con el tiempo, **si hay rentabilidad**.\n\n### Ejemplo (supuesto)\n**100 € al mes** durante **20 años** a un **5 % anual** supuesto:\n→ Aportado: **24.000 €**.\n→ Acumulado: **unos 41.100 €**.\n\n### Dos cautelas\n→ El 5 % es un **supuesto de cálculo**, no una promesa. La rentabilidad real puede ser mayor, menor o negativa en algunos años. **No garantiza resultados futuros.**\n→ Mira siempre el **poder adquisitivo**: con inflación, 41.100 € dentro de 20 años compran menos que hoy.\n\n### Tu parte\nUsa la calculadora con tu cuota de largo plazo (lección 6), probando tres tipos: 2 %, 4 % y 6 %. Apunta lo **aportado** y lo **acumulado** en cada caso.\n\n### Para qué sirve\nNo para predecir, sino para **entender el efecto del tiempo y de la constancia**.\n\nSupuestos de cálculo, sin impuestos ni comisiones."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "interes-compuesto"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En el ejemplo de 100 € al mes durante 20 años, ¿cuánto se ha aportado en total?",
+          "opciones": [
+            "12.000 €",
+            "41.100 €",
+            "2.400 €",
+            "24.000 €"
+          ],
+          "correcta": 3,
+          "explicacion": "100 € × 12 meses × 20 años = 24.000 €. Los 41.100 € incluyen el efecto del interés compuesto supuesto."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz tu proyección.",
+          "accion": "Con la calculadora, simula tu cuota de largo plazo a 2 %, 4 % y 6 % durante 20 años y anota aportado y acumulado."
+        }
       ]
     },
     {
-      "id": "m14-l13", "titulo": "Plan de inversión conceptual (en papel)", "minutos": 15, "tipo": "leccion", "xp": 30,
+      "id": "m14-l13",
+      "titulo": "Plan de inversión conceptual (en papel)",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {"tipo": "texto", "md": "## Un esquema, no una orden de compra\nEste apartado es **solo conceptual**: un borrador en papel de cómo pensarías la inversión. No contiene productos ni recomendaciones.\n\n### Las preguntas que tu plan debe responder (módulo 11)\n1. **¿Tengo ya** fondo de emergencia y las deudas caras controladas?\n2. **¿Para cuándo** es este dinero? (horizonte: años, no meses).\n3. **¿Cuánto riesgo** soportaría sin tomar decisiones de pánico?\n4. **¿Qué criterios de elección** usaré? (coste, diversificación, regulación, custodia, fiscalidad).\n5. **¿Cuánto y con qué frecuencia** aportaré, y cuándo revisaré?\n\n### Qué NO va aquí\nNingún nombre de producto o entidad. Cuando llegue el momento, aplicarás tus **criterios** a lo que encuentres.\n\n### Importante\n→ La inversión implica riesgo, incluida la pérdida de parte del capital.\n→ Rentabilidades pasadas no garantizan resultados futuros.\n→ Si tienes **16 o 17 años**, esto es para entender y planificar: invertir a tu nombre empieza a los 18 o con tutor.\n→ El asesoramiento personalizado lo da un profesional autorizado, no este curso."},
-        {"tipo": "quiz", "pregunta": "¿Qué debe incluir un plan de inversión conceptual según el curso?", "opciones": ["El nombre del producto que más ha subido", "Una promesa de rentabilidad anual", "Horizonte, tolerancia al riesgo, criterios de elección, aportación y fecha de revisión", "Un calendario con las fechas en que comprar y vender"], "correcta": 2, "explicacion": "Un plan en papel responde a horizonte, riesgo, criterios, aportaciones y revisión. No incluye productos, promesas ni momentos de mercado."}
+        {
+          "tipo": "texto",
+          "md": "## Un esquema, no una orden de compra\nEste apartado es **solo conceptual**: un borrador en papel de cómo pensarías la inversión. No contiene productos ni recomendaciones.\n\n### Las preguntas que tu plan debe responder (módulo 11)\n1. **¿Tengo ya** fondo de emergencia y las deudas caras controladas?\n2. **¿Para cuándo** es este dinero? (horizonte: años, no meses).\n3. **¿Cuánto riesgo** soportaría sin tomar decisiones de pánico?\n4. **¿Qué criterios de elección** usaré? (coste, diversificación, regulación, custodia, fiscalidad).\n5. **¿Cuánto y con qué frecuencia** aportaré, y cuándo revisaré?\n\n### Qué NO va aquí\nNingún nombre de producto o entidad. Cuando llegue el momento, aplicarás tus **criterios** a lo que encuentres.\n\n### Importante\n→ La inversión implica riesgo, incluida la pérdida de parte del capital.\n→ Rentabilidades pasadas no garantizan resultados futuros.\n→ Si tienes **16 o 17 años**, esto es para entender y planificar: invertir a tu nombre empieza a los 18 o con tutor.\n→ El asesoramiento personalizado lo da un profesional autorizado, no este curso."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué debe incluir un plan de inversión conceptual según el curso?",
+          "opciones": [
+            "El nombre del producto que más ha subido",
+            "Una promesa de rentabilidad anual",
+            "Horizonte, tolerancia al riesgo, criterios de elección, aportación y fecha de revisión",
+            "Un calendario con las fechas en que comprar y vender"
+          ],
+          "correcta": 2,
+          "explicacion": "Un plan en papel responde a horizonte, riesgo, criterios, aportaciones y revisión. No incluye productos, promesas ni momentos de mercado."
+        }
       ]
     },
     {
-      "id": "m14-l14", "titulo": "Si piensas en vivienda: una hipoteca a futuro", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l14",
+      "titulo": "Si piensas en vivienda: una hipoteca a futuro",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Un apartado opcional\nSi comprar una vivienda forma parte de tus objetivos, añade a tu plan **tres cifras** del módulo 12.\n\n### 1. Tu ahorro previo\nEntrada (habitualmente 20 %) más impuestos y gastos. En el ejemplo del módulo 12, **57.900 €** para un piso de 200.000 €.\n\n### 2. Tu cuota máxima prudente\nUn ratio de esfuerzo que tú fijes como prudente: no hay referencia legal y cada banco aplica la suya (módulo 12, lección 27).\n\n### 3. Tu cuota de ejemplo\nPara 150.000 € al 3 % a 25 años: **unos 711 €** al mes.\n\n### Tu parte\nAbre la calculadora de cuota y prueba un escenario con tus datos.\n\n### Si no te interesa\nPuedes dejarlo en blanco. Comprar no es una meta obligatoria.\n\n### Si tienes 16 o 17 años\nEs planificación de futuro: no puedes firmar una hipoteca todavía. Calcula para dentro de unos años.\n\nTipos y precios son supuestos, no previsiones."},
-        {"tipo": "calculadora", "id": "cuota-hipoteca"},
-        {"tipo": "quiz", "pregunta": "¿Qué debes sumar al ahorrar para comprar una vivienda, además del precio financiado por el banco?", "opciones": ["Nada, el banco lo cubre todo", "Solo la entrada", "Solo los impuestos", "La entrada, los impuestos y los gastos de la compraventa"], "correcta": 3, "explicacion": "El ahorro previo incluye entrada, impuestos (ITP o IVA+AJD), tasación y gastos de compraventa, como viste en el módulo 12."},
-        {"tipo": "reto", "enunciado": "Calcula un escenario de vivienda (opcional).", "accion": "Con la calculadora de cuota, prueba un capital, un tipo y un plazo y anota cuánto supone la cuota sobre tus ingresos."}
+        {
+          "tipo": "texto",
+          "md": "## Un apartado opcional\nSi comprar una vivienda forma parte de tus objetivos, añade a tu plan **tres cifras** del módulo 12.\n\n### 1. Tu ahorro previo\nEntrada (habitualmente 20 %) más impuestos y gastos. En el ejemplo del módulo 12, **57.900 €** para un piso de 200.000 €.\n\n### 2. Tu cuota máxima prudente\nUn ratio de esfuerzo que tú fijes como prudente: no hay referencia legal y cada banco aplica la suya (módulo 12, lección 27).\n\n### 3. Tu cuota de ejemplo\nPara 150.000 € al 3 % a 25 años: **unos 711 €** al mes.\n\n### Tu parte\nAbre la calculadora de cuota y prueba un escenario con tus datos.\n\n### Si no te interesa\nPuedes dejarlo en blanco. Comprar no es una meta obligatoria.\n\n### Si tienes 16 o 17 años\nEs planificación de futuro: no puedes firmar una hipoteca todavía. Calcula para dentro de unos años.\n\nTipos y precios son supuestos, no previsiones."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "cuota-hipoteca"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué debes sumar al ahorrar para comprar una vivienda, además del precio financiado por el banco?",
+          "opciones": [
+            "Nada, el banco lo cubre todo",
+            "Solo la entrada",
+            "Solo los impuestos",
+            "La entrada, los impuestos y los gastos de la compraventa"
+          ],
+          "correcta": 3,
+          "explicacion": "El ahorro previo incluye entrada, impuestos (ITP o IVA+AJD), tasación y gastos de compraventa, como viste en el módulo 12."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Calcula un escenario de vivienda (opcional).",
+          "accion": "Con la calculadora de cuota, prueba un capital, un tipo y un plazo y anota cuánto supone la cuota sobre tus ingresos."
+        }
       ]
     },
     {
-      "id": "m14-l15", "titulo": "Calendario fiscal y papeles", "minutos": 10, "tipo": "leccion", "xp": 20,
+      "id": "m14-l15",
+      "titulo": "Calendario fiscal y papeles",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 20,
       "bloques": [
-        {"tipo": "texto", "md": "## Que Hacienda no te pille por sorpresa\nTu plan necesita **fechas fijas** y **papeles ordenados**.\n\n### Calendario\n→ La **campaña de la renta** se abre cada año en primavera. Las fechas exactas y los límites para estar obligado a declarar **cambian cada año**: consúltalos en la **AEAT** (módulo 7).\n→ Apunta en tu calendario la **apertura de la campaña** y su **fin**.\n→ Añade una alarma para **revisar tu borrador**, no solo aceptarlo.\n\n### Papeles\nGuarda en una carpeta (digital y segura):\n→ Nóminas y contratos.\n→ Certificado de retenciones.\n→ Justificantes de gastos deducibles.\n→ Extractos de cuentas.\n\n### Seguridad\nNunca guardes **contraseñas** en un documento de texto ni compartas tu DNI o tus datos bancarios por mensaje (módulo 5).\n\n### Tu parte\nAñade a tu plan: **fecha de campaña** (a consultar en la AEAT), **carpeta de papeles** y **quién te ayuda** si lo necesitas."},
-        {"tipo": "quiz", "pregunta": "¿Dónde debes consultar las fechas y requisitos vigentes de la campaña de la renta?", "opciones": ["En la web de la AEAT", "En un vídeo de hace tres años", "En un grupo de mensajería", "En la memoria de lo que pasó el año anterior"], "correcta": 0, "explicacion": "Las fechas y límites cambian cada año. La fuente fiable es la AEAT."}
+        {
+          "tipo": "texto",
+          "md": "## Que Hacienda no te pille por sorpresa\nTu plan necesita **fechas fijas** y **papeles ordenados**.\n\n### Calendario\n→ La **campaña de la renta** se abre cada año en primavera. Las fechas exactas y los límites para estar obligado a declarar **cambian cada año**: consúltalos en la **AEAT** (módulo 7).\n→ Apunta en tu calendario la **apertura de la campaña** y su **fin**.\n→ Añade una alarma para **revisar tu borrador**, no solo aceptarlo.\n\n### Papeles\nGuarda en una carpeta (digital y segura):\n→ Nóminas y contratos.\n→ Certificado de retenciones.\n→ Justificantes de gastos deducibles.\n→ Extractos de cuentas.\n\n### Seguridad\nNunca guardes **contraseñas** en un documento de texto ni compartas tu DNI o tus datos bancarios por mensaje (módulo 5).\n\n### Tu parte\nAñade a tu plan: **fecha de campaña** (a consultar en la AEAT), **carpeta de papeles** y **quién te ayuda** si lo necesitas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Dónde debes consultar las fechas y requisitos vigentes de la campaña de la renta?",
+          "opciones": [
+            "En la web de la AEAT",
+            "En un vídeo de hace tres años",
+            "En un grupo de mensajería",
+            "En la memoria de lo que pasó el año anterior"
+          ],
+          "correcta": 0,
+          "explicacion": "Las fechas y límites cambian cada año. La fuente fiable es la AEAT."
+        }
       ]
     },
     {
-      "id": "m14-l16", "titulo": "Riesgos y seguros: qué puede romper tu plan", "minutos": 15, "tipo": "leccion", "xp": 30,
+      "id": "m14-l16",
+      "titulo": "Riesgos y seguros: qué puede romper tu plan",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {"tipo": "texto", "md": "## Un plan sin riesgos es un deseo\nTu plan puede fallar por motivos que **no controlas**. Pensarlo antes lo hace más sólido.\n\n### Riesgos habituales\n→ **Quedarte sin ingresos** (paro, fin de contrato, prácticas sin renovación).\n→ **Un imprevisto grande** (reparación, salud, dental).\n→ **Subida de gastos** (alquiler, suministros).\n→ **Subida de cuota** si tienes deuda a tipo variable.\n→ **Decisiones emocionales** en mercados con caídas (módulo 11).\n→ **Estafas** (módulo 5).\n\n### Qué los amortigua\n→ **Fondo de emergencia** (lección 8).\n→ **Diversificar ingresos** (competencias, trabajos extra).\n→ **Seguros** básicos que protejan lo que no podrías pagar: criterios en el módulo 4, sin recomendar ninguno.\n→ **Revisar el plan** cada año.\n\n### Tu parte\nEscribe **tres riesgos** que te afectarían más y **una medida** para cada uno. Por ejemplo: «Si pierdo mi trabajo → mi fondo cubre 3 meses y actualizo mi currículum cada año».\n\nNo es un listado de seguros a contratar: es un ejercicio de anticipación."},
-        {"tipo": "quiz", "pregunta": "¿Qué función cumple el fondo de emergencia dentro de tu plan?", "opciones": ["Dar una rentabilidad alta", "Amortiguar imprevistos para no endeudarte ni desmontar tus objetivos", "Pagar los caprichos del mes", "Sustituir a tu pensión"], "correcta": 1, "explicacion": "El fondo cubre imprevistos y pérdidas de ingresos sin recurrir a deuda ni vender inversiones en mal momento."},
-        {"tipo": "reto", "enunciado": "Anticipa tus riesgos.", "accion": "Escribe tres riesgos que podrían romper tu plan y una medida concreta para cada uno."}
+        {
+          "tipo": "texto",
+          "md": "## Un plan sin riesgos es un deseo\nTu plan puede fallar por motivos que **no controlas**. Pensarlo antes lo hace más sólido.\n\n### Riesgos habituales\n→ **Quedarte sin ingresos** (paro, fin de contrato, prácticas sin renovación).\n→ **Un imprevisto grande** (reparación, salud, dental).\n→ **Subida de gastos** (alquiler, suministros).\n→ **Subida de cuota** si tienes deuda a tipo variable.\n→ **Decisiones emocionales** en mercados con caídas (módulo 11).\n→ **Estafas** (módulo 5).\n\n### Qué los amortigua\n→ **Fondo de emergencia** (lección 8).\n→ **Diversificar ingresos** (competencias, trabajos extra).\n→ **Seguros** básicos que protejan lo que no podrías pagar: criterios en el módulo 4, sin recomendar ninguno.\n→ **Revisar el plan** cada año.\n\n### Tu parte\nEscribe **tres riesgos** que te afectarían más y **una medida** para cada uno. Por ejemplo: «Si pierdo mi trabajo → mi fondo cubre 3 meses y actualizo mi currículum cada año».\n\nNo es un listado de seguros a contratar: es un ejercicio de anticipación."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué función cumple el fondo de emergencia dentro de tu plan?",
+          "opciones": [
+            "Dar una rentabilidad alta",
+            "Amortiguar imprevistos para no endeudarte ni desmontar tus objetivos",
+            "Pagar los caprichos del mes",
+            "Sustituir a tu pensión"
+          ],
+          "correcta": 1,
+          "explicacion": "El fondo cubre imprevistos y pérdidas de ingresos sin recurrir a deuda ni vender inversiones en mal momento."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Anticipa tus riesgos.",
+          "accion": "Escribe tres riesgos que podrían romper tu plan y una medida concreta para cada uno."
+        }
       ]
     },
     {
-      "id": "m14-l17", "titulo": "Tu revisión anual", "minutos": 10, "tipo": "leccion", "xp": 20,
+      "id": "m14-l17",
+      "titulo": "Tu revisión anual",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 20,
       "bloques": [
-        {"tipo": "texto", "md": "## Un plan vivo\nTu vida cambia: ingresos, estudios, trabajo, familia. El plan debe cambiar con ella.\n\n### El ritual anual (1 hora)\nElige una **fecha fija** al año (por ejemplo, tu cumpleaños o el inicio de curso) y revisa:\n1. **Patrimonio neto**: ¿ha subido o bajado, y por qué?\n2. **Tasa de ahorro**: ¿cuánto fue?\n3. **Objetivos**: ¿cumplidos, retrasados o ya no te importan?\n4. **Presupuesto**: ¿qué categoría se ha desviado?\n5. **Fondo de emergencia**: ¿sigue cubriendo tus gastos actuales?\n6. **Deudas**: ¿qué ha cambiado?\n7. **Riesgos**: ¿han aparecido nuevos?\n\n### Y mensualmente\nUna revisión de **15 minutos** (módulo 2) para ver que el ahorro automático salió.\n\n### Sin culpa\nSi un año no cumples, **ajusta y sigue**. Un plan imperfecto que revisas vale más que uno perfecto que olvidas.\n\n### Tu parte\nAnota la **fecha** de tu primera revisión anual y ponla en el calendario."},
-        {"tipo": "quiz", "pregunta": "Si un año no cumples uno de tus objetivos, ¿qué es lo más sensato?", "opciones": ["Ajustar el objetivo o el plazo y seguir", "Abandonar el plan entero", "Ignorarlo y no revisar", "Cambiar de objetivos cada semana"], "correcta": 0, "explicacion": "El plan es una herramienta viva: se ajusta con la información nueva. Abandonarlo o no revisarlo es lo que lo hace inútil."}
+        {
+          "tipo": "texto",
+          "md": "## Un plan vivo\nTu vida cambia: ingresos, estudios, trabajo, familia. El plan debe cambiar con ella.\n\n### El ritual anual (1 hora)\nElige una **fecha fija** al año (por ejemplo, tu cumpleaños o el inicio de curso) y revisa:\n1. **Patrimonio neto**: ¿ha subido o bajado, y por qué?\n2. **Tasa de ahorro**: ¿cuánto fue?\n3. **Objetivos**: ¿cumplidos, retrasados o ya no te importan?\n4. **Presupuesto**: ¿qué categoría se ha desviado?\n5. **Fondo de emergencia**: ¿sigue cubriendo tus gastos actuales?\n6. **Deudas**: ¿qué ha cambiado?\n7. **Riesgos**: ¿han aparecido nuevos?\n\n### Y mensualmente\nUna revisión de **15 minutos** (módulo 2) para ver que el ahorro automático salió.\n\n### Sin culpa\nSi un año no cumples, **ajusta y sigue**. Un plan imperfecto que revisas vale más que uno perfecto que olvidas.\n\n### Tu parte\nAnota la **fecha** de tu primera revisión anual y ponla en el calendario."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Si un año no cumples uno de tus objetivos, ¿qué es lo más sensato?",
+          "opciones": [
+            "Ajustar el objetivo o el plazo y seguir",
+            "Abandonar el plan entero",
+            "Ignorarlo y no revisar",
+            "Cambiar de objetivos cada semana"
+          ],
+          "correcta": 0,
+          "explicacion": "El plan es una herramienta viva: se ajusta con la información nueva. Abandonarlo o no revisarlo es lo que lo hace inútil."
+        }
       ]
     },
     {
-      "id": "m14-l18", "titulo": "Checklist final con las cinco calculadoras", "minutos": 15, "tipo": "practica", "xp": 35,
+      "id": "m14-l18",
+      "titulo": "Checklist final con las cinco calculadoras",
+      "minutos": 3,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {"tipo": "texto", "md": "## Comprueba que tu plan está completo\nMarca cada punto. Si falta algo, vuelve a la lección indicada.\n\n- [ ] **Patrimonio neto** calculado y fechado (lección 2).\n- [ ] **Ingresos y gastos** con media de 3 meses (lección 3).\n- [ ] **Tasa de ahorro** y dos hallazgos (lección 4).\n- [ ] **Tres objetivos SMART** ordenados por plazo (lecciones 5 y 6).\n- [ ] **Presupuesto 50/30/20** adaptado, con la calculadora (lección 7).\n- [ ] **Fondo de emergencia**: cifra y primer hito, con la calculadora (lección 8).\n- [ ] **Plan de deudas** con método elegido (lección 9).\n- [ ] **Ahorro automático** con cantidad, día y destino (lección 10).\n- [ ] **Ingreso neto** con la calculadora de nómina (lección 11).\n- [ ] **Proyección a largo plazo** con la calculadora de interés compuesto (lección 12).\n- [ ] **Plan de inversión conceptual** en papel (lección 13).\n- [ ] **Vivienda** (opcional) con la calculadora de cuota (lección 14).\n- [ ] **Calendario fiscal y papeles** (lección 15).\n- [ ] **Tres riesgos** con su medida (lección 16).\n- [ ] **Fecha de revisión anual** (lección 17).\n\n### Qué hacer si algo está a medias\nEs normal. Marca lo pendiente y ponle fecha. Un plan al 80 % que empiezas hoy vale más que uno al 100 % que nunca empieza."},
-        {"tipo": "quiz", "pregunta": "¿Cuántas calculadoras distintas ofrece el curso y has usado en el proyecto?", "opciones": ["Dos", "Cinco: 50/30/20, fondo de emergencia, nómina neta, interés compuesto y cuota de hipoteca", "Una", "Ninguna, se calcula todo a mano"], "correcta": 1, "explicacion": "El proyecto usa las cinco: 50/30/20, fondo de emergencia, nómina neta, interés compuesto y cuota de hipoteca."},
-        {"tipo": "reto", "enunciado": "Completa tu checklist.", "accion": "Marca lo que ya tienes, pon fecha a lo pendiente y guarda el documento en un lugar seguro."}
+        {
+          "tipo": "texto",
+          "md": "## Comprueba que tu plan está completo\nMarca cada punto. Si falta algo, vuelve a la lección indicada.\n\n- [ ] **Patrimonio neto** calculado y fechado (lección 2).\n- [ ] **Ingresos y gastos** con media de 3 meses (lección 3).\n- [ ] **Tasa de ahorro** y dos hallazgos (lección 4).\n- [ ] **Tres objetivos SMART** ordenados por plazo (lecciones 5 y 6).\n- [ ] **Presupuesto 50/30/20** adaptado, con la calculadora (lección 7).\n- [ ] **Fondo de emergencia**: cifra y primer hito, con la calculadora (lección 8).\n- [ ] **Plan de deudas** con método elegido (lección 9).\n- [ ] **Ahorro automático** con cantidad, día y destino (lección 10).\n- [ ] **Ingreso neto** con la calculadora de nómina (lección 11).\n- [ ] **Proyección a largo plazo** con la calculadora de interés compuesto (lección 12).\n- [ ] **Plan de inversión conceptual** en papel (lección 13).\n- [ ] **Vivienda** (opcional) con la calculadora de cuota (lección 14).\n- [ ] **Calendario fiscal y papeles** (lección 15).\n- [ ] **Tres riesgos** con su medida (lección 16).\n- [ ] **Fecha de revisión anual** (lección 17).\n\n### Qué hacer si algo está a medias\nEs normal. Marca lo pendiente y ponle fecha. Un plan al 80 % que empiezas hoy vale más que uno al 100 % que nunca empieza."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuántas calculadoras distintas ofrece el curso y has usado en el proyecto?",
+          "opciones": [
+            "Dos",
+            "Cinco: 50/30/20, fondo de emergencia, nómina neta, interés compuesto y cuota de hipoteca",
+            "Una",
+            "Ninguna, se calcula todo a mano"
+          ],
+          "correcta": 1,
+          "explicacion": "El proyecto usa las cinco: 50/30/20, fondo de emergencia, nómina neta, interés compuesto y cuota de hipoteca."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Completa tu checklist.",
+          "accion": "Marca lo que ya tienes, pon fecha a lo pendiente y guarda el documento en un lugar seguro."
+        }
       ]
     },
     {
-      "id": "m14-l19", "titulo": "Reto final: presenta tu plan", "minutos": 20, "tipo": "reto", "xp": 45,
+      "id": "m14-l19",
+      "titulo": "Reto final: presenta tu plan",
+      "minutos": 3,
+      "tipo": "reto",
+      "xp": 45,
       "bloques": [
-        {"tipo": "texto", "md": "## Explícalo en voz alta\nSi puedes explicar tu plan en **cinco minutos** a alguien de confianza, lo has entendido de verdad.\n\n### Guion de 5 minutos\n1. **Dónde estoy**: patrimonio neto y tasa de ahorro (1 min).\n2. **Qué quiero**: mis tres objetivos SMART (1 min).\n3. **Cómo lo voy a hacer**: presupuesto, fondo, deudas y ahorro automático (2 min).\n4. **Qué me puede fallar** y qué haré (30 s).\n5. **Cuándo lo reviso** (30 s).\n\n### Con quién\nUn amigo, un familiar o tu tutor. Pídele **dos preguntas difíciles** y apúntalas: te dirán qué falta.\n\n### Si prefieres no mostrar tus cifras\nExplícalo con **porcentajes** en lugar de cantidades. Lo importante es la estructura, no el importe.\n\n### Qué NO es\nNo es un concurso ni una comparación. Cada plan es de cada persona.\n\n### Si tienes 16 o 17 años\nPresenta tu plan a tu familia y pide su opinión: es una buena forma de hablar de dinero en casa."},
-        {"tipo": "quiz", "pregunta": "¿Qué te aporta explicar tu plan a otra persona?", "opciones": ["Que puedas presumir de tus cifras", "Que alguien decida por ti", "Comprobar que lo entiendes y descubrir lo que te falta", "Cumplir un trámite sin utilidad"], "correcta": 2, "explicacion": "Explicarlo ayuda a detectar huecos y a ordenar las ideas. No se trata de presumir ni de que otro decida."},
-        {"tipo": "reto", "enunciado": "Presenta tu plan.", "accion": "Explica tu plan en cinco minutos a alguien de confianza, anota sus dos preguntas más difíciles y corrige tu plan en consecuencia."}
+        {
+          "tipo": "texto",
+          "md": "## Explícalo en voz alta\nSi puedes explicar tu plan en **cinco minutos** a alguien de confianza, lo has entendido de verdad.\n\n### Guion de 5 minutos\n1. **Dónde estoy**: patrimonio neto y tasa de ahorro (1 min).\n2. **Qué quiero**: mis tres objetivos SMART (1 min).\n3. **Cómo lo voy a hacer**: presupuesto, fondo, deudas y ahorro automático (2 min).\n4. **Qué me puede fallar** y qué haré (30 s).\n5. **Cuándo lo reviso** (30 s).\n\n### Con quién\nUn amigo, un familiar o tu tutor. Pídele **dos preguntas difíciles** y apúntalas: te dirán qué falta.\n\n### Si prefieres no mostrar tus cifras\nExplícalo con **porcentajes** en lugar de cantidades. Lo importante es la estructura, no el importe.\n\n### Qué NO es\nNo es un concurso ni una comparación. Cada plan es de cada persona.\n\n### Si tienes 16 o 17 años\nPresenta tu plan a tu familia y pide su opinión: es una buena forma de hablar de dinero en casa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué te aporta explicar tu plan a otra persona?",
+          "opciones": [
+            "Que puedas presumir de tus cifras",
+            "Que alguien decida por ti",
+            "Comprobar que lo entiendes y descubrir lo que te falta",
+            "Cumplir un trámite sin utilidad"
+          ],
+          "correcta": 2,
+          "explicacion": "Explicarlo ayuda a detectar huecos y a ordenar las ideas. No se trata de presumir ni de que otro decida."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Presenta tu plan.",
+          "accion": "Explica tu plan en cinco minutos a alguien de confianza, anota sus dos preguntas más difíciles y corrige tu plan en consecuencia."
+        }
       ]
     },
     {
-      "id": "m14-l20", "titulo": "Cierre: lo que has aprendido y lo que viene", "minutos": 15, "tipo": "leccion", "xp": 30,
+      "id": "m14-l20",
+      "titulo": "Cierre: lo que has aprendido y lo que viene",
+      "minutos": 3,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {"tipo": "texto", "md": "## Mira lo que has hecho\nHas recorrido **14 módulos**. En resumen:\n\n→ Cómo funciona el dinero y tu cabeza frente a él.\n→ Presupuesto, cuentas, fondo de emergencia y ahorro automático.\n→ Cómo detectar estafas.\n→ Leer tu nómina y tu primera renta.\n→ Deuda, crédito y alquiler.\n→ Inflación e interés compuesto.\n→ Inversión (con criterios, riesgos y fiscalidad), hipoteca y pensiones.\n→ Y ahora, un plan propio que lo une todo.\n\n### Lo más importante\n**La constancia gana a la cantidad** y **entender te protege**. No hace falta saberlo todo: hace falta empezar y revisar.\n\n### Siguientes pasos (sin comprar nada)\n1. **Aplica tu plan** durante 3 meses y revisa.\n2. **Contrasta las cifras** con las fuentes oficiales (AEAT, BOE, Banco de España, Seguridad Social): cambian.\n3. **Sigue aprendiendo** a tu ritmo: lo que has visto es una base.\n4. Si necesitas **asesoramiento personalizado**, busca a un profesional autorizado: este curso es educación, no consejo.\n\n### Una última pregunta\n¿Qué es lo primero que vas a cambiar mañana? Escríbelo. Esa es tu primera acción."},
-        {"tipo": "quiz", "pregunta": "¿Qué mensaje resume mejor el curso?", "opciones": ["Hay que encontrar la inversión perfecta cuanto antes", "La constancia y entender cómo funciona el dinero valen más que la cantidad", "Lo importante es ganar mucho dinero rápido", "Basta con ahorrar y no revisar nunca el plan"], "correcta": 1, "explicacion": "El curso se centra en hábitos constantes, criterios propios y revisión periódica; no en atajos ni en productos."},
-        {"tipo": "reto", "enunciado": "Elige tu primera acción.", "accion": "Escribe la primera cosa concreta que harás mañana con tu plan y ponle hora."}
+        {
+          "tipo": "texto",
+          "md": "## Mira lo que has hecho\nHas recorrido **14 módulos**. En resumen:\n\n→ Cómo funciona el dinero y tu cabeza frente a él.\n→ Presupuesto, cuentas, fondo de emergencia y ahorro automático.\n→ Cómo detectar estafas.\n→ Leer tu nómina y tu primera renta.\n→ Deuda, crédito y alquiler.\n→ Inflación e interés compuesto.\n→ Inversión (con criterios, riesgos y fiscalidad), hipoteca y pensiones.\n→ Y ahora, un plan propio que lo une todo.\n\n### Lo más importante\n**La constancia gana a la cantidad** y **entender te protege**. No hace falta saberlo todo: hace falta empezar y revisar.\n\n### Siguientes pasos (sin comprar nada)\n1. **Aplica tu plan** durante 3 meses y revisa.\n2. **Contrasta las cifras** con las fuentes oficiales (AEAT, BOE, Banco de España, Seguridad Social): cambian.\n3. **Sigue aprendiendo** a tu ritmo: lo que has visto es una base.\n4. Si necesitas **asesoramiento personalizado**, busca a un profesional autorizado: este curso es educación, no consejo.\n\n### Una última pregunta\n¿Qué es lo primero que vas a cambiar mañana? Escríbelo. Esa es tu primera acción."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué mensaje resume mejor el curso?",
+          "opciones": [
+            "Hay que encontrar la inversión perfecta cuanto antes",
+            "La constancia y entender cómo funciona el dinero valen más que la cantidad",
+            "Lo importante es ganar mucho dinero rápido",
+            "Basta con ahorrar y no revisar nunca el plan"
+          ],
+          "correcta": 1,
+          "explicacion": "El curso se centra en hábitos constantes, criterios propios y revisión periódica; no en atajos ni en productos."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Elige tu primera acción.",
+          "accion": "Escribe la primera cosa concreta que harás mañana con tu plan y ponle hora."
+        }
       ]
     },
     {
-      "id": "m14-l21", "titulo": "Versión para 16 y 17 años", "minutos": 10, "tipo": "leccion", "xp": 20,
+      "id": "m14-l21",
+      "titulo": "Versión para 16 y 17 años",
+      "minutos": 2,
+      "tipo": "leccion",
+      "xp": 20,
       "bloques": [
-        {"tipo": "texto", "md": "## Tu proyecto, a tu medida\nSi tienes 16 o 17 años, tu plan es igual de válido: cambia lo que **puedes hacer ahora** y lo que **dejas preparado para los 18**.\n\n### Ahora\n→ **Patrimonio neto** con tu hucha y tus deudas con familia o amigos.\n→ **Presupuesto** con tu paga y tus trabajos de verano.\n→ **Objetivos SMART** pequeños: un móvil, un viaje, un primer fondo.\n→ **Ahorro** con tu tutor: aparta una parte cada vez que te llega dinero.\n→ **Proyección** con la calculadora, solo para entender el efecto del tiempo.\n\n### Para cuando cumplas 18\n→ Abrir cuenta propia y valorar productos con tus **criterios**.\n→ Pedir tu **vida laboral** (módulo 13).\n→ Hacer tu primera **renta** si te corresponde (módulo 7).\n→ Revisar el **plan de inversión conceptual**.\n\n### Lo que NO toca todavía\nBroker propio, hipoteca o planes de pensiones sin tutor. Eso llega a los 18 o con tutor legal.\n\n### Tu ventaja\nTiempo. Empezar a entender el dinero antes de manejar mucho es lo mejor que puedes hacer."},
-        {"tipo": "quiz", "pregunta": "Con 16 o 17 años, ¿qué parte de tu plan puedes hacer ya?", "opciones": ["Abrir un broker a tu nombre sin tutor", "Contratar una hipoteca", "Calcular tu patrimonio, hacer un presupuesto, fijar objetivos SMART y ahorrar con tu tutor", "Contratar un plan de pensiones por tu cuenta"], "correcta": 2, "explicacion": "Puedes aprender, calcular, presupuestar y ahorrar con ayuda de un tutor. Los productos financieros a tu nombre llegan a los 18."}
+        {
+          "tipo": "texto",
+          "md": "## Tu proyecto, a tu medida\nSi tienes 16 o 17 años, tu plan es igual de válido: cambia lo que **puedes hacer ahora** y lo que **dejas preparado para los 18**.\n\n### Ahora\n→ **Patrimonio neto** con tu hucha y tus deudas con familia o amigos.\n→ **Presupuesto** con tu paga y tus trabajos de verano.\n→ **Objetivos SMART** pequeños: un móvil, un viaje, un primer fondo.\n→ **Ahorro** con tu tutor: aparta una parte cada vez que te llega dinero.\n→ **Proyección** con la calculadora, solo para entender el efecto del tiempo.\n\n### Para cuando cumplas 18\n→ Abrir cuenta propia y valorar productos con tus **criterios**.\n→ Pedir tu **vida laboral** (módulo 13).\n→ Hacer tu primera **renta** si te corresponde (módulo 7).\n→ Revisar el **plan de inversión conceptual**.\n\n### Lo que NO toca todavía\nBroker propio, hipoteca o planes de pensiones sin tutor. Eso llega a los 18 o con tutor legal.\n\n### Tu ventaja\nTiempo. Empezar a entender el dinero antes de manejar mucho es lo mejor que puedes hacer."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 16 o 17 años, ¿qué parte de tu plan puedes hacer ya?",
+          "opciones": [
+            "Abrir un broker a tu nombre sin tutor",
+            "Contratar una hipoteca",
+            "Calcular tu patrimonio, hacer un presupuesto, fijar objetivos SMART y ahorrar con tu tutor",
+            "Contratar un plan de pensiones por tu cuenta"
+          ],
+          "correcta": 2,
+          "explicacion": "Puedes aprender, calcular, presupuestar y ahorrar con ayuda de un tutor. Los productos financieros a tu nombre llegan a los 18."
+        }
       ]
     }
   ]
