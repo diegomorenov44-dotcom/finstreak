@@ -1,0 +1,622 @@
+{
+  "id": "m05",
+  "n": 5,
+  "titulo": "Fraudes y estafas financieras",
+  "nivel": "basico",
+  "horas": 6,
+  "objetivos": [
+    "Reconocer phishing, smishing y vishing por sus señales (urgencia, enlace, petición de claves) y responder sin caer",
+    "Detectar el Bizum inverso y las estafas de compraventa, alquiler y empleo dirigidas a jóvenes",
+    "Consultar en la CNMV y en el Banco de España si una entidad está autorizada o figura en una advertencia, y saber qué no prueba esa consulta",
+    "Explicar por qué una promesa de rentabilidad alta y segura, una pirámide o un esquema Ponzi no pueden sostenerse, con números",
+    "Aplicar un filtro de preguntas a cualquier contenido financiero de redes sociales, incluidos los llamados finfluencers",
+    "Actuar si te estafan: bloquear, reclamar al banco por escrito, denunciar y llamar al 017 de INCIBE",
+    "Si tienes menos de 18 años, saber qué te protege, qué no puedes contratar y a quién acudir"
+  ],
+  "lecciones": [
+    {
+      "id": "m05-l01",
+      "titulo": "Por qué cae todo el mundo",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## No cae el que es tonto. Cae el que va con prisa\nLos estafadores no hackean tu cabeza con trucos de película. Usan **ingeniería social**: te empujan a actuar antes de pensar.\n\n### Las cinco palancas\n→ **Urgencia**: «tu cuenta se bloquea hoy».\n→ **Miedo**: «hay un cargo sospechoso».\n→ **Autoridad**: se hacen pasar por tu banco, Hacienda, la Policía o la Seguridad Social.\n→ **Ganancia fácil**: «gana 300 € al día desde el móvil».\n→ **Confianza**: un amigo o un perfil con muchos seguidores que «ya lo ha probado».\n\n### La regla de las tres letras: PVN\n→ **P**ausa: si hay prisa, es sospechoso. Respira diez minutos.\n→ **V**erifica por **otro canal**: llama tú al número oficial, entra tú escribiendo la web.\n→ **N**o compartas claves, códigos ni la frase de recuperación de una cartera cripto.\n\nCaer **no es motivo de vergüenza**. Les pasa a personas informadas y a gente de todas las edades. Este módulo te da un protocolo para que, cuando llegue el mensaje, ya sepas qué hacer."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Recibes un mensaje que dice que tu cuenta se bloqueará en una hora si no pulsas un enlace. ¿Qué señal clave tiene?",
+          "opciones": [
+            "Lleva el logo de un banco",
+            "Está bien escrito",
+            "Viene en horario de oficina",
+            "Mete prisa y te pide actuar ya"
+          ],
+          "correcta": 3,
+          "explicacion": "La urgencia es la palanca más usada. Un banco real no te obliga a decidir en una hora desde un enlace. Haz una pausa y verifica por otro canal."
+        }
+      ]
+    },
+    {
+      "id": "m05-l02",
+      "titulo": "Phishing: el correo que parece de verdad",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un enlace, una web falsa y tus claves en sus manos\nEl **phishing** es un correo (o mensaje) que imita a una empresa o institución para que entres en una **web falsa** y escribas tus datos.\n\n### Señales\n→ **Urgencia o amenaza**: bloqueo, multa, paquete retenido.\n→ **Remitente raro**: el nombre dice una cosa y la dirección, otra. Revisa lo que hay después de la @.\n→ **Enlace que no coincide**: si pasas el ratón por encima (sin pulsar), la dirección real es distinta.\n→ **Petición de datos sensibles**: claves, PIN, número de tarjeta completo, códigos.\n→ **Faltas de ortografía**: a veces. Ahora muchos están muy bien redactados, así que **no es una señal fiable por sí sola**.\n\n### Qué haces\n1. **No pulses** el enlace ni abras adjuntos raros.\n2. Entra tú a la web o app **escribiendo la dirección** o desde la app oficial.\n3. Si ya has metido datos: cambia las claves y llama a tu banco (lección 20 de este módulo).\n4. Borra el mensaje o márcalo como spam.\n\nLos bancos publican en su web guías contra el phishing: busca la del tuyo y léela."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un correo te pide que confirmes tus datos en un enlace. ¿Qué haces?",
+          "opciones": [
+            "Entras tú en la web o app oficial escribiendo la dirección y compruebas allí",
+            "Pulsas el enlace por si acaso",
+            "Reenvías el correo a tus amigos",
+            "Respondes con tus datos"
+          ],
+          "correcta": 0,
+          "explicacion": "Entrar por tu cuenta, sin usar el enlace del mensaje, rompe el engaño. Si había un problema real, lo verás en tu app."
+        }
+      ]
+    },
+    {
+      "id": "m05-l03",
+      "titulo": "Smishing: el SMS que se cuela en tu conversación del banco",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un SMS con enlace y un nombre de confianza\nEl **smishing** es phishing por SMS (o por mensajería). Suele fingir ser:\n\n→ Tu banco: «movimiento sospechoso», «acceso bloqueado».\n→ Una empresa de paquetería: «tasa pendiente para entregar tu paquete».\n→ Hacienda o la Seguridad Social: «devolución pendiente», «multa».\n\n### El truco que más engaña\nEl estafador puede hacer que el SMS **aparezca dentro del mismo hilo** que los mensajes reales de tu banco. Se llama suplantación del identificador del SMS. Ver el nombre del banco **no prueba** que el mensaje sea suyo.\n\n### Reglas\n→ **Nunca pulses** enlaces de SMS que piden claves, datos o pagos.\n→ **Tu banco no te pide claves, PIN o códigos de firma por SMS** ni por enlace.\n→ Si dudas: abre tu app o llama al **número oficial** (el de la tarjeta o la web oficial).\n→ Una «tasa» pequeña (1,99 €) suele ser el gancho para robar la tarjeta. El importe es lo de menos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te llega un SMS dentro del mismo hilo que los mensajes de tu banco, con un enlace para «desbloquear tu cuenta». ¿Qué haces?",
+          "opciones": [
+            "Pulsas, porque está en el hilo del banco",
+            "No pulsas: abres tu app o llamas al número oficial",
+            "Respondes al SMS preguntando",
+            "Introduces solo la contraseña"
+          ],
+          "correcta": 1,
+          "explicacion": "Aparecer en el hilo no prueba nada, porque se puede falsificar el remitente. Verifica siempre abriendo tú la app o llamando al número oficial."
+        }
+      ]
+    },
+    {
+      "id": "m05-l04",
+      "titulo": "Vishing: la llamada del falso empleado del banco",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Te llaman, saben tu nombre y te dicen que tu dinero corre peligro\nEl **vishing** es la estafa por **llamada**. Un falso «agente de seguridad» del banco te dice que han detectado un cargo raro y que debes actuar ya.\n\n### Qué te piden\n→ **Códigos** que te llegan por SMS «para cancelar» la operación.\n→ **Mover tu dinero** a una «cuenta segura» (que es la del estafador).\n→ **Instalar una aplicación** de acceso remoto «para revisar tu móvil».\n→ Confirmar operaciones en tu app «para anularlas». En realidad las estás aprobando.\n\n### Lo que hace creíble la llamada\n→ Saben datos tuyos (los consiguen de filtraciones o de un phishing anterior).\n→ El número que ves puede **parecer el de tu banco**: se puede falsificar el identificador de llamada.\n\n### Qué haces\n1. **Cuelga.** No hay nada urgente que no puedas comprobar.\n2. **Llama tú** al número oficial del dorso de tu tarjeta o de la web.\n3. **Nunca** des PIN, claves o códigos. Un banco real no los pide jamás.\n4. **Nunca** muevas tu dinero a otra cuenta «por seguridad».\n5. **Nunca** instales una app a petición de quien te llama."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Alguien que dice ser de tu banco te pide el código que te acaba de llegar por SMS para «cancelar un cargo». ¿Qué es?",
+          "opciones": [
+            "Un trámite que solo se hace por teléfono",
+            "Una estafa: ese código sirve para aprobar operaciones, no para cancelarlas",
+            "Un error del banco",
+            "Un procedimiento normal de seguridad"
+          ],
+          "correcta": 1,
+          "explicacion": "Los códigos de confirmación aprueban operaciones. Nadie del banco te los pedirá. Cuelga y llama tú al número oficial."
+        }
+      ]
+    },
+    {
+      "id": "m05-l05",
+      "titulo": "Práctica: ¿real o falso?",
+      "minutos": 20,
+      "tipo": "practica",
+      "xp": 40,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Cinco mensajes, tu ojo entrenado\nTodos son **inventados**. Para cada uno, busca las señales de las lecciones anteriores (urgencia, enlace, petición de claves, remitente raro).\n\n**Mensaje 1 (SMS):** «Tu paquete está retenido. Paga 1,49 € en este enlace en las próximas 24 h o será devuelto.»\n**Mensaje 2 (correo):** «Estimado cliente: actualizamos la seguridad. Confirma tus claves aquí o tu cuenta será suspendida hoy.»\n**Mensaje 3 (llamada):** «Soy de seguridad de tu banco. Hay una transferencia de 900 € en curso. Dime el código que te acaba de llegar para anularla.»\n**Mensaje 4 (SMS):** «Hacienda: tienes una devolución pendiente. Introduce tu tarjeta para recibirla.»\n**Mensaje 5 (notificación de tu app, que has abierto tú):** «Tu tarjeta caduca el mes que viene. Puedes pedir una nueva desde Tarjetas.»\n\n### Solución\n→ Los mensajes **1 a 4 son sospechosos**: urgencia, enlace, petición de datos o códigos. Hacienda no te pide la tarjeta para devolverte dinero: la devolución se abona en la cuenta que indicaste en la declaración.\n→ El mensaje **5** viene de **tu propia app**, sin enlace ni petición de claves: es el único que se parece a un aviso real."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Repasa tus últimos 10 mensajes y correos «raros» con el filtro PVN.",
+          "accion": "Abre tu bandeja de spam o tus SMS de remitentes desconocidos. Elige 3 mensajes y apunta para cada uno qué palanca usa (urgencia, miedo, autoridad, ganancia, confianza) y qué harías. No pulses ningún enlace. Si no tienes ejemplos, usa los cinco de esta lección."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te llega un SMS de «Hacienda» que dice que tienes una devolución pendiente y te pide los datos de tu tarjeta. ¿Qué haces?",
+          "opciones": [
+            "Pagas una pequeña tasa para recibirla",
+            "Lo ignoras: una devolución se abona a la cuenta que indicaste en la declaración, no se pide la tarjeta",
+            "Introduces los datos para cobrar rápido",
+            "Respondes con tu DNI"
+          ],
+          "correcta": 1,
+          "explicacion": "La devolución de la renta se ingresa en el IBAN que diste en tu declaración. Nadie te pide los datos de la tarjeta para devolverte dinero."
+        }
+      ]
+    },
+    {
+      "id": "m05-l06",
+      "titulo": "Bizum: el cobro que en realidad es un pago",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Para recibir un Bizum no tienes que hacer nada\nBizum es un servicio de pago entre personas que **envía** dinero. El truco más usado consiste en confundirte sobre quién envía a quién.\n\n### El Bizum inverso\n→ Pones algo a la venta en una web de segunda mano.\n→ Un «comprador» te dice: «Te pago por Bizum, solo tienes que **aceptar** una solicitud».\n→ Lo que te llega **no es un cobro**: es una solicitud de **pago** para que **tú** envíes dinero.\n\n**Regla de oro:** para **recibir** dinero no tienes que aceptar, pagar ni confirmar nada. Si te piden que **envíes** dinero para poder cobrar, es una estafa.\n\n### Otras variantes\n→ **«Me he equivocado de número, devuélvemelo».** Puede ser dinero de origen ilegal que usan contigo como intermediario. Si te llega un Bizum que no esperas, **no lo devuelvas por tu cuenta**: consulta con tu banco.\n→ **Un «amigo» o familiar que pide Bizum urgente** desde un número nuevo. Llámale tú.\n→ **Compras con precio demasiado bajo** que exigen pago por Bizum por adelantado.\n\nRevisa los consejos de seguridad sobre Bizum que publica tu banco."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Vendes un objeto y el comprador te pide que aceptes una solicitud de Bizum «para cobrar». ¿Qué ocurre en realidad?",
+          "opciones": [
+            "Estás aceptando pagar tú: es el Bizum inverso",
+            "Te devuelven el doble",
+            "Se cancela la venta",
+            "Cobras el dinero al aceptar"
+          ],
+          "correcta": 0,
+          "explicacion": "Aceptar una solicitud significa pagar. Para recibir un Bizum no tienes que aceptar nada. Si te lo piden, es una estafa."
+        }
+      ]
+    },
+    {
+      "id": "m05-l07",
+      "titulo": "Compraventa de segunda mano: precio de ganga, trampa asegurada",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El móvil a mitad de precio\nComprar y vender entre particulares es normal y útil. También es terreno de estafas.\n\n### Si compras\n→ **Precio muy por debajo del mercado**, con historia de urgencia («me mudo, lo vendo hoy»).\n→ **Pago por adelantado** por Bizum o transferencia a una cuenta personal, y el vendedor desaparece.\n→ **Enlace de «pago seguro»** que te manda por chat: es una web falsa que roba tu tarjeta. Los pagos protegidos de verdad se hacen **dentro de la plataforma**.\n→ **Falsas empresas de transporte** que piden pagos extra.\n\n### Si vendes\n→ El Bizum inverso (lección 6).\n→ **Cheques o pagos «de más»**: te ingresan una cantidad mayor y te piden que devuelvas la diferencia. Luego el pago se anula.\n→ **Envío antes de cobrar**: no envíes hasta ver el dinero real en tu cuenta.\n\n### Buenas prácticas\n→ Quedar en persona, en un lugar público, y **probar** el producto antes de pagar.\n→ Usar el sistema de pago de la plataforma.\n→ Desconfiar de quien quiere salir de la plataforma para hablar o pagar.\n→ Guardar capturas del anuncio y de la conversación."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un vendedor te pide que pagues por adelantado un móvil a mitad de precio y que no uses la plataforma. ¿Qué haces?",
+          "opciones": [
+            "Le pasas tus datos de tarjeta",
+            "Rechazas: precio de ganga, prisa y pago fuera de la plataforma son señales de estafa",
+            "Pagas rápido para que no se lo lleve otro",
+            "Pagas solo la mitad"
+          ],
+          "correcta": 1,
+          "explicacion": "Precio muy bajo, urgencia y pago fuera de la plataforma es el trío clásico de una estafa de compraventa."
+        }
+      ]
+    },
+    {
+      "id": "m05-l08",
+      "titulo": "Estafas de alquiler: el piso perfecto que no existe",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un piso céntrico a un precio de sueño\nSi estás buscando piso por primera vez, eres objetivo: hay prisa, hay poco dinero y hay ganas.\n\n### Señales de un anuncio falso\n→ **Precio muy por debajo** de lo que cuestan pisos parecidos en la zona.\n→ El «propietario» está **en el extranjero** y no puede enseñarte el piso.\n→ Te piden **señal o fianza antes de ver la casa** o antes de firmar.\n→ Quieren el pago **por transferencia a una cuenta personal**, por Bizum o por tarjetas regalo.\n→ **Presión**: «tengo más gente interesada, decídete hoy».\n→ **Fotos** que aparecen en otros anuncios (puedes hacer una búsqueda inversa de imagen).\n\n### Cómo protegerte\n→ **Visita el piso** y mira que quien te lo enseña tiene llaves y acceso.\n→ Pide el **contrato** por escrito y léelo antes de pagar nada.\n→ Comprueba que **quien firma es el titular**: puede pedirse una nota simple al Registro de la Propiedad.\n→ **No pagues nada por adelantado** sin haber visto el piso y sin contrato.\n→ Si te queda alguna duda, pregunta a alguien de confianza antes de pagar.\n\nSobre la fianza legal, el contrato y tus derechos como inquilino, el módulo 9 lo explica con la ley delante."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un anuncio de piso muy barato dice que el dueño está en otro país y te pide una señal para «reservarlo» antes de verlo. ¿Qué haces?",
+          "opciones": [
+            "Le das tu DNI y tu IBAN por si acaso",
+            "Pagas la mitad",
+            "Pagas la señal para que no se lo quede otro",
+            "No pagas nada: no verlo, el pago por adelantado y la prisa son señales de estafa"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin ver el piso y sin contrato no se paga nada. Las tres señales juntas (precio de ganga, dueño ausente, pago adelantado) son típicas de estafa."
+        }
+      ]
+    },
+    {
+      "id": "m05-l09",
+      "titulo": "Estafas de empleo: cuando el trabajo te cobra a ti",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Trabajo fácil, sueldo alto, sin entrevista\nPara quien busca primer trabajo o ingresos extra, las ofertas falsas son un anzuelo muy eficaz.\n\n### Tipos frecuentes\n→ **Trabajo que te cobra**: te piden dinero por «formación», «uniforme» o «material» antes de empezar. Una empresa real no cobra por contratarte.\n→ **«Tareas fáciles» con recompensa**: das «me gusta» o valoras productos y, tras unos pagos pequeños, te piden **ingresar tú** una cantidad para desbloquear ganancias mayores.\n→ **Mula de dinero**: te ofrecen «gestionar pagos»: recibes dinero en tu cuenta y lo reenvías quedándote una comisión. Ese dinero suele venir de otras estafas y **tú puedes acabar investigado** por participar.\n→ **Recogida de datos**: piden foto del DNI, selfie y datos bancarios «para el contrato» antes de una entrevista real. Se usan para suplantarte.\n\n### Señales\n→ Sueldo muy alto para poca experiencia.\n→ Contacto solo por mensajería, sin entrevista ni empresa verificable.\n→ Piden **pagar** o **ingresar** algo.\n→ Te dicen que no lo cuentes a nadie.\n\n### Qué haces\n→ Busca la empresa fuera del anuncio (web, otros empleados, reseñas).\n→ **Nunca** dejes tu cuenta para mover dinero ajeno.\n→ Entrega documentos solo cuando hay una oferta real y por canales de la empresa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te ofrecen un trabajo en el que recibes transferencias en tu cuenta y las reenvías quedándote un 10 %. ¿Qué es?",
+          "opciones": [
+            "Un trabajo de mula de dinero, con riesgo legal para ti",
+            "Una gestión de pagos legítima",
+            "Una beca",
+            "Un plan de ahorro"
+          ],
+          "correcta": 0,
+          "explicacion": "Mover dinero de origen desconocido por tu cuenta es el esquema de las mulas. Puedes verte investigado aunque no supieras nada. Rechaza y, si ya lo hiciste, avisa a tu banco."
+        }
+      ]
+    },
+    {
+      "id": "m05-l10",
+      "titulo": "Práctica: un piso y un trabajo bajo sospecha",
+      "minutos": 15,
+      "tipo": "practica",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Dos anuncios inventados, diez señales\n**Anuncio de piso (inventado):** «Piso de 3 habitaciones, céntrico, 350 €/mes, todo incluido. Dueño en el extranjero. Envía 400 € de señal por Bizum para reservarlo. Hay mucha gente interesada.»\n\n**Oferta de empleo (inventada):** «Gana 80 € a la hora desde tu móvil, sin experiencia. Solo hablamos por mensajería. Envíanos tu DNI y tu IBAN para el contrato. Paga 60 € de formación y empieza hoy.»\n\n### Señales en el piso\n1. Precio muy bajo para un piso céntrico de 3 habitaciones.\n2. Dueño ausente.\n3. Señal por adelantado, antes de ver el piso.\n4. Pago por Bizum.\n5. Presión («mucha gente interesada»).\n\n### Señales en el trabajo\n1. Sueldo desorbitado sin experiencia.\n2. Solo mensajería, sin entrevista.\n3. Pide DNI e IBAN antes de una oferta real.\n4. Cobra por la formación.\n5. Prisa («empieza hoy»).\n\nSi cuentas **dos o más señales**, no sigas."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Crea tu propia lista de 5 señales de alarma.",
+          "accion": "En una nota del móvil, escribe tus cinco señales personales de alarma (por ejemplo: «me meten prisa», «piden pagar antes de ver», «solo hablan por mensajería»…). Ponla en un sitio visible. Si eres menor de 18, enséñasela a un adulto de confianza."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En un anuncio de empleo, ¿cuál de estos es el mayor indicio de estafa?",
+          "opciones": [
+            "Hay una entrevista por videollamada",
+            "Piden tu CV",
+            "Te cobran dinero antes de empezar a trabajar",
+            "Detallan el horario"
+          ],
+          "correcta": 2,
+          "explicacion": "Una empresa real no te cobra por contratarte. Pedir dinero antes de empezar es el indicio más claro."
+        }
+      ]
+    },
+    {
+      "id": "m05-l11",
+      "titulo": "Chiringuitos financieros: qué son y cómo operan",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Entidades que ofrecen invertir sin tener permiso\nUn **chiringuito financiero** es una entidad o persona que ofrece servicios de inversión **sin la autorización** que exige la ley. En España, la autorización de los servicios de inversión y la vigilancia del mercado de valores corresponden a la **CNMV**.\n\n### Cómo suelen operar\n→ Te contactan por **redes sociales, un anuncio o una llamada** («asesor personal»).\n→ Te enseñan una **plataforma con ganancias** (que pueden ser simuladas).\n→ Te piden un primer depósito pequeño y luego **más**, con la excusa de «no perder la oportunidad».\n→ Cuando quieres **retirar**, te piden «tasas», impuestos o más dinero.\n→ Al final, **desaparecen** o dejan de contestar.\n\n### Señales\n→ Prometen **rentabilidades altas y seguras**.\n→ **Presión** para decidir ya.\n→ No sabes dónde está la empresa ni quién la dirige.\n→ Te piden pagar por **transferencia internacional**, cripto o tarjetas regalo.\n\nLa propia CNMV advierte de que invertir a través de entidades no autorizadas conlleva **elevados riesgos de pérdida del capital** (CNMV, sección Advertencias). En la siguiente práctica verás cómo comprobarlo tú."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Una «plataforma» te enseña ganancias y, cuando quieres retirar, te pide una «tasa» previa. ¿Qué señal es?",
+          "opciones": [
+            "Un trámite habitual",
+            "Una oferta de bienvenida",
+            "Una señal típica de chiringuito: te piden dinero extra para dejarte retirar",
+            "Una comisión del banco"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedir pagos adicionales para poder retirar es una táctica clásica. Las ganancias de la pantalla pueden ser inventadas."
+        }
+      ]
+    },
+    {
+      "id": "m05-l12",
+      "titulo": "Reto: consulta los registros de la CNMV y del Banco de España",
+      "minutos": 20,
+      "tipo": "reto",
+      "xp": 50,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Comprobarlo lleva cinco minutos\nCon estas consultas podrás verificar **cualquier** entidad que te ofrezca invertir.\n\n### 1. Advertencias de la CNMV\nEn **cnmv.es**, sección **Advertencias**: hay un buscador de entidades advertidas. Te pide escribir **el nombre completo** de la entidad (o parte). Las advertencias se dividen en «Entidades no autorizadas por la CNMV (chiringuitos financieros)» y «Otras entidades», y también aparecen avisos de supervisores extranjeros.\n\n### 2. Entidades autorizadas\nLa CNMV enlaza desde esa página un **buscador de entidades autorizadas** para prestar servicios de inversión. Si la entidad no figura como autorizada, **no la uses**.\n\n### 3. Banco de España\nEn **bde.es** hay un **Registro de Entidades** para entidades de crédito (bancos) y otras entidades supervisadas por el Banco de España. Sirve para comprobar si una entidad que dice ser un banco o una entidad de pago existe de verdad.\n\n### Dos avisos importantes\n→ La lista de advertencias de la CNMV **no es exhaustiva**: según la propia CNMV, deriva de búsquedas en internet y redes sociales (CNMV, sección Advertencias). **Que una entidad no aparezca no prueba que esté autorizada.**\n→ Aparecer en la lista tampoco es un juicio sobre toda su actividad; es un aviso. Si dudas, **no inviertas**.\n\nCriptoactivos: desde el 1 de julio de 2026 solo pueden operar en España los proveedores autorizados por la CNMV u otra autoridad europea (reglamento MiCA). Consulta el registro de proveedores de servicios de criptoactivos de la CNMV y el de ESMA. El registro del Banco de España no admite inscripciones desde el 30 de diciembre de 2024 y es solo informativo (cnmv.es, consultado el 9-12-2026)."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Practica con los buscadores oficiales sin riesgo.",
+          "accion": "Entra en cnmv.es, sección Advertencias, y prueba el buscador con un nombre inventado para ver el resultado vacío. Después busca tu propio banco en el buscador de entidades autorizadas y en el Registro de Entidades del Banco de España y anota dónde aparece. Si eres menor de 18 años, hazlo con tu tutor. Apunta una frase: «Que no aparezca en la lista de advertencias no prueba que esté autorizada»."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Buscas una entidad en la lista de advertencias de la CNMV y no sale. ¿Qué puedes concluir?",
+          "opciones": [
+            "Que está autorizada",
+            "Que es segura",
+            "Nada: la lista no es exhaustiva y hay que comprobar el buscador de entidades autorizadas",
+            "Que la CNMV la recomienda"
+          ],
+          "correcta": 2,
+          "explicacion": "No aparecer en las advertencias no prueba que esté autorizada. Hay que comprobar el buscador de entidades autorizadas y desconfiar si no figura."
+        }
+      ]
+    },
+    {
+      "id": "m05-l13",
+      "titulo": "Promesas de rentabilidad: lo seguro y lo alto no van juntos",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Si te prometen mucho y sin riesgo, desconfía\nEn finanzas, **rentabilidad y riesgo van de la mano**. Si algo te asegura ganar mucho y sin riesgo, no te están contando toda la verdad.\n\n### Frases de alarma\n→ «Ganancia asegurada.»\n→ «Sin riesgo.»\n→ «Duplica tu dinero en X semanas.»\n→ «Un 5 % al mes, todos los meses.»\n→ «Solo para unos pocos, plazas limitadas.»\n\n### Preguntas que cortan la conversación\n1. **¿De dónde sale la rentabilidad?** Si no te lo saben explicar con claridad, no inviertas.\n2. **¿Qué puede salir mal?** Cualquier producto real te explica sus riesgos.\n3. **¿Está la entidad autorizada?** Compruébalo (lección 12).\n4. **¿Puedo retirar cuando quiera, sin pagar extras?**\n\n### Webs clonadas\nHay webs que copian a una entidad real: mismo logo, colores y textos. Comprueba la dirección escrita, el contacto y que la entidad figure en los registros oficiales. No te fíes de un enlace que te llega por un mensaje.\n\n*Las rentabilidades pasadas de cualquier producto son solo un ejemplo y no garantizan resultados futuros.*"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Alguien te ofrece una inversión «sin riesgo» que da un 5 % al mes fijo. ¿Cuál es la reacción más sensata?",
+          "opciones": [
+            "Pedir a tus amigos que entren también",
+            "Desconfiar y preguntar de dónde sale la rentabilidad y si la entidad está autorizada",
+            "Aprovechar antes de que se acaben las plazas",
+            "Meter todos tus ahorros para ganar más"
+          ],
+          "correcta": 1,
+          "explicacion": "Un rendimiento alto, fijo y sin riesgo no existe. Pregunta de dónde sale, comprueba la autorización y no metas dinero con prisas."
+        }
+      ]
+    },
+    {
+      "id": "m05-l14",
+      "titulo": "Cripto-estafas: educar para protegerte, no para empujarte",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Este curso no te recomienda ninguna cripto\nExplicamos cómo funcionan las estafas para que no te las cuelen. No te decimos qué comprar, ni cuándo.\n\n### Por qué es terreno fértil\n→ Las operaciones suelen ser **irreversibles**: si envías cripto a un estafador, no hay botón de «deshacer».\n→ Hay mucha **jerga** y mucha prisa.\n→ Los precios son muy volátiles y eso permite vender humo.\n\n### Estafas frecuentes\n→ **Falsos exchanges o apps**: parecen reales, te muestran un saldo y no te dejan retirarlo.\n→ **Pump and dump**: un grupo infla el precio de una moneda poco conocida, te anima a entrar y vende en el pico dejándote con el golpe.\n→ **Romance o amistad + inversión**: alguien que conoces por internet te «enseña» a invertir en una plataforma suya.\n→ **Sorteos y «doblar tu cripto»**: «envía 1 y recibe 2». Imágenes o vídeos de famosos, a veces falsos.\n→ **Peticiones de tu frase de recuperación** (semilla) o de las claves de tu cartera: **nunca** se comparten.\n\n### Capturas y «yo compré a 1 €»\nUna captura de pantalla de ganancias se falsifica en un minuto. Quien presume de haber comprado muy barato en los primeros años puede estar exagerando: en esa época casi nadie compraba en plataformas como hoy. Son **frases fáciles de decir y difíciles de comprobar**.\n\n### Regla\n**Si no entiendes cómo funciona, no pongas dinero.** Y si no puedes perder ese dinero, tampoco."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Alguien que conociste hace dos semanas por internet te enseña una plataforma donde ganas dinero invirtiendo en cripto. ¿Qué haces?",
+          "opciones": [
+            "Desconfías: es un patrón típico de romance o amistad + inversión",
+            "Le pasas tus claves para que te ayude",
+            "Pruebas con una cantidad pequeña",
+            "Le pides que te invite a otros amigos"
+          ],
+          "correcta": 0,
+          "explicacion": "Es un patrón conocido. Una persona que te lleva a «su» plataforma y te empuja a depositar es una señal de alarma muy fuerte."
+        }
+      ]
+    },
+    {
+      "id": "m05-l15",
+      "titulo": "Pirámides y esquemas Ponzi: las matemáticas no perdonan",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Dos esquemas que se parecen y no son lo mismo\n→ **Pirámide**: ganas sobre todo por **reclutar** a otros que pagan para entrar. El producto es una excusa.\n→ **Esquema Ponzi**: pagas «rentabilidades» a los antiguos con el dinero de los nuevos. Parece que el negocio funciona hasta que dejan de entrar inversores.\n\n### Señales\n→ Te pagan (o te prometen) por **traer gente**.\n→ Pagas una **cuota de entrada** o compras un «paquete».\n→ El producto real es poco claro o secundario.\n→ Rentabilidad **estable y alta**, mes tras mes, sin explicación.\n→ Te piden **no sacar** el dinero o te frenan al retirar.\n\n### El problema matemático\nSi cada persona tiene que reclutar a **5**:\n→ Nivel 1: 5 personas.\n→ Nivel 4: 5 x 5 x 5 x 5 = **625**.\n→ Nivel 10: 5 elevado a 10 = **9.765.625** personas.\n\nEn pocos niveles se agotan los candidatos. **Los últimos en entrar pierden su dinero** casi siempre.\n\n### Ojo con el «negocio de red»\nVender productos reales puede ser legal. Pero si lo que se te vende es la **expectativa de ganar por reclutar** más que por vender, es una señal para parar y consultar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Si en un esquema cada persona recluta a 3 y empiezas en el nivel 1 con 3 personas, ¿cuántas hay en el nivel 5?",
+          "opciones": [
+            "243",
+            "81",
+            "729",
+            "15"
+          ],
+          "correcta": 0,
+          "explicacion": "3 elevado a 5 son 243 personas en el nivel 5. Crece tan rápido que enseguida no hay a quién reclutar."
+        }
+      ]
+    },
+    {
+      "id": "m05-l16",
+      "titulo": "Finfluencers y trading: el filtro de 5 preguntas",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El coche de fondo no es una prueba\nHay buen contenido financiero en redes y mucho humo. Un **finfluencer** es alguien que habla de finanzas en redes sociales. Algunos enseñan; otros venden.\n\n### Señales\n→ **Capturas de ganancias** y estilo de vida como prueba.\n→ **Cursos caros** de «método secreto» o «señales» de compra y venta por mensajería.\n→ Enlaces de **afiliación a un bróker o a una plataforma** que no se declaran.\n→ No enseñan **pérdidas** ni explican riesgos.\n→ **Prisa y escasez**: «solo hoy», «plazas limitadas».\n\n### El trading, con los pies en el suelo\nUn ex-trader contaba que empezó a los 14-15 años con **CFD** y operaciones muy rápidas basadas en gráficos. Tras años dentro del sector, su conclusión fue que acertar de forma **consistente** es muy difícil y exige una dedicación casi total. Además de dinero, le costaba **emoción**: euforia al ganar, bajón al perder y menos tiempo para estudiar.\n\nMoraleja: no hace falta «ganar al mercado» para construir patrimonio. Lo aburrido (ahorrar automático, diversificar, tiempo) suele funcionar mejor que perseguir el pelotazo. No es una recomendación de ningún producto: es una idea para que desconfíes de quien vende atajos.\n\n### Filtro de 5 preguntas\n1. ¿Esa persona o empresa está **autorizada** para dar asesoramiento? (CNMV).\n2. ¿Explica los **riesgos** y enseña pérdidas, no solo ganancias?\n3. ¿**Vende** algo o cobra comisión por llevarte a una plataforma?\n4. ¿**Promete** resultados?\n5. ¿Puedo **verificar** lo que dice con fuentes oficiales?\n\nSi suspende dos preguntas, sigue sin fiarte."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un perfil muestra capturas de ganancias, vende un curso caro de «señales» y no explica los riesgos. ¿Qué haces?",
+          "opciones": [
+            "Sigues sus señales con tus ahorros",
+            "Aplicas el filtro de 5 preguntas y desconfías: suspende varias",
+            "Le pides que te enseñe más",
+            "Compras el curso porque tiene muchos seguidores"
+          ],
+          "correcta": 1,
+          "explicacion": "Capturas, curso caro de señales y ausencia de riesgos son señales de alarma. El número de seguidores no prueba nada."
+        }
+      ]
+    },
+    {
+      "id": "m05-l17",
+      "titulo": "Práctica: desmonta un «10 % al mes» con la calculadora",
+      "minutos": 15,
+      "tipo": "practica",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Los números ponen las promesas en su sitio\nUna promesa típica: **«10 % al mes, todos los meses»**. Suena pequeña. Veamos qué implica.\n\n### Cálculo\n→ 1.000 € a un 10 % mensual durante 12 meses: 1.000 x 1,10 elevado a 12 = **unos 3.138 €**.\n→ Es como un **214 % anual** aproximadamente. Si metes esos datos en la calculadora de interés compuesto, verás una curva que se dispara.\n→ A **5 % mensual**, en un año el dinero se multiplica por 1,05 elevado a 12, es decir, **casi un 80 % más**.\n\n### Qué te dicen los números\nNingún producto serio ofrece ganancias de este nivel de forma **estable y asegurada**. Si fuese posible, los grandes inversores lo harían con muchísimo más dinero y los que lo ofrecen no necesitarían tu paga.\n\nPrueba en la calculadora: pon 1.000 € y compara una TAE realista de ahorro (por ejemplo 2 %) con 214 % anual durante 5 años. La diferencia te dice si la promesa es creíble.\n\n*Ejemplo ilustrativo. No es una promesa ni una recomendación.*"
+        },
+        {
+          "tipo": "calculadora",
+          "id": "interes-compuesto"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Comprueba con la calculadora una promesa de rentabilidad alta.",
+          "accion": "Coge una promesa que hayas visto en redes (o usa 10 % al mes). Pásala a rentabilidad anual y simula 1.000 € a 1, 3 y 5 años. Escribe una frase explicando por qué esa promesa no puede sostenerse a largo plazo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Una oferta promete un 5 % mensual constante. Aproximadamente, ¿cuánto sería en un año?",
+          "opciones": [
+            "12 %",
+            "5 %",
+            "60 %",
+            "Casi un 80 %"
+          ],
+          "correcta": 3,
+          "explicacion": "1,05 elevado a 12 es aproximadamente 1,80, un 80 % de ganancia en un año. Ninguna inversión legítima lo ofrece de forma segura y constante."
+        }
+      ]
+    },
+    {
+      "id": "m05-l18",
+      "titulo": "Blinda tu cuenta: hábitos que cuestan cinco minutos",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Defensa básica, sin ser informático\n→ **Contraseña distinta** para cada servicio importante. Un gestor de contraseñas ayuda.\n→ **Verificación en dos pasos** activada en banca, correo y redes.\n→ **Avisos de movimientos** de tu banco activados en el móvil.\n→ **Límites** de tarjeta y de operaciones ajustados a lo que usas, si tu banca te deja.\n→ **Bloqueo rápido**: aprende dónde está el botón para bloquear la tarjeta desde la app.\n→ **Actualizaciones** al día en móvil y apps.\n→ **Wifi públicas**: evita entrar en el banco con ellas.\n→ **Duplicado de SIM**: si de repente tu móvil se queda sin cobertura sin razón, avisa a tu operadora y a tu banco. Los estafadores pueden intentar duplicar tu tarjeta SIM.\n→ **Códigos QR** de desconocidos: pueden llevar a webs falsas.\n\n### Lo que nunca compartes\nPIN, contraseñas, códigos de confirmación, la frase de recuperación de una cartera cripto. Tu IBAN y tu nombre sí, para que te ingresen dinero.\n\n### Tu «sistema inmunitario»\nEs tan importante como el fondo de emergencia: si alguien accede a tu cuenta, el fondo no sirve de mucho."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estos datos NO debes compartir nunca con nadie?",
+          "opciones": [
+            "El código de confirmación que te llega por SMS",
+            "Tu nombre completo en un contrato",
+            "Tu IBAN para que te ingresen una beca",
+            "Tu dirección de correo"
+          ],
+          "correcta": 0,
+          "explicacion": "Los códigos de confirmación autorizan operaciones. Quien te los pide, aunque sea «el banco», te está estafando."
+        }
+      ]
+    },
+    {
+      "id": "m05-l19",
+      "titulo": "Menores: qué te protege y qué no puedes contratar",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Si tienes 16 o 17 años\nLos estafadores saben que eres joven, tienes poca experiencia y quizá ganas de ganar dinero. Estas son tus reglas.\n\n### Lo que NO puedes hacer como menor\n→ Abrir un **bróker** o contratar productos de inversión por tu cuenta.\n→ Operar con cripto en plataformas que exigen mayoría de edad.\n→ Si una web, un perfil o una app te deja hacerlo sin que lo sepan tus tutores, es **señal de alarma**.\n\n### Lo que SÍ puedes hacer\n→ Si eres menor, la cuenta se abre a tu nombre con tu madre, padre o tutor como representantes; cada entidad fija sus condiciones. Puedes tener una tarjeta con límites.\n→ Usar Bizum con las condiciones que tu banco y tus tutores pongan.\n→ **Hablar** con un adulto de confianza **antes** de pagar nada que prometa mucho.\n\n### Los anzuelos habituales\n→ «Gana dinero fácil desde el móvil.»\n→ «Alquila tu cuenta» o «recibe y reenvía dinero» (mula).\n→ Sorteos que piden datos o un pequeño pago.\n→ Sextorsión o chantajes: si alguien te amenaza con imágenes o datos, **no pagues** y cuéntalo a un adulto o llama al **017** de INCIBE (gratuito y confidencial).\n\n### Regla final\nSi no se lo puedes contar a tus padres, es una razón más para pararte. **Pedir ayuda no es de pardillos, es de listos.**"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 17 años y una web te deja invertir sin que lo sepan tus padres y promete duplicar tu dinero. ¿Qué haces?",
+          "opciones": [
+            "Lo compartes con tus amigos",
+            "Desconfías: como menor no puedes abrir un bróker y la promesa es una señal de alarma",
+            "Das los datos de tu DNI para verificarte",
+            "Pruebas con tu paga"
+          ],
+          "correcta": 1,
+          "explicacion": "Un menor no puede contratar esos servicios por su cuenta. Que una web te lo permita ya es sospechoso, y prometer doblar el dinero lo confirma."
+        }
+      ]
+    },
+    {
+      "id": "m05-l20",
+      "titulo": "Si te estafan: banco, denuncia y el 017",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Actúa deprisa y sin culparte\nSi has caído, cuenta cada minuto. Esta es la secuencia.\n\n### 1. Para el daño\n→ **Bloquea la tarjeta** desde la app o llamando al número oficial de tu banco.\n→ **Cambia las claves** de banca y de los servicios afectados. Activa la verificación en dos pasos.\n\n### 2. Llama a tu banco y reclama por escrito\n→ Explica qué ha pasado e indica las operaciones.\n→ Si **no autorizaste** una operación, el banco debe devolverte el importe de inmediato y, a más tardar, al final del día hábil siguiente, salvo que tenga sospechas razonables de fraude y lo comunique por escrito al Banco de España (Real Decreto-ley 19/2018, BOE; consultado el 9-12-2026).\n→ Debes avisar **sin demora injustificada** y, en todo caso, dentro de **13 meses** desde el cargo (arts. 43 y 45 del Real Decreto-ley 19/2018, BOE).\n→ Si **tú autorizaste** la operación engañado (por ejemplo, diste un código), el banco puede decir que hubo negligencia y no devolver. Aun así, **reclama igualmente por escrito**: el resultado depende del caso.\n\n### 3. Guarda pruebas\nCapturas de mensajes y de la web, números de teléfono, IBAN de destino, justificantes e importes y fechas.\n\n### 4. Denuncia\nPuedes denunciar ante la **Policía Nacional o la Guardia Civil**. Denuncia ante la Policía Nacional o la Guardia Civil, con tu documento de identidad y todas las pruebas (capturas, justificantes).\n\n### 5. Si el banco rechaza o no responde\nPuedes reclamar ante el **Banco de España** a través de su sede electrónica (reclamación online), después de haber reclamado al servicio de atención al cliente del banco. Su respuesta orienta, pero no es una sentencia.\n\n### 6. Pide ayuda: INCIBE 017\nEl **017** es la línea de ayuda en ciberseguridad de INCIBE: **gratuita y confidencial**, de **8:00 a 23:00 todos los días del año**; también por WhatsApp y Telegram (INCIBE y Gobierno de España, consultado el 9-12-2026). Orientan técnica y psicológicamente y te indican a dónde acudir.\n\n### 7. Si fue una falsa inversión\nAvisa también a la **CNMV**, para que pueda incluir la entidad en sus advertencias."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Detectas un cargo que no has autorizado en tu tarjeta. ¿Cuál es el orden más sensato?",
+          "opciones": [
+            "Pagar al estafador para que lo anule",
+            "Bloquear la tarjeta, avisar al banco y reclamar por escrito cuanto antes, guardando pruebas",
+            "Borrar los mensajes para no complicar el caso",
+            "Esperar un par de meses a ver si se arregla"
+          ],
+          "correcta": 1,
+          "explicacion": "Bloquear, avisar y reclamar por escrito sin demora es lo clave; el plazo máximo para avisar es de 13 meses. Conserva todas las pruebas."
+        }
+      ]
+    },
+    {
+      "id": "m05-l21",
+      "titulo": "Caso: Daniel y la llamada del «banco»",
+      "minutos": 20,
+      "tipo": "caso",
+      "xp": 45,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Daniel, 23 años, un martes por la tarde\nDaniel recibe una llamada: «Soy de seguridad de tu banco. Hay una transferencia de **1.800 €** en curso desde tu cuenta. Para cancelarla, dime el código que te va a llegar por SMS».\n\nEl número que aparece en la pantalla **se parece al de su banco**. Saben su nombre y su ciudad.\n\nNervioso, Daniel da el código. Un minuto después, su cuenta muestra una transferencia saliente de 1.800 €.\n\n### Qué ha fallado\n→ Urgencia + autoridad + miedo (tres palancas a la vez).\n→ Daniel dio un código que **no era para cancelar, sino para autorizar**.\n\n### Qué hace Daniel (bien)\n1. **Bloquea la tarjeta** y cambia la contraseña desde su app.\n2. **Llama al número oficial** de su banco y reclama **por escrito** esa tarde.\n3. Guarda capturas de la llamada, del SMS y de los movimientos.\n4. **Denuncia** ante la Policía Nacional o la Guardia Civil.\n5. Llama al **017** de INCIBE para orientación.\n\n### Lo que cuenta\nComo dio el código, el banco puede alegar que él lo autorizó. Daniel **reclama igualmente**, explica el engaño y espera la respuesta. Si el banco la rechaza, puede acudir al Banco de España. Y, sobre todo, **no se culpa**: les pasa a personas listas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál habría sido la mejor reacción de Daniel durante la llamada?",
+          "opciones": [
+            "Pedir el número de la persona que llama",
+            "Colgar y llamar él mismo al número oficial de su banco",
+            "Dar el código rápido para cancelar la transferencia",
+            "Instalar la app que le pedían"
+          ],
+          "correcta": 1,
+          "explicacion": "Colgar y llamar tú al número oficial rompe el engaño. Un banco nunca te pedirá un código para cancelar nada."
+        }
+      ]
+    },
+    {
+      "id": "m05-l22",
+      "titulo": "Reto: tu simulacro y tu protocolo antifraude",
+      "minutos": 20,
+      "tipo": "reto",
+      "xp": 50,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Si te preparas hoy, reaccionarás en segundos\nEl día que llegue una llamada o un SMS, no tendrás tiempo ni calma para buscar. Prepara tu **protocolo** ahora.\n\n### Tu nota de emergencia (5 líneas)\n1. **Teléfono oficial** de tu banco (el que aparece en la web oficial o en tu tarjeta).\n2. **Cómo bloquear la tarjeta** en tu app (paso por paso).\n3. **017** de INCIBE y su horario (8:00 a 23:00, todos los días).\n4. **Dónde reclamar**: servicio de atención al cliente de tu banco y, después, Banco de España.\n5. **Mensaje tipo** para un amigo o familiar: «Si te llega un Bizum o un mensaje mío pidiendo dinero, llámame antes».\n\n### Simulacro\n→ Abre tu app y localiza el botón de **bloquear y desbloquear la tarjeta**. Hazlo una vez.\n→ Revisa tus **avisos de movimientos** y tu **verificación en dos pasos**.\n→ Pide a un amigo o familiar que te mande un mensaje de prueba urgente y aplica PVN.\n\nSi eres menor de 18, hazlo con tus tutores."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Crea tu nota de emergencia antifraude y haz un simulacro de bloqueo de tarjeta.",
+          "accion": "Escribe en tu móvil las cinco líneas de tu protocolo. Localiza y practica el bloqueo de tarjeta en tu app. Comparte con una persona de confianza el mensaje tipo. Si no tienes cuenta propia, haz el protocolo con la cuenta de tu familia o con un ejemplo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué conviene preparar tu protocolo antifraude antes de que ocurra algo?",
+          "opciones": [
+            "Porque lo exige el banco",
+            "Porque con prisa y miedo se piensa peor, y tener los pasos escritos permite reaccionar rápido",
+            "Porque se evita pagar la comisión",
+            "Porque así nunca te estafarán"
+          ],
+          "correcta": 1,
+          "explicacion": "Los estafadores juegan con tu prisa. Tener un plan escrito te permite reaccionar rápido y con calma."
+        }
+      ]
+    },
+    {
+      "id": "m05-l23",
+      "titulo": "Repaso del módulo",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Lo esencial del módulo 5\n→ **PVN**: Pausa, Verifica por otro canal, No compartas claves.\n→ **Phishing, smishing, vishing**: urgencia, enlace o llamada, petición de claves o códigos. Tu banco nunca te los pide.\n→ **Bizum**: para recibir no aceptas nada. Si te piden pagar para cobrar, es el inverso.\n→ **Compraventa, alquiler, empleo**: precio de ganga, pago por adelantado y prisa. Nadie serio te cobra por trabajar.\n→ **Chiringuitos**: comprueba en la CNMV y en el Banco de España. Que no salga en advertencias no prueba que esté autorizado.\n→ **Promesas**: rentabilidad y riesgo van juntos. Alta y segura no existe.\n→ **Cripto**: educar, no recomendar. Nunca compartas tu frase de recuperación.\n→ **Pirámides y Ponzi**: matemáticamente insostenibles.\n→ **Finfluencers**: filtro de 5 preguntas.\n→ **Si caes**: bloquear, reclamar por escrito (13 meses), denunciar, 017.\n→ **Menores**: sin brókers; habla con un adulto.\n\n### Siguiente módulo\nCon tu dinero protegido y a salvo, el módulo 6 te enseña a **leer tu nómina**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Resume en una frase la regla PVN.",
+          "opciones": [
+            "Pausa, Verifica por otro canal, No compartas claves",
+            "Paga, Vende, Negocia",
+            "Prisa, Velocidad, Nada de dudas",
+            "Pregunta, Vigila, Nunca llames"
+          ],
+          "correcta": 0,
+          "explicacion": "Pausa ante la prisa, verifica por otro canal y no compartas nunca claves ni códigos. Resume casi todo el módulo."
+        }
+      ]
+    }
+  ]
+}

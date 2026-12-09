@@ -1,0 +1,565 @@
+{
+  "id": "m04",
+  "n": 4,
+  "titulo": "Fondo de emergencia y hábito de ahorro",
+  "nivel": "basico",
+  "horas": 6,
+  "objetivos": [
+    "Explicar para qué sirve un fondo de emergencia y distinguir una emergencia real de un gasto previsible o un capricho",
+    "Calcular tu fondo objetivo (3 a 6 meses de gastos esenciales) con la calculadora y fijar tu primer tramo",
+    "Elegir dónde guardarlo con criterios (separado, disponible, sin riesgo de pérdida, con cobertura del Fondo de Garantía de Depósitos), sin depender de un producto concreto",
+    "Montar un plan de aportación automático con una cifra realista, aunque sean 20 o 50 € al mes",
+    "Distinguir fondo de emergencia, ahorro por objetivos y seguros, y saber cómo reponer el fondo después de usarlo",
+    "Si tienes menos de 18 años, montar tu primer colchón con hucha o con una cuenta con tutor y saber qué cambia cuando cumplas 18"
+  ],
+  "lecciones": [
+    {
+      "id": "m04-l01",
+      "titulo": "Para qué sirve un fondo de emergencia",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El colchón que te deja decidir con calma\nUn **fondo de emergencia** es dinero apartado para lo que no esperabas: una avería, un gasto médico, quedarte sin ingresos unas semanas.\n\n### Misma situación, dos hábitos\nSara y Dani ganan lo mismo. A los dos se les rompe el portátil que usan para estudiar: **700 €**.\n\n→ **Sara** tiene un colchón. Paga, se enfada un rato y sigue con su mes.\n→ **Dani** no tiene nada. Lo paga a plazos con la tarjeta, o pide dinero, o sale con deuda y la cuota del mes siguiente le aprieta.\n\nEl imprevisto es el mismo. Lo que cambia es **si te obliga a endeudarte**.\n\n### Qué te da\n→ **Tranquilidad**: dejas de vivir con el «y si pasa algo».\n→ **Margen**: puedes decir que no a un trabajo malo o a un préstamo caro.\n→ **Protege lo demás**: sin colchón, el día que el coche falla acabas vendiendo cosas o dejando de ahorrar.\n\nEl fondo no te hace ganar dinero: **te evita perderlo por el camino**. Por eso va antes de cualquier inversión (módulo 11)."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es el papel principal de un fondo de emergencia?",
+          "opciones": [
+            "Pagar las vacaciones del año",
+            "Hacer crecer tu dinero lo más rápido posible",
+            "Evitar que un imprevisto te obligue a endeudarte o a vender cosas con prisa",
+            "Tener dinero para aprovechar ofertas"
+          ],
+          "correcta": 2,
+          "explicacion": "El fondo es un escudo, no una inversión. Su valor está en que un imprevisto no te cuesta deuda ni decisiones con prisa."
+        }
+      ]
+    },
+    {
+      "id": "m04-l02",
+      "titulo": "Qué es una emergencia (y qué no)",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El fondo se abre pocas veces. Y con motivo\nSi cada capricho es una «emergencia», el fondo se vacía y deja de protegerte.\n\n### Sí es una emergencia\n→ Una reparación sin la que no puedes estudiar o trabajar (portátil, moto, bici de reparto).\n→ Un gasto médico o dental urgente que no cubre la sanidad pública.\n→ Quedarte sin ingresos: fin de contrato, beca que se retrasa.\n→ Un viaje urgente por un problema familiar.\n\n### No es una emergencia\n→ Las rebajas, un concierto, el móvil nuevo «porque el viejo va lento».\n→ Un gasto **previsible**: el seguro anual, la matrícula, un regalo de cumpleaños. Se sabe que viene: se ahorra por objetivos (lección 13).\n\n### El test de las 3 preguntas\n1. ¿Era **imprevisto**?\n2. ¿Es **necesario**?\n3. ¿Es **urgente**?\n\nTres síes: fondo. Un solo no: sale de otra parte (tu 30 % de deseos del módulo 2, o ahorro por objetivos)."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Se acerca tu cumpleaños y quieres regalar algo a un amigo. ¿Sale del fondo de emergencia?",
+          "opciones": [
+            "Sí, es un gasto importante",
+            "Sí, si no llegas a fin de mes",
+            "No: es previsible, se ahorra con antelación",
+            "Solo si el regalo cuesta más de 100 €"
+          ],
+          "correcta": 2,
+          "explicacion": "Un cumpleaños se sabe con meses de antelación. No supera el test de las tres preguntas (no es imprevisto), así que va en tu presupuesto o en un ahorro por objetivos."
+        }
+      ]
+    },
+    {
+      "id": "m04-l03",
+      "titulo": "Cuánto: de 3 a 6 meses de gastos esenciales",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Una cifra, no un «ya veremos»\nLa referencia más usada: **entre 3 y 6 meses de tus gastos esenciales**.\n\n### Qué cuenta como esencial\n→ Vivienda (alquiler o tu parte en casa) y suministros.\n→ Comida.\n→ Transporte para estudiar o trabajar.\n→ Seguros y cuotas de deuda mínimas.\n\nNo cuenta el ocio, las suscripciones prescindibles ni los caprichos: en una emergencia los recortas.\n\n### Ejemplo con cifras\nGastos esenciales: **800 € al mes**.\n→ 3 meses: 800 x 3 = **2.400 €**.\n→ 6 meses: 800 x 6 = **4.800 €**.\n\n### ¿3 o 6?\n→ **3 meses** si tu ingreso es estable (contrato fijo, beca segura, vives con la familia).\n→ **6 meses** si tu ingreso es irregular (trabajos sueltos, autónomo, contrato temporal) o tienes personas a tu cargo.\n\n### Y si todo esto te parece enorme\nEmpieza por **un mes**. Un primer tramo pequeño ya cambia cómo vives un imprevisto. Lo ampliarás poco a poco.\n\nTus gastos esenciales los sacaste en el módulo 2. Si no los tienes a mano, mira el último mes de extracto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tus gastos esenciales son 900 € al mes y quieres un fondo de 4 meses. ¿Qué cifra necesitas?",
+          "opciones": [
+            "4.500 €",
+            "3.600 €",
+            "900 €",
+            "2.700 €"
+          ],
+          "correcta": 1,
+          "explicacion": "900 x 4 = 3.600 €. Se calcula sobre gastos esenciales, no sobre todo lo que gastas."
+        }
+      ]
+    },
+    {
+      "id": "m04-l04",
+      "titulo": "Práctica: calcula tu cifra",
+      "minutos": 20,
+      "tipo": "practica",
+      "xp": 40,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Tu fondo, en euros\nVamos a pasar de la teoría a **tu número**.\n\n1. Suma tus gastos esenciales de un mes: vivienda, suministros, comida, transporte, seguros y cuotas mínimas.\n2. Elige tus meses objetivo (3 si tu ingreso es estable, 6 si no).\n3. Multiplica.\n4. Fija tu **primer tramo**: un mes de gastos esenciales.\n\nUsa la calculadora. Prueba con 3 y con 6 meses para ver el rango.\n\n**Si no tienes gastos propios** (vives con tu familia y apenas pagas nada), calcula con lo que **gastarías si vivieras solo**: es una referencia para cuando te independices, y tu fondo actual puede ser más pequeño."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "fondo-emergencia"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Pon tu fondo de emergencia en una cifra con fecha.",
+          "accion": "Apunta tus gastos esenciales del último mes, calcula tu fondo a 3 y a 6 meses con la calculadora y escribe tu primer tramo (1 mes). Si eres menor de 18 y no tienes gastos propios, hazlo con los gastos que tendrías si vivieras solo, o con un ejemplo inventado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Gastos esenciales de 1.100 € al mes y un fondo de 6 meses. ¿Cuánto es?",
+          "opciones": [
+            "3.300 €",
+            "7.700 €",
+            "6.600 €",
+            "5.500 €"
+          ],
+          "correcta": 2,
+          "explicacion": "1.100 x 6 = 6.600 €. Con 3 meses serían 3.300 €."
+        }
+      ]
+    },
+    {
+      "id": "m04-l05",
+      "titulo": "Dónde guardarlo: cuatro criterios",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El mejor sitio es el que cumple cuatro cosas\nNo te diremos un banco ni un producto. Te damos **criterios** para elegir tú.\n\n→ **Separado**: fuera de la cuenta donde pagas el día a día, para no gastarlo sin darte cuenta.\n→ **Disponible**: lo recuperas en 24-48 horas como mucho, sin penalización.\n→ **Sin riesgo de pérdida**: dinero en el que no te importe que el mercado se mueva. Acciones, fondos de inversión o cripto pueden estar bajos justo el día que lo necesitas.\n→ **Con coste cero**: sin comisiones de mantenimiento que se lo coman.\n\n### Opciones habituales\n→ Una **cuenta corriente aparte**.\n→ Una **cuenta remunerada** sin permanencia (la viste en el módulo 3): paga algo de interés mientras espera. Mira la TAE, las condiciones y la fecha.\n→ **Efectivo en casa**: solo una parte pequeña. Se puede perder o robar y no está protegido.\n\n### Cuidado con\n→ Un depósito a plazo con penalización por sacar antes: bloquea tu dinero.\n→ Cuentas con condiciones raras para cobrar la TAE.\n\n### Cobertura\nEl **Fondo de Garantía de Depósitos** protege hasta **100.000 € por titular y entidad** (Fondo de Garantía de Depósitos, fgd.es, consultado el 9-12-2026). Cubre depósitos, no pérdidas de inversiones.\n\n**Ejemplo inventado:** 2.400 € a una TAE del 2 % dan unos 48 € al año antes de impuestos. Poco, pero mejor que cero. Esos intereses tributan en la renta (módulo 7)."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estos sitios cumple mejor los criterios para un fondo de emergencia?",
+          "opciones": [
+            "Un depósito a 3 años con penalización por retirar",
+            "Una moneda cripto que ha subido mucho",
+            "Un fondo de inversión de renta variable",
+            "Una cuenta separada, sin permanencia y sin comisiones"
+          ],
+          "correcta": 3,
+          "explicacion": "El fondo debe estar separado, disponible y sin riesgo de pérdida. Una cuenta aparte sin permanencia ni comisiones lo cumple; los otros pueden bloquearse o caer justo cuando lo necesitas."
+        }
+      ]
+    },
+    {
+      "id": "m04-l06",
+      "titulo": "Los tres escalones: 1.000, 10.000 y 100.000 €",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Una escalera con peldaños que se pueden pisar\nPensar en 100.000 € agobia. Un marco útil es dividir el ahorro en **tres escalones**, cada uno con un objetivo distinto.\n\n→ **Escalón 1: los primeros 1.000 €.** Suelen ser los más difíciles de reunir, porque aún no hay hábito. Aquí construyes tu primer colchón. También es la etapa en la que invertir **en ti** (un curso, una formación, una herramienta de trabajo) puede darte más que cualquier cartera: un dinero a los 20 años se transforma en capacidad de ganar más.\n→ **Escalón 2: hacia los 10.000 €.** Aquí el colchón ya es serio: tranquilidad y margen para elegir. Todavía no hablamos de cartera.\n→ **Escalón 3: hacia los 100.000 €.** Aquí sí cobra sentido una cartera diversificada, que verás en el módulo 11.\n\n### Cómo lo usamos en el curso\nLos escalones son una **escala de progreso**, no una meta que cumplir en un plazo. Tu primer escalón puede ser de 300 € si tus gastos esenciales son bajos. Lo importante es **empezar y no saltarte peldaños**.\n\nEs un marco didáctico, no un consejo personalizado: tu situación decide cuándo pasar al siguiente."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Según la escalera de tres escalones, ¿qué toca al principio?",
+          "opciones": [
+            "Pedir un préstamo para invertir",
+            "Una cartera diversificada",
+            "Esperar a ganar más",
+            "El primer colchón y el hábito de ahorrar"
+          ],
+          "correcta": 3,
+          "explicacion": "El primer escalón es construir el hábito y el primer colchón. La cartera diversificada llega mucho después, con un fondo ya hecho."
+        }
+      ]
+    },
+    {
+      "id": "m04-l07",
+      "titulo": "Págate a ti primero",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Ahorra primero, gasta con lo que queda\nSi ahorras «lo que sobra» a fin de mes, casi siempre no sobra nada. Dale la vuelta.\n\n### El día que cobras\n1. Pagas tus gastos fijos (alquiler, facturas).\n2. **Te transfieres a ti primero**: un porcentaje de tu ingreso.\n3. Vives con lo que queda.\n\n### Cuánto\n→ **Mínimo**: 10 % de tus ingresos netos.\n→ **Objetivo**: 20 %.\n→ **Si estás empezando**: lo que puedas, aunque sean **50 €**.\n\n**Ejemplo:** con 1.200 € netos, el 20 % son **240 € el día de cobro**.\n\n### Por qué funciona\nCambia una decisión mensual («¿ahorro este mes?») por una decisión única («ahorro siempre»). Es el mismo 20 % de la regla 50/30/20 del módulo 2.\n\n**Con 50 € al mes ya cuenta.** Lo que importa es la racha."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cobras 1.000 € netos y quieres ahorrar el 20 %. ¿Cuánto te transfieres el día de cobro?",
+          "opciones": [
+            "20 €",
+            "100 €",
+            "200 €",
+            "500 €"
+          ],
+          "correcta": 2,
+          "explicacion": "1.000 x 0,20 = 200 €. Y se transfiere el día de cobro, antes de gastar."
+        }
+      ]
+    },
+    {
+      "id": "m04-l08",
+      "titulo": "Automatiza: que no dependa de tu fuerza de voluntad",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Si tienes que acordarte, algún mes no lo harás\nLa voluntad se agota. Un **sistema automático** no.\n\n### Cómo montarlo\n→ **Transferencia periódica**: programa en tu banca online una transferencia mensual desde tu cuenta de uso diario hacia la cuenta del fondo.\n→ **El día después de cobrar**, para que ya haya entrado el dinero.\n→ **Cuenta sin tarjeta**: la cuenta del fondo no lleva tarjeta asociada. Un pequeño freno que ayuda.\n→ **Nombre claro**: ponle un nombre que te recuerde para qué es («colchón»).\n\n### La regla de los aumentos\nCada vez que suban tus ingresos (beca nueva, primer sueldo, subida), **sube un poco la transferencia**, aunque sea un 1 %. Tu nivel de vida no se nota; tu colchón, sí.\n\n### Si te cuesta empezar\nProgramar una transferencia de **5 € un solo mes** ya es empezar. Lo importante es crear el hábito; luego subes la cantidad.\n\n*Si eres menor de 18 años, la transferencia la configuras con tu tutor, desde su banca o desde la cuenta de la que sois titulares.*"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuándo es mejor programar la transferencia al fondo?",
+          "opciones": [
+            "A final de mes, con lo que sobre",
+            "Solo en meses buenos",
+            "Cuando te acuerdes",
+            "El día después de cobrar"
+          ],
+          "correcta": 3,
+          "explicacion": "El día después de cobrar el dinero ya ha entrado y aún no lo has gastado. Automático y antes de gastar."
+        }
+      ]
+    },
+    {
+      "id": "m04-l09",
+      "titulo": "Construirlo con poco",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Poco y constante le gana a mucho y nunca\nNo necesitas un sueldo grande para empezar. Mira lo que hacen unas cantidades pequeñas **sin intereses**, solo ahorro:\n\n→ **20 € al mes** → 240 € al año.\n→ **50 € al mes** → 600 € al año.\n→ **100 € al mes** → 1.200 € al año.\n\n### Para llegar a un fondo de 2.400 €\n→ Con 50 € al mes: 48 meses (4 años).\n→ Con 100 € al mes: 24 meses (2 años).\n→ Con 240 € al mes (20 % de 1.200 €): **10 meses**.\n\n### Formas de acelerar sin ahogarte\n→ **Aportaciones extra**: una paga extra, un regalo en dinero, un trabajo suelto.\n→ **Un recorte puntual**: una suscripción que no usas, un gasto hormiga de los del módulo 1.\n→ **Tramos**: no esperes a los 2.400 €. Celebra el primer mes de gastos esenciales, luego el segundo.\n→ **Racha**: ahorrar cada mes, aunque sea poco, pesa más que un gran mes suelto.\n\nTodas estas cifras son ejemplos. La tuya sale de tu presupuesto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ahorras 40 € al mes sin intereses. ¿Cuántos meses necesitas para reunir 1.200 €?",
+          "opciones": [
+            "20",
+            "36",
+            "30",
+            "24"
+          ],
+          "correcta": 2,
+          "explicacion": "1.200 dividido entre 40 son 30 meses. Si subes la aportación a 60 €, serían 20 meses."
+        }
+      ]
+    },
+    {
+      "id": "m04-l10",
+      "titulo": "Práctica: tu plan de aportación",
+      "minutos": 20,
+      "tipo": "practica",
+      "xp": 40,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Del reparto de tu dinero a tu aportación mensual\nVuelve a la regla del módulo 2. Con la calculadora 50/30/20, mira cuánto sale del **20 %** de tu ingreso neto.\n\n**Ejemplo:** ingreso neto de 1.200 €.\n→ 20 % = **240 €** al mes.\n→ Tu meta del fondo: 2.400 €.\n→ **10 meses**.\n\nSi el 20 % te parece mucho:\n→ Con el 10 % (120 €): 20 meses.\n→ Con 60 €: 40 meses.\n\nNo hay una respuesta correcta: hay una **que puedes mantener**. Es preferible una cantidad menor cada mes que una grande que dejas a los dos meses.\n\nSi tu ingreso es irregular, calcula con el **promedio de los últimos 6 meses** (lección 11)."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "50-30-20"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Calcula cuánto vas a aportar y en cuántos meses llegas a tu fondo.",
+          "accion": "Con tu ingreso neto, saca el 20 % y el 10 % con la calculadora. Elige una aportación mensual que puedas mantener y divide tu meta del fondo entre esa cantidad. Anota la fecha aproximada. Si aún no tienes ingresos propios, usa tu paga o un ejemplo inventado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Meta de fondo de 3.000 € y una aportación de 150 € al mes. ¿Cuántos meses tardas?",
+          "opciones": [
+            "20",
+            "15",
+            "25",
+            "30"
+          ],
+          "correcta": 0,
+          "explicacion": "3.000 dividido entre 150 son 20 meses."
+        }
+      ]
+    },
+    {
+      "id": "m04-l11",
+      "titulo": "Si tus ingresos son irregulares",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Beca, trabajos sueltos, temporadas\nCuando un mes entran 900 € y otro 300 €, ahorrar «una cantidad fija» no siempre se puede. Tres ajustes:\n\n### 1. Apunta a 6 meses, no a 3\nSi el ingreso es irregular, el fondo tiene que durar más. Empieza por un mes y ve subiendo.\n\n### 2. Ahorra un porcentaje cuando entra el dinero\nCada vez que cobras algo, **aparta un porcentaje** (por ejemplo, el 10 o el 20 %) antes de gastar. Un mes malo ahorras poco; uno bueno, más. El hábito es el mismo.\n\n### 3. Cobra un «sueldo» de ti mismo\nCalcula tu **ingreso medio de los últimos 6 meses** y vive con esa cifra. Los meses buenos llenan una cuenta de «colchón de meses flojos» y los malos tiran de ella.\n\n**Ejemplo con cifras inventadas:** entradas de 900, 300, 600, 700, 500 y 400 €. Suma 3.400 €, promedio 3.400 / 6 = **566 € al mes**.\n\nEsto enlaza con el presupuesto irregular del módulo 2."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En 6 meses has ingresado 3.000 € en total, de forma irregular. ¿Cuál es tu ingreso medio mensual?",
+          "opciones": [
+            "600 €",
+            "500 €",
+            "1.000 €",
+            "300 €"
+          ],
+          "correcta": 1,
+          "explicacion": "3.000 dividido entre 6 son 500 € al mes. Es una buena base para planificar cuando los ingresos varían."
+        }
+      ]
+    },
+    {
+      "id": "m04-l12",
+      "titulo": "Seguros básicos: el otro escudo",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El fondo paga lo pequeño. El seguro, lo grande y raro\nTu fondo cubre imprevistos de cientos o pocos miles de euros. Para lo que podría arruinarte (un accidente, un daño a terceros, un incendio), existen los **seguros**.\n\n### Los más habituales\n→ **Hogar o alquiler**: daños en la vivienda y en tus cosas, y **responsabilidad civil** (si dañas algo de otros).\n→ **Responsabilidad civil**: cubre daños que causes a terceros.\n→ **Salud privada**: opcional; en España ya hay sanidad pública.\n→ **Viaje**: si sales al extranjero o hay gastos médicos o cancelaciones.\n→ **Vehículo**: si tienes coche o moto, el seguro de responsabilidad civil es obligatorio.\n\n### Criterios para comparar (sin recomendar nada)\n→ **Qué cubre y qué excluye**: lee las exclusiones.\n→ **Franquicia**: la parte que pagas tú en cada siniestro.\n→ **Prima anual en euros**, no solo mensual.\n→ **Límite de cobertura**: cuánto paga como máximo.\n→ **Carencias y plazos** para reclamar.\n\nNo contrates por miedo ni por presión del vendedor. Primero decide **qué riesgo no puedes asumir con tu fondo**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué es la franquicia de un seguro?",
+          "opciones": [
+            "La parte del daño que pagas tú antes de que pague el seguro",
+            "El descuento por contratar online",
+            "El máximo que cubre el seguro",
+            "El precio total de la póliza"
+          ],
+          "correcta": 0,
+          "explicacion": "La franquicia es lo que corre por tu cuenta en cada siniestro. A mayor franquicia, la prima suele ser menor, pero tu fondo tiene que poder pagarla."
+        }
+      ]
+    },
+    {
+      "id": "m04-l13",
+      "titulo": "Ahorro por objetivos: no mezcles bolsillos",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Tres bolsillos, tres usos\nLa trampa más común: tener un único montón de ahorro. Cuando llega el viaje, lo gastas y el colchón desaparece. Separa:\n\n→ **Fondo de emergencia**: solo para imprevistos reales.\n→ **Objetivos con fecha**: un viaje, un portátil, la matrícula, el carné de conducir.\n→ **Gastos previsibles del año**: seguros, matrícula, regalos. Sabes que llegan.\n\n### La fórmula de un objetivo\n**Coste ÷ meses = aportación mensual.**\n\n**Ejemplo:** portátil de 600 € en 10 meses → 600 / 10 = **60 € al mes**.\n\n### Cómo separarlos\n→ Usa **cuentas separadas** o las funciones de «huchas» o «metas» de tu banca, si las tiene.\n→ Si no, un **sobre** o una hoja de cálculo que los separe (método de sobres del módulo 2).\n\n### Orden de prioridad\nPrimero el primer mes de fondo. Después, repartes entre fondo y objetivos. Sin un colchón mínimo, cualquier imprevisto te quita el objetivo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Quieres ahorrar 450 € para un viaje en 9 meses. ¿Cuánto aportas al mes?",
+          "opciones": [
+            "90 €",
+            "30 €",
+            "50 €",
+            "45 €"
+          ],
+          "correcta": 2,
+          "explicacion": "450 dividido entre 9 son 50 € al mes. Coste dividido entre meses."
+        }
+      ]
+    },
+    {
+      "id": "m04-l14",
+      "titulo": "Menores: tu colchón con hucha o cuenta con tutor",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Si tienes 16 o 17 años\nTodo lo que has visto sirve para ti, con otra forma. Aún no tienes gastos de casa, pero ya tienes **tus gastos**: transporte, móvil, ropa, salidas. Y un imprevisto también te puede pasar: se te rompe el móvil.\n\n### Tu primer colchón\n→ **Tramo 1**: un mes de lo que gastas tú (transporte, móvil, comida fuera, lo básico). Es una cifra pequeña.\n→ Cuando empieces a trabajar en verano o a tener ingresos propios, aplica el «págate a ti primero» con tu porcentaje.\n\n### Dónde guardarlo (sin brókers)\n→ **Hucha o sobre en casa**: lo más sencillo. Solo una cantidad pequeña.\n→ **Una cuenta a tu nombre con tus padres o tutores como representantes**: ellos conocen la cuenta y firman lo necesario. Cada entidad fija sus condiciones.\n\n### Lo que todavía no\nAbrir un bróker o invertir por tu cuenta requiere ser mayor de edad o hacerlo con tutor, y no es lo que toca ahora. **Primero el colchón.** Invertir lo verás en el módulo 11, y lo tendrás listo para cuando cumplas 18.\n\n### Una señal de alarma\nSi alguien (una app, un conocido, un perfil de redes) te dice que puedes **multiplicar tu paga** invirtiendo siendo menor sin que lo sepan tus padres, desconfía. En el módulo 5 verás por qué."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 16 años y has ahorrado 200 € de tu paga. ¿Qué es lo más sensato con tu primer colchón?",
+          "opciones": [
+            "Guardarlo en una hucha o en una cuenta con tus tutores como representantes",
+            "Comprar una moneda cripto de moda",
+            "Abrir un bróker a escondidas para multiplicarlo",
+            "Prestarlo a un amigo a cambio de intereses"
+          ],
+          "correcta": 0,
+          "explicacion": "A tu edad lo correcto es una hucha o una cuenta con tus tutores. Un bróker no se puede abrir como menor, y el colchón no se arriesga."
+        }
+      ]
+    },
+    {
+      "id": "m04-l15",
+      "titulo": "Menores: de la hucha a tu primera cuenta",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un camino en cuatro pasos\n**Paso 1. Apunta lo que entra y sale** durante un mes: la paga, lo que ganas de vez en cuando, tus gastos. Con una nota del móvil vale.\n\n**Paso 2. Aparta un porcentaje cada vez que entra dinero.** El 10 % ya es un hábito.\n\n**Paso 3. Habla con tus padres o tutores.** Pregúntales si podéis abrir una cuenta a tu nombre o un apartado para ti. Usad la ficha del módulo 3 para comparar condiciones: comisiones, tarjeta, límites, permisos.\n\n**Paso 4. Cuando cumplas 18.** Podrás abrir tu propia cuenta y gestionarla solo. Es el momento de ampliar el fondo de 1 mes a 3 y de aprender a invertir con calma.\n\n### Primer trabajo de verano\nSi trabajas en verano, **aparta primero el 20 % del primer cobro** y deja el resto para disfrutarlo sin culpa. Sobre impuestos o cotización, recuerda que dependen de tu caso: lo verás en los módulos 6 y 7.\n\n### Para tus padres\nEl objetivo es que aprendas a decidir con poco dinero, antes de que haya mucho. Si quieres, comparte este módulo con ellos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 17 años y has ganado 400 € en verano. ¿Qué haces primero?",
+          "opciones": [
+            "Guardarlo debajo del colchón sin hablar con nadie",
+            "Apartar un porcentaje en tu hucha o cuenta con tutor y disfrutar del resto",
+            "Gastarlo todo, porque son vacaciones",
+            "Invertirlo todo en algo que prometa mucho"
+          ],
+          "correcta": 1,
+          "explicacion": "Primero aparta un porcentaje y disfruta del resto sin culpa. Es el «págate a ti primero» a pequeña escala."
+        }
+      ]
+    },
+    {
+      "id": "m04-l16",
+      "titulo": "Caso: el imprevisto de Álex",
+      "minutos": 25,
+      "tipo": "caso",
+      "xp": 55,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Álex, 22 años, prácticas remuneradas\nÁlex cobra **900 € netos** al mes. Sus gastos esenciales son **750 €**. Lleva un año ahorrando 100 € al mes. Tiene **1.500 €** en su cuenta de colchón, dos meses de gastos esenciales.\n\nUn día, el portátil que usa para las prácticas deja de funcionar. Reparar sale por casi lo mismo que uno nuevo: **480 €**. Sin él no puede trabajar.\n\n### Opciones\n→ **A.** Pagarlo con la tarjeta de crédito y devolverlo en 12 meses con intereses.\n→ **B.** Pedir 480 € a su familia.\n→ **C.** Usar el fondo: 1.500 − 480 = **1.020 €**.\n\n### Qué hace Álex\nPasa el test de las tres preguntas: es imprevisto, es necesario y es urgente. Usa el fondo. No es un fallo: es **para eso** que lo montó.\n\nPero el fondo ha bajado de dos meses a algo más de uno. Ahora toca **reponerlo**: si sigue aportando **60 €** al mes durante un tiempo para recuperar los 480 €, tarda **8 meses**. Mientras tanto, retoma los 100 € si puede.\n\n### La lección\nSin colchón, Álex habría pagado intereses por un portátil. Con colchón, solo ha tenido que **volver a llenarlo**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Álex usa 480 € del fondo y quiere reponerlos aportando 60 € al mes. ¿Cuántos meses tarda?",
+          "opciones": [
+            "8",
+            "6",
+            "12",
+            "10"
+          ],
+          "correcta": 0,
+          "explicacion": "480 dividido entre 60 son 8 meses. Reponer el fondo es la prioridad antes de volver a destinar dinero a otros objetivos."
+        }
+      ]
+    },
+    {
+      "id": "m04-l17",
+      "titulo": "Caso: Marta, 17 años y un trabajo de verano",
+      "minutos": 20,
+      "tipo": "caso",
+      "xp": 45,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Marta, 17 años, camarera dos meses\nMarta ha ganado **600 €** en su primer trabajo de verano. Vive con su familia y su gasto mensual propio es de unos **60 €** (transporte y móvil).\n\nSe plantea tres usos:\n→ **Colchón**: un mes de sus gastos son 60 €. Tres meses, 180 €.\n→ **Objetivo con fecha**: un curso de inglés de 240 € para octubre.\n→ **Disfrutar**: un fin de semana con sus amigas.\n\n### El reparto de Marta (con sus tutores)\n→ **180 €** al colchón: tres meses de sus gastos. Lo guarda en una cuenta con sus padres como representantes.\n→ **240 €** al curso de inglés.\n→ **180 €** para disfrutar, sin culpa.\n\nSuma: 180 + 240 + 180 = **600 €**.\n\n### Qué NO hace Marta\nNo acepta el consejo de un conocido que le dice que meta los 600 € en una web que «dobla el dinero». Sabe que siendo menor no puede abrir un bróker y que **prometer dobles** es una señal de alarma (módulo 5).\n\n### Y cuando cumpla 18\nPodrá abrir su propia cuenta, ampliar su colchón y empezar a aprender a invertir con calma."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué Marta no mete sus 600 € en una web que promete duplicarlos?",
+          "opciones": [
+            "Porque no le gusta Internet",
+            "Porque prefiere gastar en el fin de semana",
+            "Porque su banco se lo prohíbe siempre",
+            "Porque duplicar el dinero sin riesgo es una promesa que no puede cumplirse y como menor no puede abrir un bróker"
+          ],
+          "correcta": 3,
+          "explicacion": "Ninguna inversión puede asegurar duplicar tu dinero. Y como menor, no puede abrir un bróker por su cuenta. Es una señal de alarma clara."
+        }
+      ]
+    },
+    {
+      "id": "m04-l18",
+      "titulo": "Usar el fondo y reponerlo",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un fondo que se usa está funcionando\nUsar el fondo no es fallar. Es el motivo de que exista. Lo importante es **qué haces después**.\n\n### Antes de usarlo\n→ Pasa el test de las tres preguntas.\n→ Saca **solo lo necesario**, no el fondo entero.\n→ Apunta qué has sacado y por qué.\n\n### Después de usarlo\n→ **Reponer es la prioridad**: antes de aumentar objetivos o gastos opcionales.\n→ Fija una cantidad y un plazo: **cuánto sacaste ÷ cuánto puedes aportar = meses**.\n→ Mantén el hábito, aunque sea con una aportación más pequeña.\n\n### Si pierdes ingresos\nSi te quedas sin trabajo, el fondo cubre el hueco hasta que cobres de nuevo. Si has cotizado lo suficiente, puede haber una **prestación por desempleo**: su cuantía y requisitos dependen de tu caso y se consultan en el **SEPE** (sepe.es). Revisa tus gastos y recorta lo no esencial para que el fondo dure más.\n\n### Sin vergüenza\nNadie planea las emergencias. Tener un fondo no te evita los problemas, pero **cambia cómo los vives**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Has usado 300 € del fondo para una reparación. ¿Qué toca ahora?",
+          "opciones": [
+            "Reponerlo con una aportación y un plazo, antes de aumentar otros gastos opcionales",
+            "Pedir un préstamo para rellenarlo de golpe",
+            "Cerrar la cuenta del fondo",
+            "Olvidarlo, ya está hecho"
+          ],
+          "correcta": 0,
+          "explicacion": "Reponer el fondo es la prioridad: se hace con una aportación y un plazo realistas, sin endeudarte para ello."
+        }
+      ]
+    },
+    {
+      "id": "m04-l19",
+      "titulo": "Fondo primero, inversión después",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El orden que protege\nHay una secuencia que se repite en cualquier plan financiero sensato:\n\n1. **Presupuesto** (módulo 2): saber cuánto entra y sale.\n2. **Fondo de emergencia mínimo**: al menos un primer tramo, idealmente 3 meses.\n3. **Deudas caras**: las de interés alto (verás cuáles en el módulo 8).\n4. **Invertir**: con dinero que no necesitas a corto plazo (módulo 11).\n\n### Por qué no al revés\nImagina que inviertes **todos** tus ahorros y, justo cuando el mercado cae, tienes que pagar una reparación de 2.000 €. Tendrías que vender **con pérdidas**, no por elección sino por necesidad.\n\nLas bolsas suben y bajan; el momento en que necesitas dinero **no lo eliges tú**. Por eso el fondo vive en un sitio sin riesgo de pérdida. *Las rentabilidades pasadas son solo un ejemplo y no garantizan resultados futuros.*\n\n### Lo que sí puedes hacer ya\nTu fondo no compite con tus planes de invertir: **los hace posibles**. Cuando tengas el primer colchón, la inversión será un paso tranquilo en vez de una apuesta.\n\n*Si eres menor de 18 años, esto lo verás cuando cumplas 18 o con tus tutores. Ahora toca el colchón.*"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué conviene tener un fondo de emergencia antes de invertir?",
+          "opciones": [
+            "Porque así no hace falta presupuesto",
+            "Porque el fondo da más rentabilidad que invertir",
+            "Para no tener que vender inversiones con pérdidas si surge un imprevisto",
+            "Porque invertir está prohibido sin fondo"
+          ],
+          "correcta": 2,
+          "explicacion": "Sin colchón, un imprevisto te puede obligar a vender justo cuando el mercado está bajo. El fondo evita decidir por necesidad."
+        }
+      ]
+    },
+    {
+      "id": "m04-l20",
+      "titulo": "Reto: monta tu fondo en 30 días",
+      "minutos": 35,
+      "tipo": "reto",
+      "xp": 80,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un mes, cinco acciones\nNo vas a tener tu fondo completo en 30 días. Sí puedes tener **el sistema montado** y **tu primera aportación hecha**.\n\n**Acción 1. Tu cifra.** Calcula tu fondo a 3 y a 6 meses (lección 4) y tu primer tramo.\n**Acción 2. Tu sitio.** Elige dónde lo guardas con los 4 criterios (separado, disponible, sin riesgo, coste cero). Si eres menor: hucha o cuenta con tutor.\n**Acción 3. Tu aportación.** Decide el porcentaje o la cantidad que puedes mantener (lección 10).\n**Acción 4. Tu automatismo.** Programa la transferencia el día después de cobrar y haz la primera.\n**Acción 5. Tu regla de uso.** Escribe en una línea cuándo se usa el fondo (el test de las tres preguntas) y cómo lo repondrás.\n\n### Qué guardar\nApunta en una nota: cifra objetivo, tramo 1, aportación mensual, fecha estimada y la regla de uso. Revísala a final de mes junto con tu revisión de presupuesto del módulo 2."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Completa las cinco acciones del fondo de emergencia en 30 días.",
+          "accion": "Calcula tu cifra, elige el sitio, decide la aportación, programa la primera transferencia (o mete tu primera aportación en la hucha) y escribe tu regla de uso. Si eres menor de 18, hazlo con tus padres o tutores y con un ejemplo si aún no tienes ingresos. Anota las cinco cifras en una nota."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estas acciones asegura que tu hábito sobrevive a un mes complicado?",
+          "opciones": [
+            "Esperar a tener un sueldo más alto",
+            "Prometerte que ahorrarás cuando puedas",
+            "Programar una transferencia automática, aunque sea pequeña",
+            "Guardar el dinero en tu cuenta de uso diario"
+          ],
+          "correcta": 2,
+          "explicacion": "La automatización evita depender de la fuerza de voluntad. Aunque la cantidad sea pequeña, mantiene la racha."
+        }
+      ]
+    },
+    {
+      "id": "m04-l21",
+      "titulo": "Repaso del módulo",
+      "minutos": 15,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Lo esencial del módulo 4\n→ **Para qué**: el fondo evita que un imprevisto te endeude. Es un escudo, no una inversión.\n→ **Qué es emergencia**: imprevisto, necesario y urgente. Lo previsible se ahorra por objetivos.\n→ **Cuánto**: 3 a 6 meses de gastos esenciales. Empieza por un mes.\n→ **Dónde**: separado, disponible, sin riesgo de pérdida y sin comisiones. El Fondo de Garantía de Depósitos cubre hasta 100.000 € por titular y entidad (Fondo de Garantía de Depósitos, fgd.es, consultado el 9-12-2026).\n→ **Cómo**: págate a ti primero y automatiza. Con 50 € al mes ya cuenta.\n→ **Irregular**: apunta a 6 meses y ahorra un porcentaje cada vez que entra dinero.\n→ **Seguros**: cubren lo grande y raro. Compara coberturas, franquicia y prima anual.\n→ **Objetivos**: coste ÷ meses. No mezcles bolsillos.\n→ **Usarlo**: sin culpa, y repónlo con aportación y plazo.\n→ **Orden**: presupuesto, fondo, deudas caras, inversión.\n→ **Menores**: hucha o cuenta con tutor, y a los 18 amplías.\n\n### Siguiente módulo\nAhora que tienes tu dinero protegido, toca **protegerlo de quien quiere quitártelo**: el módulo 5 va de fraudes y estafas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Resume el orden correcto para empezar a ordenar tu dinero.",
+          "opciones": [
+            "Presupuesto, fondo de emergencia, deudas caras, invertir",
+            "Deudas caras, invertir, fondo, presupuesto",
+            "Fondo, invertir, presupuesto, deudas",
+            "Invertir, fondo, presupuesto, deudas"
+          ],
+          "correcta": 0,
+          "explicacion": "Primero sabes cuánto entra y sale, luego proteges con un fondo, después limpias deudas caras y por último inviertes con dinero que no necesitas a corto plazo."
+        }
+      ]
+    }
+  ]
+}
