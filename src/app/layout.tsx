@@ -19,7 +19,7 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "FinStreak, de Arquitectura Financiera",
   description:
-    "Aprende a manejar tu dinero jugando. Curso gratis de ~100 h de Arquitectura Financiera, con retos, rachas y amigos.",
+    "Aprende a manejar tu dinero jugando. Curso gratis de 384 lecciones de Arquitectura Financiera, con retos, rachas y amigos.",
   appleWebApp: { capable: true, title: "FinStreak", statusBarStyle: "black-translucent" },
   other: { "apple-mobile-web-app-capable": "yes" },
 };
