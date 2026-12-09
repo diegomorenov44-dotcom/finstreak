@@ -118,7 +118,7 @@ export default function Home() {
               { icon: <Zap className="w-6 h-6 text-gold" />, title: "Retos diarios", desc: "Un nuevo reto financiero cada día, de básico a avanzado." },
               { icon: <TrendingUp className="w-6 h-6 text-gold" />, title: "Tu racha", desc: "Mantén tu racha activa y sube de nivel cada semana." },
               { icon: <Users className="w-6 h-6 text-gold" />, title: "Compite con amigos", desc: "Rankings semanales con tus amigos y compañeros." },
-              { icon: <Award className="w-6 h-6 text-gold" />, title: "Gana XP", desc: "Acumula puntos y desbloquea logros y contenido premium." },
+              { icon: <Award className="w-6 h-6 text-gold" />, title: "Gana XP", desc: "Acumula puntos, sube en el ranking y repasa lo que más te cuesta. Todo gratis." },
             ].map((f, i) => (
               <motion.div key={f.title}
                 className="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-colors"
@@ -135,7 +135,7 @@ export default function Home() {
       </section>
 
       <footer className="relative text-center py-8 text-gray-400 text-sm border-t border-white/5">
-        © 2026 FinStreak · Aprende. Reta. Crece.
+        © 2026 FinStreak · Aprende. Reta. Crece. · <a href="/newsletter" className="underline hover:text-white">Newsletter</a>
       </footer>
     </div>
   );

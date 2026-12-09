@@ -17,6 +17,7 @@ export default function PrivacidadPage() {
         <li><strong>Finalidad:</strong> enviarte la newsletter semanal de los jueves (resumen económico y una píldora para aprender).</li>
         <li><strong>Base legal:</strong> tu consentimiento expreso. La casilla del registro viene sin marcar y es opcional; usar la app no depende de ella.</li>
         <li><strong>Encargado del tratamiento:</strong> MailerLite (UAB MailerLite, Lituania, UE), que enviará los correos con tu email y tu nombre.</li>
+        <li><strong>Sin cuenta:</strong> también puedes apuntarte en la página /newsletter. Ahí solo guardamos tu email, el nombre si lo das, la fecha y la versión del texto que aceptaste.</li>
         <li><strong>Prueba del consentimiento:</strong> guardamos la fecha y la versión del texto que aceptaste.</li>
         <li><strong>Baja:</strong> cuando quieras, con el interruptor de tu perfil o con el enlace de baja de cada correo. Retirar el consentimiento no afecta a lo anterior.</li>
       </ul>
