@@ -13,6 +13,7 @@ export default function RegisterPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
+  const [edadOk, setEdadOk] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -20,6 +21,12 @@ export default function RegisterPage() {
     e.preventDefault();
     setLoading(true);
     setError(null);
+
+    if (!edadOk) {
+      setError("Debes confirmar que tienes 14 años o más.");
+      setLoading(false);
+      return;
+    }
 
     if (password.length < 6) {
       setError("La contraseña debe tener al menos 6 caracteres.");
@@ -70,13 +77,13 @@ export default function RegisterPage() {
         <form onSubmit={handleRegister} className="space-y-4">
           <div>
             <label className="block text-sm font-medium text-gray-300 mb-1.5">
-              Nombre completo
+              Nombre o apodo
             </label>
             <input
               type="text"
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
-              placeholder="Tu nombre"
+              placeholder="Tu nombre o un apodo (lo verán tus amigos)"
               required
               className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#00C853] transition-colors"
             />
@@ -132,6 +139,15 @@ export default function RegisterPage() {
               </button>
             </div>
           </div>
+
+          <label className="flex items-start gap-2 text-xs text-gray-400 cursor-pointer">
+            <input type="checkbox" checked={edadOk} onChange={(e) => setEdadOk(e.target.checked)} className="mt-0.5 w-4 h-4 accent-[#00C853]" />
+            <span>
+              Tengo 14 años o más y acepto el uso de mis datos descrito en la{" "}
+              <Link href="/privacidad" target="_blank" className="text-[#00C853] underline">política de privacidad</Link>.
+              No compartas datos sensibles.
+            </span>
+          </label>
 
           {error && (
             <div className="bg-red-500/10 border border-red-500/30 rounded-xl px-4 py-3 text-red-400 text-sm">

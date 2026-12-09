@@ -5,6 +5,7 @@ import { es } from "date-fns/locale";
 import ChallengeCard from "@/components/ChallengeCard";
 import StreakBadge from "@/components/StreakBadge";
 import XPBar from "@/components/XPBar";
+import Link from "next/link";
 import { Trophy, Flame, Target } from "lucide-react";
 
 export default async function DashboardPage() {
@@ -63,6 +64,11 @@ export default async function DashboardPage() {
         style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
         <XPBar xp={profile?.xp ?? 0} />
       </div>
+
+      {/* Curso */}
+      <Link href="/ruta" className="block rounded-2xl p-5 mb-6 bg-[#00C853] text-white font-bold hover:bg-[#00a844] transition-colors">
+        Continuar el curso «Finanzas para Empezar» →
+      </Link>
 
       {/* Reto del día */}
       <section className="mb-8">

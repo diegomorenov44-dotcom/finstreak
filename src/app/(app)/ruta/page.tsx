@@ -1,0 +1,73 @@
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase } from "lucide-react";
+import { createClient } from "@/lib/supabase/server";
+import { aplanar, cargarCurso } from "@/lib/curso/loader";
+import { estados } from "@/lib/curso/progreso";
+import AvisoEducativo from "@/components/AvisoEducativo";
+import type { TipoLeccion } from "@/lib/curso/types";
+
+const ICONO: Record<TipoLeccion, typeof BookOpen> = { leccion: BookOpen, practica: Dumbbell, reto: Flag, caso: Briefcase };
+const NIVEL = { basico: "Básico", intermedio: "Intermedio", avanzado: "Avanzado" } as const;
+
+export default async function RutaPage() {
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  const curso = await cargarCurso();
+  if (!curso || curso.modulos.length === 0) {
+    return <div className="max-w-xl mx-auto px-4 py-10" style={{ color: "var(--text-secondary)" }}>El curso todavía no tiene contenido.</div>;
+  }
+
+  const { data: filas } = await supabase.from("lesson_progress").select("lesson_id").eq("user_id", user.id);
+  const hechas = new Set((filas ?? []).map((f) => f.lesson_id as string));
+  const plana = aplanar(curso);
+  const est = estados(plana, hechas);
+  const pct = plana.length ? Math.round((hechas.size / plana.length) * 100) : 0;
+
+  return (
+    <div className="max-w-xl mx-auto px-4 py-8">
+      <h1 className="font-display font-bold text-2xl" style={{ color: "var(--text-main)" }}>{curso.indice.titulo}</h1>
+      <p className="text-sm mb-4" style={{ color: "var(--text-muted)" }}>
+        ~{curso.indice.horas_totales} h · {hechas.size} de {plana.length} lecciones
+      </p>
+      <div className="h-2.5 rounded-full overflow-hidden mb-8" style={{ backgroundColor: "var(--subtle-bg)" }}>
+        <div className="h-full bg-[#00C853]" style={{ width: `${pct}%` }} />
+      </div>
+
+      <div className="space-y-8">
+        {curso.modulos.map((m) => (
+          <section key={m.id}>
+            <div className="mb-3">
+              <p className="text-xs font-semibold uppercase" style={{ color: "var(--text-muted)" }}>Módulo {m.n} · {NIVEL[m.nivel] ?? m.nivel} · {m.horas} h</p>
+              <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>{m.titulo}</h2>
+            </div>
+            <ul className="space-y-2">
+              {m.lecciones.map((l) => {
+                const e = est.get(l.id) ?? "bloqueada";
+                const Icono = ICONO[l.tipo] ?? BookOpen;
+                const fila = (
+                  <div className={`flex items-center gap-3 rounded-2xl border px-4 py-3 ${e === "bloqueada" ? "opacity-50" : ""}`}
+                    style={{ backgroundColor: "var(--card-bg)", borderColor: e === "actual" ? "#00C853" : "var(--border-light)" }}>
+                    <span className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${e === "completada" ? "bg-[#00C853] text-white" : e === "actual" ? "bg-[#00C853]/15 text-[#00C853]" : ""}`}
+                      style={e === "bloqueada" ? { backgroundColor: "var(--subtle-bg)", color: "var(--text-muted)" } : undefined}>
+                      {e === "completada" ? <Check className="w-5 h-5" /> : e === "actual" ? <Play className="w-4 h-4 fill-current" /> : <Lock className="w-4 h-4" />}
+                    </span>
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold truncate" style={{ color: "var(--text-main)" }}>{l.titulo}</p>
+                      <p className="text-xs flex items-center gap-1" style={{ color: "var(--text-muted)" }}><Icono className="w-3 h-3" />{l.tipo} · {l.minutos} min</p>
+                    </div>
+                    <span className="flex items-center gap-0.5 text-xs font-semibold text-[#FF6D00]"><Zap className="w-3 h-3 fill-[#FF6D00]" />{l.xp}</span>
+                  </div>
+                );
+                return <li key={l.id}>{e === "bloqueada" ? <div aria-disabled="true">{fila}</div> : <Link href={`/ruta/${l.id}`}>{fila}</Link>}</li>;
+              })}
+            </ul>
+          </section>
+        ))}
+      </div>
+      <div className="mt-10"><AvisoEducativo /></div>
+    </div>
+  );
+}

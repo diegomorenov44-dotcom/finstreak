@@ -1,0 +1,46 @@
+{
+  "id": "m00",
+  "n": 0,
+  "titulo": "Módulo de ejemplo",
+  "nivel": "basico",
+  "horas": 1,
+  "ejemplo": true,
+  "objetivos": ["Probar el motor de ruta", "Ver todos los tipos de bloque"],
+  "lecciones": [
+    {
+      "id": "m00-l01",
+      "titulo": "Qué es el interés compuesto",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        { "tipo": "texto", "md": "## Dinero que trabaja\nEl **interés compuesto** es cobrar intereses sobre los intereses ya ganados.\n\n- Cuanto antes empieces, mejor\n- El tiempo pesa más que la cantidad" },
+        { "tipo": "calculadora", "id": "interes-compuesto" },
+        { "tipo": "quiz", "pregunta": "¿Qué factor pesa más en el interés compuesto?", "opciones": ["La suerte", "El tiempo", "Un banco concreto"], "correcta": 1, "explicacion": "Con más años, los intereses generan más intereses." }
+      ]
+    },
+    {
+      "id": "m00-l02",
+      "titulo": "Tu primer presupuesto",
+      "minutos": 10,
+      "tipo": "practica",
+      "xp": 20,
+      "bloques": [
+        { "tipo": "texto", "md": "La regla **50-30-20** reparte tu ingreso: necesidades, gustos y ahorro." },
+        { "tipo": "calculadora", "id": "50-30-20" },
+        { "tipo": "quiz", "pregunta": "¿Qué porcentaje va a ahorro en la regla 50-30-20?", "opciones": ["10%", "20%", "30%"], "correcta": 1, "explicacion": "50% necesidades, 30% deseos y 20% ahorro o deuda." }
+      ]
+    },
+    {
+      "id": "m00-l03",
+      "titulo": "Reto: apunta tus gastos 3 días",
+      "minutos": 5,
+      "tipo": "reto",
+      "xp": 30,
+      "bloques": [
+        { "tipo": "texto", "md": "Lo que no se mide no se mejora." },
+        { "tipo": "reto", "enunciado": "Apunta cada gasto durante 3 días.", "accion": "Anota cada compra en el móvil nada más hacerla." }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 import { createClient } from "@/lib/supabase/client";
-import { LayoutDashboard, User, LogOut, Zap, Users, Sun, Moon } from "lucide-react";
+import { LayoutDashboard, Map, Calculator, User, LogOut, Zap, Users, Sun, Moon } from "lucide-react";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -23,6 +23,8 @@ export default function Navbar() {
 
   const links = [
     { href: "/dashboard", label: "Inicio", icon: LayoutDashboard },
+    { href: "/ruta", label: "Curso", icon: Map },
+    { href: "/calculadoras", label: "Calculadoras", icon: Calculator },
     { href: "/friends", label: "Amigos", icon: Users },
     { href: "/profile", label: "Perfil", icon: User },
   ];
@@ -50,7 +52,7 @@ export default function Navbar() {
               key={href}
               href={href}
               className={`flex items-center gap-3 px-4 py-3 rounded-xl font-medium transition-all ${
-                pathname === href
+                pathname === href || (href !== "/dashboard" && pathname.startsWith(href))
                   ? "bg-[#00C853]/15 text-[#00C853] border border-[#00C853]/20"
                   : "text-gray-400 hover:text-white hover:bg-white/5"
               }`}
