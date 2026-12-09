@@ -38,18 +38,28 @@ export default function Reproductor({ leccion, yaCompletada, siguienteId }: Prop
     (bloque.tipo === "quiz" ? elegida !== null : bloque.tipo === "reto" ? retoHecho : true);
 
   async function avanzar() {
-    if (bloque?.tipo === "quiz" && elegida === bloque.correcta) setAciertos((a) => a + 1);
-    setElegida(null);
-    setRetoHecho(false);
-    if (i + 1 < total) { setI(i + 1); return; }
+    const acierto = bloque?.tipo === "quiz" && elegida === bloque.correcta ? 1 : 0;
+    if (i + 1 < total) {
+      setAciertos((a) => a + acierto);
+      setElegida(null);
+      setRetoHecho(false);
+      setI(i + 1);
+      return;
+    }
+    // Último bloque: la respuesta se queda marcada hasta que el progreso se guarde,
+    // para que un fallo de red o de servidor no devuelva al alumno a la misma pregunta en bucle.
     setGuardando(true);
     setError(null);
-    const finalAciertos = aciertos + (bloque?.tipo === "quiz" && elegida === bloque.correcta ? 1 : 0);
+    const finalAciertos = aciertos + acierto;
     const r = yaCompletada
       ? { xp: 0, repetida: true }
       : await completarLeccion(createClient(), leccion.id, finalAciertos);
     setGuardando(false);
-    if ("error" in r && r.error) { setError("No se pudo guardar tu progreso. Inténtalo de nuevo."); return; }
+    if ("error" in r && r.error) {
+      console.error("completar_leccion:", r.error);
+      setError("No se pudo guardar tu progreso. Revisa tu conexión y pulsa «Terminar lección» otra vez.");
+      return;
+    }
     setAciertos(finalAciertos);
     setFin({ xp: r.xp, repetida: r.repetida });
     router.refresh();
