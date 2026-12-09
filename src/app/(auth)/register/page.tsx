@@ -55,8 +55,6 @@ export default function RegisterPage() {
         id: data.user.id,
         username,
         full_name: fullName,
-        xp: 0,
-        streak: 0,
       });
     }
 

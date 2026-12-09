@@ -29,7 +29,6 @@ export default async function LeccionPage({ params }: Props) {
     <Reproductor
       key={id}
       leccion={plana[idx]}
-      userId={user.id}
       yaCompletada={estado === "completada"}
       siguienteId={plana[idx + 1]?.id ?? null}
     />

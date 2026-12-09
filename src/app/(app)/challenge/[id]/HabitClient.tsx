@@ -1,5 +1,6 @@
 "use client";
 
+import { completarReto } from "@/lib/curso/xp";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
@@ -45,15 +46,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
     const nowComplete = isOneTime ? true : newTotal >= target;
 
     if (nowComplete && !alreadyCompleted) {
-      await supabase.from("user_challenges").upsert({ user_id: userId, challenge_id: challenge.id, score: target });
-      const { data: profile } = await supabase.from("profiles").select("xp, streak, last_activity_date").eq("id", userId).single();
-      if (profile) {
-        const today = new Date().toISOString().split("T")[0];
-        const yesterday = new Date(Date.now() - 86400000).toISOString().split("T")[0];
-        const newStreak = profile.last_activity_date === yesterday ? profile.streak + 1
-          : profile.last_activity_date === today ? profile.streak : 1;
-        await supabase.from("profiles").update({ xp: profile.xp + challenge.xp_reward, streak: newStreak, last_activity_date: today }).eq("id", userId);
-      }
+      await completarReto(supabase, challenge.id, target);
     }
     setSaving(false);
     setSaved(true);

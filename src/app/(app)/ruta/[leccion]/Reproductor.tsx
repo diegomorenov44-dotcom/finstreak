@@ -14,12 +14,11 @@ import type { Leccion } from "@/lib/curso/types";
 
 interface Props {
   leccion: Leccion;
-  userId: string;
   yaCompletada: boolean;
   siguienteId: string | null;
 }
 
-export default function Reproductor({ leccion, userId, yaCompletada, siguienteId }: Props) {
+export default function Reproductor({ leccion, yaCompletada, siguienteId }: Props) {
   const router = useRouter();
   const [i, setI] = useState(0);
   const [elegida, setElegida] = useState<number | null>(null);
@@ -48,7 +47,7 @@ export default function Reproductor({ leccion, userId, yaCompletada, siguienteId
     const finalAciertos = aciertos + (bloque?.tipo === "quiz" && elegida === bloque.correcta ? 1 : 0);
     const r = yaCompletada
       ? { xp: 0, repetida: true }
-      : await completarLeccion(createClient(), userId, leccion.id, leccion.xp, finalAciertos);
+      : await completarLeccion(createClient(), leccion.id, finalAciertos);
     setGuardando(false);
     if ("error" in r && r.error) { setError("No se pudo guardar tu progreso. Inténtalo de nuevo."); return; }
     setAciertos(finalAciertos);

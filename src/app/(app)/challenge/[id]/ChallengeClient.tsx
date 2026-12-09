@@ -1,5 +1,6 @@
 "use client";
 
+import { completarReto } from "@/lib/curso/xp";
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -41,7 +42,7 @@ function useCountUp(target: number, duration = 1200) {
 }
 
 export default function ChallengeClient({
-  challenge, questions, userId, alreadyCompleted, previousScore,
+  challenge, questions, alreadyCompleted, previousScore,
 }: Props) {
   const router = useRouter();
   const [step, setStep] = useState<Step>(alreadyCompleted ? "result" : "content");
@@ -92,17 +93,8 @@ export default function ChallengeClient({
   async function finishQuiz(finalAnswers: boolean[]) {
     setSaving(true);
     const finalScore = finalAnswers.filter(Boolean).length;
-    const earnedXP = Math.round((finalScore / Math.max(totalQuestions, 1)) * challenge.xp_reward);
     const supabase = createClient();
-    await supabase.from("user_challenges").insert({ user_id: userId, challenge_id: challenge.id, score: finalScore });
-    const { data: profile } = await supabase.from("profiles").select("xp, streak, last_activity_date").eq("id", userId).single();
-    if (profile) {
-      const today = new Date().toISOString().split("T")[0];
-      const yesterday = new Date(Date.now() - 86400000).toISOString().split("T")[0];
-      const newStreak = profile.last_activity_date === yesterday ? profile.streak + 1
-        : profile.last_activity_date === today ? profile.streak : 1;
-      await supabase.from("profiles").update({ xp: profile.xp + earnedXP, streak: newStreak, last_activity_date: today }).eq("id", userId);
-    }
+    if (!alreadyCompleted) await completarReto(supabase, challenge.id, finalScore);
     setAnswers(finalAnswers);
     setSaving(false);
     setStep("result");
