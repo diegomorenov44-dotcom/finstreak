@@ -18,8 +18,8 @@ interface Props {
   xp?: number;
   bloques: Bloque[];
   volverHref: string;
-  /** Se llama al acertar el último elemento de la cola. Devuelve un mensaje de error o null si todo fue bien. */
-  onTerminar: (aciertosPrimera: number, totalEjercicios: number) => Promise<string | null>;
+  /** Se llama al acertar el último elemento de la cola; `primera` es el resultado del primer intento por índice de bloque. Devuelve un mensaje de error o null si todo fue bien. */
+  onTerminar: (aciertosPrimera: number, totalEjercicios: number, primera: Record<number, boolean>) => Promise<string | null>;
   /** Pantalla final, una vez que onTerminar devuelve null. */
   final: (aciertosPrimera: number, totalEjercicios: number) => React.ReactNode;
   etiquetaFinal?: string;
@@ -78,7 +78,7 @@ export default function Motor({ titulo, subtitulo, xp, bloques, volverHref, onTe
     // no devuelva al alumno a la misma pregunta en bucle.
     setGuardando(true);
     setError(null);
-    const msg = await onTerminar(aciertos, totalEjercicios);
+    const msg = await onTerminar(aciertos, totalEjercicios, primera);
     setGuardando(false);
     if (msg) {
       setError(msg);

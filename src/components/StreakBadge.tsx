@@ -1,13 +1,15 @@
 "use client";
 import { motion } from "framer-motion";
-import { Flame } from "lucide-react";
+import { Flame, Shield } from "lucide-react";
 
 interface StreakBadgeProps {
   streak: number;
   size?: "sm" | "md" | "lg";
+  /** Protector de racha disponible (1 gratis por semana). */
+  protector?: boolean;
 }
 
-export default function StreakBadge({ streak, size = "md" }: StreakBadgeProps) {
+export default function StreakBadge({ streak, size = "md", protector }: StreakBadgeProps) {
   const sizes = {
     sm: { container: "px-2 py-1 gap-1", icon: "w-3.5 h-3.5", text: "text-sm font-bold" },
     md: { container: "px-3 py-1.5 gap-1.5", icon: "w-4 h-4", text: "text-base font-bold" },
@@ -27,6 +29,11 @@ export default function StreakBadge({ streak, size = "md" }: StreakBadgeProps) {
     >
       <Flame className={`${s.icon} ${isActive ? "fill-accent" : ""}`} />
       <span className={s.text}>{streak}</span>
+      {protector && (
+        <span title="Protector de racha listo: si un día no puedes, tu racha sigue" aria-label="Protector de racha disponible">
+          <Shield className={`${s.icon} text-sky-500`} />
+        </span>
+      )}
     </motion.div>
   );
 }

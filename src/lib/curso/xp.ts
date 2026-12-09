@@ -9,6 +9,7 @@ export async function completarLeccion(
   const { data, error } = await supabase.rpc("completar_leccion", { p_lesson_id: leccionId, p_aciertos: aciertos });
   if (error) return { xp: 0, repetida: false, error: error.message };
   const xp = Number(data ?? 0);
+  // La lección repetida puede dar un 20 % (SQL v2); el llamador sabe si ya estaba completada.
   return { xp, repetida: xp === 0 };
 }
 

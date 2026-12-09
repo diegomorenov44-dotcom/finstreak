@@ -4,6 +4,8 @@ import { format } from "date-fns";
 import { es } from "date-fns/locale";
 import ChallengeCard from "@/components/ChallengeCard";
 import StreakBadge from "@/components/StreakBadge";
+import ProgresoDiario from "@/components/ProgresoDiario";
+import { leerEstado } from "@/lib/curso/aprendizaje";
 import XPBar from "@/components/XPBar";
 import Link from "next/link";
 import InstalarApp from "@/components/InstalarApp";
@@ -24,6 +26,7 @@ export default async function DashboardPage() {
     { data: todayChallenge },
     { data: recentChallenges },
     { data: habitChallenges },
+    estado,
   ] = await Promise.all([
     supabase.from("profiles").select("*").eq("id", user.id).single(),
     supabase.from("user_challenges").select("challenge_id").eq("user_id", user.id),
@@ -36,6 +39,7 @@ export default async function DashboardPage() {
       .order("scheduled_date", { ascending: false }).limit(5),
     supabase.from("challenges").select("*, categories(*)")
       .eq("type", "habit").order("created_at", { ascending: true }),
+    leerEstado(supabase),
   ]);
 
   const completedSet = new Set((completedIds ?? []).map((c) => c.challenge_id));
@@ -57,10 +61,12 @@ export default async function DashboardPage() {
             ¡Hola, {profile?.full_name?.split(" ")[0] ?? "crack"}! 👋
           </h1>
         </div>
-        <StreakBadge streak={profile?.streak ?? 0} size="md" />
+        <StreakBadge streak={profile?.streak ?? 0} size="md" protector={estado?.protector} />
       </div>
 
       <InstalarApp className="mb-6 text-[var(--text-main)]" />
+
+      {estado && <ProgresoDiario estado={estado} />}
 
       {/* XP Bar */}
       <div className="rounded-2xl p-5 shadow-sm border mb-6"
@@ -74,7 +80,7 @@ export default async function DashboardPage() {
       </Link>
       <Link href="/repaso" className="block rounded-2xl p-4 mb-6 border font-semibold text-center transition-colors"
         style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--accent-text)", color: "var(--text-main)" }}>
-        Repasar lo aprendido →
+        {estado && estado.repasoHoy > 0 ? `Repaso: hoy tocan ${estado.repasoHoy} ejercicios →` : "Repasar lo aprendido →"}
       </Link>
 
       {/* Reto del día */}

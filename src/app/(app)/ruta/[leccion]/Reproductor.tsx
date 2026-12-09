@@ -9,6 +9,7 @@ import Motor from "@/components/curso/Motor";
 import { createClient } from "@/lib/supabase/client";
 import { completarLeccion, leerRacha } from "@/lib/curso/xp";
 import { minutosReales } from "@/lib/curso/ejercicios";
+import { leerEstado, registrarRespuestas, type EstadoAprendizaje } from "@/lib/curso/aprendizaje";
 import type { Leccion } from "@/lib/curso/types";
 import { useState } from "react";
 
@@ -20,17 +21,20 @@ interface Props {
 
 export default function Reproductor({ leccion, yaCompletada, siguienteId }: Props) {
   const router = useRouter();
-  const [fin, setFin] = useState<{ xp: number; repetida: boolean; racha: number | null } | null>(null);
+  const [fin, setFin] = useState<{ xp: number; repetida: boolean; racha: number | null; estado: EstadoAprendizaje | null } | null>(null);
 
-  async function terminar(aciertos: number): Promise<string | null> {
+  async function terminar(aciertos: number, _total: number, primera: Record<number, boolean>): Promise<string | null> {
     const supabase = createClient();
-    const r = yaCompletada ? { xp: 0, repetida: true } : await completarLeccion(supabase, leccion.id, aciertos);
-    if ("error" in r && r.error) {
+    // Cada fallo programa un repaso; no hay vidas ni penalización. Si el SQL v2 no está aplicado, se ignora.
+    const items = Object.entries(primera).map(([i, ok]) => ({ l: leccion.id, i: Number(i), ok }));
+    await registrarRespuestas(supabase, "leccion", items);
+    const r = await completarLeccion(supabase, leccion.id, aciertos);
+    if (r.error && !yaCompletada) {
       console.error("completar_leccion:", r.error);
       return "No se pudo guardar tu progreso. Revisa tu conexión y pulsa «Terminar lección» otra vez.";
     }
-    const racha = await leerRacha(supabase);
-    setFin({ xp: r.xp, repetida: r.repetida, racha });
+    const [racha, estado] = await Promise.all([leerRacha(supabase), leerEstado(supabase)]);
+    setFin({ xp: r.error ? 0 : r.xp, repetida: yaCompletada, racha, estado });
     router.refresh();
     return null;
   }
@@ -52,9 +56,15 @@ export default function Reproductor({ leccion, yaCompletada, siguienteId }: Prop
           <p className="mb-4" style={{ color: "var(--text-secondary)" }}>{leccion.titulo}</p>
           <div className="grid grid-cols-3 gap-2 mb-8">
             <Dato etiqueta="A la primera" valor={total > 0 ? `${aciertos}/${total}` : "—"} />
-            <Dato etiqueta="XP" valor={fin ? (fin.repetida ? "ya tenías" : `+${fin.xp}`) : "…"} icono={<Zap className="w-4 h-4 fill-accent text-accent" />} />
+            <Dato etiqueta="XP" valor={fin ? (fin.xp > 0 ? `+${fin.xp}` : fin.repetida ? "ya tenías" : "+0") : "…"} icono={<Zap className="w-4 h-4 fill-accent text-accent" />} />
             <Dato etiqueta="Racha" valor={fin?.racha != null ? `${fin.racha} ${fin.racha === 1 ? "día" : "días"}` : "—"} icono={<Flame className="w-4 h-4 text-accent" />} />
           </div>
+          {fin?.estado && (
+            <p className="text-sm mb-6 -mt-4" style={{ color: "var(--text-secondary)" }}>
+              Meta de hoy: {Math.min(fin.estado.leccionesHoy, fin.estado.meta)} de {fin.estado.meta} {fin.estado.meta === 1 ? "lección" : "lecciones"}
+              {fin.estado.leccionesHoy >= fin.estado.meta ? " · ¡cumplida!" : ""}
+            </p>
+          )}
           <div className="flex flex-col gap-3">
             {siguienteId && (
               <Link href={`/ruta/${siguienteId}`} className="bg-accent-solid hover:bg-accent-hover text-white font-bold py-3 rounded-xl">Siguiente lección</Link>

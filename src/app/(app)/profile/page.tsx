@@ -4,6 +4,8 @@ import { format } from "date-fns";
 import { es } from "date-fns/locale";
 import StreakBadge from "@/components/StreakBadge";
 import XPBar from "@/components/XPBar";
+import MetaDiaria from "@/components/MetaDiaria";
+import { leerEstado } from "@/lib/curso/aprendizaje";
 import NewsletterToggle from "@/components/NewsletterToggle";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
@@ -17,6 +19,7 @@ export default async function ProfilePage() {
   if (!user) redirect("/login");
 
   const { data: profile } = await supabase.from("profiles").select("*").eq("id", user.id).single();
+  const estado = await leerEstado(supabase);
   const { data: completedChallenges } = await supabase
     .from("user_challenges")
     .select("*, challenges(title, difficulty, xp_reward)")
@@ -47,7 +50,7 @@ export default async function ProfilePage() {
             <p className="text-gray-400 text-sm">@{profile?.username}</p>
           </div>
           <div className="ml-auto">
-            <StreakBadge streak={profile?.streak ?? 0} size="md" />
+            <StreakBadge streak={profile?.streak ?? 0} size="md" protector={estado?.protector} />
           </div>
         </div>
         <XPBar xp={totalXP} />
@@ -70,6 +73,13 @@ export default async function ProfilePage() {
           </div>
         ))}
       </div>
+
+      {estado && <MetaDiaria inicial={estado.meta} />}
+      {estado && (
+        <p className="text-xs -mt-5 mb-8" style={{ color: "var(--text-muted)" }}>
+          Protector de racha: {estado.protector ? "listo. Si un día no puedes, tu racha sigue (1 gratis por semana)." : "usado esta semana. Se recarga el lunes."}
+        </p>
+      )}
 
       <NewsletterToggle />
 

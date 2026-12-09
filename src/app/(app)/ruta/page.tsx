@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw } from "lucide-react";
@@ -6,7 +7,9 @@ import { aplanar, cargarCurso } from "@/lib/curso/loader";
 import { minutosReales } from "@/lib/curso/ejercicios";
 import { estados } from "@/lib/curso/progreso";
 import AvisoEducativo from "@/components/AvisoEducativo";
-import type { TipoLeccion } from "@/lib/curso/types";
+import ProgresoDiario from "@/components/ProgresoDiario";
+import { leerEstado, LECCIONES_POR_NODO } from "@/lib/curso/aprendizaje";
+import type { LeccionPlana, TipoLeccion } from "@/lib/curso/types";
 
 const ICONO: Record<TipoLeccion, typeof BookOpen> = { leccion: BookOpen, practica: Dumbbell, reto: Flag, caso: Briefcase };
 const NIVEL = { basico: "Básico", intermedio: "Intermedio", avanzado: "Avanzado" } as const;
@@ -25,6 +28,8 @@ export default async function RutaPage() {
   const hechas = new Set((filas ?? []).map((f) => f.lesson_id as string));
   const plana = aplanar(curso);
   const est = estados(plana, hechas);
+  const estado = await leerEstado(supabase);
+  const posGlobal = new Map(plana.map((l, i) => [l.id, i]));
   const pct = plana.length ? Math.round((hechas.size / plana.length) * 100) : 0;
 
   return (
@@ -37,10 +42,12 @@ export default async function RutaPage() {
         <div className="h-full bg-accent-solid" style={{ width: `${pct}%` }} />
       </div>
 
+      {estado && <ProgresoDiario estado={estado} />}
+
       {(
         <Link href="/repaso" className="flex items-center justify-between rounded-2xl border px-4 py-3 mb-8 font-semibold"
           style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--accent-text)", color: "var(--text-main)" }}>
-          <span className="flex items-center gap-2"><RotateCcw className="w-4 h-4 text-accent" />Repaso: 15 ejercicios al azar</span>
+          <span className="flex items-center gap-2"><RotateCcw className="w-4 h-4 text-accent" />Repaso: lo que toca hoy y refuerzo</span>
           <span className="text-accent">→</span>
         </Link>
       )}
@@ -70,7 +77,14 @@ export default async function RutaPage() {
                     <span className="flex items-center gap-0.5 text-xs font-semibold text-accent"><Zap className="w-3 h-3 fill-accent" />{l.xp}</span>
                   </div>
                 );
-                return <li key={l.id}>{e === "bloqueada" ? <div aria-disabled="true">{fila}</div> : <Link href={`/ruta/${l.id}`}>{fila}</Link>}</li>;
+                const pos = posGlobal.get(l.id) ?? 0;
+                const nodo = (pos + 1) % LECCIONES_POR_NODO === 0 ? plana.slice(pos + 1 - LECCIONES_POR_NODO, pos + 1) : null;
+                return (
+                  <Fragment key={l.id}>
+                    <li>{e === "bloqueada" ? <div aria-disabled="true">{fila}</div> : <Link href={`/ruta/${l.id}`}>{fila}</Link>}</li>
+                    {nodo && <NodoRepaso lecciones={nodo} hechas={hechas} />}
+                  </Fragment>
+                );
               })}
             </ul>
           </section>
@@ -79,4 +93,23 @@ export default async function RutaPage() {
       <div className="mt-10"><AvisoEducativo /></div>
     </div>
   );
+}
+
+/** Nodo de repaso generado en la UI (no existe en el JSON del curso): repasa las 5 lecciones anteriores. */
+function NodoRepaso({ lecciones, hechas }: { lecciones: LeccionPlana[]; hechas: Set<string> }) {
+  const listo = lecciones.every((x) => hechas.has(x.id));
+  const contenido = (
+    <div className={`flex items-center gap-3 rounded-2xl border-2 border-dashed px-4 py-3 ${listo ? "" : "opacity-50"}`}
+      style={{ backgroundColor: "var(--card-bg)", borderColor: listo ? "var(--accent-text)" : "var(--border-light)" }}>
+      <span className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 bg-accent-solid/15 text-accent">
+        {listo ? <RotateCcw className="w-4 h-4" /> : <Lock className="w-4 h-4" />}
+      </span>
+      <div className="flex-1 min-w-0">
+        <p className="font-semibold" style={{ color: "var(--text-main)" }}>Repaso de las últimas {lecciones.length} lecciones</p>
+        <p className="text-xs" style={{ color: "var(--text-muted)" }}>{listo ? "Afianza lo que acabas de aprender" : "Se abre al completar esas lecciones"}</p>
+      </div>
+    </div>
+  );
+  const href = `/repaso?lecciones=${lecciones.map((x) => x.id).join(",")}`;
+  return <li>{listo ? <Link href={href}>{contenido}</Link> : <div aria-disabled="true">{contenido}</div>}</li>;
 }
