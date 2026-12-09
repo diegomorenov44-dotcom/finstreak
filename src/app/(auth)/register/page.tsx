@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
+import { NEWSLETTER_TEXTO, NEWSLETTER_TEXTO_VERSION } from "@/lib/newsletter";
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -14,6 +15,7 @@ export default function RegisterPage() {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [edadOk, setEdadOk] = useState(false);
+  const [newsletter, setNewsletter] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -40,7 +42,12 @@ export default function RegisterPage() {
       email,
       password,
       options: {
-        data: { full_name: fullName, username },
+        data: {
+          full_name: fullName,
+          username,
+          // Si la columna aún no existe en profiles, el opt-in queda solo en estos metadatos.
+          ...(newsletter ? { newsletter_optin: "true", newsletter_texto_version: NEWSLETTER_TEXTO_VERSION } : {}),
+        },
       },
     });
 
@@ -146,6 +153,17 @@ export default function RegisterPage() {
               No compartas datos sensibles.
             </span>
           </label>
+
+          <div>
+            <label className="flex items-start gap-2 text-xs text-gray-400 cursor-pointer">
+              <input type="checkbox" checked={newsletter} onChange={(e) => setNewsletter(e.target.checked)} className="mt-0.5 w-4 h-4 accent-accent" />
+              <span>{NEWSLETTER_TEXTO}</span>
+            </label>
+            <p className="text-xs text-gray-500 mt-1.5 ml-6">
+              Más información en la{" "}
+              <Link href="/privacidad" target="_blank" className="text-gold underline">política de privacidad</Link>.
+            </p>
+          </div>
 
           {error && (
             <div className="bg-red-500/10 border border-red-500/30 rounded-xl px-4 py-3 text-red-400 text-sm">

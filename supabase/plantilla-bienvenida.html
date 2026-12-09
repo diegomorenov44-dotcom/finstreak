@@ -1,0 +1,37 @@
+<!-- Supabase -> Authentication -> Email Templates -> Confirm signup.
+     Asunto sugerido: Bienvenido a FinStreak: confirma tu cuenta -->
+<!DOCTYPE html>
+<html lang="es">
+<body style="margin:0;padding:0;background:#f4efe4;font-family:Arial,Helvetica,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4efe4;padding:24px 12px;">
+    <tr><td align="center">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#ffffff;border-radius:16px;overflow:hidden;">
+        <tr><td style="background:#1c2333;padding:24px;text-align:center;">
+          <span style="font-size:24px;font-weight:bold;color:#c9a84c;">FinStreak</span><br>
+          <span style="font-size:12px;color:#d8d8e0;">Arquitectura Financiera</span>
+        </td></tr>
+        <tr><td style="padding:28px 24px;color:#1c2333;font-size:15px;line-height:1.6;">
+          <h1 style="margin:0 0 12px;font-size:22px;color:#1c2333;">¡Bienvenido a FinStreak!</h1>
+          <p style="margin:0 0 12px;">Gracias por crear tu cuenta. Con FinStreak aprendes finanzas personales en pocos minutos al día.</p>
+          <p style="margin:0 0 6px;"><strong>Qué te espera:</strong></p>
+          <ul style="margin:0 0 20px;padding-left:20px;">
+            <li>El curso «Finanzas para Empezar», gratis.</li>
+            <li>Retos cortos para practicar lo aprendido.</li>
+            <li>Una racha diaria para que el hábito se mantenga.</li>
+          </ul>
+          <p style="margin:0 0 20px;">Solo falta confirmar tu correo:</p>
+          <p style="text-align:center;margin:0 0 24px;">
+            <a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#c9a84c;color:#0a0a0f;font-weight:bold;text-decoration:none;padding:14px 28px;border-radius:12px;">Confirmar mi cuenta</a>
+          </p>
+          <p style="margin:0 0 20px;font-size:12px;color:#5b6475;">Si el botón no funciona, copia este enlace en tu navegador:<br>
+            <span style="word-break:break-all;">{{ .ConfirmationURL }}</span></p>
+          <p style="margin:0 0 20px;font-size:12px;color:#5b6475;">Si no has creado tú esta cuenta, ignora este mensaje.</p>
+          <div style="background:#f4efe4;border-radius:10px;padding:12px;font-size:11px;color:#5b6475;">
+            <strong>Educación, no asesoramiento.</strong> Este contenido es formativo y no es una recomendación personalizada de inversión, fiscal ni legal. Invertir conlleva riesgo de pérdida. Decide con criterio propio y, si hace falta, con un profesional autorizado.
+          </div>
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>

@@ -49,3 +49,11 @@ Notas técnicas: `src/app/manifest.ts`, `public/sw.js` (se registra solo en prod
 
 ### Notificaciones de racha (preparadas, desactivadas)
 No se piden permisos todavía. Faltaría: claves VAPID (variables de entorno), tabla en Supabase para guardar las suscripciones push, un endpoint de servidor que las registre y envíe (web-push), un manejador `push`/`notificationclick` en `sw.js`, una tarea programada diaria que avise a quien no haya completado su racha, y un botón en Perfil que pida el permiso.
+
+## Newsletter y correo de bienvenida
+
+- **Consentimiento:** la casilla de `/register` va sin marcar. El opt-in viaja en `options.data.newsletter_optin` del signUp y se copia a `profiles` con el trigger. Si el SQL no está aplicado, el registro funciona igual y el opt-in queda en los metadatos de `auth.users`. El interruptor de `/profile` necesita las columnas (si no, muestra un error). Texto y versión: `src/lib/newsletter.ts` (si cambias el texto, sube `NEWSLETTER_TEXTO_VERSION`).
+- **SQL (sin aplicar):** pega `supabase/newsletter-consentimiento.sql` en Supabase → SQL Editor, después de `seguridad-xp.sql`. Añade las columnas, el GRANT y adapta `handle_new_user`; recupera además los opt-in de metadatos de quien ya se registró.
+- **Sincronizar con MailerLite (pendiente, cuando haya dominio):** `newsletter_optin = true AND newsletter_sincronizado = false` → alta; `newsletter_optin = false AND newsletter_sincronizado = false` → baja. Después se marca `newsletter_sincronizado = true` desde el servidor.
+- **Plantilla de bienvenida:** Supabase → Authentication → Email Templates → **Confirm signup**. Pega el contenido de `supabase/plantilla-bienvenida.html` en el cuerpo, pon el asunto «Bienvenido a FinStreak: confirma tu cuenta» y guarda. Ahí debe seguir `{{ .ConfirmationURL }}`.
+- **Límite de envío:** el SMTP integrado de Supabase es solo para pruebas: unos 2 correos por hora (cifra de la documentación a fecha de hoy; compruébala), solo a miembros del equipo del proyecto y sin garantía de entrega. Para registrar a público real hace falta un SMTP propio (Authentication → SMTP Settings) con dominio verificado.

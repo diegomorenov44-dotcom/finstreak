@@ -4,6 +4,7 @@ import { format } from "date-fns";
 import { es } from "date-fns/locale";
 import StreakBadge from "@/components/StreakBadge";
 import XPBar from "@/components/XPBar";
+import NewsletterToggle from "@/components/NewsletterToggle";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
 function getLevel(xp: number) {
@@ -69,6 +70,8 @@ export default async function ProfilePage() {
           </div>
         ))}
       </div>
+
+      <NewsletterToggle userId={user.id} initial={profile?.newsletter_optin === true} />
 
       {/* Historial */}
       <section>
