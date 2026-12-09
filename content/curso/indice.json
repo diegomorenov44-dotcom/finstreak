@@ -1,10 +1,10 @@
 {
   "id": "finanzas-para-empezar",
   "titulo": "Finanzas para Empezar",
-  "horas_totales": 100,
+  "horas_totales": 96.2,
   "modulos": [
-    { "id": "m01", "n": 1, "titulo": "Cómo funciona el dinero y tu cabeza", "nivel": "basico", "horas": 4, "archivo": "modulo-01.json" },
-    { "id": "m02", "n": 2, "titulo": "Presupuesto y regla 50/30/20", "nivel": "basico", "horas": 7, "archivo": "modulo-02.json" },
+    { "id": "m01", "n": 1, "titulo": "Cómo funciona el dinero y tu cabeza", "nivel": "basico", "horas": 2.9, "archivo": "modulo-01.json" },
+    { "id": "m02", "n": 2, "titulo": "Presupuesto y regla 50/30/20", "nivel": "basico", "horas": 4.3, "archivo": "modulo-02.json" },
     { "id": "m03", "n": 3, "titulo": "Cuentas, bancos y medios de pago", "nivel": "basico", "horas": 6, "archivo": "modulo-03.json" },
     { "id": "m04", "n": 4, "titulo": "Fondo de emergencia y hábito de ahorro", "nivel": "basico", "horas": 6, "archivo": "modulo-04.json" },
     { "id": "m05", "n": 5, "titulo": "Fraudes y estafas financieras", "nivel": "basico", "horas": 6, "archivo": "modulo-05.json" },

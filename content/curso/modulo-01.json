@@ -3,7 +3,7 @@
   "n": 1,
   "titulo": "Cómo funciona el dinero y tu cabeza",
   "nivel": "basico",
-  "horas": 4,
+  "horas": 2.9,
   "objetivos": [
     "Explicar con tus palabras qué es el dinero, de dónde sale su valor y por qué pierde poder de compra con el tiempo",
     "Distinguir ingreso, gasto, ahorro, activo, pasivo y patrimonio neto, y calcular tu patrimonio neto de partida",
@@ -16,13 +16,162 @@
     {
       "id": "m01-l01",
       "titulo": "Qué es el dinero (y qué no es)",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Una herramienta, no un objetivo\nEl **dinero** es un acuerdo social: todos aceptamos que un trozo de papel, o un número en una app, vale lo mismo que una hora de trabajo o un bocadillo.\n\nSirve para tres cosas:\n\n→ **Medio de pago**: cambias cosas sin tener que buscar a alguien que quiera lo tuyo.\n→ **Unidad de medida**: puedes comparar lo que cuesta un móvil con lo que cuesta un mes de alquiler.\n→ **Reserva de valor**: lo que no gastas hoy lo puedes usar mañana.\n\nLa tercera función es la delicada, porque el dinero guardado **puede perder poder de compra** (lo verás en la siguiente lección).\n\n### Lo que el dinero NO es\n- No es el objetivo. Es lo que te permite decidir con libertad, incluso poder decir que no.\n- No es lo mismo que ser rico. Ganar mucho y gastarlo todo te deja igual de vulnerable que ganar poco.\n- No es un tema \"para cuando tenga más\". Los hábitos se aprenden con 50 € igual que con 5.000 €."
+          "md": "## El dinero es un acuerdo\nUn billete es papel. Un saldo en la app es un número. Valen algo porque **todos aceptamos** que valen: eso es el dinero, un acuerdo social. Antes, para cambiar un saco de trigo por unos zapatos, el zapatero tenía que querer trigo. Con dinero pagas con Bizum y listo: ya no hace falta que coincidan los deseos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El dinero vale porque todos aceptamos que vale.",
+          "correcta": true,
+          "explicacion": "Un billete o un saldo no valen por el material. Valen por el acuerdo social de que sirven para pagar."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Pagar con Bizum sin buscar a alguien que quiera lo tuyo es usar el dinero como medio de ___.",
+          "opciones": [
+            "ahorro",
+            "pago",
+            "inversión"
+          ],
+          "correcta": 1,
+          "explicacion": "Medio de pago: cambias cosas sin necesidad de que el otro quiera justo lo que tú ofreces."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Antes del dinero, para cambiar tu trigo por unos zapatos hacía falta que el zapatero...",
+          "opciones": [
+            "Tuviera trigo también",
+            "Fuera tu amigo",
+            "Quisiera justo lo que tú ofrecías",
+            "Pagara con monedas"
+          ],
+          "correcta": 2,
+          "explicacion": "El trueque exige coincidencia de deseos. El dinero la elimina: todos aceptan el mismo medio de pago."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Medir y guardar\nSegunda función: **unidad de medida**. Te deja comparar cosas muy distintas: un móvil de 300 €, una entrada de concierto de 60 € o un abono de transporte de 20 €. Tercera: **reserva de valor**. Lo que hoy no gastas, mañana lo puedes usar. Si apartas 200 € en marzo para un viaje en junio, el dinero hace de hucha."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada ejemplo con la función del dinero que usa.",
+          "pares": [
+            [
+              "Medio de pago",
+              "Pagas el menú del día con tarjeta"
+            ],
+            [
+              "Unidad de medida",
+              "Comparas el precio de un móvil y de unas zapatillas"
+            ],
+            [
+              "Reserva de valor",
+              "Apartas 200 € en marzo para un viaje en junio"
+            ]
+          ],
+          "explicacion": "Pagar, comparar precios y guardar para después son las tres funciones básicas del dinero."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Un móvil cuesta 300 € y en tu trabajo de verano cobras 10 € netos por hora. ¿Cuántas horas necesitas trabajar para pagarlo?",
+          "respuesta": 30,
+          "tolerancia": 0,
+          "unidad": "h",
+          "explicacion": "300 € ÷ 10 € por hora = 30 horas. Medir los precios en horas de trabajo es usar el dinero como unidad de medida."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Apartar 200 € hoy para usarlos en junio es usar el dinero como reserva de ___.",
+          "opciones": [
+            "valor",
+            "pago",
+            "medida"
+          ],
+          "correcta": 0,
+          "explicacion": "Reserva de valor: lo que no gastas hoy sigue disponible para mañana."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Lo que el dinero no es\nNo es el objetivo: es lo que te deja decidir con libertad, incluso decir que no. Y no es lo mismo que ser rico. Ganar 2.800 € y gastar 2.800 € te deja igual de vulnerable ante un imprevisto que ganar 1.200 € y gastar 1.200 €. Importa lo que **te queda**, no lo que entra."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Quien gana 2.800 € al mes y se lo gasta todo está más protegido ante un imprevisto que quien gana 1.200 € y aparta 200 €.",
+          "correcta": false,
+          "explicacion": "El primero no tiene colchón. El segundo ya tiene margen. Lo que protege es lo que queda, no lo que entra."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Sara gana 2.000 € y gasta 2.000 €. Pablo gana 1.100 € y gasta 900 €. Se rompe un portátil de 400 €. ¿Quién lo cubre mejor?",
+          "opciones": [
+            "Sara, porque gana más",
+            "Los dos exactamente igual",
+            "Ninguno puede hacerlo",
+            "Pablo: con dos meses apartando 200 € ya lo tiene"
+          ],
+          "correcta": 3,
+          "explicacion": "Sara no tiene margen, aunque gane más. Pablo aparta 200 € al mes y en dos meses cubre los 400 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El dinero es una herramienta, no un ___.",
+          "opciones": [
+            "adorno",
+            "sueldo",
+            "objetivo"
+          ],
+          "correcta": 2,
+          "explicacion": "Sirve para decidir con libertad. Si lo conviertes en el objetivo, pierdes de vista para qué lo quieres."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Empieza pequeño\nEl dinero no es un tema «para cuando tenga más». Los hábitos se aprenden con 50 € igual que con 5.000 €. Si apartas 50 € al mes, en un año tienes 600 €. No es una fortuna, pero es la prueba de que el sistema funciona. Y subir la cantidad después es mucho más fácil que crear el hábito desde cero."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Apartas 50 € al mes. ¿Cuánto tienes al cabo de 12 meses, sin contar intereses?",
+          "respuesta": 600,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "50 € × 12 meses = 600 €. Lo importante no es la cifra, sino que el hábito ya existe."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Conviene esperar a ganar más para empezar a organizar tu dinero.",
+          "correcta": false,
+          "explicacion": "Los hábitos se aprenden con cualquier cantidad. Quien se organiza con 50 € llega mejor preparado cuando ingresa 500 o 5.000."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué tiene sentido empezar con solo 50 € al mes?",
+          "opciones": [
+            "Porque 50 € ya te hacen rico",
+            "Porque creas el hábito y luego subir la cifra es fácil",
+            "Porque con menos de 500 € no sirve ahorrar",
+            "Porque el banco lo exige"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo difícil es el hábito, no la cantidad. Con una cifra pequeña lo creas sin esfuerzo y la subes cuando puedas."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Resumen en tres líneas\n→ El dinero tiene tres funciones: medio de pago, unidad de medida y reserva de valor.\n→ No es el objetivo ni sinónimo de ser rico.\n→ Empezar pequeño vale más que esperar.\nUna advertencia sobre la tercera función: 1.000 € en un cajón siguen siendo 1.000 €, pero pueden comprar menos dentro de un año."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el recorrido de una hora de trabajo hasta el bocadillo.",
+          "pasos": [
+            "Trabajas una hora",
+            "Cobras en euros",
+            "Llevas esos euros a la cafetería",
+            "Pagas el bocadillo"
+          ],
+          "explicacion": "El dinero hace de puente entre tu trabajo y lo que compras: no hace falta que el camarero necesite tu trabajo."
         },
         {
           "tipo": "quiz",
@@ -34,95 +183,694 @@
             "Garantizar que siempre compre lo mismo"
           ],
           "correcta": 3,
-          "explicacion": "El dinero no garantiza mantener su poder de compra. Por eso guardarlo sin más tiene un coste oculto, que veremos en la siguiente lección."
+          "explicacion": "El dinero no garantiza mantener su poder de compra. Por eso guardarlo sin más tiene un coste oculto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Guardas 1.000 € en un cajón durante un año y los precios suben. ¿Qué pasa?",
+          "opciones": [
+            "Compran algo menos que hoy",
+            "Compran exactamente lo mismo",
+            "Se convierten en 2.000 €",
+            "Desaparecen"
+          ],
+          "correcta": 0,
+          "explicacion": "El número no cambia, pero con precios más altos esos 1.000 € compran menos. Es el tema de la siguiente lección."
         }
       ]
     },
     {
       "id": "m01-l02",
       "titulo": "Por qué tu dinero pierde valor: la inflación",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El café que cada año cuesta un poco más\nLa **inflación** es la subida general y sostenida de los precios. Si los precios suben y tu dinero no, cada euro compra menos.\n\n**Ejemplo con números inventados (para entenderlo):** con una inflación del 3 % anual, lo que hoy cuesta 100 € dentro de un año costará 103 €. Si tus 100 € siguen siendo 100 €, has perdido poder de compra aunque \"no hayas gastado nada\".\n\n### Datos para situarte\n- El Banco Central Europeo busca una inflación del **2 % a medio plazo** como objetivo de estabilidad de precios (fuente: BCE, estrategia de política monetaria; ver ecb.europa.eu).\n- La inflación real de cada año la publica el **INE** (IPC). Consulta siempre el dato más reciente en ine.es, porque cambia cada mes.\n\n### Qué significa para ti\n→ El dinero que necesitas a corto plazo (alquiler, fondo de emergencia) debe estar **disponible y seguro**.\n→ El dinero que no vas a tocar en años necesita **crecer al menos al ritmo de los precios**.\n→ Esto lo trabajaremos a fondo en el módulo de inflación e interés compuesto."
+          "md": "## El café que cada año cuesta más\nLa **inflación** es la subida general y sostenida de los precios. Si los precios suben y tu dinero no, cada euro compra menos. **Ejemplo inventado para entenderlo:** con una inflación del 3 % anual, lo que hoy cuesta 100 € dentro de un año cuesta 103 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si los precios suben y tu saldo se queda igual, tu poder de compra baja.",
+          "correcta": true,
+          "explicacion": "Con el mismo número de euros compras menos cosas. Eso es perder poder de compra."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "La inflación es la subida ___ y sostenida de los precios.",
+          "opciones": [
+            "puntual",
+            "oculta",
+            "general"
+          ],
+          "correcta": 2,
+          "explicacion": "General (afecta a muchos productos) y sostenida (se mantiene en el tiempo). Un solo precio que sube no es inflación."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Con una inflación del 3 % anual, ¿qué le pasa a 1.000 € guardados en un cajón durante un año?",
+          "pregunta": "Un menú del día cuesta 12 € hoy. Con una inflación del 5 % en un año, ¿cuánto costaría?",
           "opciones": [
-            "Siguen valiendo lo mismo",
-            "Desaparecen",
-            "Ganan un 3 %",
-            "Se quedan en 1.000 € pero compran menos"
+            "12,00 €",
+            "12,60 €",
+            "17,00 €",
+            "11,40 €"
+          ],
+          "correcta": 1,
+          "explicacion": "El 5 % de 12 € son 0,60 €. 12 + 0,60 = 12,60 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Una pérdida silenciosa\nCon un 3 % de inflación, necesitas 3 € más para comprar lo que antes costaba 100 €. Visto al revés, tus 100 € compran lo que antes valía unos 97 €. No ves bajar el saldo: ves subir los precios. Por eso la inflación es una pérdida silenciosa y por eso conviene entenderla pronto."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con una inflación del 3 %, un abono de transporte que hoy cuesta 40 € costará dentro de un año...",
+          "respuesta": 41.2,
+          "tolerancia": 0.01,
+          "unidad": "€",
+          "explicacion": "40 € × 1,03 = 41,20 €. Son 1,20 € más por el mismo servicio."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si guardas 1.000 € en un cajón con una inflación del 3 %, dentro de un año tendrás 1.030 €.",
+          "correcta": false,
+          "explicacion": "En el cajón no crecen: seguirás teniendo 1.000 €. Lo que sube son los precios, y esos 1.000 € compran menos."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El dinero en el cajón sigue siendo 1.000 €, pero compra ___.",
+          "opciones": [
+            "más",
+            "menos",
+            "lo mismo"
+          ],
+          "correcta": 1,
+          "explicacion": "El importe no cambia, el poder de compra sí: baja cuando suben los precios."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué dicen los datos\nEl **Banco Central Europeo** persigue una inflación del **2 % a medio plazo** (objetivo simétrico fijado en su revisión de estrategia de julio de 2021; fuente: BCE, ecb.europa.eu). La inflación real de cada mes la publica el **INE** (IPC) en ine.es. No hace falta aprenderse el dato: basta saber dónde mirarlo."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada organismo o concepto con su papel.",
+          "pares": [
+            [
+              "BCE",
+              "Persigue una inflación del 2 % a medio plazo"
+            ],
+            [
+              "INE",
+              "Publica el IPC de cada mes"
+            ],
+            [
+              "Inflación",
+              "Subida general y sostenida de los precios"
+            ]
+          ],
+          "explicacion": "El BCE marca el objetivo, el INE mide lo que ocurre y la inflación es el fenómeno que afecta a tu bolsillo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Dónde miras la inflación real de cada mes en España?",
+          "opciones": [
+            "En el INE (IPC)",
+            "En el recibo de tu banco",
+            "En la web de tu operadora",
+            "En el extracto de la tarjeta"
+          ],
+          "correcta": 0,
+          "explicacion": "El INE publica el IPC con el dato de cada mes. Consulta siempre el más reciente en ine.es."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El objetivo del BCE es una inflación del 2 % a medio plazo, no una inflación de cero.",
+          "correcta": true,
+          "explicacion": "Según el BCE (estrategia de 2021), un 2 % simétrico a medio plazo es su definición de estabilidad de precios."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Corto y largo plazo\nPlanifica con dos cajones. Lo que vas a usar pronto (alquiler del mes, fondo de emergencia) tiene que estar **disponible y seguro**. Lo que no tocarás en años necesita **crecer al menos al ritmo de los precios**. Si no, pierdes poder de compra sin darte cuenta. Cómo se hace lo veremos más adelante en los módulos de ahorro e inflación."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Necesitas 600 € dentro de tres meses para la matrícula. ¿Qué criterio pesa más para ese dinero?",
+          "opciones": [
+            "Que crezca lo máximo posible",
+            "Que sea difícil de sacar",
+            "Que esté disponible y seguro",
+            "Que lo use un amigo"
+          ],
+          "correcta": 2,
+          "explicacion": "Si vas a usarlo pronto, lo importante es que lo tengas cuando lo necesites y sin sustos, no que crezca."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena estos usos del dinero de menos a más tiempo hasta que lo necesites.",
+          "pasos": [
+            "Comida de esta semana",
+            "Alquiler del mes que viene",
+            "Viaje del verano que viene",
+            "Jubilación dentro de 40 años"
+          ],
+          "explicacion": "Cuanto más lejos esté el uso, más tiempo tienes para que ese dinero aguante frente a la inflación."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con una inflación del 2 %, un gasto que hoy es de 500 € al mes costará dentro de un año...",
+          "respuesta": 510,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "500 € × 1,02 = 510 €. Parece poco, pero se acumula año tras año."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Lo esencial\n→ Inflación: subida general y sostenida de los precios.\n→ Lo que baja no es tu saldo, es lo que puedes comprar con él.\n→ Dinero a corto plazo: disponible y seguro. Dinero a largo plazo: que no pierda frente a los precios.\nTres preguntas de repaso de la lección 1 y seguimos."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Las tres funciones del dinero son medio de pago, unidad de medida y reserva de ___.",
+          "opciones": [
+            "valor",
+            "cambio",
+            "ahorro"
+          ],
+          "correcta": 0,
+          "explicacion": "Reserva de valor: lo que no gastas hoy lo puedes usar mañana."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Apartas 200 € en marzo para un viaje en junio. ¿Qué función del dinero usas?",
+          "opciones": [
+            "Medio de pago",
+            "Unidad de medida",
+            "Garantía de precio",
+            "Reserva de valor"
           ],
           "correcta": 3,
-          "explicacion": "El número no cambia, pero con precios un 3 % más altos esos 1.000 € compran aproximadamente un 3 % menos. Es una pérdida silenciosa."
+          "explicacion": "Guardas valor hoy para gastarlo después: reserva de valor."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ganar mucho y gastarlo todo te deja...",
+          "opciones": [
+            "Más protegido que nadie",
+            "Igual de vulnerable ante un imprevisto",
+            "Con un colchón enorme",
+            "Sin gastos fijos"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo que protege es lo que te queda, no lo que ingresas."
         }
       ]
     },
     {
       "id": "m01-l03",
       "titulo": "Ingreso, gasto, ahorro y patrimonio",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Las cuatro palabras que ordenan todo\n→ **Ingreso**: lo que entra (beca, nómina, trabajos sueltos, ayuda familiar).\n→ **Gasto**: lo que sale (alquiler, comida, transporte, ocio).\n→ **Ahorro**: lo que queda de ingreso menos gasto, o lo que decides apartar antes de gastar.\n→ **Patrimonio**: lo que tienes menos lo que debes en un momento dado.\n\n### La ecuación que lo explica casi todo\n**Ingreso − Gasto = Ahorro** (si es negativo, estás gastando más de lo que entra y tiras de ahorro o de deuda).\n\nTu patrimonio crece por dos vías: **ganar más** o **gastar menos de lo que ganas**. La segunda está más en tu mano y empieza hoy.\n\n### Importante\nNo se trata de gastar poco, sino de gastar **a propósito**. Un gasto que decides y disfrutas es dinero bien usado. El problema es el que no ves."
+          "md": "## Las cuatro palabras que ordenan todo\n**Ingreso**: lo que entra (beca, nómina, trabajos sueltos, ayuda de casa). **Gasto**: lo que sale (alquiler, comida, transporte, ocio). Si un lunes te entran 900 € y durante el mes pagas 700 €, ya tienes dos cifras para trabajar. Las otras dos palabras, ahorro y patrimonio, salen de ahí."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada palabra con su ejemplo o definición.",
+          "pares": [
+            [
+              "Ingreso",
+              "Nómina de 1.100 €"
+            ],
+            [
+              "Gasto",
+              "Abono de transporte"
+            ],
+            [
+              "Ahorro",
+              "200 € apartados el día de cobro"
+            ],
+            [
+              "Patrimonio",
+              "Lo que tienes menos lo que debes"
+            ]
+          ],
+          "explicacion": "Entra, sale, lo que apartas y lo que te queda en total: esas son las cuatro palabras."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "La beca y la ayuda de tu familia cuentan como ingreso.",
+          "correcta": true,
+          "explicacion": "Ingreso es todo lo que entra, venga de donde venga: nómina, beca, trabajos sueltos o ayuda familiar."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un abono de transporte de 20 € al mes es un ___.",
+          "opciones": [
+            "gasto",
+            "ingreso",
+            "ahorro"
+          ],
+          "correcta": 0,
+          "explicacion": "Es dinero que sale de tu cuenta: gasto."
+        },
+        {
+          "tipo": "texto",
+          "md": "## La ecuación\n**Ingreso − Gasto = Ahorro.** Si te entran 900 € y gastas 780 €, ahorras 120 €. Si gastas 950 €, te faltan 50 €: gastas más de lo que entra y lo cubres con ahorro previo o con deuda. Esta ecuación explica casi todo lo que verás en el curso, así que merece que la grabes."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ingresas 900 € y gastas 780 €. ¿Cuánto ahorras?",
+          "respuesta": 120,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "900 − 780 = 120 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ingresas 900 € y gastas 950 €. ¿Cuántos euros te faltan para cubrir el mes?",
+          "respuesta": 50,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "950 − 900 = 50 €. Ese hueco se cubre con ahorro previo o con deuda, y en ambos casos tu patrimonio baja."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Si ingresas 900 € al mes y gastas 950 €, ¿qué ocurre?",
+          "pregunta": "Ingresas 1.200 € y gastas 1.250 €. ¿Qué ocurre?",
           "opciones": [
-            "Tu ahorro es 0",
-            "Aumenta tu patrimonio",
-            "Gastas 50 € más de lo que entra y tienes que cubrirlos con ahorro previo o deuda",
-            "Ahorras 50 €"
+            "Ahorras 50 €",
+            "Tu ahorro es 0 y no pasa nada",
+            "Tu patrimonio sube",
+            "Gastas 50 € más de lo que entra y hay que cubrirlos con ahorro o deuda"
+          ],
+          "correcta": 3,
+          "explicacion": "Ingreso menos gasto da −50 €. El hueco sale de lo que ya tenías o de una deuda."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Dos palancas\nTu patrimonio crece de dos formas: **ganar más** o **gastar menos de lo que ganas**. La segunda depende más de ti y empieza hoy. Ojo: no se trata de gastar poco, sino de gastar **a propósito**. Un gasto que eliges y disfrutas es dinero bien usado. El problema es el gasto que no ves."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Para que crezca tu patrimonio hay que gastar lo mínimo posible en todo.",
+          "correcta": false,
+          "explicacion": "No se trata de gastar poco, sino de gastar a propósito. Lo que eliges y disfrutas es dinero bien usado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué palanca depende más de ti a corto plazo?",
+          "opciones": [
+            "Que te suban el sueldo",
+            "Gastar menos de lo que ganas",
+            "Que bajen los alquileres",
+            "Que te toque la lotería"
+          ],
+          "correcta": 1,
+          "explicacion": "Subir ingresos lleva tiempo y no depende solo de ti. Decidir cuánto gastas, sí, y puedes empezar hoy."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El objetivo no es gastar poco, sino gastar a ___.",
+          "opciones": [
+            "ratos",
+            "escondidas",
+            "propósito"
           ],
           "correcta": 2,
-          "explicacion": "Ingreso menos gasto da −50 €. Ese hueco se cubre con lo ahorrado antes o con deuda, y en ambos casos tu patrimonio baja."
+          "explicacion": "Gastar a propósito es decidir en qué se va tu dinero, en vez de descubrirlo a final de mes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Patrimonio: una foto\nEl **patrimonio** es lo que tienes menos lo que debes, en un momento concreto. Es una foto, no una película. Si hoy tienes 600 € en cuenta y debes 100 € a un amigo, tu patrimonio es de 500 €. Dentro de un mes puede ser otra cifra, por eso siempre lo anotas con fecha."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tienes 600 € en la cuenta y debes 100 € a un amigo. ¿Cuál es tu patrimonio?",
+          "respuesta": 500,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "600 − 100 = 500 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué situación hace subir tu patrimonio mes a mes?",
+          "opciones": [
+            "Ingresar más y gastarlo todo",
+            "Que el gasto sea igual al ingreso cada mes",
+            "Que el ingreso supere al gasto y la diferencia se quede contigo",
+            "Pedir un préstamo para gastar"
+          ],
+          "correcta": 2,
+          "explicacion": "Tu patrimonio sube cuando lo que sobra se queda. Ingresar más sirve de poco si todo se gasta."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el cálculo del ahorro de un mes.",
+          "pasos": [
+            "Suma por separado lo que ha entrado y lo que has gastado",
+            "Resta el gasto al ingreso",
+            "Aparta esa diferencia en tu cuenta de ahorro"
+          ],
+          "explicacion": "Primero mides y después restas. El último paso es lo que convierte la cifra en ahorro real."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Antes de cerrar\nTe quedas con una ecuación: ingreso − gasto = ahorro. Y con una idea de la lección 2: si tu ahorro se queda quieto mientras los precios suben, compra menos cada año. Tres preguntas de repaso y pasamos a activos y pasivos, para medir lo que tienes de verdad."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con inflación, 1.000 € guardados un año siguen siendo 1.000 €, pero compran menos.",
+          "correcta": true,
+          "explicacion": "El importe no cambia; el poder de compra baja si los precios suben."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Quién publica la inflación (IPC) de cada mes en España?",
+          "opciones": [
+            "INE",
+            "BCE",
+            "Tu banco",
+            "Hacienda"
+          ],
+          "correcta": 0,
+          "explicacion": "El INE publica el IPC mensual. El BCE fija un objetivo del 2 % a medio plazo para la zona euro."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El Banco Central Europeo busca una inflación del ___ a medio plazo.",
+          "opciones": [
+            "5 %",
+            "2 %",
+            "0 %"
+          ],
+          "correcta": 1,
+          "explicacion": "Un 2 % simétrico a medio plazo (BCE, estrategia de julio de 2021)."
         }
       ]
     },
     {
       "id": "m01-l04",
       "titulo": "Activos y pasivos sin humo",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## ¿Te da dinero o te lo quita?\nUna forma útil (y sencilla) de mirar tus cosas:\n\n→ **Activo**: algo que tienes y vale dinero (cuenta con saldo, fondo indexado, un ordenador que puedes vender).\n→ **Pasivo**: algo que debes (préstamo, tarjeta a plazos, deuda con un familiar).\n\n**Patrimonio neto = activos − pasivos.**\n\n### Matices honestos\n- Un coche o un móvil **pierden valor** con los años. Cuentan como activo por lo que valdrían hoy si los vendieras, no por lo que pagaste.\n- Que algo sea un \"activo\" no significa que sea buena idea comprarlo. Depende de su coste y de para qué lo quieres.\n- Tener deudas no es vergonzoso. Lo importante es saber cuánto debes y a qué coste. Hay deuda que se entiende y deuda que ahoga; la diferencia la veremos en su módulo.\n\n### Ejemplo\nActivos: 600 € en cuenta + 300 € de portátil = 900 €. Pasivos: 200 € a un familiar. **Patrimonio neto: 700 €.**"
+          "md": "## ¿Te da dinero o te lo quita?\n**Activo**: algo que tienes y vale dinero (saldo en cuenta, un ordenador que podrías vender). **Pasivo**: algo que debes (un préstamo, una tarjeta a plazos, 50 € que le debes a tu hermano). **Patrimonio neto = activos − pasivos.** Es la cifra que te dice dónde estás de verdad."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada concepto con su definición.",
+          "pares": [
+            [
+              "Activo",
+              "Algo que tienes y vale dinero"
+            ],
+            [
+              "Pasivo",
+              "Algo que debes"
+            ],
+            [
+              "Patrimonio neto",
+              "Activos menos pasivos"
+            ]
+          ],
+          "explicacion": "Tienes, debes y la resta de ambas cosas: esa es la base de cualquier balance personal."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Una deuda con un familiar también es un pasivo.",
+          "correcta": true,
+          "explicacion": "Pasivo es cualquier cosa que debes, aunque no haya banco ni intereses de por medio."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Patrimonio neto = activos − ___.",
+          "opciones": [
+            "ingresos",
+            "pasivos",
+            "gastos"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo que tienes (activos) menos lo que debes (pasivos)."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un activo vale lo que valdría hoy\nUn móvil o un coche **pierden valor** con los años. Cuentan por lo que valdrían hoy si los vendieras, no por lo que pagaste. Tu móvil de 700 € de hace tres años quizá se vendería hoy por 200 €: esos 200 € son su valor como activo, no los 700 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un móvil que compraste por 700 € hace tres años sigue contando 700 € como activo.",
+          "correcta": false,
+          "explicacion": "Cuenta por lo que valdría hoy si lo vendieras, y eso suele ser bastante menos que lo que pagaste."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Compraste un portátil por 800 €. Hoy lo venderías por 350 €. ¿Cuánto cuenta como activo?",
+          "respuesta": 350,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "Cuenta su valor actual: 350 €. Lo que pagaste ya no importa para tu patrimonio de hoy."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Tienes 1.500 € en una cuenta, un móvil que valdría 200 € si lo vendes y una deuda de 400 €. ¿Cuál es tu patrimonio neto?",
+          "pregunta": "¿Qué importe cuenta de un coche como activo?",
           "opciones": [
-            "1.700 €",
-            "1.300 €",
-            "1.900 €",
-            "1.500 €"
+            "Lo que valdría hoy si lo vendieras",
+            "Lo que pagaste",
+            "Lo que cuesta nuevo",
+            "El valor del seguro"
+          ],
+          "correcta": 0,
+          "explicacion": "Un activo se valora al precio realista de venta hoy."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Ejemplo completo\nActivos: 600 € en cuenta + 300 € de portátil = 900 €. Pasivos: 200 € a un familiar. **Patrimonio neto: 700 €.** Fíjate en el método: sumas lo que tienes, sumas lo que debes y restas. Siempre en ese orden. Con esos tres pasos puedes calcular el patrimonio de cualquiera, empezando por el tuyo."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tienes 1.500 € en una cuenta, un móvil que valdría 200 € si lo vendes y una deuda de 400 €. ¿Cuál es tu patrimonio neto?",
+          "respuesta": 1300,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "Activos: 1.500 + 200 = 1.700 €. Pasivos: 400 €. Patrimonio neto: 1.300 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 900 € en la cuenta y 300 € en efectivo. Debes 250 €. ¿Cuál es tu patrimonio neto?",
+          "opciones": [
+            "1.450 €",
+            "1.200 €",
+            "950 €",
+            "650 €"
+          ],
+          "correcta": 2,
+          "explicacion": "Activos: 900 + 300 = 1.200 €. Menos pasivos de 250 € dan 950 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Si debes más de lo que tienes, tu patrimonio neto es ___.",
+          "opciones": [
+            "cero siempre",
+            "irrelevante",
+            "negativo"
+          ],
+          "correcta": 2,
+          "explicacion": "Pasivos mayores que activos dan un patrimonio negativo. Es un punto de partida, no una condena."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Sin vergüenza\nTener deudas no es vergonzoso. Lo importante es saber cuánto debes y a qué coste. Y que algo sea un activo no significa que comprarlo sea buena idea: depende de su precio y de para qué lo quieres. Un patrimonio negativo al empezar es más habitual de lo que parece, sobre todo con estudios o primeros pasos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Tener un patrimonio neto negativo al empezar es habitual y no es una nota sobre ti.",
+          "correcta": true,
+          "explicacion": "Es una foto de partida. Lo que importa es la dirección en la que se mueve."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Compras un ordenador de 1.200 € a plazos. ¿Qué afirmación es correcta?",
+          "opciones": [
+            "Es un activo, así que comprarlo siempre es buena idea",
+            "Suma un activo que pierde valor y, mientras lo pagas, un pasivo",
+            "Solo es un pasivo",
+            "No afecta a tu patrimonio"
           ],
           "correcta": 1,
-          "explicacion": "Activos: 1.500 + 200 = 1.700 €. Pasivos: 400 €. Patrimonio neto: 1.700 − 400 = 1.300 €."
+          "explicacion": "El ordenador es un activo que se deprecia, y lo que te queda por pagar es un pasivo. Que sea activo no lo hace una buena compra."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos para calcular tu patrimonio neto.",
+          "pasos": [
+            "Anota en dos listas lo que tienes y lo que debes (cuentas, efectivo, cosas que venderías; préstamos y deudas)",
+            "Suma cada lista por separado",
+            "Resta pasivos a activos"
+          ],
+          "explicacion": "Primero reúnes los datos, luego sumas y al final restas."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nYa sabes calcular un patrimonio neto: lo que tienes menos lo que debes. Y recuerdas que un móvil cuenta por lo que valdría hoy. Antes de cerrar, tres preguntas de lecciones anteriores sobre el ahorro del mes y las funciones del dinero, para que lo aprendido no se escape."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresas 1.000 € y gastas 840 €. ¿Cuánto ahorras?",
+          "opciones": [
+            "60 €",
+            "1.840 €",
+            "180 €",
+            "160 €"
+          ],
+          "correcta": 3,
+          "explicacion": "1.000 − 840 = 160 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Ingreso − gasto = ___.",
+          "opciones": [
+            "ahorro",
+            "patrimonio",
+            "pasivo"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo que entra menos lo que sale es lo que puedes ahorrar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué función del dinero describe apartar 200 € para un viaje de verano?",
+          "opciones": [
+            "Medio de pago",
+            "Unidad de medida",
+            "Reserva de valor",
+            "Garantía de precio"
+          ],
+          "correcta": 2,
+          "explicacion": "Guardar hoy para usar mañana: reserva de valor."
         }
       ]
     },
     {
       "id": "m01-l05",
       "titulo": "Reto: tu foto de partida",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "reto",
       "xp": 40,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Sin foto de partida no hay progreso\nNo hace falta que el resultado sea bonito. Hace falta que sea **real**. Esta cifra solo la ves tú y la volverás a calcular dentro de unos meses para comparar.\n\nTe lleva 15 minutos. Abre las apps de tus cuentas y una hoja o las notas del móvil."
+          "md": "## Sin foto de partida no hay progreso\nNo hace falta que el resultado sea bonito: hace falta que sea **real**. Esta cifra solo la ves tú y la volverás a calcular dentro de unos meses para comparar. Sin punto de partida no sabes si avanzas o das vueltas. Primero repasamos el método con un ejemplo inventado, y después te toca a ti."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Tu foto de partida solo sirve si el resultado es bonito.",
+          "correcta": false,
+          "explicacion": "Sirve precisamente por ser real. Si es baja o negativa, es tu punto de partida y se puede mejorar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Para qué sirve calcular tu patrimonio neto hoy aunque sea bajo?",
+          "opciones": [
+            "Para compararte con tus amigos",
+            "Para decidir qué comprar",
+            "Para tener un punto de partida y medir tu progreso",
+            "Para no volver a mirarlo"
+          ],
+          "correcta": 2,
+          "explicacion": "Es una foto personal. Lo que importa es la dirección, no el número inicial ni compararte con nadie."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Una foto de partida no tiene que ser bonita, tiene que ser ___.",
+          "opciones": [
+            "real",
+            "grande",
+            "perfecta"
+          ],
+          "correcta": 0,
+          "explicacion": "Un dato real, aunque incómodo, vale más que uno bonito pero inventado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El ejemplo de Álex\nÁlex tiene 450 € en la cuenta, 40 € en efectivo, un móvil que vendería por 150 € y debe 90 € a su hermana. Activos: 450 + 40 + 150 = 640 €. Pasivos: 90 €. **Patrimonio neto: 550 €.** Lo apunta con la fecha de hoy y guarda el dato para compararlo dentro de tres meses."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Suma los activos de Álex: 450 € en cuenta, 40 € en efectivo y 150 € por el móvil.",
+          "respuesta": 640,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "450 + 40 + 150 = 640 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Álex tiene 640 € de activos y 90 € de pasivos. ¿Cuál es su patrimonio neto?",
+          "respuesta": 550,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "640 − 90 = 550 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Álex apunta 550 € el 9 de diciembre. En marzo calcula 700 €. ¿Qué ha cambiado?",
+          "opciones": [
+            "Su patrimonio ha subido 100 €",
+            "Ha cambiado de banco",
+            "Nada, solo es otra fecha",
+            "Su patrimonio ha subido 150 €"
+          ],
+          "correcta": 3,
+          "explicacion": "700 − 550 = 150 €. Comparar fotos con fecha es lo que te enseña si avanzas."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué cuenta y qué no\nCuenta: saldos de cuentas, efectivo y lo que podrías vender hoy a un precio realista. No cuenta lo que pagaste ni lo que «valdrá algún día». Pasivos: préstamos, tarjeta a plazos y lo que debes a familia o amigos. Si algo no lo sabes exacto, apunta una estimación prudente: mejor aproximado que vacío."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si no sabes el valor exacto de algo que podrías vender, apuntas una estimación prudente.",
+          "correcta": true,
+          "explicacion": "No necesitas precisión de céntimos. Una estimación realista basta para tener tu punto de partida."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada elemento con cómo cuenta en tu foto.",
+          "pares": [
+            [
+              "Saldo de la cuenta",
+              "Cuenta como activo"
+            ],
+            [
+              "Préstamo con un familiar",
+              "Cuenta como pasivo"
+            ],
+            [
+              "Lo que pagaste por un móvil viejo",
+              "No cuenta: cuenta lo que valdría hoy"
+            ]
+          ],
+          "explicacion": "Activos por su valor actual realista; deudas por lo que aún debes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tu bici costó 400 € y hoy la venderías por 120 €. ¿Cuánto apuntas como activo?",
+          "opciones": [
+            "120 €",
+            "400 €",
+            "280 €",
+            "0 €"
+          ],
+          "correcta": 0,
+          "explicacion": "Se apunta su valor realista hoy: 120 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tu turno\nAbre las apps de tus cuentas y las notas del móvil. Te lleva 15 minutos. Apunta tres cifras con fecha: activos, pasivos y patrimonio neto. Si te sale negativo o muy bajo, no pasa nada: es tu punto de partida, no tu nota. Si tienes 16 o 17 años y no tienes cuenta propia, cuenta tu efectivo y tu hucha."
         },
         {
           "tipo": "reto",
@@ -130,188 +878,1203 @@
           "accion": "Apunta tres números en tus notas con la fecha de hoy: total de activos, total de pasivos y patrimonio neto. Si te sale negativo o muy bajo, no pasa nada: es tu punto de partida, no tu nota."
         },
         {
-          "tipo": "quiz",
-          "pregunta": "¿Para qué sirve calcular tu patrimonio neto hoy aunque sea bajo?",
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos del reto.",
+          "pasos": [
+            "Abre tus apps y tus notas",
+            "Suma por separado lo que tienes y lo que debes",
+            "Resta y apunta la cifra con fecha"
+          ],
+          "explicacion": "Reúnes datos, sumas cada lado y restas. La fecha te permitirá comparar dentro de unos meses."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Patrimonio neto = activos − ___.",
           "opciones": [
-            "Para decidir qué comprar",
-            "Para tener un punto de partida y medir tu progreso",
-            "No sirve de nada si es bajo",
-            "Para compararte con otros"
+            "gastos",
+            "pasivos",
+            "ingresos"
           ],
           "correcta": 1,
-          "explicacion": "Es una foto de partida personal. Lo que importa es la dirección, no el número inicial ni compararte con nadie."
+          "explicacion": "Tienes menos debes: activos menos pasivos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tu patrimonio neto sale −300 €. ¿Qué lectura es más útil?",
+          "opciones": [
+            "Estás arruinado",
+            "Es tu punto de partida y se puede mejorar",
+            "Mejor no volver a mirarlo",
+            "Nunca podrás ahorrar"
+          ],
+          "correcta": 1,
+          "explicacion": "Un dato negativo al principio es muy habitual. Lo útil es saberlo y empezar a moverlo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso rápido\nTres ideas de lecciones anteriores antes de pasar a la acción: ingreso menos gasto es tu ahorro del mes; un activo cuenta por lo que valdría hoy, no por lo que pagaste; y con inflación el mismo dinero compra menos con el paso del tiempo. Tres preguntas y a por tu foto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresas 800 € y gastas 650 €. ¿Cuánto te queda?",
+          "opciones": [
+            "800 €",
+            "650 €",
+            "1.450 €",
+            "150 €"
+          ],
+          "correcta": 3,
+          "explicacion": "800 − 650 = 150 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "La inflación hace que el mismo dinero compre más con el paso del tiempo.",
+          "correcta": false,
+          "explicacion": "Al revés: con precios más altos, el mismo dinero compra menos."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un móvil usado cuenta como activo por lo que ___ hoy si lo vendieras.",
+          "opciones": [
+            "pagaste",
+            "costó nuevo",
+            "valdría"
+          ],
+          "correcta": 2,
+          "explicacion": "El activo se valora al precio realista de venta en el momento de la foto."
         }
       ]
     },
     {
       "id": "m01-l06",
       "titulo": "Tu cerebro y el dinero: sesgos que te cuestan caro",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## No eres tonto, eres humano\nTu cerebro evolucionó para sobrevivir, no para gestionar una cuenta bancaria. Por eso cometemos errores **previsibles**. Los más comunes:\n\n→ **Sesgo del presente**: preferimos 50 € hoy a 80 € dentro de un año, aunque la segunda opción sea mejor.\n→ **Aversión a la pérdida**: perder 100 € duele más que lo que alegra ganar 100 €. Por eso mucha gente vende en pánico cuando algo baja.\n→ **Anclaje**: un precio \"antes 120 €, ahora 80 €\" parece una ganga aunque nunca valiera 120.\n→ **Efecto rebaño**: si todos compran algo, parece buena idea. Mira cómo acaban las modas.\n→ **Contabilidad mental**: tratar distinto el dinero de una beca, un regalo o un extra, cuando todo es dinero.\n\n### Qué hacer\nNo se vencen con fuerza de voluntad, se vencen con **sistemas**: automatizar el ahorro, esperar 48 horas antes de compras grandes, decidir antes de entrar a la tienda."
+          "md": "## No eres tonto, eres humano\nTu cerebro evolucionó para sobrevivir, no para gestionar una cuenta bancaria. Por eso fallamos de forma previsible. **Sesgo del presente**: prefieres 50 € hoy a 80 € dentro de un año, aunque la segunda opción sea mejor. **Aversión a la pérdida**: perder 100 € duele más que lo que alegra ganar 100 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Perder 100 € suele doler más que lo que alegra ganar 100 €.",
+          "correcta": true,
+          "explicacion": "Es la aversión a la pérdida: las pérdidas pesan más en nuestra cabeza que las ganancias equivalentes."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Preferir 50 € hoy a 80 € dentro de un año es el sesgo del ___.",
+          "opciones": [
+            "pasado",
+            "rebaño",
+            "presente"
+          ],
+          "correcta": 2,
+          "explicacion": "Sesgo del presente: damos demasiado peso a lo inmediato frente a lo que llega después."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Ves una chaqueta \"antes 120 €, ahora 70 €\" y la compras porque es una ganga. ¿Qué sesgo explica más probablemente esta decisión?",
+          "pregunta": "Una acción baja un 20 % y vendes en pánico, sin plan. ¿Qué sesgo pesa más en esa decisión?",
           "opciones": [
-            "Aversión a la pérdida",
             "Anclaje",
-            "Sesgo del presente",
+            "Aversión a la pérdida",
+            "Contabilidad mental",
             "Efecto rebaño"
           ],
           "correcta": 1,
-          "explicacion": "El precio de 120 € actúa de ancla: nos hace valorar los 70 € como barato aunque quizá la chaqueta nunca valiera 120. La pregunta útil es si la necesitarías a 70 € sin la comparación."
+          "explicacion": "El dolor de ver bajar tu dinero empuja a vender sin pensar. Es la aversión a la pérdida."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tres sesgos más\n**Anclaje**: un cartel «antes 120 €, ahora 70 €» hace que 70 € parezca ganga aunque la chaqueta nunca valiera 120. **Efecto rebaño**: si todos compran algo, parece buena idea, pero que muchos lo hagan no lo hace bueno. **Contabilidad mental**: tratar distinto el dinero de una beca, un regalo o un extra, cuando todo es dinero."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada sesgo con su descripción.",
+          "pares": [
+            [
+              "Anclaje",
+              "Un precio tachado te hace ver barato lo que cuesta"
+            ],
+            [
+              "Efecto rebaño",
+              "Compras algo porque todos lo hacen"
+            ],
+            [
+              "Contabilidad mental",
+              "Gastas sin pensar un dinero que te ha llegado extra"
+            ]
+          ],
+          "explicacion": "Los tres cambian lo que decides sin que lo notes, por eso conviene ponerles nombre."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te regalan 100 € por tu cumpleaños y los gastas en una tarde porque «eran de regalo». ¿Qué sesgo explica más esta decisión?",
+          "opciones": [
+            "Contabilidad mental",
+            "Anclaje",
+            "Aversión a la pérdida",
+            "Sesgo del presente"
+          ],
+          "correcta": 0,
+          "explicacion": "Tratas ese dinero como distinto, aunque son 100 € iguales a los de tu nómina."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si mucha gente compra algo, eso demuestra que es una buena decisión.",
+          "correcta": false,
+          "explicacion": "Que muchos lo hagan no dice nada sobre si te conviene a ti. Es el efecto rebaño."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El truco del cartel\nUna tienda anuncia: «antes 120 €, ahora 70 €». El descuento anunciado es de 50 €, casi un 42 %. Pero lo único que importa es si pagarías 70 € por esa chaqueta sin el cartel. Y si no la necesitabas, gastar 70 € es gastar 70 € más, no ahorrar 50."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Una chaqueta marca «antes 120 €, ahora 70 €». ¿Cuántos euros te ahorras según el cartel?",
+          "respuesta": 50,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "120 − 70 = 50 €. Pero solo ahorras si ya ibas a comprarla."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué pregunta ayuda a romper el efecto del anclaje?",
+          "opciones": [
+            "¿Cuánto descuento sale?",
+            "¿Cuántas quedan en tienda?",
+            "¿Qué marca es?",
+            "¿La compraría a 70 € si no hubiera cartel?"
+          ],
+          "correcta": 3,
+          "explicacion": "Quitar la comparación te devuelve la pregunta real: ¿vale eso lo que pides por ello?"
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un precio tachado funciona como un ___ que condiciona lo que te parece barato.",
+          "opciones": [
+            "ancla",
+            "ahorro",
+            "sueldo"
+          ],
+          "correcta": 0,
+          "explicacion": "El precio tachado te fija una referencia. A eso se le llama anclaje."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Se vencen con sistemas\nLos sesgos no se vencen con fuerza de voluntad, se vencen con **sistemas**. Automatiza el ahorro. Espera 48 horas antes de una compra grande. Decide antes de entrar a la tienda qué vas a comprar y cuánto vas a gastar. Si pasadas 48 horas lo sigues queriendo, cómpralo sin culpa."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el sistema anti-impulso.",
+          "pasos": [
+            "Ves algo que te apetece mucho",
+            "Lo apuntas en una lista y no compras",
+            "Esperas 48 horas",
+            "Si lo sigues queriendo y cabe en tu presupuesto, decides"
+          ],
+          "explicacion": "La espera saca la emoción de la decisión. Si pasa el filtro, compras sin culpa."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Esperar 48 horas antes de una compra grande es un sistema, no depende de tu fuerza de voluntad.",
+          "correcta": true,
+          "explicacion": "Una regla fija decide por ti cuando la emoción manda. Eso es un sistema."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué combate mejor un sesgo del dinero?",
+          "opciones": [
+            "Intentar ser más fuerte de mente",
+            "Sentirte culpable",
+            "Un sistema: automatizar el ahorro y esperar 48 horas",
+            "Evitar mirar el banco"
+          ],
+          "correcta": 2,
+          "explicacion": "La fuerza de voluntad se agota. Un sistema funciona aunque estés cansado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres cosas de las lecciones anteriores: el patrimonio neto es lo que tienes menos lo que debes, ingreso menos gasto es el ahorro y una foto con fecha te sirve para medir tu progreso. Resuelve estas tres y cerramos la lección de los sesgos."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Debes 150 € y tienes 800 € entre cuenta y efectivo. ¿Cuál es tu patrimonio neto?",
+          "respuesta": 650,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "800 − 150 = 650 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresas 1.100 € y ahorras 180 €. ¿Cuánto gastas?",
+          "opciones": [
+            "920 €",
+            "1.280 €",
+            "180 €",
+            "1.100 €"
+          ],
+          "correcta": 0,
+          "explicacion": "Ingreso − ahorro = gasto: 1.100 − 180 = 920 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Una foto de tu patrimonio con fecha sirve para medir tu ___.",
+          "opciones": [
+            "suerte",
+            "progreso",
+            "sueldo"
+          ],
+          "correcta": 1,
+          "explicacion": "Comparando fotos con fecha ves si avanzas, retrocedes o das vueltas."
         }
       ]
     },
     {
       "id": "m01-l07",
       "titulo": "Gasto emocional y gastos hormiga",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Consciencia, no sacrificio\nLos **gastos hormiga** son pequeños gastos repetidos que no notas: el café de cada mañana, la suscripción que no usas, el pedido a domicilio \"solo hoy\".\n\n**Ejemplo ilustrativo:** 3 € al día parecen nada. Al mes son unos 90 €, al año unos 1.080 € y en 10 años unos **10.800 €**, sin contar intereses.\n\nPero ojo: no se trata de eliminarlos todos ni de sentirte culpable. Un café con un amigo puede ser el mejor gasto de tu semana. La pregunta no es *¿es caro?*, sino *¿lo elegí yo?*\n\n### Gasto emocional\nMuchas veces compramos para sentirnos mejor: estrés, aburrimiento, ganas de premiarnos. No es un fallo moral, es una señal. Si lo detectas, puedes elegir otra respuesta o, al menos, ponerle un presupuesto.\n\n### Truco de los tres filtros\n→ ¿Lo necesito o lo quiero?\n→ ¿Lo seguiré queriendo dentro de 48 horas?\n→ ¿A qué estoy renunciando si lo compro?"
+          "md": "## Pequeño, pero repetido\nLos **gastos hormiga** son pequeños gastos repetidos que no notas: el café de cada mañana, una suscripción que no usas, el pedido a domicilio «solo hoy». Uno solo no pesa. La suma sí. **Ejemplo ilustrativo:** 3 € al día son unos 90 € al mes y unos 1.080 € al año."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Gastas 3 € al día durante 30 días. ¿Cuántos euros son?",
+          "respuesta": 90,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "3 × 30 = 90 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Esos 90 € al mes durante un año (12 meses), ¿cuánto suman?",
+          "respuesta": 1080,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "90 × 12 = 1.080 €. Tres euros al día no parecen nada, pero en un año son más de mil."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un gasto hormiga importa sobre todo por la suma de las veces que se repite.",
+          "correcta": true,
+          "explicacion": "Un café no cambia nada. Trescientos sesenta cafés, sí."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Consciencia, no sacrificio\nEn 10 años, esos 3 € al día suman unos 10.800 € sin intereses. Pero no se trata de eliminarlos ni de sentir culpa. Un café con un amigo puede ser el mejor gasto de tu semana. La pregunta no es «¿es caro?», sino «¿lo elegí yo?»."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "La pregunta clave no es si es caro, sino si lo ___ yo.",
+          "opciones": [
+            "pagué",
+            "elegí",
+            "necesité"
+          ],
+          "correcta": 1,
+          "explicacion": "Si lo elegiste y lo disfrutas, es dinero bien usado. Si no, es candidato a revisar."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Cuál es el enfoque más útil ante los gastos hormiga?",
           "opciones": [
-            "Hacerlos visibles y decidir cuáles merecen la pena",
             "Eliminarlos todos",
             "Sentirte culpable cada vez que gastas",
-            "Ignorarlos porque son pequeños"
+            "Ignorarlos porque son pequeños",
+            "Hacerlos visibles y decidir cuáles merecen la pena"
+          ],
+          "correcta": 3,
+          "explicacion": "Verlos te permite quedarte con los que te aportan y recortar los que no."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un café con un amigo es siempre un gasto malo que hay que eliminar.",
+          "correcta": false,
+          "explicacion": "Puede ser el mejor gasto de tu semana. Lo que importa es que lo hayas elegido tú."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Gasto emocional\nMuchas veces compramos para sentirnos mejor: estrés, aburrimiento, ganas de premiarte. No es un fallo moral: es una señal. Si la detectas, puedes elegir otra respuesta (dar un paseo, llamar a alguien) o ponerle un presupuesto, por ejemplo 25 € al mes de «caprichos sin culpa»."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tras un examen malo, pides comida a domicilio por impulso por tercera vez en la semana. ¿Qué lectura es más útil?",
+          "opciones": [
+            "Eres un desastre con el dinero",
+            "Es imposible evitarlo",
+            "Es una señal emocional: puedo darle otra respuesta o un presupuesto",
+            "Hay que dejar de comer fuera para siempre"
+          ],
+          "correcta": 2,
+          "explicacion": "Detectar la emoción te da opciones. Culparte no ayuda y prohibirlo todo no se sostiene."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada situación con su etiqueta.",
+          "pares": [
+            [
+              "Café diario de 1,50 €",
+              "Gasto hormiga"
+            ],
+            [
+              "Compra tras un mal día para animarte",
+              "Gasto emocional"
+            ],
+            [
+              "Suscripción que no abres desde hace meses",
+              "Gasto que puedes cancelar"
+            ]
+          ],
+          "explicacion": "Ponerle nombre a cada gasto te ayuda a decidir qué hacer con él."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Comprar para sentirte mejor después de un día malo es un gasto ___.",
+          "opciones": [
+            "emocional",
+            "fijo",
+            "obligatorio"
           ],
           "correcta": 0,
-          "explicacion": "Se trata de consciencia, no de sacrificio. Ver cuánto suman te permite elegir los que de verdad te aportan y recortar los que no."
+          "explicacion": "Es una compra movida por una emoción, no por una necesidad."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Los tres filtros\nAntes de una compra que no es necesaria, hazte tres preguntas. ¿Lo necesito o lo quiero? ¿Lo seguiré queriendo dentro de 48 horas? ¿A qué renuncio si lo compro? Si pasa los tres filtros, cómpralo sin culpa. Si no pasa, tu dinero sigue contigo y tú, tranquilo."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los tres filtros antes de comprar.",
+          "pasos": [
+            "¿Lo necesito o lo quiero?",
+            "¿Lo seguiré queriendo dentro de 48 horas?",
+            "¿A qué renuncio si lo compro?",
+            "Decido sin culpa"
+          ],
+          "explicacion": "Primero la necesidad, luego el tiempo, luego el coste de oportunidad. Con los tres, decides con calma."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si una compra pasa los tres filtros, puedes hacerla sin culpa.",
+          "correcta": true,
+          "explicacion": "El objetivo no es no gastar, es gastar con consciencia."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Una suscripción de 9,99 € al mes que no usas, ¿cuánto te cuesta al año?",
+          "opciones": [
+            "99,90 €",
+            "119,88 €",
+            "9,99 €",
+            "89,91 €"
+          ],
+          "correcta": 1,
+          "explicacion": "9,99 × 12 = 119,88 €. Cancelar lo que no usas es de los recortes más fáciles."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTe llevas una idea: consciencia, no sacrificio. Haz visibles los pequeños gastos y elige. Ahora tres preguntas de lecciones anteriores, dos sobre sesgos de la lección 6 y una sobre patrimonio neto, para que lo aprendido se quede contigo y no se escape en cuanto cierres la app."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué sesgo explica preferir 50 € hoy a 80 € dentro de un año?",
+          "opciones": [
+            "Sesgo del presente",
+            "Anclaje",
+            "Efecto rebaño",
+            "Contabilidad mental"
+          ],
+          "correcta": 0,
+          "explicacion": "Das demasiado peso a lo inmediato: sesgo del presente."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El sesgo por el que ves barato un precio al compararlo con otro tachado es el ___.",
+          "opciones": [
+            "rebaño",
+            "presente",
+            "anclaje"
+          ],
+          "correcta": 2,
+          "explicacion": "El precio tachado actúa como ancla de tu referencia."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Debes 100 € y tienes 400 € entre efectivo y cuenta. ¿Cuál es tu patrimonio neto?",
+          "opciones": [
+            "500 €",
+            "400 €",
+            "300 €",
+            "100 €"
+          ],
+          "correcta": 2,
+          "explicacion": "400 − 100 = 300 €."
         }
       ]
     },
     {
       "id": "m01-l08",
       "titulo": "Práctica: lo pequeño suma",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "practica",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Juega con los números\nVamos a ver qué pasa cuando un ahorro pequeño se mantiene en el tiempo. Usa la calculadora con estos datos como punto de partida y luego cambia los tuyos:\n\n→ Aportación mensual: **30 €**\n→ Plazo: **10 años**\n→ Rentabilidad anual: prueba **0 %**, **2 %** y **5 %**\n\nFíjate en dos cosas: cuánto aportas tú y cuánto aporta el tiempo. **Las rentabilidades son hipótesis para practicar, no una promesa: rentabilidades pasadas no garantizan resultados futuros.**"
+          "md": "## Juega con los números\nAportas 30 € al mes durante 10 años. Tú pones 30 × 12 × 10 = 3.600 €. Lo que pase por encima de esa cifra serán intereses, y dependen de una rentabilidad que no controlas. Probaremos con 0 %, 2 % y 5 % solo como hipótesis para practicar: **rentabilidades pasadas no garantizan resultados futuros**."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportas 30 € al mes durante 10 años. ¿Cuánto has puesto tú de tu bolsillo?",
+          "respuesta": 3600,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "30 € × 12 meses × 10 años = 3.600 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con una rentabilidad del 0 %, lo que tienes al final es solo lo que has aportado.",
+          "correcta": true,
+          "explicacion": "Sin intereses, el total es exactamente lo que has ido poniendo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Aportas 50 € al mes durante 4 años. ¿Cuánto has puesto tú?",
+          "opciones": [
+            "2.400 €",
+            "600 €",
+            "4.800 €",
+            "200 €"
+          ],
+          "correcta": 0,
+          "explicacion": "50 × 12 meses × 4 años = 2.400 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Dos cosas que mirar\nCuando uses la calculadora, fíjate en dos números: cuánto aportas tú y cuánto aporta el tiempo. El **interés compuesto** significa que los intereses generan, a su vez, intereses. Al principio se nota poco. Con los años, mucho más. Pruébala ahora con tus propios datos."
         },
         {
           "tipo": "calculadora",
           "id": "interes-compuesto"
         },
         {
-          "tipo": "quiz",
-          "pregunta": "Con una aportación de 30 € al mes durante 10 años, ¿cuánto has puesto tú de tu bolsillo?",
+          "tipo": "vf",
+          "afirmacion": "Con una rentabilidad del 5 % tienes garantizado un resultado fijo.",
+          "correcta": false,
+          "explicacion": "Las rentabilidades son hipótesis para practicar. Las rentabilidades pasadas no garantizan resultados futuros."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "En el interés compuesto, los intereses generan a su vez ___.",
           "opciones": [
-            "1.800 €",
-            "3.600 €",
-            "36.000 €",
-            "360 €"
+            "comisiones",
+            "deudas",
+            "intereses"
+          ],
+          "correcta": 2,
+          "explicacion": "Esa es la clave: los intereses de hoy trabajan mañana."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué número de la calculadora depende solo de ti?",
+          "opciones": [
+            "La rentabilidad futura",
+            "Lo que aportas tú",
+            "La inflación",
+            "El interés final"
           ],
           "correcta": 1,
-          "explicacion": "30 € x 12 meses x 10 años = 3.600 €. Todo lo que la calculadora muestre por encima de esa cifra son intereses generados."
+          "explicacion": "Tú decides cuánto aportas y durante cuánto tiempo. La rentabilidad no está en tus manos."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Ejemplo ilustrativo\nAportas 100 € al mes. A 5 años has puesto 6.000 €; a 10 años, 12.000 €. El doble de tiempo, el doble de aportación. Pero con interés, el resultado no es solo el doble: crece algo más porque los intereses de los primeros años también trabajan. Es una hipótesis para entender el efecto, no una promesa."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportas 100 € al mes durante 5 años. ¿Cuánto has puesto tú?",
+          "respuesta": 6000,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "100 × 12 × 5 = 6.000 €."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada elemento de la calculadora con su significado.",
+          "pares": [
+            [
+              "Aportación",
+              "Lo que pones tú cada mes"
+            ],
+            [
+              "Plazo",
+              "Los años que mantienes el ahorro"
+            ],
+            [
+              "Rentabilidad",
+              "Hipótesis de % anual, no garantizada"
+            ]
+          ],
+          "explicacion": "Son las tres variables que mueves en la calculadora."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Si doblas el plazo manteniendo la aportación mensual, lo que pones tú...",
+          "opciones": [
+            "Se multiplica por cuatro",
+            "Se queda igual",
+            "Se duplica",
+            "Baja a la mitad"
+          ],
+          "correcta": 2,
+          "explicacion": "Más años con la misma cuota mensual implica más aportaciones: el doble de tiempo, el doble."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Pequeño no es inútil\nCon 30 € al mes el efecto no cambia tu vida, pero sí tu hábito. Fíjate: 30 € son un 3 % de un ingreso de 1.000 €. Sube 5 € cada cierto tiempo y habrás construido algo casi sin notar el esfuerzo. Empezar antes es lo que da más tiempo al interés compuesto."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con unos ingresos de 1.000 € al mes, aportar 30 € supone qué porcentaje.",
+          "respuesta": 3,
+          "tolerancia": 0,
+          "unidad": "%",
+          "explicacion": "30 ÷ 1.000 = 0,03, es decir, un 3 %."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Empezar antes da más tiempo a los intereses para generar intereses.",
+          "correcta": true,
+          "explicacion": "El tiempo es la variable que más trabaja en el interés compuesto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Usas la calculadora con honestidad. ¿Qué haces con la rentabilidad?",
+          "opciones": [
+            "Poner la más alta posible",
+            "Usar la que salió el año pasado",
+            "Ninguna: no se puede calcular",
+            "Probar varias como hipótesis y recordar que no están garantizadas"
+          ],
+          "correcta": 3,
+          "explicacion": "Probar varios escenarios y recordar que son hipótesis evita ilusiones."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres ideas anteriores antes de cerrar: los gastos hormiga suman cuando los multiplicas por todos los días del año, la inflación resta poder de compra aunque el saldo no cambie y el patrimonio neto es lo que tienes menos lo que debes. Tres preguntas rápidas."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Los gastos ___ son pequeños, se repiten y suman 1.080 € al año si son de 3 € al día.",
+          "opciones": [
+            "fijos",
+            "hormiga",
+            "grandes"
+          ],
+          "correcta": 1,
+          "explicacion": "Gastos hormiga: pequeños, repetidos y poco visibles."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con una inflación del 3 %, 1.000 € guardados un año...",
+          "opciones": [
+            "Ganan un 3 %",
+            "Siguen siendo 1.000 € pero compran menos",
+            "Desaparecen",
+            "Compran más"
+          ],
+          "correcta": 1,
+          "explicacion": "El importe no cambia, pero los precios han subido."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Patrimonio neto es activos menos ___.",
+          "opciones": [
+            "pasivos",
+            "gastos",
+            "ingresos"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo que tienes menos lo que debes."
         }
       ]
     },
     {
       "id": "m01-l09",
       "titulo": "Caso: Ana y Marcos, mismo sueldo",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "caso",
       "xp": 35,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Dos personas, el mismo sueldo, distinto hábito\n*Caso ilustrativo con personajes inventados.*\n\nAna y Marcos cobran **1.500 € netos al mes** en su primer trabajo.\n\n**Marcos** gasta lo que ve en la cuenta. Algunos meses ahorra 50 €, otros nada. Cuando se estropea el móvil, lo paga a plazos.\n\n**Ana** programa una transferencia de **200 € el día que cobra** a otra cuenta. Con los 1.300 € restantes vive y se permite sus caprichos sin culpa.\n\n### Tras 12 meses\n→ Ana tiene **2.400 €** apartados.\n→ Marcos ronda los **300 €**, y a veces menos.\n\nLa diferencia no está en el sueldo, ni en la disciplina heroica. Está en **el orden**: Ana ahorra primero y gasta después; Marcos gasta primero y ahorra lo que sobra (casi nunca sobra)."
+          "md": "## Dos personas, mismo sueldo\n*Caso ilustrativo con personajes inventados.* Ana y Marcos cobran **1.500 € netos** al mes en su primer trabajo. **Marcos** gasta lo que ve en la cuenta: algunos meses ahorra 50 €, otros nada. **Ana** programa una transferencia de **200 €** el día que cobra y vive con los 1.300 € restantes, caprichos incluidos."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ana aparta 200 € de sus 1.500 € netos. ¿Con cuántos euros vive cada mes?",
+          "respuesta": 1300,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.500 − 200 = 1.300 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Ana y Marcos tienen sueldos distintos.",
+          "correcta": false,
+          "explicacion": "Los dos cobran 1.500 € netos. La diferencia no está en lo que ganan."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué hace Ana el día de cobro?",
+          "opciones": [
+            "Compra lo que quiere y ahorra lo que sobre",
+            "Espera a fin de mes para decidir",
+            "Programa 200 € de ahorro antes de gastar",
+            "Guarda el dinero en efectivo"
+          ],
+          "correcta": 2,
+          "explicacion": "Ahorra primero y gasta después con lo que queda."
+        },
+        {
+          "tipo": "texto",
+          "md": "## A los 12 meses\nAna tiene **2.400 €** apartados. Marcos ronda los **300 €**, y a veces menos. Ana ahorra 200 € × 12 meses = 2.400 €. La diferencia entre los dos es de 2.100 €, con exactamente el mismo sueldo. No se explica por una disciplina heroica: se explica por el orden de las decisiones."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ana aparta 200 € al mes durante 12 meses. ¿Cuánto tiene?",
+          "respuesta": 2400,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "200 × 12 = 2.400 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ana tiene 2.400 € y Marcos 300 €. ¿Cuál es la diferencia?",
+          "respuesta": 2100,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "2.400 − 300 = 2.100 €."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Qué explica mejor la diferencia entre Ana y Marcos?",
           "opciones": [
+            "Ana ahorra primero y gasta lo que queda; Marcos, al revés",
             "Ana gana más",
             "Ana tiene más suerte",
-            "Marcos gasta en cosas inútiles",
-            "Ana ahorra primero y gasta lo que queda, Marcos al revés"
+            "Marcos gasta en cosas absurdas"
+          ],
+          "correcta": 0,
+          "explicacion": "Con el mismo ingreso, el orden de las decisiones cambia el resultado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El orden importa\nAna ahorra primero y gasta después. Marcos gasta primero y ahorra lo que sobra, y casi nunca sobra. Automatizar el día de cobro saca de la ecuación la fuerza de voluntad. Y Ana no se priva de nada: sus 1.300 € incluyen ocio y caprichos. Ahorrar no es renunciar, es decidir el orden."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el método de Ana.",
+          "pasos": [
+            "Cobra la nómina",
+            "Se transfiere 200 € a otra cuenta",
+            "Paga sus gastos del mes",
+            "Disfruta de lo que queda sin culpa"
+          ],
+          "explicacion": "Ahorrar es lo primero que hace. Lo demás viene después."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Ana se permite caprichos y, aun así, ahorra.",
+          "correcta": true,
+          "explicacion": "Ahorrar primero no significa dejar de disfrutar: significa decidir antes cuánto."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Ana ahorra primero y gasta ___.",
+          "opciones": [
+            "después",
+            "antes",
+            "nunca"
+          ],
+          "correcta": 0,
+          "explicacion": "El orden es lo que cambia el resultado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Y si pasa algo\nA los ocho meses se estropea el móvil de los dos y la reparación cuesta 150 €. Ana lo paga con su colchón. Marcos lo paga a plazos y acaba pagando más. El imprevisto no es el problema: no tener margen, sí. Con 2.400 € apartados, un imprevisto de 150 € es un susto pequeño, no una crisis."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Se estropea el móvil de los dos y la reparación cuesta 150 €. ¿Qué diferencia hay entre ellos?",
+          "opciones": [
+            "Ninguna, les da igual a ambos",
+            "Ana usa su colchón; Marcos recurre a plazos o deuda",
+            "Marcos gana más",
+            "Ana tiene un seguro"
+          ],
+          "correcta": 1,
+          "explicacion": "Tener margen convierte un imprevisto en algo manejable."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un imprevisto es el verdadero problema; tener margen no cambia nada.",
+          "correcta": false,
+          "explicacion": "El margen es lo que cambia todo: con colchón, un imprevisto es un susto; sin él, puede ser una deuda."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El problema no es el imprevisto, sino no tener ___.",
+          "opciones": [
+            "suerte",
+            "seguro",
+            "margen"
+          ],
+          "correcta": 2,
+          "explicacion": "El margen es lo que te permite absorber un imprevisto sin endeudarte."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nAntes de cerrar el caso, repasamos tres cosas de lecciones anteriores: los gastos hormiga, los sesgos y cómo se calcula el patrimonio. Si fallas una, no pasa nada: repetirla es justo lo que consolida la idea. Tres preguntas, sin prisa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un precio tachado («antes 120 €») te hace ver barato otro precio. ¿Qué sesgo es?",
+          "opciones": [
+            "Rebaño",
+            "Presente",
+            "Contabilidad mental",
+            "Anclaje"
           ],
           "correcta": 3,
-          "explicacion": "Con el mismo ingreso, el orden de las decisiones cambia el resultado. Automatizar el ahorro el día de cobro elimina depender de la fuerza de voluntad."
+          "explicacion": "Es el anclaje: la referencia condiciona tu percepción."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada concepto con su descripción.",
+          "pares": [
+            [
+              "Gasto hormiga",
+              "Pequeño gasto repetido que no notas"
+            ],
+            [
+              "Patrimonio neto",
+              "Lo que tienes menos lo que debes"
+            ],
+            [
+              "Sesgo del presente",
+              "Preferir 50 € hoy a 80 € en un año"
+            ]
+          ],
+          "explicacion": "Tres ideas clave de lo que llevas de módulo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Gastas 3 € al día durante un año. ¿Cuánto son aproximadamente?",
+          "opciones": [
+            "1.080 €",
+            "300 €",
+            "3.600 €",
+            "90 €"
+          ],
+          "correcta": 0,
+          "explicacion": "3 × 30 × 12 = 1.080 €."
         }
       ]
     },
     {
       "id": "m01-l10",
       "titulo": "Tu historia con el dinero: creencias heredadas",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## De dónde vienen tus reglas\nSin darte cuenta, aprendiste a relacionarte con el dinero mirando a tu casa. Algunas frases que quizá has oído:\n\n→ \"El dinero no da la felicidad.\"\n→ \"Los que tienen dinero son egoístas.\"\n→ \"Invertir es para ricos.\"\n→ \"De eso ya se ocupará alguien.\"\n→ \"En esta casa no se habla de dinero.\"\n\nEstas ideas pueden ser medio ciertas, pero si las aceptas sin mirarlas, **deciden por ti**.\n\n### Cómo trabajarlas\n1. Escribe tres frases que recuerdes sobre el dinero de cuando eras pequeño.\n2. Pregúntate: *¿es verdad? ¿siempre? ¿me ayuda hoy?*\n3. Reescríbelas con una versión más útil. Ejemplo: \"Invertir es para ricos\" → \"Invertir es una habilidad que se puede empezar con poco y aprender poco a poco\".\n\nNo juzgamos a nadie, ni a tu familia ni a ti. Entender de dónde vienen tus reglas es el primer paso para elegirlas."
+          "md": "## De dónde vienen tus reglas\nSin darte cuenta, aprendiste a relacionarte con el dinero mirando a tu casa. Frases típicas: «el dinero no da la felicidad», «invertir es para ricos», «en esta casa no se habla de dinero». Pueden ser medio ciertas. Pero si las aceptas sin mirarlas, **deciden por ti**."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Muchas de tus reglas sobre el dinero las aprendiste sin darte cuenta, viendo a tu familia.",
+          "correcta": true,
+          "explicacion": "Se aprenden mirando, mucho antes de tener tu propio dinero."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "«Invertir es para ricos» es...",
+          "opciones": [
+            "Una verdad absoluta",
+            "Una creencia heredada que conviene cuestionar",
+            "Una ley",
+            "Un dato del INE"
+          ],
+          "correcta": 1,
+          "explicacion": "Es una frase heredada. Puede ser parcialmente cierta, pero conviene preguntarse si lo es y si te ayuda."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Las creencias que no examinas ___ por ti.",
+          "opciones": [
+            "mejoran",
+            "deciden",
+            "caducan"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo que no cuestionas guía tus decisiones sin que lo notes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cómo trabajarlas\nTres pasos. Uno: escribe frases sobre dinero que oías de pequeño. Dos: pregúntate *¿es verdad? ¿siempre? ¿me ayuda hoy?* Tres: reescríbelas con una versión más útil. No juzgamos a nadie, ni a tu familia ni a ti: entender de dónde vienen tus reglas es el primer paso para elegirlas."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos para trabajar una creencia.",
+          "pasos": [
+            "Escribe una frase que oías sobre el dinero",
+            "Pregúntate si es verdad y si te ayuda hoy",
+            "Reescríbela en una versión más útil",
+            "Observa si tus decisiones cambian"
+          ],
+          "explicacion": "Escribir la saca de la cabeza, preguntar la examina y reescribir te da una alternativa."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Cuál es el primer paso para cambiar una creencia limitante sobre el dinero?",
           "opciones": [
-            "Ponerla por escrito y cuestionar si es verdad y si te ayuda",
-            "Comprar un curso",
             "Ignorarla",
-            "Culpar a quien te la enseñó"
+            "Comprar un curso",
+            "Culpar a quien te la enseñó",
+            "Ponerla por escrito y cuestionar si es verdad y te ayuda"
+          ],
+          "correcta": 3,
+          "explicacion": "Por escrito puedes examinarla con calma antes de reescribirla."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Para cambiar una creencia hay que demostrar que tu familia se equivocaba.",
+          "correcta": false,
+          "explicacion": "No se trata de culpar. Se trata de entender de dónde viene y elegir si te sirve."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Ejemplos de reescritura\n«Invertir es para ricos» se convierte en «invertir es una habilidad que se aprende empezando poco a poco». «El dinero es sucio» pasa a «el dinero es una herramienta; lo que hago con él depende de mí». Fíjate: la frase nueva no promete nada, solo abre una puerta que antes estaba cerrada."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada creencia con una reescritura útil.",
+          "pares": [
+            [
+              "En casa no se habla de dinero",
+              "Puedo aprender a hablar de dinero con calma"
+            ],
+            [
+              "Invertir es para ricos",
+              "Es una habilidad que se aprende empezando poco a poco"
+            ],
+            [
+              "El dinero es sucio",
+              "Es una herramienta; el uso lo decido yo"
+            ]
+          ],
+          "explicacion": "Una buena reescritura no promete nada: es más realista y te deja avanzar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es una reescritura útil de «no soy bueno con los números»?",
+          "opciones": [
+            "Nunca lo seré",
+            "Los números me dan igual",
+            "Puedo aprender lo básico con ejemplos y práctica",
+            "Que lo hagan otros siempre"
+          ],
+          "correcta": 2,
+          "explicacion": "Pasa de una etiqueta fija a una acción posible."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Una buena reescritura es más útil y más ___.",
+          "opciones": [
+            "realista",
+            "dura",
+            "corta"
           ],
           "correcta": 0,
-          "explicacion": "Ponerla por escrito la saca de la cabeza y te permite examinarla con calma. Después puedes reescribirla de forma que te sirva."
+          "explicacion": "No se trata de pensar en positivo a la fuerza, sino de pensar con más precisión."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Heredar no es condenar\nTus creencias vienen de gente que quizá lo hizo lo mejor que supo con lo que tenía. Entender de dónde vienen no es culpar: es elegir. Algunas las conservarás («gasta con cabeza») y otras las cambiarás. Y no hace falta que tu familia cambie de opinión para que tú cambies la tuya."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Puedes conservar algunas creencias heredadas y cambiar otras.",
+          "correcta": true,
+          "explicacion": "No es todo o nada. Eliges qué te sirve."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es la actitud más útil ante lo que aprendiste en casa sobre el dinero?",
+          "opciones": [
+            "Entenderlo sin culpar y elegir qué conservas",
+            "Rechazarlo todo",
+            "Aceptarlo todo",
+            "No hablar nunca de ello"
+          ],
+          "correcta": 0,
+          "explicacion": "Entender sin culpar te da libertad para decidir."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Entender de dónde vienen tus reglas es el primer paso para ___ las.",
+          "opciones": [
+            "olvidar",
+            "copiar",
+            "elegir"
+          ],
+          "correcta": 2,
+          "explicacion": "Una vez que las ves, puedes elegirlas en lugar de que decidan por ti."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres repasos del caso de Ana y Marcos y de la inflación. Son preguntas cortas con cifras: coge la calculadora del móvil si hace falta, aunque casi todas se resuelven de cabeza. Después pasamos a la lección sobre redes sociales y presión social."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ana y Marcos cobran 1.500 € cada uno. ¿Qué cambió el resultado tras un año?",
+          "opciones": [
+            "El sueldo",
+            "La suerte",
+            "El tipo de trabajo",
+            "El orden: ahorrar primero"
+          ],
+          "correcta": 3,
+          "explicacion": "Mismo ingreso, distinto orden. Ana ahorra primero y gasta lo que queda."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ahorras 200 € al mes durante 6 meses. ¿Cuánto has apartado?",
+          "respuesta": 1200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "200 × 6 = 1.200 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con una inflación del 3 %, algo que hoy cuesta 200 € costará dentro de un año...",
+          "respuesta": 206,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "200 × 1,03 = 206 €."
         }
       ]
     },
     {
       "id": "m01-l11",
       "titulo": "Presión social, redes y comparación",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Lo que ves no es lo que hay\nLas redes enseñan viajes, relojes, coches y capturas de beneficios. No enseñan:\n\n→ Si eso se pagó con deuda.\n→ Si es un anuncio.\n→ Las pérdidas, los meses malos o lo que se quedó fuera de plano.\n\n**Comparar tu primera página con el capítulo 20 de otra persona siempre sale mal.**\n\n### Señales de alarma en contenido financiero\n→ Promesas de dinero rápido o \"sin esfuerzo\".\n→ Capturas de beneficios sin contexto ni fechas.\n→ Presión para decidir ya (\"solo quedan 3 plazas\").\n→ Nadie explica el riesgo, solo el premio.\n\n### Una regla útil\nSi alguien te promete rentabilidades altas y seguras, desconfía: **riesgo y rentabilidad van de la mano**. Volveremos a ello en el módulo de fraudes."
+          "md": "## Lo que ves no es lo que hay\nLas redes enseñan viajes, relojes y capturas de beneficios. No enseñan si se pagó con deuda, si es un anuncio, las pérdidas ni los meses malos. **Comparar tu primera página con el capítulo 20 de otra persona siempre sale mal.** Lo que ves es una selección, no la vida entera."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Una captura de beneficios no te dice si hubo pérdidas antes ni si es publicidad.",
+          "correcta": true,
+          "explicacion": "Una captura es un trozo recortado. Sin contexto no puedes saber qué hay detrás."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Un perfil muestra capturas de ganancias del 40 % en un mes sin hablar de riesgos. ¿Cuál es la lectura más prudente?",
+          "pregunta": "¿Qué suele faltar en el vídeo de alguien presumiendo de viaje?",
           "opciones": [
-            "Es una señal de alarma: falta contexto, riesgo y pérdidas",
-            "Hay que copiar sus operaciones ya",
-            "Es una oportunidad que no hay que perder",
-            "Seguro que es verdad si tiene muchos seguidores"
+            "Cómo lo pagó y qué deuda hay detrás",
+            "El destino",
+            "El hotel",
+            "La fecha del vuelo"
           ],
           "correcta": 0,
-          "explicacion": "Enseñar solo ganancias sin riesgos ni contexto es una señal de alarma clásica. Los seguidores no son una prueba de que algo sea cierto o adecuado para ti."
+          "explicacion": "Se enseña el viaje, pero no cómo se financió."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Compararte con lo que alguien enseña en redes es comparar tu primera página con su capítulo ___.",
+          "opciones": [
+            "1",
+            "5",
+            "20"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo que ves del otro es su mejor momento; lo tuyo es el principio."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Señales de alarma\nEn contenido financiero, desconfía de cuatro cosas: promesas de dinero rápido o «sin esfuerzo»; capturas sin contexto ni fechas; presión para decidir ya («solo quedan 3 plazas»); y que nadie explique el riesgo, solo el premio. Si ves dos o más, para y no entres. Siempre hay otra oportunidad, pero tu dinero perdido no vuelve."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada señal con su problema.",
+          "pares": [
+            [
+              "Dinero rápido sin esfuerzo",
+              "No existe dinero seguro, rápido y sin riesgo"
+            ],
+            [
+              "Solo quedan 3 plazas",
+              "Presión para que no pienses"
+            ],
+            [
+              "Capturas sin fecha",
+              "No puedes comprobar nada"
+            ]
+          ],
+          "explicacion": "Cada señal intenta que decidas sin comprobar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un perfil dice «solo quedan 3 plazas, decide hoy». ¿Qué haces?",
+          "opciones": [
+            "Entrar rápido para no perderlas",
+            "Preguntar si cabe en su grupo",
+            "Desconfiar: la urgencia es una señal de alarma",
+            "Mandar tu DNI para reservar"
+          ],
+          "correcta": 2,
+          "explicacion": "La prisa es una señal de alarma. Nunca des datos personales ni dinero bajo presión."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si un perfil tiene muchos seguidores, lo que cuenta es verdad.",
+          "correcta": false,
+          "explicacion": "Los seguidores no prueban nada. Se pueden comprar y no verifican lo que se afirma."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Riesgo y rentabilidad\nRegla útil: **riesgo y rentabilidad van de la mano**. Si alguien te promete una rentabilidad alta y segura, desconfía: lo alto no es seguro y lo seguro no es alto. Una captura de «+40 % en un mes» sin contexto no es una prueba: es la señal de un riesgo del que nadie habla."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un perfil muestra +40 % en un mes sin hablar de riesgos. ¿Cuál es la lectura más prudente?",
+          "opciones": [
+            "Copiar sus operaciones ya",
+            "Es una oportunidad que no hay que perder",
+            "Seguro que es verdad",
+            "Es una señal de alarma: falta contexto, riesgo y pérdidas"
+          ],
+          "correcta": 3,
+          "explicacion": "Enseñar solo ganancias, sin riesgos ni contexto, es una señal clásica."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Si alguien promete rentabilidad alta y ___, desconfía.",
+          "opciones": [
+            "segura",
+            "pequeña",
+            "lenta"
+          ],
+          "correcta": 0,
+          "explicacion": "Alta y segura a la vez no existe: riesgo y rentabilidad van de la mano."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Riesgo y rentabilidad van de la mano.",
+          "correcta": true,
+          "explicacion": "Mayor posibilidad de ganar suele implicar mayor posibilidad de perder."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué haces tú\nAntes de creerte algo financiero: ¿quién lo cuenta y qué gana con ello? ¿Explica el riesgo? ¿Hay fechas y datos que puedas comprobar? ¿Te mete prisa? Y recuerda que lo que sirve a otra persona no tiene por qué servirte a ti. Aquí no te decimos qué comprar: te damos criterios para decidir."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena tu filtro antes de creer un contenido financiero.",
+          "pasos": [
+            "¿Quién lo cuenta y qué gana?",
+            "¿Explica el riesgo?",
+            "¿Puedes comprobar fechas y datos?",
+            "¿Te mete prisa? Si sí, para"
+          ],
+          "explicacion": "Cuatro preguntas rápidas que te protegen de casi todo el contenido engañoso."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué pregunta ayuda más con un contenido financiero?",
+          "opciones": [
+            "¿Cuántos seguidores tiene?",
+            "¿Quién lo cuenta y qué gana con ello?",
+            "¿Está de moda?",
+            "¿Sale en muchos vídeos?"
+          ],
+          "correcta": 1,
+          "explicacion": "Conocer el interés de quien habla es lo primero. Los seguidores y las modas no son una prueba."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Antes de creer algo financiero comprueba quién lo cuenta y qué ___ con ello.",
+          "opciones": [
+            "opina",
+            "gana",
+            "piensa"
+          ],
+          "correcta": 1,
+          "explicacion": "El interés de quien habla condiciona lo que dice."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres repasos antes de salir: un sesgo que se activa en redes, un cálculo de patrimonio y otro de aportaciones. Si ves que un cálculo se te resiste, escribe los pasos en papel: primero lo que tienes, luego lo que debes, y resta. Casi siempre es así de sencillo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Todos tus amigos compran lo mismo y tú también, sin pensarlo. ¿Qué sesgo es?",
+          "opciones": [
+            "Anclaje",
+            "Presente",
+            "Efecto rebaño",
+            "Aversión a la pérdida"
+          ],
+          "correcta": 2,
+          "explicacion": "Hacer algo porque todos lo hacen es efecto rebaño."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tienes 700 € en cuenta, 100 € en efectivo y debes 250 €. ¿Cuál es tu patrimonio neto?",
+          "respuesta": 550,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "Activos: 700 + 100 = 800 €. Pasivos: 250 €. Patrimonio: 550 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportas 50 € al mes durante 2 años. ¿Cuánto has puesto tú?",
+          "respuesta": 1200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "50 × 12 × 2 = 1.200 €."
         }
       ]
     },
     {
       "id": "m01-l12",
       "titulo": "Reto: 7 días de registro de gastos",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "reto",
       "xp": 50,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Mira antes de cambiar\nNo cambies nada todavía. Esta semana solo **observas**. Mucha gente descubre que gasta en cosas que ni recordaba.\n\n### Cómo hacerlo fácil\n→ Usa las notas del móvil, una hoja de cálculo o la app de tu banco.\n→ Apunta cada gasto el mismo día, con importe y categoría (comida, transporte, ocio, otros).\n→ No hace falta que sea perfecto. Si se te olvida uno, apunta una estimación."
+          "md": "## Mira antes de cambiar\nEsta semana solo **observas**. No cambies nada todavía. Mucha gente descubre que gasta en cosas que ni recordaba. Usa las notas del móvil, una hoja o la app de tu banco. Apunta cada gasto el mismo día, con importe y categoría: comida, transporte, ocio y otros."
         },
         {
-          "tipo": "reto",
-          "enunciado": "Durante 7 días seguidos, apunta TODO lo que gastes, sin juzgarte ni cambiar tus hábitos.",
-          "accion": "Al terminar la semana, suma por categorías y marca con un círculo los 3 gastos que más te han sorprendido. Esos son tus candidatos a revisar en el módulo de presupuesto."
+          "tipo": "vf",
+          "afirmacion": "Durante la primera semana de registro no cambias hábitos: solo observas.",
+          "correcta": true,
+          "explicacion": "Si cambias a la vez que mides, no sabrás cuál era tu punto de partida real."
         },
         {
           "tipo": "quiz",
@@ -319,57 +2082,692 @@
           "opciones": [
             "Porque lo manda el banco",
             "Porque no sirve de nada registrar",
-            "Para medir tu gasto real y no uno idealizado",
-            "Porque cambiar es imposible"
+            "Porque cambiar es imposible",
+            "Para medir tu gasto real y no uno idealizado"
+          ],
+          "correcta": 3,
+          "explicacion": "Primero se observa; luego se decide qué ajustar."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Apuntas cada gasto el ___ día.",
+          "opciones": [
+            "mismo",
+            "último",
+            "siguiente"
+          ],
+          "correcta": 0,
+          "explicacion": "Apuntarlo el mismo día evita que se te olviden y te da datos fiables."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Categorías simples\nUsa pocas: comida, transporte, ocio y otros. Si no sabes dónde va algo, va a «otros». Ejemplo: lunes, bocadillo de 3,50 €; martes, 6 €; miércoles, 4,50 €; viernes, 12 € de comida fuera. Al final de la semana sumas por categoría. Si olvidas un gasto, apunta una estimación: es mejor aproximado que vacío."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Comida de la semana: 3,50 € + 6 € + 4,50 € + 12 €. ¿Cuánto suma?",
+          "respuesta": 26,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "3,50 + 6 + 4,50 + 12 = 26 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ocio de la semana: un cine de 8,50 € y una entrada de 12 €. ¿Cuánto suma?",
+          "respuesta": 20.5,
+          "tolerancia": 0.01,
+          "unidad": "€",
+          "explicacion": "8,50 + 12 = 20,50 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Se te olvidó apuntar un café. ¿Qué haces?",
+          "opciones": [
+            "Dejas el registro",
+            "Apuntas una estimación",
+            "Empiezas de nuevo la semana",
+            "Lo ignoras porque era poco"
+          ],
+          "correcta": 1,
+          "explicacion": "Mejor un registro aproximado que ninguno. La constancia pesa más que la precisión."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Lo que buscas\nAl cerrar la semana, marca con un círculo **los 3 gastos que más te sorprendieron**. No los juzgues. Pueden ser los que más pesan o los que ni recordabas. Esos son tus candidatos a revisar en el módulo de presupuesto. Mira también cuánto fue necesidad y cuánto ocio: ahí está la información útil."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Durante 7 días seguidos, apunta TODO lo que gastes, sin juzgarte ni cambiar tus hábitos.",
+          "accion": "Al terminar la semana, suma por categorías y marca con un círculo los 3 gastos que más te han sorprendido. Esos son tus candidatos a revisar en el módulo de presupuesto."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Los 3 gastos que más te sorprenden hay que eliminarlos.",
+          "correcta": false,
+          "explicacion": "Son candidatos a revisar, no a eliminar. Decides tú si merecen la pena."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada paso del registro con su descripción.",
+          "pares": [
+            [
+              "Apuntar",
+              "Cada gasto el mismo día, con importe y categoría"
+            ],
+            [
+              "Sumar",
+              "Total por categoría al terminar la semana"
+            ],
+            [
+              "Marcar",
+              "Los 3 gastos que más te sorprendieron"
+            ]
+          ],
+          "explicacion": "Apuntar, sumar y marcar: tres pasos y ningún cambio de hábitos."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Marcas con un círculo los 3 gastos que más te ___.",
+          "opciones": [
+            "cuestan",
+            "cansan",
+            "sorprenden"
           ],
           "correcta": 2,
-          "explicacion": "Si cambias a la vez que mides, no sabrás cuál era tu punto de partida. Primero se observa, luego se decide qué ajustar."
+          "explicacion": "Los que sorprenden suelen ser los que no habías elegido conscientemente."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Hazlo fácil\nPon una alarma a las 21:00: «¿qué gasté hoy?». Revisa la app de tu banco, que ya guarda los pagos con tarjeta y Bizum. Eso lo apuntas en un minuto. El efectivo lo apuntas tú de memoria. Si fallas un día, no pasa nada: sigue al día siguiente, sin culpa y sin empezar de cero."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena la rutina diaria del registro.",
+          "pasos": [
+            "A las 21:00 suena la alarma",
+            "Abres la app del banco y miras los pagos",
+            "Apuntas el efectivo que recuerdes, todo con su categoría"
+          ],
+          "explicacion": "Una rutina de dos minutos a la misma hora es la que se sostiene."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un día se te olvida el registro. ¿Qué haces?",
+          "opciones": [
+            "Sigues al día siguiente sin culpa",
+            "Abandonas",
+            "Borras todo",
+            "Empiezas desde cero"
+          ],
+          "correcta": 0,
+          "explicacion": "Un día perdido no arruina la semana. Retomar sin culpa es la clave."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Una pequeña alarma diaria te ayuda a sostener el hábito del registro.",
+          "correcta": true,
+          "explicacion": "Un recordatorio fijo convierte la acción en rutina."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres preguntas de lecciones anteriores: el caso de Ana y Marcos, los gastos hormiga y las creencias heredadas. Recuerda que el registro de esta semana no tiene nota: sirve para que, cuando llegue el módulo de presupuesto, trabajes con datos reales y no con impresiones."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es la lección del caso de Ana y Marcos?",
+          "opciones": [
+            "El que más gana ahorra más",
+            "Hay que privarse de todo",
+            "El orden: ahorrar primero y gastar lo que queda",
+            "Ahorrar solo si sobra"
+          ],
+          "correcta": 2,
+          "explicacion": "Con el mismo sueldo, el orden cambia el resultado."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Los gastos hormiga se ven registrándolos, sin ___.",
+          "opciones": [
+            "tiempo",
+            "culpa",
+            "móvil"
+          ],
+          "correcta": 1,
+          "explicacion": "Consciencia, no sacrificio ni culpa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué te aporta reescribir una creencia heredada sobre el dinero?",
+          "opciones": [
+            "Más dinero al instante",
+            "Una versión más útil para tus decisiones",
+            "Que tu familia cambie",
+            "Nada"
+          ],
+          "correcta": 1,
+          "explicacion": "Te permite decidir con más libertad, sin que una frase antigua mande por ti."
         }
       ]
     },
     {
       "id": "m01-l13",
       "titulo": "Págate a ti primero",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El hábito que más pesa\n**Págate a ti primero** significa apartar tu ahorro **antes** de gastar, como si fuera una factura más: la factura que te debes a ti.\n\n### Cómo se hace en la práctica\n1. Si tienes 18 años o más, abre una cuenta separada de la del día a día (sin comisiones; ya veremos cómo elegirla en el módulo de cuentas). Si tienes 16 o 17, pídele a tu madre, padre o tutor que lo haga contigo, o usa una hucha o un sobre aparte hasta cumplir 18.\n2. Programa una **transferencia periódica** el día que cobras o recibes el dinero.\n3. Empieza con una cantidad que te resulte casi ridícula. **Con 20 o 50 € al mes ya cuenta**.\n4. Súbela cuando suba tu ingreso.\n\n### Por qué funciona\n→ Quitas la decisión diaria: el ahorro ocurre solo.\n→ Lo que no ves, no lo gastas.\n→ Construyes **identidad**: dejas de ser alguien que \"intenta ahorrar\" y pasas a ser alguien que ahorra.\n\n### Un matiz\nSi tienes deudas caras o necesitas todo tu dinero para llegar a fin de mes, empieza con lo mínimo y revisa tu presupuesto (módulo 2). No hay una cifra correcta para todos."
+          "md": "## El hábito que más pesa\n**Págate a ti primero** es apartar tu ahorro **antes** de gastar, como si fuera una factura más: la que te debes a ti. Si cobras 1.200 € y programas 60 € el día de cobro, tu ahorro ya ocurrió. Con lo que queda, 1.140 €, vives el mes sin pensar en ello."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Cobras 1.200 € y te pagas 60 € primero. ¿Con cuánto vives el resto del mes?",
+          "respuesta": 1140,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.200 − 60 = 1.140 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Págate a ti primero consiste en ahorrar antes de gastar.",
+          "correcta": true,
+          "explicacion": "El ahorro es la primera factura del mes, no lo que sobra al final."
         },
         {
           "tipo": "quiz",
-          "pregunta": "¿Cuál es la clave del método \"págate a ti primero\"?",
+          "pregunta": "¿Cuál es la clave del método «págate a ti primero»?",
           "opciones": [
-            "Apartar el ahorro automáticamente antes de gastar",
+            "Ahorrar solo lo que sobra",
             "Ahorrar únicamente cuando tienes mucho",
-            "Ahorrar solo lo que sobra a fin de mes",
-            "Ahorrar en efectivo en casa"
+            "Apartar el ahorro automáticamente antes de gastar",
+            "Guardar efectivo en casa"
+          ],
+          "correcta": 2,
+          "explicacion": "Se automatiza el día de cobro, de modo que no depende de lo que sobre ni de tu fuerza de voluntad."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cómo se hace\nSi tienes 18 años o más, abre una cuenta separada de la del día a día (en el módulo de cuentas verás los criterios para elegirla). Si tienes 16 o 17, hazlo con tu madre, padre o tutor, o usa una hucha o un sobre hasta cumplir 18. Programa una transferencia periódica el día de cobro y empieza con una cifra casi ridícula: con 20 o 50 € al mes ya cuenta."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos para montar tu hábito.",
+          "pasos": [
+            "Decides una cantidad pequeña",
+            "Eliges tu cuenta separada o tu hucha",
+            "Programas la transferencia el día de cobro",
+            "Subes la cantidad cuando sube tu ingreso"
+          ],
+          "explicacion": "Primero la cifra, luego dónde, después automatizas y, al final, la subes cuando puedas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 17 años y quieres empezar a ahorrar. ¿Qué opción es adecuada?",
+          "opciones": [
+            "Abrir una cuenta en cualquier app a tu nombre",
+            "Una hucha o sobre, o una cuenta con tu madre, padre o tutor",
+            "Pedir un préstamo",
+            "Esperar a los 30"
+          ],
+          "correcta": 1,
+          "explicacion": "A los 16 o 17, con tutor o con hucha o sobre. A partir de los 18 puedes abrir tu propia cuenta."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Hay que empezar con una cifra grande para que el hábito cuente.",
+          "correcta": false,
+          "explicacion": "Con 20 o 50 € ya cuenta. Lo importante es que el hábito exista."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Por qué funciona\nQuitas la decisión diaria: el ahorro ocurre solo. Lo que no ves, no lo gastas. Y construyes **identidad**: dejas de ser alguien que intenta ahorrar y pasas a ser alguien que ahorra. Con 50 € al mes son 600 € en un año; con 100 € al mes, 1.200 €. Pequeñas cifras, hábito sólido."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportas 100 € al mes durante 12 meses. ¿Cuánto has apartado?",
+          "respuesta": 1200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "100 × 12 = 1.200 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Lo que no ves, no lo ___.",
+          "opciones": [
+            "ahorras",
+            "pierdes",
+            "gastas"
+          ],
+          "correcta": 2,
+          "explicacion": "Al apartarlo el día de cobro, ese dinero deja de estar a mano."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué ayuda automatizar el ahorro?",
+          "opciones": [
+            "Porque el banco paga más",
+            "Porque ahorras sin gastar nunca",
+            "Porque no necesitas presupuesto",
+            "Porque quitas la decisión diaria y no dependes de la fuerza de voluntad"
+          ],
+          "correcta": 3,
+          "explicacion": "La fuerza de voluntad se agota; un sistema automático no."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un matiz honesto\nSi tienes deudas caras o necesitas todo tu dinero para llegar a fin de mes, empieza con lo mínimo, incluso 5 €, y revisa tu presupuesto en el módulo 2. No hay una cifra correcta para todos. Lo importante es que el hábito exista: mejor 10 € cada mes que 200 € un mes y nada en los siguientes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si vas justo, puedes empezar con una cantidad mínima: lo importante es el hábito.",
+          "correcta": true,
+          "explicacion": "Un hábito pequeño y constante vale más que uno grande que se abandona."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué ayuda más a sostener el ahorro?",
+          "opciones": [
+            "10 € cada mes",
+            "200 € un mes y nada los siguientes",
+            "Esperar al mes ideal",
+            "Ahorrar solo en vacaciones"
           ],
           "correcta": 0,
-          "explicacion": "Se automatiza la transferencia el día de cobro, de modo que el ahorro no depende de lo que sobre ni de tu fuerza de voluntad."
+          "explicacion": "La constancia pesa más que la cantidad."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Mejor una cantidad pequeña y ___ que una grande y esporádica.",
+          "opciones": [
+            "constante",
+            "rara",
+            "oculta"
+          ],
+          "correcta": 0,
+          "explicacion": "El hábito se sostiene con repetición."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres repasos para fijar lo aprendido: la ecuación del ahorro, lo que haces durante el registro de gastos y los conceptos que ya manejas. Si te sale a la primera, estupendo. Si no, repasa y vuelve a intentarlo: el objetivo es que se quede, no que salga perfecto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingreso − gasto = ?",
+          "opciones": [
+            "Ahorro",
+            "Patrimonio",
+            "Pasivo",
+            "Inflación"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo que entra menos lo que sale es tu ahorro del mes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué haces durante los 7 días de registro de gastos?",
+          "opciones": [
+            "Cambias hábitos para gastar menos",
+            "Solo observas y apuntas",
+            "Dejas de gastar",
+            "Borras lo pequeño"
+          ],
+          "correcta": 1,
+          "explicacion": "Observas sin cambiar nada para ver tu gasto real."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada concepto con su definición.",
+          "pares": [
+            [
+              "Págate a ti primero",
+              "Apartar el ahorro antes de gastar"
+            ],
+            [
+              "Gasto hormiga",
+              "Pequeño gasto repetido que no notas"
+            ],
+            [
+              "Patrimonio neto",
+              "Activos menos pasivos"
+            ]
+          ],
+          "explicacion": "Tres ideas que ya forman parte de tu caja de herramientas."
         }
       ]
     },
     {
       "id": "m01-l14",
       "titulo": "Práctica: tu primer reparto 50/30/20",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "practica",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Un reparto sencillo para empezar\nLa regla **50/30/20** reparte tu ingreso neto mensual en tres bolsas:\n\n→ **50 %** necesidades (alquiler, comida, transporte, facturas).\n→ **30 %** deseos (ocio, ropa, suscripciones, viajes).\n→ **20 %** ahorro y deuda extra.\n\nEs una **guía de partida**, no una ley: si vives con tu familia, tu 50 % de necesidades será mucho menor, y si pagas alquiler en una ciudad cara, será mayor. Lo importante es tener un punto de referencia.\n\n### Ejercicio\nIntroduce tu ingreso neto mensual (o uno realista) en la calculadora y compara con lo que viste en tu registro de gastos. El módulo 2 se dedica entero a ajustarlo a tu caso."
+          "md": "## Tres bolsas\nLa regla **50/30/20** reparte tu ingreso neto mensual: **50 %** necesidades (alquiler, comida, transporte, facturas), **30 %** deseos (ocio, ropa, suscripciones) y **20 %** ahorro y deuda extra. Con 1.000 € netos son 500 €, 300 € y 200 €. Es una guía de partida, no una ley."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con un ingreso neto de 1.000 € al mes, ¿cuánto va a ahorro (20 %)?",
+          "respuesta": 200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "20 % de 1.000 € = 200 €."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada porcentaje con su bolsa.",
+          "pares": [
+            [
+              "50 %",
+              "Necesidades"
+            ],
+            [
+              "30 %",
+              "Deseos"
+            ],
+            [
+              "20 %",
+              "Ahorro y deuda extra"
+            ]
+          ],
+          "explicacion": "La mitad para lo imprescindible, casi un tercio para lo que disfrutas y un quinto para tu futuro."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 1.000 € netos, ¿cuánto iría a deseos según la regla 50/30/20?",
+          "opciones": [
+            "200 €",
+            "300 €",
+            "500 €",
+            "100 €"
+          ],
+          "correcta": 1,
+          "explicacion": "El 30 % de 1.000 € son 300 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Con otro ingreso\nCon 1.400 € netos: necesidades 700 €, deseos 420 € y ahorro 280 €. Para calcular, multiplica por 0,5, 0,3 o 0,2. Comprueba siempre que suman el 100 %: 50 + 30 + 20. Ahora usa la calculadora con tus datos o con un ingreso realista y compara con lo que viste en tu registro de gastos."
         },
         {
           "tipo": "calculadora",
           "id": "50-30-20"
         },
         {
+          "tipo": "numero",
+          "pregunta": "Con 1.400 € netos al mes, ¿cuánto son las necesidades (50 %)?",
+          "respuesta": 700,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.400 × 0,5 = 700 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con 1.400 € netos al mes, ¿cuánto es el ahorro (20 %)?",
+          "respuesta": 280,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.400 × 0,2 = 280 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Los tres porcentajes de la regla suman el 100 % del ingreso neto.",
+          "correcta": true,
+          "explicacion": "50 + 30 + 20 = 100. No queda nada sin repartir."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Una guía, no una ley\nSi vives con tu familia, tus necesidades serán mucho menos del 50 % y podrás llevar más a ahorro. Si pagas alquiler en una ciudad cara, serán más y el 20 % costará. Si hoy no llegas, empieza por un 5 % y sube poco a poco. Lo importante es tener una referencia."
+        },
+        {
           "tipo": "quiz",
-          "pregunta": "Con unos ingresos netos de 1.000 € al mes, ¿cuánto iría a ahorro según la regla 50/30/20?",
+          "pregunta": "Vives con tu familia y tus necesidades son el 25 % de tu ingreso. ¿Qué lectura es más útil?",
+          "opciones": [
+            "La regla se adapta: puedes llevar más a ahorro o a deseos",
+            "La regla no sirve",
+            "Tienes que ahorrar el 20 % exacto",
+            "Debes gastar el 50 % en necesidades"
+          ],
+          "correcta": 0,
+          "explicacion": "Es una guía de partida. Puedes ajustar los porcentajes a tu situación."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "La regla 50/30/20 es una guía de ___, no una ley.",
+          "opciones": [
+            "partida",
+            "llegada",
+            "gasto"
+          ],
+          "correcta": 0,
+          "explicacion": "Te da una referencia para empezar, no una norma."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si no llegas al 20 % de ahorro, la regla no vale para ti.",
+          "correcta": false,
+          "explicacion": "Empiezas con lo que puedas, por ejemplo un 5 %, y subes poco a poco."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Neto, no bruto\nLa regla se aplica al ingreso **neto**: lo que llega a tu cuenta, no el bruto del contrato. Si tus ingresos varían, usa una media prudente de los últimos meses. Y compara con tu registro de 7 días: ¿cuánto fue necesidad y cuánto deseo? Ahí verás dónde se te va el dinero."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos para aplicar la regla.",
+          "pasos": [
+            "Calcula tu ingreso neto",
+            "Multiplica por 0,5, 0,3 y 0,2",
+            "Compara con tu registro de gastos",
+            "Ajusta lo que no cuadra"
+          ],
+          "explicacion": "Primero la base, luego el reparto, después la comparación y al final el ajuste."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tu contrato dice 1.500 € brutos y te llegan 1.250 € a la cuenta. ¿Sobre qué calculas el 50/30/20?",
+          "opciones": [
+            "Sobre 1.500 €",
+            "Sobre la media del bruto",
+            "Sobre 1.250 €, lo que llega a tu cuenta",
+            "Sobre 2.000 €"
+          ],
+          "correcta": 2,
+          "explicacion": "La regla trabaja con lo que realmente puedes repartir: el neto."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "La regla se aplica al ingreso ___, no al bruto.",
+          "opciones": [
+            "anual",
+            "neto",
+            "medio"
+          ],
+          "correcta": 1,
+          "explicacion": "Neto es lo que llega a tu cuenta."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres repasos antes de pasar a los objetivos: cuándo se hace la transferencia en págate a ti primero, qué haces durante la semana de registro y por qué el ahorro de un 5 % ya cuenta. La regla 50/30/20 es el mapa; el hábito, el camino."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuándo se hace la transferencia de ahorro con «págate a ti primero»?",
+          "opciones": [
+            "A fin de mes",
+            "Cuando sobra",
+            "Cuando hay oferta",
+            "El día que cobras"
+          ],
+          "correcta": 3,
+          "explicacion": "El mismo día de cobro, antes de gastar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué es lo primero que haces durante el registro de gastos de 7 días?",
+          "opciones": [
+            "Cambiar tus hábitos",
+            "Observar y apuntar sin juzgar",
+            "Dejar de gastar",
+            "Eliminar lo pequeño"
+          ],
+          "correcta": 1,
+          "explicacion": "Primero se observa; luego se decide qué ajustar."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Ahorrar un 5 % de 1.200 € netos son 60 € al mes y ya es un buen comienzo.",
+          "correcta": true,
+          "explicacion": "5 % de 1.200 € = 60 €. Un comienzo pequeño y constante vale más que uno grande que se abandona."
+        }
+      ]
+    },
+    {
+      "id": "m01-l15",
+      "titulo": "Objetivos de dinero que sí se cumplen",
+      "minutos": 11,
+      "tipo": "leccion",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## «Quiero ahorrar más» no es un objetivo\nUn objetivo útil es **concreto, medible y con fecha**. Por ejemplo: «Quiero tener 600 € en mi cuenta de ahorro el 30 de junio, apartando 100 € al mes». Fíjate: sabes qué, cuánto, cuándo y cómo. Así puedes saber, cada mes, si vas bien o mal."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "«Quiero ahorrar más» es un buen objetivo porque es positivo.",
+          "correcta": false,
+          "explicacion": "No es concreto, ni medible, ni tiene fecha: no sabrás si lo has cumplido."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estos objetivos está bien formulado?",
+          "opciones": [
+            "Tener 600 € el 30 de junio apartando 100 € al mes",
+            "Ahorrar bastante este año",
+            "Gastar menos",
+            "Mejorar mis finanzas"
+          ],
+          "correcta": 0,
+          "explicacion": "Dice qué, cuánto, cuándo y cómo. Los demás son demasiado vagos para medirse."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un objetivo útil es concreto, medible y con ___.",
+          "opciones": [
+            "motivación",
+            "fecha",
+            "suerte"
+          ],
+          "correcta": 1,
+          "explicacion": "Sin fecha no hay seguimiento: «algún día» nunca llega."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Receta de cuatro pasos\n**Qué**: para qué es (viaje, portátil, fondo de emergencia). **Cuánto**: la cifra exacta. **Cuándo**: la fecha límite. **Cómo**: cuánto apartas cada mes. Fórmula: aportación mensual = cantidad objetivo ÷ número de meses. Por ejemplo, 1.200 € en 8 meses son 150 € al mes."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena la receta de cuatro pasos.",
+          "pasos": [
+            "Qué: para qué es",
+            "Cuánto: la cifra exacta",
+            "Cuándo: la fecha límite",
+            "Cómo: cuánto apartas cada mes"
+          ],
+          "explicacion": "Empiezas por el propósito, sigues con la cifra y la fecha, y acabas con el plan mensual."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres 1.200 € en 8 meses. ¿Cuánto apartas cada mes?",
+          "respuesta": 150,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.200 ÷ 8 = 150 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Quieres juntar 900 € en 6 meses para un viaje. ¿Cuánto debes apartar cada mes?",
+          "opciones": [
+            "300 €",
+            "100 €",
+            "180 €",
+            "150 €"
+          ],
+          "correcta": 3,
+          "explicacion": "900 ÷ 6 = 150 € al mes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Más ejemplos\nPortátil de 720 € en 9 meses: 80 € al mes. Viaje de 450 € en 5 meses: 90 € al mes. Si la cifra mensual te agobia, tienes dos palancas: alargar la fecha o bajar el importe. Lo que no haces es tirar el objetivo. Ajustar es parte del plan, no un fracaso."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres un portátil de 720 € en 9 meses. ¿Cuánto apartas cada mes?",
+          "respuesta": 80,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "720 ÷ 9 = 80 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Quieres un viaje de 450 € en 5 meses. ¿Cuánto apartas cada mes?",
+          "opciones": [
+            "50 €",
+            "90 €",
+            "100 €",
+            "45 €"
+          ],
+          "correcta": 1,
+          "explicacion": "450 ÷ 5 = 90 € al mes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si no llegas a la cuota mensual, puedes alargar la fecha o bajar el importe.",
+          "correcta": true,
+          "explicacion": "Ajustar el plan es parte del proceso. Lo importante es seguir."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tres consejos\nPocos objetivos a la vez: uno o dos. Ponles nombre en la cuenta separada («Viaje junio»). Y revísalos una vez al mes: si no llegas, ajusta la fecha o la cifra, no te rindas. Si uno de tus objetivos es un fondo de emergencia, ese va primero: viene antes que el viaje."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Revisas tus objetivos una vez al ___.",
+          "opciones": [
+            "año",
+            "día",
+            "mes"
+          ],
+          "correcta": 2,
+          "explicacion": "Una revisión mensual te permite ajustar a tiempo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 5 objetivos a la vez. ¿Qué es más recomendable?",
+          "opciones": [
+            "Mantener los 5",
+            "Dejarlos todos",
+            "Quedarte con uno o dos",
+            "Cambiar de objetivo cada semana"
+          ],
+          "correcta": 2,
+          "explicacion": "Pocos objetivos a la vez se cumplen mejor."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si un mes no llegas a tu cuota, lo mejor es abandonar el objetivo.",
+          "correcta": false,
+          "explicacion": "Se ajusta, no se abandona."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Repaso\nTres repasos para cerrar la lección: la regla 50/30/20 con 1.000 €, el momento en que ahorras con «págate a ti primero» y los conceptos clave del registro de gastos. En la siguiente lección repasamos todo el módulo y eliges tu compromiso."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 1.000 € netos, ¿cuánto va a ahorro según la regla 50/30/20?",
           "opciones": [
             "100 €",
             "200 €",
@@ -377,45 +2775,195 @@
             "500 €"
           ],
           "correcta": 1,
-          "explicacion": "El 20 % de 1.000 € son 200 €. Es una referencia: si hoy no llegas, empieza con menos y sube poco a poco."
-        }
-      ]
-    },
-    {
-      "id": "m01-l15",
-      "titulo": "Objetivos de dinero que sí se cumplen",
-      "minutos": 15,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## \"Quiero ahorrar más\" no es un objetivo\nUn objetivo útil es **concreto, medible y con fecha**:\n\n❌ \"Quiero ahorrar más.\"\n✅ \"Quiero tener 600 € en mi cuenta de ahorro el 30 de junio, apartando 100 € al mes.\"\n\n### Receta de cuatro pasos\n1. **Qué**: ¿para qué es? (un fondo de emergencia, un viaje, un portátil).\n2. **Cuánto**: la cifra exacta.\n3. **Cuándo**: la fecha límite.\n4. **Cómo**: cuánto apartas cada mes (cuánto / meses).\n\n### Fórmula rápida\n**Aportación mensual = cantidad objetivo ÷ número de meses.** Por ejemplo, 1.200 € en 8 meses son 150 € al mes.\n\n### Tres consejos\n→ Pocos objetivos a la vez (uno o dos).\n→ Ponles nombre en la cuenta separada.\n→ Revísalos una vez al mes: si no llegas, ajusta la fecha o la cifra, no te rindas."
+          "explicacion": "El 20 % de 1.000 € son 200 €."
         },
         {
-          "tipo": "quiz",
-          "pregunta": "Quieres juntar 900 € en 6 meses para un viaje. ¿Cuánto debes apartar cada mes?",
+          "tipo": "huecos",
+          "frase": "En «págate a ti primero», ahorras antes de ___.",
           "opciones": [
-            "300 €",
-            "150 €",
-            "180 €",
-            "100 €"
+            "gastar",
+            "cobrar",
+            "ahorrar"
           ],
-          "correcta": 1,
-          "explicacion": "900 € ÷ 6 meses = 150 € al mes. Si no puedes con esa cifra, ajusta el plazo o el importe del objetivo."
+          "correcta": 0,
+          "explicacion": "El ahorro va antes que el gasto."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada concepto con su significado.",
+          "pares": [
+            [
+              "Registro de 7 días",
+              "Observar sin cambiar nada"
+            ],
+            [
+              "Neto",
+              "Lo que llega a tu cuenta"
+            ],
+            [
+              "Objetivo",
+              "Qué, cuánto, cuándo y cómo"
+            ]
+          ],
+          "explicacion": "Tres ideas del módulo que ya sabes usar."
         }
       ]
     },
     {
       "id": "m01-l16",
       "titulo": "Repaso y compromiso del módulo 1",
-      "minutos": 15,
+      "minutos": 11,
       "tipo": "reto",
       "xp": 40,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Lo que ya sabes\n→ El dinero es una herramienta; la inflación le quita poder de compra con el tiempo.\n→ Patrimonio neto = activos − pasivos, y ya tienes tu foto de partida.\n→ Tu cerebro tiene sesgos previsibles: se combaten con sistemas, no con fuerza de voluntad.\n→ Los gastos hormiga se ven registrándolos, sin culpa.\n→ Págate a ti primero y automatiza.\n→ Un objetivo bueno es concreto, medible y con fecha.\n\n## Lo que viene\nEn el módulo 2 conviertes tu registro de gastos en un **presupuesto que puedas cumplir**, sin hojas de cálculo infinitas."
+          "md": "## Lo que ya sabes\n→ El dinero es una herramienta; la inflación le quita poder de compra.\n→ Patrimonio neto = activos − pasivos.\n→ Tu cerebro tiene sesgos: se combaten con sistemas.\n→ Los gastos hormiga se ven registrándolos.\n→ Págate a ti primero.\n→ Un objetivo es concreto, medible y con fecha.\nVamos a repasarlo todo con preguntas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Pagas un café con Bizum. ¿Qué función del dinero usas?",
+          "opciones": [
+            "Reserva de valor",
+            "Unidad de medida",
+            "Garantía de precio",
+            "Medio de pago"
+          ],
+          "correcta": 3,
+          "explicacion": "Pagar es la función de medio de pago."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con una inflación del 3 %, 1.000 € guardados un año valen 1.030 €.",
+          "correcta": false,
+          "explicacion": "Siguen siendo 1.000 €, pero compran menos porque los precios han subido."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con una inflación del 3 %, algo que hoy cuesta 40 € costará dentro de un año...",
+          "opciones": [
+            "40 €",
+            "41,20 €",
+            "43 €",
+            "37 €"
+          ],
+          "correcta": 1,
+          "explicacion": "40 × 1,03 = 41,20 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Patrimonio y ahorro\nMarta ingresa 1.100 € al mes y gasta 940 €. Tiene 700 € en la cuenta, 100 € en efectivo y debe 150 €. Su ahorro del mes es 1.100 − 940 = 160 €. Su patrimonio neto es 700 + 100 − 150 = 650 €. Mismo método de siempre: sumar lo que tienes, sumar lo que debes y restar."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Marta ingresa 1.100 € y gasta 940 €. ¿Cuánto ahorra al mes?",
+          "respuesta": 160,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.100 − 940 = 160 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Marta tiene 700 € en cuenta, 100 € en efectivo y debe 150 €. ¿Cuál es su patrimonio neto?",
+          "respuesta": 650,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "Activos: 800 €. Pasivos: 150 €. Patrimonio: 650 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Los 150 € que Marta debe son un...",
+          "opciones": [
+            "Activo",
+            "Ingreso",
+            "Pasivo",
+            "Ahorro"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo que debes es un pasivo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cabeza y hábitos\nUn cartel «antes 120 €, ahora 70 €» es un ancla. Que todos compren algo es efecto rebaño. 3 € al día son 1.080 € al año si no los miras. Y todo se vence mejor con sistemas que con fuerza de voluntad: esperar 48 horas, automatizar el ahorro y decidir antes de entrar a la tienda."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada sesgo con su descripción.",
+          "pares": [
+            [
+              "Anclaje",
+              "Un precio tachado que condiciona lo que te parece barato"
+            ],
+            [
+              "Efecto rebaño",
+              "Hacer algo porque todos lo hacen"
+            ],
+            [
+              "Sesgo del presente",
+              "Preferir 50 € hoy a 80 € en un año"
+            ],
+            [
+              "Contabilidad mental",
+              "Tratar distinto el dinero según de dónde viene"
+            ]
+          ],
+          "explicacion": "Cuatro sesgos que ya reconoces."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Los sesgos se vencen con sistemas, no con fuerza de ___.",
+          "opciones": [
+            "suerte",
+            "ahorro",
+            "voluntad"
+          ],
+          "correcta": 2,
+          "explicacion": "La fuerza de voluntad se agota; los sistemas siguen funcionando."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué haces durante los 7 días de registro?",
+          "opciones": [
+            "Observar y apuntar sin cambiar nada",
+            "Gastar lo mínimo",
+            "Dejar de usar la tarjeta",
+            "Apuntar solo los gastos grandes"
+          ],
+          "correcta": 0,
+          "explicacion": "Observas para ver tu gasto real."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Hábito y objetivo\nPágate a ti primero: transferencia el día de cobro, aunque sean 20 €. Referencia 50/30/20 sobre el neto: con 1.000 € son 500, 300 y 200. Objetivo con qué, cuánto, cuándo y cómo: 900 € en 6 meses son 150 € al mes. Ahora tu compromiso de esta semana: uno solo, pequeño."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el sistema completo de un mes.",
+          "pasos": [
+            "Cobras",
+            "Se aparta tu ahorro automático",
+            "Pagas necesidades y deseos con lo que queda",
+            "Revisas tu objetivo a final de mes"
+          ],
+          "explicacion": "Primero ahorras, luego gastas con lo que queda, y al final revisas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres 900 € en 6 meses. ¿Cuánto apartas cada mes?",
+          "respuesta": 150,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "900 ÷ 6 = 150 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con 1.000 € netos, la regla 50/30/20 deja 200 € para ahorro.",
+          "correcta": true,
+          "explicacion": "El 20 % de 1.000 € son 200 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tu compromiso\nElige un único paso para esta semana. Mejor pequeño y cumplido que grande y olvidado. Anota la fecha y vuelve a mirarlo en 7 días. Con este módulo ya sabes ordenar tu dinero; en el siguiente lo conviertes en un presupuesto que puedas cumplir, sin hojas de cálculo infinitas."
         },
         {
           "tipo": "reto",
@@ -424,15 +2972,37 @@
         },
         {
           "tipo": "quiz",
-          "pregunta": "¿Cuál de estas afirmaciones resume mejor el módulo?",
+          "pregunta": "¿Qué afirmación resume mejor el módulo?",
           "opciones": [
-            "Hay que ganar mucho para empezar a ahorrar",
-            "Los gastos hormiga hay que eliminarlos todos",
+            "Hay que ganar mucho para empezar",
             "Los hábitos pequeños y automáticos pesan más que la fuerza de voluntad",
-            "Invertir es lo primero que hay que hacer"
+            "Invertir es lo primero que hay que hacer",
+            "Los gastos hormiga hay que eliminarlos todos"
           ],
-          "correcta": 2,
-          "explicacion": "Un hábito automático y pequeño se sostiene en el tiempo; la fuerza de voluntad se agota. Primero se ordena el dinero, luego se piensa en invertir."
+          "correcta": 1,
+          "explicacion": "Un hábito pequeño y automático se sostiene; la fuerza de voluntad se agota. Primero se ordena el dinero."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un objetivo bueno es concreto, medible y con ___.",
+          "opciones": [
+            "fecha",
+            "prisa",
+            "suerte"
+          ],
+          "correcta": 0,
+          "explicacion": "Sin fecha, no hay seguimiento posible."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "En «págate a ti primero», transfieres el día de ___.",
+          "opciones": [
+            "pago",
+            "cobro",
+            "compra"
+          ],
+          "correcta": 1,
+          "explicacion": "El día de cobro, antes de gastar."
         }
       ]
     }
