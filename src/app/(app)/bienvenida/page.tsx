@@ -3,7 +3,6 @@ import { redirect } from "next/navigation";
 import { BookOpen, Flame, Star, Smartphone, Mail } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import InstalarApp from "@/components/InstalarApp";
-import { NEWSLETTER_SUSCRIPCION } from "@/lib/newsletter";
 
 /** Pantalla de bienvenida tras el registro (sustituye al correo de bienvenida mientras no haya dominio propio). */
 export default async function BienvenidaPage() {
@@ -60,10 +59,9 @@ export default async function BienvenidaPage() {
         <p className="text-xs" style={{ color: "var(--text-muted)" }}>
           Si no ves el botón de instalar: en Android, menú ⋮ → «Instalar aplicación»; en iPhone, Compartir → «Añadir a pantalla de inicio».
         </p>
-        <a href={NEWSLETTER_SUSCRIPCION} target="_blank" rel="noopener noreferrer"
-          className="flex items-center gap-2 text-sm underline text-accent">
-          <Mail className="w-4 h-4" aria-hidden="true" /> Newsletter gratis de los jueves: resumen económico y una píldora para aprender
-        </a>
+        <Link href="/profile" className="flex items-center gap-2 text-sm underline text-accent">
+          <Mail className="w-4 h-4" aria-hidden="true" /> Newsletter gratis de los jueves: actívala en tu perfil
+        </Link>
       </div>
 
       <p className="mt-10 text-xs" style={{ color: "var(--text-muted)" }}>
