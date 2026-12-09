@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display, DM_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
+import PwaRegistro from "@/components/PwaRegistro";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const playfair = Playfair_Display({
@@ -19,6 +20,12 @@ export const metadata: Metadata = {
   title: "FinStreak, de Arquitectura Financiera",
   description:
     "Aprende a manejar tu dinero jugando. Curso gratis de ~100 h de Arquitectura Financiera, con retos, rachas y amigos.",
+  appleWebApp: { capable: true, title: "FinStreak", statusBarStyle: "black-translucent" },
+  other: { "apple-mobile-web-app-capable": "yes" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#c9a84c",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -28,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
           {children}
         </ThemeProvider>
+        <PwaRegistro />
       </body>
     </html>
   );

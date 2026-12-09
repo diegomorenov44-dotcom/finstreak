@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { TrendingUp, Users, Zap, Award } from "lucide-react";
 import FinanceBackground from "@/components/FinanceBackground";
+import InstalarApp from "@/components/InstalarApp";
 
 function fadeUp(delay = 0) {
   return {
@@ -85,6 +86,8 @@ export default function Home() {
               Ya tengo cuenta
             </Link>
           </motion.div>
+
+          <InstalarApp className="max-w-sm mx-auto mt-8 text-white" />
 
           {/* Stats */}
           <motion.div className="grid grid-cols-3 gap-6 max-w-lg mx-auto mt-20" {...fadeUp(0.4)}>

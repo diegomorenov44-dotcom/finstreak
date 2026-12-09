@@ -6,6 +6,7 @@ import ChallengeCard from "@/components/ChallengeCard";
 import StreakBadge from "@/components/StreakBadge";
 import XPBar from "@/components/XPBar";
 import Link from "next/link";
+import InstalarApp from "@/components/InstalarApp";
 import { Trophy, Flame, Target } from "lucide-react";
 
 export default async function DashboardPage() {
@@ -58,6 +59,8 @@ export default async function DashboardPage() {
         </div>
         <StreakBadge streak={profile?.streak ?? 0} size="md" />
       </div>
+
+      <InstalarApp className="mb-6 text-[var(--text-main)]" />
 
       {/* XP Bar */}
       <div className="rounded-2xl p-5 shadow-sm border mb-6"
