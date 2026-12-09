@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw } from "lucide-react";
+import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw, Rocket } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { aplanar, cargarCurso } from "@/lib/curso/loader";
 import { minutosReales } from "@/lib/curso/ejercicios";
@@ -9,6 +9,7 @@ import { estados } from "@/lib/curso/progreso";
 import AvisoEducativo from "@/components/AvisoEducativo";
 import ProgresoDiario from "@/components/ProgresoDiario";
 import { leerEstado, LECCIONES_POR_NODO } from "@/lib/curso/aprendizaje";
+import { destinosSalto, saltosPorNivel } from "@/lib/curso/salto";
 import type { LeccionPlana, TipoLeccion } from "@/lib/curso/types";
 
 const ICONO: Record<TipoLeccion, typeof BookOpen> = { leccion: BookOpen, practica: Dumbbell, reto: Flag, caso: Briefcase };
@@ -30,6 +31,9 @@ export default async function RutaPage() {
   const est = estados(plana, hechas);
   const estado = await leerEstado(supabase);
   const posGlobal = new Map(plana.map((l, i) => [l.id, i]));
+  const destinos = destinosSalto(curso, plana, hechas);
+  const saltables = new Set(destinos.map((d) => d.moduloId));
+  const sugeridos = hechas.size < 10 ? saltosPorNivel(destinos).filter((d) => d.nivel !== "basico") : [];
   const pct = plana.length ? Math.round((hechas.size / plana.length) * 100) : 0;
 
   return (
@@ -52,12 +56,34 @@ export default async function RutaPage() {
         </Link>
       )}
 
+      {sugeridos.length > 0 && (
+        <div className="rounded-2xl border p-4 mb-8" style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
+          <p className="font-semibold flex items-center gap-2 mb-1" style={{ color: "var(--text-main)" }}><Rocket className="w-4 h-4 text-accent" />¿Ya sabes de finanzas?</p>
+          <p className="text-sm mb-3" style={{ color: "var(--text-secondary)" }}>Haz un examen corto y salta directamente al nivel que te corresponde.</p>
+          <div className="flex flex-wrap gap-2">
+            {sugeridos.map((d) => (
+              <Link key={d.moduloId} href={`/ruta/saltar/${d.moduloId}`} className="text-sm font-semibold rounded-xl border px-3 py-2 text-accent"
+                style={{ borderColor: "var(--accent-text)" }}>
+                Saltar a {NIVEL[d.nivel] ?? d.nivel} (módulo {d.moduloN})
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="space-y-8">
         {curso.modulos.map((m) => (
           <section key={m.id}>
             <div className="mb-3">
               <p className="text-xs font-semibold uppercase" style={{ color: "var(--text-muted)" }}>Módulo {m.n} · {NIVEL[m.nivel] ?? m.nivel} · {m.horas} h</p>
-              <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>{m.titulo}</h2>
+              <div className="flex items-center justify-between gap-3">
+                <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>{m.titulo}</h2>
+                {saltables.has(m.id) && (
+                  <Link href={`/ruta/saltar/${m.id}`} className="shrink-0 flex items-center gap-1 text-xs font-semibold text-accent">
+                    <Rocket className="w-3.5 h-3.5" />Saltar aquí
+                  </Link>
+                )}
+              </div>
             </div>
             <ul className="space-y-2">
               {m.lecciones.map((l) => {
