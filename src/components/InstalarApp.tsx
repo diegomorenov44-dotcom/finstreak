@@ -21,7 +21,7 @@ function esIos() {
 
 /** Navegador interno de Instagram, Facebook, TikTok…: desde ahí no se puede instalar. */
 function esNavegadorInterno() {
-  return /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|BytedanceWebview|Line//i.test(navigator.userAgent);
+  return /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|BytedanceWebview/i.test(navigator.userAgent);
 }
 
 /** Botón «Instalar app»: Chrome/Android con beforeinstallprompt; iPhone con un aviso. */
