@@ -70,7 +70,7 @@ export default function Home() {
           <motion.p
             className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10"
             {...fadeUp(0.2)}>
-            Curso gratis de 384 lecciones para jóvenes de 16 a 28 años: tu nómina, la renta, tu primera
+            Curso gratis de 438 lecciones para jóvenes de 16 a 28 años: tu nómina, la renta, tu primera
             hipoteca e invertir de forma sencilla. Con retos, rachas y amigos. Sin gurús ni humo.
           </motion.p>
 
@@ -92,7 +92,7 @@ export default function Home() {
           {/* Stats */}
           <motion.div className="grid grid-cols-3 gap-6 max-w-lg mx-auto mt-20" {...fadeUp(0.4)}>
             {[
-              { value: "384", label: "Lecciones" },
+              { value: "438", label: "Lecciones" },
               { value: "0€", label: "Para empezar" },
               { value: "5 min", label: "Al día" },
             ].map((stat) => (

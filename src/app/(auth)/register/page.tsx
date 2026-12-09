@@ -61,7 +61,7 @@ export default function RegisterPage() {
       });
     }
 
-    router.push("/dashboard");
+    router.push("/bienvenida");
     router.refresh();
   }
 
