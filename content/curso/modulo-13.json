@@ -1,0 +1,652 @@
+{
+  "id": "m13",
+  "n": 13,
+  "titulo": "Pensiones y largo plazo",
+  "nivel": "avanzado",
+  "horas": 5,
+  "objetivos": [
+    "Explicar con tus palabras cómo funciona el sistema público de reparto y qué es el Fondo de Reserva",
+    "Enumerar los requisitos generales de la pensión contributiva de jubilación (años cotizados y edad) con la cifra de 2026 y su fuente",
+    "Calcular un ejemplo de pensión a partir de base reguladora y porcentaje, y saber dónde simularlo con tus datos",
+    "Explicar qué es el MEI y dónde se ve en la nómina",
+    "Pedir y leer tu informe de vida laboral, o practicar con uno ficticio si aún no has cotizado",
+    "Distinguir plan de pensiones individual y de empleo, y explicar su límite de aportación, su liquidez y su fiscalidad al rescatar",
+    "Calcular con la calculadora cuánto podría acumular una aportación anual en 25 o 40 años, en euros y en poder adquisitivo",
+    "Definir un objetivo de jubilación a largo plazo con tres escenarios y sin tratarlo como promesa"
+  ],
+  "lecciones": [
+    {
+      "id": "m13-l01",
+      "titulo": "Por qué hablar de jubilación a los 20",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Lo lejano que sí te toca\nLa jubilación te queda lejos. Por eso mismo es el mejor momento para entenderla: **el tiempo es la palanca más grande** que tienes (módulo 10).\n\n### Qué vas a aprender\n→ Cómo se paga la pensión pública y cómo se calcula, en general.\n→ Qué es tu **vida laboral** y cómo consultarla.\n→ Qué son los **planes de pensiones**, con sus límites y su fiscalidad.\n→ Cómo pensar la jubilación como un objetivo de **largo plazo**.\n\n### Qué NO vas a encontrar\nNingún producto concreto ni ninguna recomendación personalizada. Educación, no asesoramiento.\n\n### Si tienes 16 o 17 años\nTodo lo que viene es para entender. Si trabajas con contrato, **ya estás cotizando**; si no, lo harás pronto. Cualquier producto de ahorro a tu nombre llega a los 18, o con un tutor."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué tiene sentido empezar a entender la jubilación siendo joven?",
+          "opciones": [
+            "Porque la pensión se cobra a los 30",
+            "Porque ya no hay pensiones",
+            "Porque es obligatorio comprar un plan",
+            "Porque el tiempo es el mayor aliado y las decisiones pequeñas pesan más cuanto antes"
+          ],
+          "correcta": 3,
+          "explicacion": "Con décadas por delante, un hábito pequeño y constante tiene más efecto. Entender el sistema te permite decidir con información."
+        }
+      ]
+    },
+    {
+      "id": "m13-l02",
+      "titulo": "El sistema público: reparto",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Quien trabaja hoy paga la pensión de hoy\nEl sistema público español es de **reparto**: las cotizaciones de las personas que **trabajan ahora** (y de sus empresas) financian las pensiones que se **cobran ahora**.\n\n### Qué significa\n→ No hay una cuenta con tu nombre donde se guarde lo que aportas.\n→ Lo que cotizas hoy sostiene a los pensionistas de hoy, y cuando te jubiles, los trabajadores de entonces sostendrán tu pensión.\n→ Existe además el **Fondo de Reserva** (la «hucha de las pensiones»), que se usa para amortiguar momentos difíciles.\n\n### La alternativa: capitalización\nEn un sistema de capitalización ahorras en una cuenta tuya y cobras lo acumulado. Los planes de pensiones privados funcionan así (lecciones siguientes).\n\n### Sin dramatismo\nLo importante: entender cómo funciona para no asumir ni «no habrá nada» ni «ya me lo darán todo».\n\nFuente: Seguridad Social (seg-social.es) y texto refundido de la Ley General de la Seguridad Social (BOE)."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En el sistema de reparto, ¿con qué se pagan principalmente las pensiones contributivas de hoy?",
+          "opciones": [
+            "Con lo que cada jubilado ahorró en su propia cuenta",
+            "Con las cotizaciones de las personas que trabajan hoy",
+            "Con un fondo que crean solo los pensionistas",
+            "Con dinero que prestan los bancos"
+          ],
+          "correcta": 1,
+          "explicacion": "El reparto funciona entre generaciones: los que trabajan hoy financian las pensiones de hoy. Por eso hablamos de un pacto entre generaciones."
+        }
+      ]
+    },
+    {
+      "id": "m13-l03",
+      "titulo": "Cotizar: quién paga qué",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Tu pensión empieza en tu nómina\nCuando trabajas por cuenta ajena, la empresa te da de **alta** en la Seguridad Social y se cotiza por ti:\n\n→ La **empresa** aporta una parte.\n→ Tú aportas otra, que se descuenta de tu nómina.\n→ Se calcula sobre tu **base de cotización**, que tiene un mínimo y un máximo cada año.\n\n### Qué cubre\nLas **contingencias comunes** de la cotización dan derecho, entre otras prestaciones, a la **pensión de jubilación**, a la baja por enfermedad común y a la incapacidad permanente.\n\n### Dónde lo ves\nEn tu nómina, en el apartado de deducciones: «contingencias comunes», «desempleo», «formación profesional» y, desde 2023, el **MEI**. Lo trabajaste en el módulo 6.\n\nLos porcentajes y las bases cambian cada año: consúltalos en la web de la Seguridad Social o en la orden anual del BOE antes de usarlos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Dónde puedes ver cuánto cotizas a la Seguridad Social cuando trabajas por cuenta ajena?",
+          "opciones": [
+            "En el apartado de deducciones de tu nómina",
+            "En tu declaración de la renta del año siguiente solamente",
+            "En el extracto de tu tarjeta",
+            "En tu DNI"
+          ],
+          "correcta": 0,
+          "explicacion": "La nómina detalla lo que se te descuenta por contingencias comunes, desempleo, formación profesional y MEI. Es la forma más directa de ver tu cotización."
+        }
+      ]
+    },
+    {
+      "id": "m13-l04",
+      "titulo": "La pensión contributiva de jubilación: requisitos",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Dos condiciones básicas\nPara cobrar una pensión **contributiva** de jubilación necesitas, en general:\n\n1. **Edad**: haber llegado a la edad de jubilación (siguiente lección).\n2. **Cotización mínima**: al menos **15 años cotizados**, y de ellos, **2 dentro de los últimos 15 años** antes de jubilarte (art. 205.1.b LGSS).\n\n### Qué es «años cotizados»\nPeriodos en alta cotizando. Los trabajos con contrato, las prácticas que coticen y algunos periodos asimilados suman.\n\n### Otra cosa distinta\nExiste una pensión **no contributiva** para quien no llega a cotizar lo suficiente y cumple requisitos de renta. Es un sistema aparte, con otras condiciones. Puedes consultarlas en seg-social.es.\n\nFuente: Seguridad Social (seg-social.es), consulta de 2026-12-09, y Real Decreto Legislativo 8/2015 (BOE-A-2015-11724)."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuántos años cotizados necesitas como mínimo para tener derecho a una pensión contributiva de jubilación?",
+          "opciones": [
+            "5",
+            "10",
+            "15",
+            "25"
+          ],
+          "correcta": 2,
+          "explicacion": "El periodo mínimo de cotización general es de 15 años. Con 15 años se tiene derecho a una parte de la base reguladora, que aumenta con más años."
+        }
+      ]
+    },
+    {
+      "id": "m13-l05",
+      "titulo": "La edad de jubilación en 2026",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Una edad que sube poco a poco\nLa edad ordinaria de jubilación aumenta cada año hasta llegar a los 67 (Ley 27/2011, BOE-A-2011-13242).\n\n### En 2026\n→ **66 años y 10 meses**, si tienes **menos de 38 años y 3 meses** cotizados.\n→ **65 años**, si acreditas **38 años y 3 meses** o más.\n\n### Después\nEn **2027**, la edad ordinaria será de **67 años, o 65 con 38 años y 6 meses cotizados** (art. 205.1.a LGSS).\n\n### Para ti\nSi hoy tienes 20 años (nacido en 2006), con la normativa actual tu edad ordinaria serían **67 años**, hacia **2073**. Faltan décadas y la ley se ha reformado varias veces, así que **no es una fecha segura**.\n\n### Y la anticipada\nExiste la jubilación anticipada con reducción de la pensión. Sus condiciones cambian: consulta seg-social.es.\n\nFuentes: Seguridad Social y BOE, consulta de 2026-12-09."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En 2026, ¿a qué edad se accede a la jubilación ordinaria con menos de 38 años y 3 meses cotizados?",
+          "opciones": [
+            "65 años",
+            "66 años",
+            "66 años y 10 meses",
+            "67 años"
+          ],
+          "correcta": 2,
+          "explicacion": "En 2026 la edad ordinaria es de 66 años y 10 meses, salvo que se acrediten 38 años y 3 meses cotizados, en cuyo caso es 65."
+        }
+      ]
+    },
+    {
+      "id": "m13-l06",
+      "titulo": "La base reguladora: de qué parte tu pensión",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El punto de partida\nLa pensión no se calcula sobre tu último sueldo. Se calcula sobre la **base reguladora**: una **media de tus bases de cotización** de los últimos años, actualizadas.\n\n### Cómo se calcula, en general\n→ Hasta 2025: la suma de las bases de los últimos **300 meses (25 años)**, dividida entre 350.\n→ Desde 2026, la base reguladora se calcula con los últimos 348 meses: se eligen las 324 bases más altas y se divide entre 378 (art. 209 LGSS). Durante unos años hay una transición que puede ser más favorable; el simulador de la Seguridad Social la aplica por ti.\n\n### Qué significa para ti\n→ Cuenta toda tu carrera reciente, no solo el final.\n→ Los años con **bases bajas** o sin cotizar bajan la media.\n→ Cuanto más cotizas y con bases más altas, más sube tu base reguladora.\n\nFuente: Seguridad Social (seg-social.es), consulta de 2026-12-09. No uses estas cifras para decidir sin simular con tu vida laboral."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué es la base reguladora?",
+          "opciones": [
+            "Una media de tus bases de cotización de los últimos años, sobre la que se aplica un porcentaje",
+            "El último sueldo bruto que cobras",
+            "La cantidad máxima de pensión que existe",
+            "Lo que has ahorrado en un plan de pensiones"
+          ],
+          "correcta": 0,
+          "explicacion": "La pensión parte de una media de tus bases de cotización, no de tu último sueldo. Sobre ella se aplica un porcentaje según tus años cotizados."
+        }
+      ]
+    },
+    {
+      "id": "m13-l07",
+      "titulo": "El porcentaje y el tope",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Cuántos años, cuánto porcentaje\nSobre la base reguladora se aplica un **porcentaje que depende de tus años cotizados**:\n\n→ Con **15 años**: el **50 %**.\n→ Cada mes cotizado extra sube el porcentaje.\n→ El **100 %** se alcanza con **37 años** cotizados (art. 210.1 LGSS).\n\n### El tope\nLa pensión inicial **no puede superar un máximo** que se fija cada año por ley. Hay también cuantías **mínimas** y complementos para pensiones bajas. Las cifras cambian cada año: consúltalas en seg-social.es.\n\n### La revalorización\nCada año la ley fija cuánto suben las pensiones.\n\n### Qué te llevas\n→ Cotizar **más años** y con **bases más altas** mejora tu pensión.\n→ Los huecos sin cotizar la bajan."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 15 años cotizados, ¿qué porcentaje de la base reguladora corresponde?",
+          "opciones": [
+            "25 %",
+            "30 %",
+            "100 %",
+            "50 %"
+          ],
+          "correcta": 3,
+          "explicacion": "Con el mínimo de 15 años se aplica el 50 % de la base reguladora. Ese porcentaje sube con cada mes cotizado hasta el 100 %."
+        }
+      ]
+    },
+    {
+      "id": "m13-l08",
+      "titulo": "Práctica: calcula una pensión de ejemplo",
+      "minutos": 15,
+      "tipo": "practica",
+      "xp": 35,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Con números redondos\nEjemplo **didáctico** (los porcentajes son redondos y no forman la escala oficial):\n\n**Pensión = base reguladora × porcentaje**\n\nBase reguladora de ejemplo: **1.500 €** al mes.\n\n| Porcentaje | Pensión mensual |\n|---|---|\n| 50 % | 750 € |\n| 75 % | 1.125 € |\n| 100 % | 1.500 € |\n\n### Qué ves\nLa diferencia entre 15 años cotizados y una carrera completa es enorme. Un 75 % ya son **375 € al mes más** que un 50 %.\n\n### Para tu caso\nLa Seguridad Social ofrece un **simulador oficial de jubilación** con tus datos reales: el simulador de pensión de la sede de la Seguridad Social (Tu Seguridad Social). Úsalo cuando tengas años cotizados.\n\n### Antes de dar nada por hecho\nEl ejemplo no incluye el tope, ni los complementos, ni los impuestos que tributa la pensión."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con una base reguladora de 1.500 € y un 75 %, ¿cuál es la pensión mensual del ejemplo?",
+          "opciones": [
+            "750 €",
+            "1.125 €",
+            "1.500 €",
+            "1.875 €"
+          ],
+          "correcta": 1,
+          "explicacion": "1.500 × 0,75 = 1.125 €. Con un 50 % serían 750 € y con el 100 %, 1.500 €."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz tus propias cuentas de ejemplo.",
+          "accion": "Elige una base reguladora redonda (por ejemplo 1.200 €) y calcula la pensión con un 50 %, un 75 % y un 100 %; apunta cuánto cambia cada escalón."
+        }
+      ]
+    },
+    {
+      "id": "m13-l09",
+      "titulo": "El MEI: una cotización para el futuro",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El Mecanismo de Equidad Intergeneracional\nEl **MEI** es una cotización adicional que existe desde **2023** y se destina al **Fondo de Reserva**. Su objetivo: reforzar la financiación de las pensiones cuando se jubile la generación del baby boom.\n\n### Cuánto en 2026\n→ **0,9 %** en total sobre la base de cotización por contingencias comunes.\n→ Reparto: **0,75 %** la empresa y **0,15 %** el trabajador (Orden PJC/297/2026, BOE 31-03-2026).\n→ Está previsto que siga subiendo unas décimas cada año de 2027 a 2029.\n\n### Dónde lo ves\nEn tu nómina, como línea propia o dentro de las cotizaciones. En el módulo 6 viste cómo leerla.\n\n### Qué significa para un joven\nQue las cotizaciones suben un poco cada año. No cambia tu derecho a pensión, pero sí lo que se descuenta del sueldo.\n\nFuente: Seguridad Social y BOE, consulta de 2026-12-09."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Para qué sirve el MEI?",
+          "opciones": [
+            "Para pagar la renta de los jóvenes",
+            "Para reforzar el Fondo de Reserva que ayuda a pagar pensiones futuras",
+            "Para sustituir al IRPF",
+            "Para dar una pensión extra a los menores de 18"
+          ],
+          "correcta": 1,
+          "explicacion": "El MEI es una cotización adicional cuyo importe va al Fondo de Reserva, para ayudar a financiar las pensiones en los años de mayor número de jubilaciones."
+        }
+      ]
+    },
+    {
+      "id": "m13-l10",
+      "titulo": "La vida laboral: tu historial en la Seguridad Social",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Qué es\nEl informe de **vida laboral** lo emite la **Tesorería General de la Seguridad Social (TGSS)** y recoge tu historial de cotización:\n\n→ **Periodos en alta**: desde qué día hasta qué día.\n→ **Empresas** o regímenes donde has cotizado (cuenta ajena, autónomo…).\n→ **Días cotizados** en total y por periodo.\n→ Tipo de contrato y de jornada.\n\n### Qué no es\nNo es tu pensión ni un saldo. Las **bases** de cotización se consultan en la misma sede.\n\n### Para qué sirve\n→ Comprobar que **no falta ningún periodo** que hayas trabajado.\n→ Saber **cuántos años llevas cotizados**.\n→ Detectar errores a tiempo.\n\n### Importante\nEs un documento personal, con datos sensibles. No lo compartas ni publiques capturas con tu número de afiliación."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué muestra tu informe de vida laboral?",
+          "opciones": [
+            "Tu saldo bancario",
+            "Tu declaración de la renta",
+            "Tu patrimonio y tus inversiones",
+            "Tus periodos de alta en la Seguridad Social, las empresas y los días cotizados"
+          ],
+          "correcta": 3,
+          "explicacion": "La vida laboral resume tu historial de cotización: cuándo has estado de alta, dónde y cuántos días. No muestra dinero ni patrimonio."
+        }
+      ]
+    },
+    {
+      "id": "m13-l11",
+      "titulo": "Cómo consultar tu vida laboral",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Gratis y en la web oficial\nPuedes pedir tu informe de vida laboral **sin coste** a la Seguridad Social, en la sede electrónica de la Seguridad Social (Import@ss o Tu Seguridad Social), con Cl@ve, certificado digital, DNI electrónico o por SMS.\n\n### Cuidado con los fraudes (módulo 5)\n→ Escribe tú la dirección oficial en el navegador, no pulses enlaces de mensajes.\n→ Nadie te va a cobrar por tu vida laboral en la web oficial.\n→ Una gestoría puede ayudarte, pero el informe en sí es gratuito.\n\n### Cada cuánto\nEs buena idea consultarla **una vez al año** o cuando cambies de trabajo, para ver que todo está bien.\n\n### Si tienes 16 o 17 años\nSi ya has trabajado, tu tutor puede ayudarte con el trámite. Si todavía no, practica con la vida laboral ficticia de la próxima lección."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cómo debes pedir tu vida laboral para evitar fraudes?",
+          "opciones": [
+            "Pulsando un enlace de un SMS que te pide tus datos",
+            "Pagando a una web que lo promete en minutos",
+            "En la web oficial de la Seguridad Social, escribiendo la dirección tú mismo; es gratuito",
+            "Enviando tu DNI por WhatsApp"
+          ],
+          "correcta": 2,
+          "explicacion": "El informe es gratuito y se pide en canales oficiales. Los enlaces recibidos por mensaje son una vía habitual de suplantación."
+        }
+      ]
+    },
+    {
+      "id": "m13-l12",
+      "titulo": "Práctica: lee una vida laboral ficticia",
+      "minutos": 15,
+      "tipo": "practica",
+      "xp": 35,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Marta y su primer informe\nMarta, de 24 años, descarga su informe. Es **ficticio**, para practicar.\n\n| Periodo | Empresa | Días |\n|---|---|---|\n| Verano 2022 | Heladería | 90 |\n| Curso 2023 | Cafetería (media jornada) | 180 |\n| 2024-2026 | Estudio de diseño | 730 |\n\n### Pasos\n1. Suma los días: 90 + 180 + 730 = **1.000 días**.\n2. Pásalos a años dividiendo entre 365: **unos 2,7 años** cotizados.\n3. Comprueba: ¿falta algún periodo? Marta recuerda un mes de trabajo en 2021 que no aparece. Debería **pedir una revisión** a la Seguridad Social con documentos del trabajo.\n\n### Qué aprendes\nCada contrato suma, aunque sea de verano. Y revisar el informe sirve para **corregir huecos** antes de que importen.\n\n### Tu parte\nSi eres mayor de 18 y has trabajado, pide el tuyo y repite los pasos. Si no, practica con la tabla."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 90 + 180 + 730 días de alta, ¿cuántos años de cotización son aproximadamente?",
+          "opciones": [
+            "Unos 2,7 años",
+            "Unos 10 años",
+            "Unos 15 años",
+            "1 año"
+          ],
+          "correcta": 0,
+          "explicacion": "La suma es 1.000 días y 1.000 ÷ 365 ≈ 2,7 años."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Practica con una vida laboral (la ficticia o la tuya).",
+          "accion": "Suma los días de cada periodo, conviértelos a años, y anota si falta algún trabajo; si es la tuya, tapa tu número de afiliación antes de enseñarla a nadie."
+        }
+      ]
+    },
+    {
+      "id": "m13-l13",
+      "titulo": "Cotizar al empezar: prácticas, becas y primeros trabajos",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Qué suma y qué no\n→ Un **trabajo con contrato y alta** suma días cotizados desde el primer día, aunque sea de verano o a tiempo parcial.\n→ Las prácticas académicas externas cotizan desde el 1-1-2024, sean remuneradas o no.\n→ Las becas de estudio no son prácticas: su cotización depende de cada caso.\n→ Un trabajo **sin contrato ni alta** no suma nada y te deja sin protección.\n\n### Tiempo parcial\nEl tiempo parcial cotiza en proporción a la jornada.\n\n### Lagunas\nLos periodos **sin alta** no suman, pero pueden cubrirse en algunos casos con un **convenio especial**. Se estudia caso a caso en la Seguridad Social.\n\n### La regla práctica\n**Pregunta siempre si te dan de alta.** Es un derecho y es parte de tu futura pensión.\n\nFuente: Seguridad Social, consulta de 2026-12-09."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un trabajo de verano con contrato y alta en la Seguridad Social...",
+          "opciones": [
+            "Suma días cotizados para tu futura pensión",
+            "No cuenta nunca",
+            "Solo cuenta si dura un año",
+            "Solo cuenta si tienes más de 30 años"
+          ],
+          "correcta": 0,
+          "explicacion": "Los días en alta suman desde el primero, sin importar la duración del contrato. Un trabajo sin alta, en cambio, no cuenta."
+        }
+      ]
+    },
+    {
+      "id": "m13-l14",
+      "titulo": "¿Habrá pensión para mí?",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## La pregunta que todos se hacen\nNadie puede prometer la cuantía de una pensión dentro de 40 años. Lo que sí podemos decir:\n\n→ El sistema público **existe y se financia por ley**, y se ha **reformado varias veces** (edad, cálculo, cotizaciones, MEI).\n→ La población envejece: hay más pensionistas por cada trabajador. Por eso los cambios.\n→ Las **reglas futuras pueden cambiar**: la edad, la base de cálculo, los topes.\n\n### Dos posturas que no ayudan\n→ «No habrá nada»: no es lo que dice la ley hoy.\n→ «Ya me lo darán todo»: tampoco puedes asegurarlo.\n\n### Una postura razonable\nContar con la pensión pública como **una base** y **complementarla con ahorro propio** según tus posibilidades. Cuánto y cómo es una decisión personal; esta lección no recomienda ningún producto.\n\n### Sin culpa\nQuien empieza tarde o gana poco no ha fallado. Lo útil es saber qué depende de ti: **cotizar, ahorrar un poco y empezar pronto**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué actitud es razonable ante tu pensión pública futura?",
+          "opciones": [
+            "Asumir que no existirá nunca",
+            "No pensar en ello porque ya lo arreglarán",
+            "Contar con ella como una base y complementarla con ahorro propio según tus posibilidades",
+            "Pensar que será igual que tu último sueldo"
+          ],
+          "correcta": 2,
+          "explicacion": "Nadie puede prometer la cuantía futura. Lo prudente es no depender de una sola fuente y construir un colchón propio, sin dramatismo."
+        }
+      ]
+    },
+    {
+      "id": "m13-l15",
+      "titulo": "Planes de pensiones: individuales y de empleo",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Una forma de ahorro para la jubilación\nUn **plan de pensiones** es un producto de ahorro a largo plazo. Aportas dinero, se invierte, y lo acumulado se cobra en el futuro. Funciona por **capitalización**: es tu dinero y su evolución, no un reparto entre generaciones.\n\n### Dos tipos\n→ **Individual**: lo contratas tú con una entidad financiera. Decides cuánto aportar.\n→ **De empleo**: lo promueve tu **empresa**. Puede aportar ella, tú o los dos.\n\n### Cosas que conviene mirar (criterios, no productos)\n→ **Riesgo**: dónde se invierte y cómo puede variar el valor.\n→ **Costes**: comisiones anuales (gestión y depósito), como viste en el módulo 10.\n→ **Liquidez**: cuándo puedes rescatarlo (lección 17).\n→ **Fiscalidad**: qué ventaja y qué coste fiscal tiene (lecciones 16 y 18).\n\n### Para menores\nContratar un plan se hace a partir de los **18** o a través de un representante legal. A los 16-17 estás aprendiendo, no contratando.\n\nEsta lección es educativa. No recomienda ningún plan ni entidad."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿En qué se diferencia un plan de pensiones del sistema público de reparto?",
+          "opciones": [
+            "En que no tiene ningún riesgo",
+            "En que acumulas tus aportaciones y su evolución, en lugar de depender de los que cotizan hoy",
+            "En que lo paga el Estado",
+            "En que no se puede rescatar nunca"
+          ],
+          "correcta": 1,
+          "explicacion": "Un plan es capitalización: tu dinero se invierte y acumulas lo aportado más lo que rinda o pierda. El reparto, en cambio, es entre generaciones."
+        }
+      ]
+    },
+    {
+      "id": "m13-l16",
+      "titulo": "El límite de aportación y la reducción en el IRPF",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Cuánto puedes aportar y desgravar\nLas aportaciones a planes de pensiones **reducen la base imponible general** del IRPF, hasta unos límites.\n\n### Límites (ejercicio 2026; Ley 35/2006 del IRPF, BOE)\n→ **1.500 €** al año por aportaciones **propias** a planes individuales.\n→ Hasta 8.500 € más si el aumento viene de contribuciones de la empresa (o de aportaciones tuyas al plan de empleo, con los coeficientes del art. 52 LIRPF).\n→ Además, el límite no puede superar el **30 %** de los rendimientos netos del trabajo y de actividades económicas.\n\n### Cómo se nota\nSi aportas 1.000 € y tu tipo marginal del IRPF es del 30 %, la reducción te devuelve unos 300 € en la renta (ejemplo con un tipo supuesto).\n\n### Matiz\nReducir la base **no te regala el dinero**: lo aplaza (lección 18). Y el beneficio depende de tu tipo marginal, que a edades jóvenes y sueldos bajos suele ser pequeño.\n\nLos límites cambian por ley: consulta la AEAT cada año antes de decidir."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es el límite anual de aportaciones propias a planes de pensiones individuales que reducen la base imponible del IRPF (2026)?",
+          "opciones": [
+            "8.000 €",
+            "5.000 €",
+            "10.000 €",
+            "1.500 €"
+          ],
+          "correcta": 3,
+          "explicacion": "El límite de aportaciones propias es de 1.500 € al año. Las aportaciones de la empresa se suman aparte, hasta un total conjunto de 10.000 €."
+        }
+      ]
+    },
+    {
+      "id": "m13-l17",
+      "titulo": "Liquidez: cuándo puedes sacar el dinero",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un dinero con candado\nLos planes de pensiones tienen **liquidez limitada**: solo puedes rescatarlos en supuestos concretos:\n\n→ **Jubilación**.\n→ **Incapacidad** o **dependencia** graves.\n→ **Fallecimiento** (lo cobran los beneficiarios).\n→ **Desempleo de larga duración** o **enfermedad grave**.\n→ Desde 2025 puedes rescatar las aportaciones con más de 10 años de antigüedad (consulta las condiciones de tu plan).\n\n### Qué implica\n→ **No es un fondo de emergencia**. Para eso necesitas dinero disponible (módulo 4).\n→ Si aportas, que sea un dinero que **no vas a necesitar** en años.\n→ Antes de aportar, ten tu colchón hecho y tus deudas caras controladas.\n\n### Otras opciones a largo plazo\nHay más formas de ahorrar para el largo plazo. Con criterios de riesgo, costes y fiscalidad, las verás en el módulo 11 (mayores de 18 o con tutor).\n\nFuente: normativa de planes y fondos de pensiones (BOE), consulta de 2026-12-09."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué un plan de pensiones no sustituye al fondo de emergencia?",
+          "opciones": [
+            "Porque no tiene impuestos",
+            "Porque solo se puede aportar una vez al año",
+            "Porque tiene liquidez limitada y solo se rescata en supuestos concretos",
+            "Porque lo gestiona el Estado"
+          ],
+          "correcta": 2,
+          "explicacion": "El fondo de emergencia debe estar disponible en días. Un plan solo se rescata en supuestos previstos por la ley, así que no sirve para imprevistos."
+        }
+      ]
+    },
+    {
+      "id": "m13-l18",
+      "titulo": "Fiscalidad al rescatar",
+      "minutos": 12,
+      "tipo": "leccion",
+      "xp": 24,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Pagas después lo que ahorras antes\n→ **Al aportar**: reduces tu base imponible y pagas menos IRPF ese año.\n→ **Al rescatar**: lo cobrado (aportaciones más rendimientos) tributa como **rendimiento del trabajo** en el IRPF, en la base general, a tu tipo de ese momento (art. 17.2.a) 3.ª LIRPF).\n\n### Un diferimiento, no una exención\nEjemplo con tipos supuestos: aportas 1.000 € con un tipo marginal del 30 % y rescatas con un tipo del 20 % (ignorando la rentabilidad).\n→ Ahorras 300 € al aportar.\n→ Pagas 200 € al rescatar.\n→ Neto a tu favor: **100 €**.\n\nSi tu tipo al rescatar fuera igual o mayor, la ventaja se reduce o desaparece.\n\n### Cómo rescatar\nEn forma de **capital** (de golpe), de **renta** (pagos periódicos) o mixta. Cada forma tiene su efecto fiscal: se estudia con la AEAT o con un profesional.\n\n### Qué te llevas\nEl valor fiscal depende de **tu situación** y de lo que hagas con el rescate. No hay una respuesta única."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Aportas 1.000 € con un tipo marginal del 30 % y rescatas con un tipo del 20 %. Ignorando la rentabilidad, ¿cuánto impuesto ahorras en neto?",
+          "opciones": [
+            "100 €",
+            "300 €",
+            "200 €",
+            "0 €"
+          ],
+          "correcta": 0,
+          "explicacion": "Ahorras 300 € al aportar y pagas 200 € al rescatar: 100 € de ventaja neta. Es un aplazamiento del impuesto, no una exención."
+        }
+      ]
+    },
+    {
+      "id": "m13-l19",
+      "titulo": "Práctica: tu jubilación a 25 años vista",
+      "minutos": 13,
+      "tipo": "practica",
+      "xp": 30,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El largo plazo, en cifras\nEjemplo de cálculo: **1.200 € al año** durante **25 años** al **5 %** anual (aportaciones a final de año).\n\n→ Aportado: **30.000 €**.\n→ Acumulado: **unos 57.273 €**.\n\n### Y en poder adquisitivo\nCon una inflación constante del 2,7 % (supuesto), los precios se multiplican por **1,95** en 25 años:\n→ 57.273 ÷ 1,95 ≈ **29.400 €** de hoy, casi lo aportado.\n\nEs una buena lección: **ahorrar no basta, hay que mirar el tipo real** (módulo 10).\n\n### Tu parte\nUsa la calculadora para probar con otras cifras: 600 € al año, 2.400 € al año, 10 o 40 años. Fíjate en cómo cambia la diferencia entre lo aportado y lo acumulado.\n\n### Importante\nSupuestos de cálculo, sin impuestos ni comisiones. **No garantiza resultados futuros.**"
+        },
+        {
+          "tipo": "calculadora",
+          "id": "interes-compuesto"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "1.200 € al año durante 25 años al 5 % dan unos 57.273 €. Con una inflación constante del 2,7 %, eso equivale en poder adquisitivo a unos...",
+          "opciones": [
+            "57.000 € de hoy",
+            "29.400 € de hoy",
+            "10.000 € de hoy",
+            "100.000 € de hoy"
+          ],
+          "correcta": 1,
+          "explicacion": "Los precios se multiplican por 1,95 en 25 años (1,027 elevado a 25), así que 57.273 ÷ 1,95 ≈ 29.400 € de hoy."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz tres simulaciones a largo plazo.",
+          "accion": "En la calculadora prueba 600, 1.200 y 2.400 € al año durante 25 años al 5 % y apunta lo aportado y lo acumulado en cada caso."
+        }
+      ]
+    },
+    {
+      "id": "m13-l20",
+      "titulo": "Caso: Irene empieza a los 25, Pablo a los 35",
+      "minutos": 20,
+      "tipo": "caso",
+      "xp": 45,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## El caso\nIrene y Pablo ahorran **1.200 € al año** hasta los 65, con un **5 %** anual de ejemplo y sin impuestos ni comisiones.\n\n→ **Irene** empieza a los 25: **40 años**, **48.000 €** aportados, acumula unos **144.960 €**.\n→ **Pablo** empieza a los 35: **30 años**, **36.000 €** aportados, acumula unos **79.727 €**.\n\n### La diferencia\n→ Irene aporta **12.000 € más**.\n→ Irene acumula **unos 65.233 € más**.\n\nCada euro de esos 12.000 extra se convierte en **más de cinco** gracias a los 10 años de ventaja.\n\n### Qué NO dice el caso\n→ No es una predicción ni un consejo de qué hacer.\n→ Empezar tarde no es perder: Pablo también acumula bastante. Y empezar hoy sigue siendo mejor que empezar mañana.\n→ En la práctica, la vida trae imprevistos: pausas, cambios de sueldo, años malos de mercado.\n\n### Lección\nLa constancia y el tiempo pesan más que la cantidad exacta."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Irene ahorra 40 años y Pablo 30, con la misma aportación anual. ¿Cuánto más aporta Irene y cuánto más acumula?",
+          "opciones": [
+            "12.000 € más y unos 12.000 € más",
+            "36.000 € más y unos 65.233 € más",
+            "Lo mismo y lo mismo",
+            "12.000 € más y unos 65.233 € más"
+          ],
+          "correcta": 3,
+          "explicacion": "Irene aporta 48.000 € frente a 36.000 € (12.000 € más) y acumula 144.960 € frente a 79.727 €, unos 65.233 € más."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Compara tu propio caso con el de Irene y Pablo.",
+          "accion": "Con la calculadora, compara empezar hoy con 600 € al año frente a empezar dentro de 5 años, ambos hasta los 65, y anota la diferencia."
+        }
+      ]
+    },
+    {
+      "id": "m13-l21",
+      "titulo": "Independencia financiera: una idea, no una promesa",
+      "minutos": 10,
+      "tipo": "leccion",
+      "xp": 20,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Qué significa\nLa **independencia financiera** es tener un patrimonio cuyo rendimiento cubre tus gastos, de modo que **dependes menos de un sueldo**. No es dejar de hacer cosas: es poder **elegir**.\n\n### La idea en números\nSi gastas **18.000 €** al año y supones que puedes retirar un **4 %** anual de tu patrimonio, necesitarías unos **450.000 €** (18.000 ÷ 0,04). Es un supuesto de cálculo debatido, no una recomendación ni una garantía.\n\n### Dos palancas\n→ **Gastar menos** reduce el patrimonio que necesitas (módulos 1 y 2).\n→ **Ahorrar más y más pronto** hace crecer el patrimonio (módulo 10).\n\n### Lo que no es\nNo es un atajo ni un plazo fijo. Hace falta tiempo, constancia y entender los riesgos. Nada de «en X meses».\n\n### Para ti\nSolo es una idea de dirección: decidir qué vida quieres y cuánto cuesta. Con eso defines tu objetivo, y no al revés."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué significa la independencia financiera como idea?",
+          "opciones": [
+            "Tener un patrimonio cuyo rendimiento cubre tus gastos y depender menos de un sueldo",
+            "Acumular mucho dinero en pocos años",
+            "No gastar nada nunca",
+            "Cobrar la pensión sin haber cotizado"
+          ],
+          "correcta": 0,
+          "explicacion": "Es una idea de largo plazo: que tu patrimonio sostenga parte de tus gastos y tengas más capacidad de elegir. No es un atajo ni tiene plazos garantizados."
+        }
+      ]
+    },
+    {
+      "id": "m13-l22",
+      "titulo": "Si tienes 16 o 17 años",
+      "minutos": 8,
+      "tipo": "leccion",
+      "xp": 16,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Tu situación, sin ruido\n→ Si trabajas con contrato (edad mínima para trabajar: 16 años, art. 6 ET; entre 16 y 17, si no estás emancipado, con consentimiento de tus padres o tutores, art. 7.b ET), **ya cotizas** y tu vida laboral ya ha empezado.\n→ Pide siempre que te den de **alta**.\n→ Guarda tus nóminas y contratos.\n\n### Qué NO toca todavía\n→ Contratar un plan de pensiones a tu nombre sin representante legal.\n→ Abrir productos de inversión por tu cuenta.\n→ Pagar por «asesoramiento» o cursos que prometan resultados.\n\n### Qué sí\n→ Entender cómo funciona el sistema.\n→ Hablarlo con tu familia o tutores.\n→ Simular con la calculadora cómo cambia el resultado con el tiempo.\n\nCuando cumplas 18, decidirás con calma y con información. Tu ventaja, ahora mismo, es el tiempo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Si trabajas a los 16-17 años con contrato y alta, ¿qué ocurre con tus cotizaciones?",
+          "opciones": [
+            "No cuentan hasta los 18",
+            "Suman a tu vida laboral y a tu futura pensión",
+            "Solo cuentan si trabajas un año entero",
+            "Se pierden si no aportas a un plan"
+          ],
+          "correcta": 1,
+          "explicacion": "Los días en alta suman desde el principio, también siendo menor. Por eso conviene que te den de alta siempre que trabajes."
+        }
+      ]
+    },
+    {
+      "id": "m13-l23",
+      "titulo": "Reto: tu objetivo de jubilación a largo plazo",
+      "minutos": 20,
+      "tipo": "reto",
+      "xp": 45,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Un papel, tres números y una fecha\n### Pasos\n1. **Tu año de jubilación de referencia**: año de nacimiento + 67. Ejemplo: nacido en 2008 → **2075** (referencia, no promesa).\n2. **Tus años cotizados hoy**: si eres mayor de 18 y has trabajado, pide tu vida laboral y suma los días. Si no, apunta 0.\n3. **Tres escenarios de ahorro**: elige tres cifras anuales (prudente, media y optimista), calcula con la calculadora a 25 y 40 años al 5 %, y anota lo aportado y lo acumulado.\n4. **Reparto**: decide, en general, qué parte esperas de la pensión pública y qué parte de ahorro propio. No hay respuesta correcta.\n5. **Revisión**: pon una fecha anual para revisar.\n\n### Sin trampas\nUsa el escenario prudente para planificar. Los otros dos sirven para ver el rango.\n\n### Si tienes 16 o 17 años\nHazlo con tus metas de hoy y con tus tutores.\n\nNo es un plan de inversión ni una recomendación: es un ejercicio de cálculo y de reflexión."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "interes-compuesto"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Una persona nacida en 2008, con 67 años como edad ordinaria de referencia, se jubilaría en...",
+          "opciones": [
+            "2065",
+            "2070",
+            "2080",
+            "2075"
+          ],
+          "correcta": 3,
+          "explicacion": "2008 + 67 = 2075. Es una referencia con la normativa de hoy; la ley puede cambiar."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Completa tu hoja de objetivo de jubilación.",
+          "accion": "Escribe tu año de referencia, tus años cotizados hoy, los tres escenarios (aportado y acumulado a 25 y 40 años) y la fecha en que lo revisarás."
+        }
+      ]
+    },
+    {
+      "id": "m13-l24",
+      "titulo": "Repaso del módulo",
+      "minutos": 15,
+      "tipo": "practica",
+      "xp": 35,
+      "bloques": [
+        {
+          "tipo": "texto",
+          "md": "## Lo esencial en una pantalla\n→ **Reparto**: los que trabajan hoy pagan las pensiones de hoy. El **Fondo de Reserva** amortigua.\n→ **Requisitos**: edad (2026: 66 años y 10 meses, o 65 con 38 años y 3 meses cotizados) y **15 años** cotizados como mínimo.\n→ **Cálculo**: **base reguladora × porcentaje**; el 50 % con 15 años, subiendo hasta el 100 %. Con tope anual.\n→ **MEI**: cotización adicional al Fondo de Reserva (0,9 % en 2026).\n→ **Vida laboral**: tu historial de alta. Se pide gratis en la web oficial.\n→ **Plan de pensiones**: capitalización, con **1.500 €** de límite propio, **liquidez limitada** y **tributa al rescatar**.\n→ **Largo plazo**: el tiempo pesa más que la cantidad. Los ejemplos son supuestos, no garantizan resultados futuros.\n→ **Menores**: aprender y cotizar si trabajas; contratar a partir de los 18 o con tutor.\n\n### Antes de publicar o usar\nLas cifras con año (edad, MEI, límites) cambian: consulta siempre seg-social.es, el BOE y la AEAT.\n\n### Siguiente paso\nEl módulo 14 reúne todo en tu plan financiero."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué afirmación resume mejor el módulo?",
+          "opciones": [
+            "Un plan de pensiones se puede rescatar en cualquier momento sin consecuencias",
+            "La pensión pública depende solo de tu último sueldo",
+            "Los años cotizados y las bases determinan la pensión pública, y el ahorro propio puede complementarla",
+            "A los 16 puedes abrir un plan de pensiones sin tutor"
+          ],
+          "correcta": 2,
+          "explicacion": "La pensión pública sale de la base reguladora y los años cotizados. El ahorro propio, como un plan, es un complemento, con sus límites de liquidez y su fiscalidad."
+        }
+      ]
+    }
+  ]
+}
