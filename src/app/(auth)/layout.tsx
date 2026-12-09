@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PieDePagina from "@/components/PieDePagina";
 import { Zap } from "lucide-react";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
@@ -11,6 +12,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         <span className="font-display font-bold text-2xl text-white">FinStreak</span>
       </Link>
       {children}
+      <div className="mt-8"><PieDePagina oscuro /></div>
     </div>
   );
 }

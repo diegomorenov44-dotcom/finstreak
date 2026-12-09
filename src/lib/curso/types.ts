@@ -1,6 +1,7 @@
 // Contrato JSON de content/curso/. No cambiar sin avisar al agente de contenido.
 export type Nivel = "basico" | "intermedio" | "avanzado";
 export type TipoLeccion = "leccion" | "practica" | "reto" | "caso";
+export type Acceso = "gratis" | "especial";
 export type CalculadoraId =
   | "interes-compuesto"
   | "nomina-neta"
@@ -46,6 +47,8 @@ export interface Indice {
   id: string;
   titulo: string;
   horas_totales: number;
+  /** Opcional. Si no está, es "gratis". "especial" queda reservado para cursos de pago futuros. */
+  acceso?: Acceso;
   modulos: IndiceModulo[];
 }
 

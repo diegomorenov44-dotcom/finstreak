@@ -1,3 +1,4 @@
+import { contactoEmail } from "@/components/PieDePagina";
 import AvisoEducativo from "@/components/AvisoEducativo";
 
 export default function PrivacidadPage() {
@@ -14,7 +15,7 @@ export default function PrivacidadPage() {
       <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Edad</h2>
       <p>Para registrarte debes tener al menos 14 años (edad mínima de consentimiento en España, art. 7 LOPDGDD). El curso está pensado desde los 16.</p>
       <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Tus derechos</h2>
-      <p>Puedes pedir acceso, corrección o borrado de tus datos escribiendo al responsable del curso (contacto pendiente de completar por la marca).</p>
+      <p>Puedes pedir acceso, corrección o borrado de tus datos escribiendo a Arquitectura Financiera{contactoEmail() ? <> a <a className="underline text-[#00C853]" href={`mailto:${contactoEmail()}`}>{contactoEmail()}</a></> : null}.</p>
       <AvisoEducativo />
     </div>
   );

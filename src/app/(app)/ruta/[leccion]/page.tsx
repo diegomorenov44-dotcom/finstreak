@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { aplanar, cargarCurso } from "@/lib/curso/loader";
 import { estados } from "@/lib/curso/progreso";
+import { puedeAcceder } from "@/lib/curso/acceso";
 import Reproductor from "./Reproductor";
 
 interface Props {
@@ -16,6 +17,7 @@ export default async function LeccionPage({ params }: Props) {
 
   const curso = await cargarCurso();
   if (!curso) redirect("/ruta");
+  if (!puedeAcceder(curso.indice.acceso)) redirect("/ruta");
   const plana = aplanar(curso);
   const idx = plana.findIndex((l) => l.id === id);
   if (idx < 0) redirect("/ruta");
