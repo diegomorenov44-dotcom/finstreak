@@ -69,6 +69,10 @@ export default async function DashboardPage() {
       <Link href="/ruta" className="block rounded-2xl p-5 mb-6 bg-accent-solid text-white font-bold hover:bg-accent-hover transition-colors">
         Continuar el curso «Finanzas para Empezar» →
       </Link>
+      <Link href="/repaso" className="block rounded-2xl p-4 mb-6 border font-semibold text-center transition-colors"
+        style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--accent-text)", color: "var(--text-main)" }}>
+        Repasar lo aprendido →
+      </Link>
 
       {/* Reto del día */}
       <section className="mb-8">

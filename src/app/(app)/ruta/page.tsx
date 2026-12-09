@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase } from "lucide-react";
+import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { aplanar, cargarCurso } from "@/lib/curso/loader";
+import { minutosReales } from "@/lib/curso/ejercicios";
 import { estados } from "@/lib/curso/progreso";
 import AvisoEducativo from "@/components/AvisoEducativo";
 import type { TipoLeccion } from "@/lib/curso/types";
@@ -36,6 +37,14 @@ export default async function RutaPage() {
         <div className="h-full bg-accent-solid" style={{ width: `${pct}%` }} />
       </div>
 
+      {(
+        <Link href="/repaso" className="flex items-center justify-between rounded-2xl border px-4 py-3 mb-8 font-semibold"
+          style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--accent-text)", color: "var(--text-main)" }}>
+          <span className="flex items-center gap-2"><RotateCcw className="w-4 h-4 text-accent" />Repaso: 15 ejercicios al azar</span>
+          <span className="text-accent">→</span>
+        </Link>
+      )}
+
       <div className="space-y-8">
         {curso.modulos.map((m) => (
           <section key={m.id}>
@@ -56,7 +65,7 @@ export default async function RutaPage() {
                     </span>
                     <div className="flex-1 min-w-0">
                       <p className="font-semibold truncate" style={{ color: "var(--text-main)" }}>{l.titulo}</p>
-                      <p className="text-xs flex items-center gap-1" style={{ color: "var(--text-muted)" }}><Icono className="w-3 h-3" />{l.tipo} · {l.minutos} min</p>
+                      <p className="text-xs flex items-center gap-1" style={{ color: "var(--text-muted)" }}><Icono className="w-3 h-3" />{l.tipo} · {minutosReales(l)} min</p>
                     </div>
                     <span className="flex items-center gap-0.5 text-xs font-semibold text-accent"><Zap className="w-3 h-3 fill-accent" />{l.xp}</span>
                   </div>

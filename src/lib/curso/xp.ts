@@ -21,3 +21,15 @@ export async function completarReto(
   if (error) return { xp: 0, error: error.message };
   return { xp: Number(data ?? 0) };
 }
+
+/** Racha actual del usuario (solo lectura; la RLS de profiles lo permite). Devuelve null si no se puede leer. */
+export async function leerRacha(supabase: SupabaseClient): Promise<number | null> {
+  try {
+    const { data: { user } } = await supabase.auth.getUser();
+    if (!user) return null;
+    const { data } = await supabase.from("profiles").select("streak").eq("id", user.id).single();
+    return typeof data?.streak === "number" ? data.streak : null;
+  } catch {
+    return null;
+  }
+}

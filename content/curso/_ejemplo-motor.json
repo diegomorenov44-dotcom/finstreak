@@ -1,0 +1,17 @@
+{
+  "id": "ejemplo-motor",
+  "titulo": "Lección de ejemplo: los 6 tipos de ejercicio",
+  "minutos": 5,
+  "tipo": "leccion",
+  "xp": 20,
+  "bloques": [
+    { "tipo": "texto", "md": "## El interés compuesto\n\nEl interés compuesto es ganar **intereses sobre los intereses**. Cuanto antes empiezas, más tiempo trabaja tu dinero." },
+    { "tipo": "quiz", "pregunta": "¿Qué es el interés compuesto?", "opciones": ["Interés solo sobre el capital inicial", "Interés sobre el capital y sobre los intereses ya ganados", "Una comisión del banco"], "correcta": 1, "explicacion": "Los intereses se suman al capital y generan nuevos intereses." },
+    { "tipo": "vf", "afirmacion": "Empezar a ahorrar antes reduce el esfuerzo necesario para llegar a la misma cifra.", "correcta": true, "explicacion": "Más años de capitalización significan que los intereses hacen parte del trabajo." },
+    { "tipo": "huecos", "frase": "Un fondo de emergencia cubre entre 3 y 6 meses de ___ fijos.", "opciones": ["gastos", "ingresos", "impuestos"], "correcta": 0, "explicacion": "Se calcula sobre lo que necesitas para vivir, no sobre lo que ganas." },
+    { "tipo": "ordenar", "enunciado": "Ordena los pasos para empezar a invertir con cabeza.", "pasos": ["Controlar gastos", "Crear un fondo de emergencia", "Eliminar deudas caras", "Invertir a largo plazo"], "explicacion": "Primero la base, después el crecimiento." },
+    { "tipo": "parejas", "enunciado": "Une cada concepto con su definición.", "pares": [["Inflación", "Subida general de precios"], ["TAE", "Coste o rentabilidad anual real"], ["Diversificar", "No poner todos los huevos en la misma cesta"]], "explicacion": "Tres ideas básicas que verás en cada producto financiero." },
+    { "tipo": "numero", "pregunta": "Si ahorras 200 € al mes durante 1 año sin intereses, ¿cuánto tienes?", "respuesta": 2400, "tolerancia": 0, "unidad": "€", "explicacion": "200 × 12 = 2.400 €." },
+    { "tipo": "reto", "enunciado": "Apunta tus gastos fijos de este mes.", "accion": "Anota alquiler, suministros y suscripciones." }
+  ]
+}

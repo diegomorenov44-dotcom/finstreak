@@ -12,8 +12,18 @@ export type CalculadoraId =
 export type Bloque =
   | { tipo: "texto"; md: string }
   | { tipo: "quiz"; pregunta: string; opciones: string[]; correcta: number; explicacion: string }
+  | { tipo: "vf"; afirmacion: string; correcta: boolean; explicacion: string }
+  | { tipo: "huecos"; frase: string; opciones: string[]; correcta: number; explicacion: string }
+  /** `pasos` viene en el orden correcto; la app los baraja. */
+  | { tipo: "ordenar"; enunciado: string; pasos: string[]; explicacion: string }
+  /** De 3 a 5 pares [concepto, definición]; la app baraja la columna derecha. */
+  | { tipo: "parejas"; enunciado: string; pares: [string, string][]; explicacion: string }
+  | { tipo: "numero"; pregunta: string; respuesta: number; tolerancia: number; unidad?: string; explicacion: string }
   | { tipo: "reto"; enunciado: string; accion: string }
   | { tipo: "calculadora"; id: CalculadoraId };
+
+export type TipoEjercicio = "quiz" | "vf" | "huecos" | "ordenar" | "parejas" | "numero";
+export type Ejercicio = Extract<Bloque, { tipo: TipoEjercicio }>;
 
 export interface Leccion {
   id: string;
