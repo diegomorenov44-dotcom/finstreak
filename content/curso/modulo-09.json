@@ -3,831 +3,674 @@
   "n": 9,
   "titulo": "Alquilar e independizarte",
   "nivel": "intermedio",
-  "horas": 1.1,
+  "horas": 3.75,
   "objetivos": [
-    "Montar un presupuesto de emancipación con alquiler, suministros, comida, transporte y ahorro, y comprobar si encaja en tu neto",
-    "Calcular el dinero de entrada (fianza, primera mensualidad, garantía adicional) y tu colchón antes de firmar",
-    "Citar los límites legales de la fianza y de la garantía adicional (arts. 36 y 20 LAU) y saber quién paga la agencia (art. 20.2 LAU)",
-    "Explicar la duración mínima, las prórrogas y el desistimiento del inquilino (arts. 9, 10 y 11 LAU)",
-    "Decidir si una subida de renta es legal según el contrato y el art. 18 LAU",
-    "Explicar qué es una zona tensionada y dónde comprobar si tu zona lo es",
-    "Buscar la convocatoria de ayudas al alquiler de tu comunidad y leer sus requisitos",
-    "Reconocer las señales de una estafa de alquiler y pasar una checklist antes de firmar",
-    "Repartir gastos y reglas en un piso compartido"
+    "Comparar vivir solo, compartir o seguir en casa con un presupuesto de independización que parta de tu neto, con colchón y dinero de entrada incluidos",
+    "Aplicar la referencia del 30-35 % del neto a una oferta de piso y saber por qué es una guía y no una norma",
+    "Buscar y visitar pisos con una lista de comprobación y detectar las señales de alerta de una estafa",
+    "Leer un contrato de alquiler: partes, duración, renta, fianza, gastos y estado de la vivienda, y explicar la duración, las prórrogas y el desistimiento según la LAU (arts. 9, 10 y 11)",
+    "Calcular la fianza, la garantía adicional máxima y el dinero de entrada, y explicar la actualización anual de la renta y los límites en zonas tensionadas (LAU arts. 17, 18 y 36; Ley 12/2023)",
+    "Saber qué gastos no te puede cobrar una agencia (LAU art. 20) y quién paga qué en suministros y reparaciones (arts. 20 y 21)",
+    "Montar un piso compartido con reglas claras, empadronarte y conocer las ayudas al alquiler para jóvenes y la deducción en la renta, solo en su existencia y con dónde consultarlas",
+    "Resolver un conflicto con el casero por escrito, salir del piso y reclamar la fianza con pruebas"
   ],
   "lecciones": [
     {
       "id": "m09-l01",
-      "titulo": "¿Estás listo para independizarte?",
-      "minutos": 2,
+      "titulo": "¿Alquilar, compartir o seguir en casa?",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Irse de casa es una decisión de números y de vida\nIndependizarse puede ser lo mejor que hagas. También es el mayor cambio de gastos de tu vida: pasas de aportar a casa a pagar **tú** todo lo de casa.\n\n### Señales de que puedes estar listo\n→ Tienes un **ingreso regular** (nómina, prácticas pagadas, trabajo estable).\n→ Tienes **ahorrado** el dinero de entrada y un colchón (módulo 4).\n→ Sabes cuánto gastas al mes (módulo 2).\n→ Has mirado **qué alquiler puedes pagar de verdad** (lección 3).\n\n### Señales de que conviene esperar\n→ Tu ingreso es irregular y no tienes colchón.\n→ El alquiler te dejaría sin margen para comer y ahorrar.\n→ Dependes de que alguien te avale sin haberlo hablado.\n\n### Esperar no es fracasar\nHay mucha gente que se independiza con 25 y muy bien, y gente que lo hace con 21 y lo pasa mal. Lo que cuenta es el plan, no la edad.\n\n### Si tienes 16 o 17 años\nTodavía no puedes firmar un contrato a tu nombre. Este módulo te prepara para cuando llegue el momento, y te enseña a hacer números con tu familia."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué es lo que más indica que estás listo para independizarte?",
-          "opciones": [
-            "Que tus amigos ya lo han hecho",
-            "Que tienes un piso que te gusta",
-            "Que tienes ingresos regulares, dinero de entrada y colchón, y sabes qué alquiler puedes pagar",
-            "Que tus padres te han dicho que ya es hora"
-          ],
-          "correcta": 2,
-          "explicacion": "Lo que cuenta son los números: ingresos regulares, entrada y colchón, y un alquiler que te deje margen. La edad o la presión social no lo son."
-        }
+        {"tipo": "texto", "md": "## Tres caminos, tres facturas\nIndependizarte no es solo «alquilar un piso». Hay tres caminos:\n\n→ **Piso para ti**: más intimidad y el coste más alto.\n→ **Compartir**: pagas una parte de la renta y de los gastos.\n→ **Seguir en casa**: gastas poco y puedes ahorrar fuerte unos años.\n\nNo hay uno bueno y otro malo. Hay uno que encaja con tu sueldo y con tu momento."},
+        {"tipo": "quiz", "pregunta": "¿Qué camino suele dejar más margen para ahorrar?", "opciones": ["Piso para ti solo", "Seguir en casa aportando algo", "Un piso céntrico con terraza", "Ninguno cambia el ahorro"], "correcta": 1, "explicacion": "Con poco gasto fijo, la diferencia entre lo que cobras y lo que gastas es mayor. Es una decisión financiera legítima."},
+        {"tipo": "vf", "afirmacion": "Seguir en casa unos años puede ser una decisión financiera legítima.", "correcta": true, "explicacion": "Sin juzgar: si te permite ahorrar y emanciparte con colchón, es una opción válida."},
+        {"tipo": "huecos", "frase": "Si compartes piso, repartes la renta y los ___ entre varias personas.", "opciones": ["gastos", "contratos de otros", "sueldos"], "correcta": 0, "explicacion": "Renta y gastos se dividen. Eso baja el coste por persona."},
+        {"tipo": "texto", "md": "## Tres presupuestos, una persona\nEjemplo ficticio: Lucía cobra **1.300 € netos** al mes.\n\n→ **Piso para ella sola**: 750 € de renta + 180 € de suministros y comunidad = **930 €**.\n→ **Habitación en piso compartido**: 350 € + 90 € = **440 €**.\n→ **En casa**: aporta **150 €**.\n\nMisma persona, tres vidas financieras distintas."},
+        {"tipo": "parejas", "enunciado": "Une cada opción con su rasgo principal.", "pares": [["Piso para ti", "Más intimidad y más coste"], ["Compartir", "Gastos repartidos y convivencia"], ["Seguir en casa", "Menos gasto y más ahorro"], ["Habitación", "Una parte de la renta, no el piso entero"]], "explicacion": "Cada camino cambia cuánto pagas y qué ganas a cambio."},
+        {"tipo": "numero", "pregunta": "El piso solo cuesta a Lucía 930 € al mes y cobra 1.300 € netos. ¿Qué porcentaje del neto es?", "respuesta": 71.5, "tolerancia": 0.1, "unidad": "%", "explicacion": "930 ÷ 1.300 = 0,715, es decir, un 71,5 %. Queda muy poco para el resto del mes."},
+        {"tipo": "quiz", "pregunta": "Con los números de Lucía, ¿cuánto ahorra al mes en habitación compartida frente al piso solo?", "opciones": ["120 €", "390 €", "550 €", "490 €"], "correcta": 3, "explicacion": "930 − 440 = 490 € al mes, casi 5.900 € al año."},
+        {"tipo": "texto", "md": "## Lo que no sale en el recibo\nEl precio no es solo la renta. Cuenta también:\n\n→ El **transporte** hasta el trabajo o la facultad.\n→ El **tiempo** que pierdes cada día.\n→ El **ruido**, la convivencia y la intimidad.\n\nUn piso más barato y lejos puede salir caro en billetes y en horas."},
+        {"tipo": "vf", "afirmacion": "La renta es el único coste de vivir fuera de casa.", "correcta": false, "explicacion": "También pagas suministros, comunidad, comida, transporte y muebles."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decides tu camino.", "pasos": ["Calculas tu neto mensual", "Listas lo que costaría cada opción", "Comparas qué porcentaje del neto se va", "Eliges y fijas una fecha para revisar"], "explicacion": "Primero tus ingresos, luego los costes, luego la comparación y por último la decisión con fecha."},
+        {"tipo": "quiz", "pregunta": "¿Qué dato necesitas antes de comparar tus opciones?", "opciones": ["Tu neto mensual", "El barrio de tus amigos", "El color del piso", "El precio de un sofá"], "correcta": 0, "explicacion": "Sin saber lo que ingresas de verdad cada mes no puedes saber cuánto te puedes permitir."},
+        {"tipo": "texto", "md": "## Si tienes 16 o 17 años\nNo puedes firmar tú solo un contrato de alquiler. Para ti este módulo es **práctica**: calcula, compara y guarda las cuentas para **cuando cumplas 18**, o para hablarlo con tu familia.\n\nTodos los ejemplos del módulo son **inventados** y con fines educativos. No son una recomendación para ti."},
+        {"tipo": "numero", "pregunta": "En casa Lucía aporta 150 € y en habitación compartida paga 440 €. ¿Cuántos euros más al mes cuesta compartir?", "respuesta": 290, "tolerancia": 0, "unidad": "€", "explicacion": "440 − 150 = 290 €. Es el precio de la independencia en ese ejemplo."},
+        {"tipo": "vf", "afirmacion": "Con 16 o 17 años puedes firmar tú solo un contrato de alquiler.", "correcta": false, "explicacion": "Se trata de hacerlo cuando cumplas 18, o con tus padres o tutores."},
+        {"tipo": "huecos", "frase": "El camino más caro suele ser el piso para ___.", "opciones": ["compartir", "ti solo", "tus padres"], "correcta": 1, "explicacion": "Pagas tú toda la renta y todos los gastos."},
+        {"tipo": "quiz", "pregunta": "Tienes 17 años y quieres independizarte. ¿Qué haces ahora?", "opciones": ["Firmas tú solo el contrato", "Pides a un amigo que firme en tu nombre", "Calculas y ahorras para cuando cumplas 18, o lo hablas con tu familia", "Dejas de pensar en ello"], "correcta": 2, "explicacion": "Prepararte desde ahora te da ventaja sin contratar nada que no puedas firmar."}
       ]
     },
     {
       "id": "m09-l02",
-      "titulo": "El mapa de gastos de independizarte",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Presupuesto de independización",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El alquiler es solo una parte\nCuando ves «500 € al mes», parece que sabes lo que te costará vivir ahí. No: es una fracción.\n\n### Lo que hay que contar\n**Al mes**\n→ **Alquiler**.\n→ **Suministros**: luz, agua, gas, internet.\n→ **Comunidad y otros gastos** si el contrato te los traslada.\n→ **Comida y limpieza**.\n→ **Transporte**.\n→ **Seguro** (contenido y responsabilidad civil).\n→ **Ocio y ropa**.\n→ **Ahorro**, no lo olvides.\n\n**Una sola vez**\n→ **Fianza**, **primera mensualidad** y, si se pacta, **garantía adicional**.\n→ **Menaje y muebles** si el piso no está amueblado.\n→ **Altas de suministros** y mudanza.\n\n### Los imprevistos\nUna avería, una factura de luz más alta, una baja en el trabajo. Para eso es el colchón (módulo 4).\n\n### Cómo averiguar tus cifras\nNo inventes: pregunta al propietario o a los futuros compañeros por las facturas del último año. Esas son las cifras con las que haces el presupuesto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué parte del coste de independizarte se suele olvidar al comparar pisos?",
-          "opciones": [
-            "Los suministros, el menaje, las altas y el dinero de entrada, además del alquiler",
-            "El nombre de la calle",
-            "El precio del metro cuadrado",
-            "La cantidad de ventanas"
-          ],
-          "correcta": 0,
-          "explicacion": "El alquiler es solo el principio. Suministros, comida, transporte, seguro y los gastos de entrada pesan mucho en el presupuesto."
-        }
+        {"tipo": "texto", "md": "## El mapa de gastos de vivir fuera\nCuando vives solo o compartes, aparecen gastos que antes no veías:\n\n→ **Renta** y, si procede, **comunidad**.\n→ **Suministros**: luz, agua, gas, internet.\n→ **Comida**, transporte y móvil.\n→ **Seguro**, ocio y una cuota de **ahorro**.\n\nEl presupuesto de independización es esta lista con una cifra al lado de cada línea."},
+        {"tipo": "quiz", "pregunta": "¿Qué gasto aparece al independizarte y antes quizá no pagabas tú?", "opciones": ["Un abono escolar de hace años", "La paga de tus abuelos", "La factura de la luz y del agua", "El carné de la biblioteca"], "correcta": 2, "explicacion": "Al vivir fuera, los suministros pasan a ser tu responsabilidad cada mes."},
+        {"tipo": "vf", "afirmacion": "El presupuesto de independización empieza por tu neto mensual.", "correcta": true, "explicacion": "Primero lo que ingresas de verdad. Después lo que se va."},
+        {"tipo": "huecos", "frase": "El dinero que reservas cada mes para ti se llama ___.", "opciones": ["ahorro", "fianza", "comunidad"], "correcta": 0, "explicacion": "Págate a ti primero: el ahorro es una línea más del presupuesto."},
+        {"tipo": "texto", "md": "## Un ejemplo completo\nMarcos (ficticio) cobra **1.500 € netos**.\n\n→ Renta: 600 € · Suministros: 110 € · Internet: 30 €\n→ Comida: 250 € · Transporte: 40 € · Móvil: 15 €\n→ Ocio: 150 € · Ahorro: 150 €\n\nTotal: **1.345 €**. Le sobran **155 €**."},
+        {"tipo": "parejas", "enunciado": "Une cada gasto con su tipo.", "pares": [["Renta", "Necesidad fija"], ["Comida", "Necesidad variable"], ["Ocio", "Deseo"], ["Ahorro", "Págate a ti primero"]], "explicacion": "Saber qué es fijo y qué variable te dice dónde puedes ajustar."},
+        {"tipo": "numero", "pregunta": "Marcos gasta 1.345 € y cobra 1.500 € netos. ¿Cuánto le sobra al mes?", "respuesta": 155, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 − 1.345 = 155 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué línea del ejemplo de Marcos puede ajustar más fácilmente este mes?", "opciones": ["El ocio", "La renta ya firmada", "La cuota del móvil ya contratada", "Los suministros fijos"], "correcta": 0, "explicacion": "El ocio es variable y depende de ti. La renta y las cuotas ya firmadas no se mueven de un mes a otro."},
+        {"tipo": "texto", "md": "## ¿Y el 50/30/20?\nLa regla **50/30/20** propone: 50 % necesidades, 30 % deseos y 20 % ahorro.\n\nCon 1.500 €: 750 € / 450 € / 300 €. Pero las necesidades de Marcos son 1.045 €, un **69,7 %**. Al independizarte, el 50 % casi nunca sale. Úsala como **guía**, no como examen: ajusta hacia ella poco a poco."},
+        {"tipo": "vf", "afirmacion": "Si al independizarte tus necesidades superan el 50 %, estás haciendo algo mal.", "correcta": false, "explicacion": "Es habitual que suban. Lo importante es que el total cuadre y que mantengas algo de ahorro."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo montas tu presupuesto.", "pasos": ["Apuntas tu neto mensual", "Listas los gastos fijos", "Añades los variables con una media", "Restas y ves cuánto sobra"], "explicacion": "Ingresos, fijos, variables y resultado."},
+        {"tipo": "quiz", "pregunta": "¿Qué significa que a Marcos le sobren 155 €?", "opciones": ["Que puede olvidarse de ahorrar", "Que el neto estaba mal calculado", "Que debe gastarlos ese mismo mes", "Que su presupuesto cuadra y deja margen para imprevistos"], "correcta": 3, "explicacion": "Hay margen. Lo sensato es dejarlo como colchón o ampliar el ahorro, no gastarlo sin mirar."},
+        {"tipo": "texto", "md": "## Tu turno\nUsa tus números o los de un ejemplo ficticio. Prueba la calculadora de 50/30/20 con tu neto y compara con tu lista real."},
+        {"tipo": "calculadora", "id": "50-30-20"},
+        {"tipo": "reto", "enunciado": "Tu presupuesto de independización en una hoja.", "accion": "Apunta tu neto (o el de un ejemplo inventado), lista 8 gastos con su cifra y calcula cuánto sobra. Marca cuáles son fijos y cuáles variables. Si tienes menos de 18 años, hazlo con datos ficticios y guárdalo para cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "Marcos tiene 1.045 € de necesidades y cobra 1.500 € netos. ¿Qué porcentaje es?", "respuesta": 69.7, "tolerancia": 0.1, "unidad": "%", "explicacion": "1.045 ÷ 1.500 = 0,6967, un 69,7 %."},
+        {"tipo": "vf", "afirmacion": "El 50/30/20 es una guía que puedes adaptar a tu situación.", "correcta": true, "explicacion": "Es una referencia para ordenar, no una obligación."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 1: puedes firmar tú solo un alquiler a partir de los ___ años.", "opciones": ["16", "18", "21"], "correcta": 1, "explicacion": "Con 16 o 17, cuando cumplas 18 o con tus padres o tutores."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 1: ¿qué opción suele ser la más cara para una persona sola?", "opciones": ["Piso compartido", "Piso para ti solo", "Habitación", "Seguir en casa"], "correcta": 1, "explicacion": "Pagas toda la renta y todos los gastos."}
       ]
     },
     {
       "id": "m09-l03",
-      "titulo": "Cuánto alquiler puedes pagar",
-      "minutos": 2,
+      "titulo": "La referencia del 30-35 % para la vivienda",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una referencia, no una norma\nNo existe una cifra oficial de «alquiler máximo». Lo que sí puedes hacer es comprobar si cabe en tu presupuesto 50/30/20 (módulo 2): el 50 % de tu neto es para **todas** tus necesidades, y el alquiler es solo una parte.\n\nEjemplo: con **1.300 €** netos al mes, el 50 % son **650 €** para alquiler, suministros, comida y transporte.\n\n### Hay que mirar el resto\n→ Si el alquiler son 400 €, te quedan 250 € para suministros, comida y transporte. Va justo.\n→ Si te sale más, tendrás que tirar del 30 % de deseos o del 20 % de ahorro.\n\n### Qué hacer si no te sale\n→ **Compartir piso** (lección 23).\n→ Buscar **más lejos** y gastar en transporte.\n→ Esperar a subir ingresos.\n→ Elegir una **habitación** en lugar de un piso entero.\n\n### Lo que no debes hacer\nQuedarte con un alquiler que te obliga a **no ahorrar nada**. Si el alquiler te come el ahorro, el primer imprevisto te pone en deuda (módulo 8)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con 1.300 € netos y el reparto 50/30/20, pagas 400 € de alquiler. ¿Cuánto te queda del 50 % para suministros, comida y transporte?",
-          "opciones": [
-            "650 €",
-            "400 €",
-            "250 €",
-            "890 €"
-          ],
-          "correcta": 2,
-          "explicacion": "El 50 % de 1.300 € son 650 €. Si el alquiler son 400 €, quedan 650 − 400 = 250 € para el resto de necesidades. Lo importante es comprobar que todo cabe en tu presupuesto completo."
-        }
+        {"tipo": "texto", "md": "## Una referencia, no una ley\nSe suele decir que la vivienda no debería pasar del **30-35 % de tu neto**. Es una **referencia práctica**, no una norma.\n\nEl 30 % también aparece en la Ley 12/2023 de vivienda (art. 18): es uno de los criterios para declarar una zona tensionada, cuando la carga de hipoteca o alquiler, con gastos y suministros, supera el 30 % de los ingresos medios de los hogares (BOE, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la referencia del 30-35 %?", "opciones": ["Una ley que limita lo que puede pedirte el casero", "Un impuesto sobre el alquiler", "Un tipo de fianza", "Una guía práctica para no pasarte con la vivienda"], "correcta": 3, "explicacion": "Es una referencia para tu presupuesto. No obliga a nadie ni limita la renta por sí sola."},
+        {"tipo": "vf", "afirmacion": "El 30-35 % es un límite legal de lo que el casero puede pedirte.", "correcta": false, "explicacion": "Es una referencia para ti. Los límites de renta legales existen solo en zonas tensionadas declaradas (lección 11)."},
+        {"tipo": "huecos", "frase": "La referencia se calcula sobre tu ___ mensual.", "opciones": ["neto", "bruto de otra persona", "fianza"], "correcta": 0, "explicacion": "Se calcula sobre lo que de verdad ingresas cada mes."},
+        {"tipo": "texto", "md": "## Un ejemplo con cifras\nAinhoa (ficticia) cobra **1.500 € netos**.\n\n→ 30 % = **450 €**.\n→ 35 % = **525 €**.\n\nUn piso cuesta 620 € de renta y 90 € de suministros: **710 €**. Cuenta todo lo de la vivienda, no solo la renta. Son el 47,3 % de su neto: queda fuera de la referencia."},
+        {"tipo": "parejas", "enunciado": "Une cada dato del ejemplo.", "pares": [["Base del cálculo", "Tu neto mensual"], ["30 % de 1.500 €", "450 €"], ["35 % de 1.500 €", "525 €"], ["Qué cuenta", "Renta, suministros y comunidad"]], "explicacion": "La referencia usa tu neto y suma todos los gastos de la vivienda."},
+        {"tipo": "numero", "pregunta": "Con un neto de 1.800 €, ¿cuánto es el 35 %?", "respuesta": 630, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,35 = 630 €."},
+        {"tipo": "quiz", "pregunta": "Neto de 1.500 €, renta de 620 € y suministros de 90 €. ¿Qué porcentaje del neto es la vivienda?", "opciones": ["41 %", "47 %", "52 %", "60 %"], "correcta": 1, "explicacion": "(620 + 90) ÷ 1.500 = 0,473, un 47 %."},
+        {"tipo": "texto", "md": "## Cuando no sale\nSi el piso se pasa del 35 %, tienes varias salidas:\n\n→ **Compartir** piso o alquilar una habitación.\n→ Buscar una zona con mejor transporte.\n→ Subir ingresos o esperar unos meses.\n\nSi tus ingresos varían, calcula con el **neto más bajo de los últimos tres meses**."},
+        {"tipo": "vf", "afirmacion": "Si tus ingresos varían, conviene calcular con el neto más bajo de los últimos meses.", "correcta": true, "explicacion": "Así no dependes de un buen mes para pagar la renta."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo aplicas la referencia.", "pasos": ["Calculas tu neto", "Aplicas el 30-35 %", "Sumas renta y gastos de la vivienda", "Comparas con el tope y decides"], "explicacion": "Primero el neto, luego el tope y después la comparación."},
+        {"tipo": "quiz", "pregunta": "Tu neto oscila entre 1.100 y 1.500 €. ¿Con cuál calculas el tope?", "opciones": ["Con el más alto", "Con una media redondeada hacia arriba", "Con el más bajo", "Con el neto de un amigo"], "correcta": 2, "explicacion": "Con el más bajo: si te cuadra en el peor mes, estás tranquilo en los demás."},
+        {"tipo": "texto", "md": "## Un filtro, no un permiso\nPasar el filtro no significa que debas gastar el máximo. Si te queda margen, mejor: ahorro e imprevistos.\n\nEs una guía para filtrar anuncios, no sustituye a tu presupuesto (lección 2)."},
+        {"tipo": "numero", "pregunta": "Tu tope es 450 €. La renta es 380 € y los gastos 60 €. ¿Cuánto margen queda hasta el tope?", "respuesta": 10, "tolerancia": 0, "unidad": "€", "explicacion": "380 + 60 = 440 €; 450 − 440 = 10 €."},
+        {"tipo": "vf", "afirmacion": "Pasar el filtro del 35 % significa que debes gastar justo ese máximo.", "correcta": false, "explicacion": "Es un techo, no un objetivo. Cuanto menos pagues, más ahorras."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 2: el 50/30/20 reparte necesidades, deseos y ___.", "opciones": ["ahorro", "impuestos", "fianza"], "correcta": 0, "explicacion": "50 % necesidades, 30 % deseos y 20 % ahorro."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 2: ¿qué es el 50/30/20?", "opciones": ["Una guía para ordenar tu neto", "Un tipo de interés", "Una ley de alquileres", "El IRPF de un trabajador"], "correcta": 0, "explicacion": "Es una guía para ordenar el neto, no una obligación."}
       ]
     },
     {
       "id": "m09-l04",
-      "titulo": "Práctica: tu 50/30/20 con alquiler",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Buscar piso: señales de alerta",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos opciones, mismo sueldo\nNeto: **1.300 €** al mes. Reparto 50/30/20:\n→ **50 %** necesidades: **650 €**.\n→ **30 %** deseos: **390 €**.\n→ **20 %** ahorro: **260 €**.\n\nUsa la calculadora para comprobarlo.\n\n### Opción A: habitación en piso compartido (ficticio)\n→ Habitación: 350 €. Suministros: 40 €. Comida: 200 €. Transporte: 40 €.\n→ Total necesidades: **630 €**. Cabe en el 50 % (650 €).\n\n### Opción B: piso para ti solo (ficticio)\n→ Alquiler: 600 €. Suministros: 90 €. Comida: 200 €. Transporte: 40 €.\n→ Total necesidades: **930 €**. Supera el 50 % en **280 €**.\n\n### Qué sacas\n→ Con la B, esos 280 € salen de deseos y de ahorro: casi no te queda margen.\n→ Con la A, mantienes el 20 % de ahorro y tienes aire para imprevistos.\n\nLos números del ejemplo son inventados. Haz esto con **los tuyos**."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "50-30-20"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con 1.300 € netos, ¿cuánto es el 50 % para necesidades?",
-          "opciones": [
-            "390 €",
-            "650 €",
-            "260 €",
-            "930 €"
-          ],
-          "correcta": 1,
-          "explicacion": "El 50 % de 1.300 € son 650 €. El 30 % son 390 € y el 20 % son 260 €."
-        }
+        {"tipo": "texto", "md": "## Dónde y cómo buscar\nHay varias vías: portales de anuncios, tablones de la facultad, conocidos y agencias. Todas valen si sigues una regla: **primero ves el piso, luego firmas y solo entonces pagas**.\n\nDefine antes la zona, tu tope de renta (lección 3) y lo que es imprescindible."},
+        {"tipo": "quiz", "pregunta": "¿En qué orden van los pasos seguros?", "opciones": ["Ver el piso, firmar y luego pagar", "Pagar para reservar y luego ver", "Firmar sin ver y pagar después", "Pagar y ya veremos"], "correcta": 0, "explicacion": "Ver, firmar y pagar. Si te piden pagar antes de ver, cuidado."},
+        {"tipo": "vf", "afirmacion": "Es normal pagar una reserva por transferencia antes de poder visitar el piso.", "correcta": false, "explicacion": "Pagar sin ver el piso es una señal de alerta típica de estafa."},
+        {"tipo": "huecos", "frase": "La regla de oro: primero ves, luego ___ y después pagas.", "opciones": ["firmas", "ahorras", "empadronas"], "correcta": 0, "explicacion": "Con el contrato en la mano, ya puedes pagar lo que figure en él."},
+        {"tipo": "texto", "md": "## Señales de alerta\n→ Precio muy por debajo del resto de la zona.\n→ Piden dinero **antes** de enseñarte el piso.\n→ El «dueño» está en otro país y te envía las llaves por mensajería.\n→ No hay contrato, o no coincide con el anuncio.\n→ Prisa: «hay mucha gente, decide hoy»."},
+        {"tipo": "parejas", "enunciado": "Une cada señal con su lectura.", "pares": [["Precio muy bajo", "Posible anzuelo"], ["Reserva sin visita", "Señal de alerta"], ["Dueño en el extranjero", "Pide dinero y no enseña el piso"], ["Prisa extrema", "Presión para que no compruebes"]], "explicacion": "Casi todas las estafas mezclan precio bajo, dinero adelantado y prisa."},
+        {"tipo": "numero", "pregunta": "Un piso anunciado a 400 € cuando los parecidos de la zona están a 800 €. ¿Qué porcentaje más barato es?", "respuesta": 50, "tolerancia": 0, "unidad": "%", "explicacion": "(800 − 400) ÷ 800 = 0,50, un 50 % más barato. Demasiado bueno para ser real."},
+        {"tipo": "quiz", "pregunta": "Un anuncio parece demasiado bueno. ¿Qué haces?", "opciones": ["Pagas la reserva para asegurarlo", "Mandas tu DNI para que te lo guarden", "Comparas con otros anuncios y no pagas nada sin ver el piso", "Lo compartes sin comprobar"], "correcta": 2, "explicacion": "Comparar y no pagar sin ver es la mejor defensa."},
+        {"tipo": "texto", "md": "## Comprobar quién es quién\nAntes de firmar, comprueba que quien te enseña el piso es el **propietario o su representante**. Puedes pedir la **nota simple** del Registro de la Propiedad: informa de quién figura como titular.\n\nTus datos personales y el DNI se dan cuando hay contrato, no antes, y no a quien no has visto."},
+        {"tipo": "vf", "afirmacion": "La nota simple del Registro informa de quién es el titular de un inmueble.", "correcta": true, "explicacion": "Es una de las formas de comprobar que quien alquila es quien dice ser."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos de una búsqueda segura.", "pasos": ["Comparas el precio del anuncio con la zona", "Visitas el piso en persona", "Compruebas quién es el propietario", "Lees el contrato y, si cuadra, firmas y pagas"], "explicacion": "Cada paso reduce el riesgo antes de que salga dinero de tu cuenta."},
+        {"tipo": "quiz", "pregunta": "¿Qué documento ayuda a comprobar quién es el titular de un piso?", "opciones": ["El recibo del móvil", "La nota simple del Registro de la Propiedad", "Una foto del anuncio", "El nombre en el buzón"], "correcta": 1, "explicacion": "La nota simple recoge el titular que figura en el Registro."},
+        {"tipo": "texto", "md": "## Si te pasa\nSi ya has pagado, guarda todo (anuncio, mensajes, justificante), **denuncia** ante la Policía o la Guardia Civil y avisa a tu banco cuanto antes. Cuéntalo: la vergüenza es lo que más ayuda a quien estafa. Hay un módulo del curso entero sobre estafas."},
+        {"tipo": "numero", "pregunta": "Te piden 1.200 € de reserva sin visita y la renta es de 600 €. ¿Cuántas mensualidades piden?", "respuesta": 2, "tolerancia": 0, "unidad": "mensualidades", "explicacion": "1.200 ÷ 600 = 2. Y sin haber visto nada."},
+        {"tipo": "vf", "afirmacion": "Si has caído en una estafa, lo mejor es no contárselo a nadie.", "correcta": false, "explicacion": "Guardar pruebas, denunciar y avisar al banco es lo que puede ayudarte."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 3: la referencia del 30-35 % se calcula sobre tu ___.", "opciones": ["neto", "bruto de la empresa", "fianza"], "correcta": 0, "explicacion": "Sobre lo que ingresas de verdad."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 3: ¿es el 30-35 % una norma legal para el casero?", "opciones": ["Sí, la fija la LAU", "Sí, pero solo en grandes ciudades", "Solo para menores de 25 años", "No, es una referencia práctica"], "correcta": 3, "explicacion": "Es una guía para tu presupuesto."}
       ]
     },
     {
       "id": "m09-l05",
-      "titulo": "El dinero de entrada",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 24,
+      "titulo": "La visita: lista de comprobación",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que pagas antes de dormir ahí la primera noche\nAntes de entrar en un piso suele haber que pagar varias cosas **a la vez**.\n\n### Los pagos de entrada\n→ **Fianza**: una mensualidad de renta (art. 36 LAU).\n→ **Primera mensualidad** del alquiler.\n→ **Garantía adicional**, solo si se pacta, con un máximo legal (lección 7).\n→ **Altas de suministros** y, si hace falta, **menaje y muebles**.\n\n### Ejemplo (ficticio)\nRenta de **600 €**:\n→ Fianza 600 € + primera mensualidad 600 € = **1.200 €**.\n→ Si se pacta una garantía adicional de 2 mensualidades, **+1.200 €** = **2.400 €**.\n\n### Qué no se te puede cobrar\nLos gastos de **gestión inmobiliaria y de formalización** del contrato no pueden cargarse al inquilino (lección 10).\n\n### La clave\nAhorra para la entrada **y** para tu colchón. Entrar con el dinero justo es la receta del primer susto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Renta de 600 €. Sin garantía adicional, ¿cuánto pagas al entrar contando fianza y primera mensualidad?",
-          "opciones": [
-            "600 €",
-            "1.200 €",
-            "1.800 €",
-            "2.400 €"
-          ],
-          "correcta": 1,
-          "explicacion": "La fianza legal es una mensualidad (600 €) más la primera mensualidad (600 €): 1.200 €."
-        }
+        {"tipo": "texto", "md": "## Antes de ir\nLleva: la lista de comprobación, el móvil con linterna y el cargador, y las preguntas escritas. Si puedes, **ve acompañado**. Y si te dejan, visita a distintas horas: el ruido y la luz cambian."},
+        {"tipo": "quiz", "pregunta": "¿Qué te conviene llevar a una visita?", "opciones": ["Una copia del DNI para dejarla", "Dinero en efectivo para la reserva", "Una lista de comprobación y preguntas preparadas", "Nada: ya lo verás allí"], "correcta": 2, "explicacion": "Preparado, decides mejor y no te dejas llevar por la prisa."},
+        {"tipo": "vf", "afirmacion": "Conviene ir acompañado a una visita si puedes.", "correcta": true, "explicacion": "Una segunda persona ve cosas que tú no ves y hace de contrapeso a la presión."},
+        {"tipo": "huecos", "frase": "Una lista de comprobación evita olvidar lo ___.", "opciones": ["importante", "anunciado", "regalado"], "correcta": 0, "explicacion": "En una visita rápida se olvida lo básico. La lista no."},
+        {"tipo": "texto", "md": "## Qué miras dentro\n→ **Humedad** y moho (esquinas y techos).\n→ **Ventanas** y persianas.\n→ **Grifos**: presión y agua caliente.\n→ **Enchufes** y luz.\n→ **Calefacción** y aire.\n→ **Cobertura** del móvil y ruido.\n→ Qué electrodomésticos incluye."},
+        {"tipo": "parejas", "enunciado": "Une cada punto con lo que compruebas.", "pares": [["Humedad", "Esquinas y techos"], ["Grifos", "Presión y agua caliente"], ["Móvil", "Cobertura dentro del piso"], ["Ventanas", "Cierre, aislamiento y persianas"]], "explicacion": "Cada punto tiene una comprobación simple que puedes hacer en un minuto."},
+        {"tipo": "numero", "pregunta": "Visitas tres pisos y los puntúas con 7, 5 y 9 sobre 10. ¿Cuál es la media?", "respuesta": 7, "tolerancia": 0, "unidad": "puntos", "explicacion": "(7 + 5 + 9) ÷ 3 = 7."},
+        {"tipo": "quiz", "pregunta": "¿Qué indica una mancha oscura en una esquina del techo?", "opciones": ["Pintura vieja sin importancia", "Que el piso es silencioso", "Que el casero es de fiar", "Posible humedad que debes preguntar"], "correcta": 3, "explicacion": "Pregunta por ella y anótala: puede acabar en una molestia para tu día a día y en un conflicto."},
+        {"tipo": "texto", "md": "## Qué preguntas\n→ ¿Cuánto son la **renta**, la **fianza** y la **comunidad**?\n→ ¿A nombre de quién están los suministros?\n→ ¿Hay contadores individuales?\n→ ¿Qué duración tiene el contrato y cómo se actualiza la renta?\n→ ¿Hay algún cobro de **gestión**? (lección 12)\n→ ¿Qué muebles y electrodomésticos incluye?\n\nLo importante, **por escrito**."},
+        {"tipo": "vf", "afirmacion": "Basta con fiarte de lo que te dicen de palabra en la visita.", "correcta": false, "explicacion": "Lo que no está por escrito es difícil de probar. Pídelo en el contrato o en un mensaje."},
+        {"tipo": "ordenar", "enunciado": "Ordena tu visita.", "pasos": ["Preparas la lista y las preguntas", "Visitas, haces fotos y tomas notas", "Puntúas cada piso al salir", "Comparas y decides con calma"], "explicacion": "Puntuar al salir evita que la última impresión decida por ti."},
+        {"tipo": "quiz", "pregunta": "¿Cómo te quedas con las respuestas importantes del casero?", "opciones": ["Las memorizas", "Las pides por escrito", "Las das por buenas si suenan bien", "Las comparas con las de un amigo"], "correcta": 1, "explicacion": "Por escrito son una prueba. De palabra, solo un recuerdo."},
+        {"tipo": "texto", "md": "## Tu turno\nUna visita sin fotos es una visita sin pruebas. Haz fotos con fecha de los desperfectos: si firmas, serán la prueba del estado inicial (lecciones 22 y 24)."},
+        {"tipo": "reto", "enunciado": "Crea tu lista de visita.", "accion": "Escribe en el móvil una lista de 12 puntos para mirar y 6 preguntas para el casero. Úsala en tu próxima visita o con un piso de un anuncio para practicar. Si tienes menos de 18 años, guárdala para cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "La comunidad es de 60 € al mes. ¿Cuánto son al año?", "respuesta": 720, "tolerancia": 0, "unidad": "€", "explicacion": "60 × 12 = 720 €."},
+        {"tipo": "vf", "afirmacion": "Hacer fotos con fecha de los desperfectos antes de firmar te sirve de prueba del estado inicial.", "correcta": true, "explicacion": "Es una de las pruebas más útiles cuando hay discusión por la fianza."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 4: primero ves el piso, luego firmas y después ___.", "opciones": ["pagas", "reservas", "huyes"], "correcta": 0, "explicacion": "Pagar sin ver ni firmar es la señal de alerta típica."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 4: ¿qué señal de alerta es típica?", "opciones": ["Piden dinero antes de enseñarte el piso", "Te dejan visitar con calma", "Te dan el contrato por escrito", "El precio coincide con la zona"], "correcta": 0, "explicacion": "El dinero adelantado, sin visita ni contrato, es la señal más repetida."}
       ]
     },
     {
       "id": "m09-l06",
-      "titulo": "La fianza según la LAU",
-      "minutos": 2,
+      "titulo": "Costes ocultos y dinero de entrada",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué dice la ley\nLa **Ley 29/1994 de Arrendamientos Urbanos (LAU)**, en su texto consolidado, regula la fianza en el **art. 36**.\n\n→ **Cuantía**: en alquiler de vivienda, **una mensualidad** de renta (art. 36.1).\n→ **No se actualiza** durante los primeros **5 años** (o 7 si el arrendador es persona jurídica) (art. 36.2). Si el contrato se prorroga, cualquiera de las partes puede pedir que la fianza se ajuste a la renta vigente.\n→ **Devolución**: si no te la devuelven pasado **un mes desde la entrega de las llaves**, el saldo devenga el **interés legal** (art. 36.4).\n→ **Depósito**: las comunidades autónomas pueden obligar al arrendador a **depositar la fianza** en un organismo público (disposición adicional tercera).\n\n### Qué hacer tú\n→ Pide **recibo** por escrito de la fianza.\n→ Pregunta si se ha depositado en el organismo de tu comunidad.\n→ No uses la fianza como «última mensualidad»: no lo es. Debes seguir pagando la renta.\n\nFuente: BOE-A-1994-26003, LAU, texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar. El texto consolidado es informativo: para citas exactas, la publicación oficial del BOE."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuánto es la fianza legal en un alquiler de vivienda según el art. 36 LAU?",
-          "opciones": [
-            "Tres mensualidades",
-            "Dos mensualidades",
-            "La mitad de una mensualidad",
-            "Una mensualidad de renta"
-          ],
-          "correcta": 3,
-          "explicacion": "En vivienda, la fianza es de una mensualidad de renta. En uso distinto de vivienda son dos."
-        }
+        {"tipo": "texto", "md": "## Lo que no ves en el anuncio\nAdemás de la renta hay: **comunidad**, **suministros**, **internet**, **seguro**, **mudanza** y **básicos** de cocina y baño. El anuncio casi siempre enseña solo la renta."},
+        {"tipo": "quiz", "pregunta": "¿Qué cifra suele mostrar el anuncio?", "opciones": ["Solo la renta", "Todos los gastos del año", "Los impuestos de tu nómina", "El coste de la mudanza"], "correcta": 0, "explicacion": "La renta. El resto lo tienes que preguntar y sumar tú."},
+        {"tipo": "vf", "afirmacion": "Los suministros se pagan aparte de la renta.", "correcta": true, "explicacion": "Salvo que el contrato diga otra cosa, la luz, el agua o el gas son un gasto aparte."},
+        {"tipo": "huecos", "frase": "La comunidad es el gasto de las zonas ___ del edificio.", "opciones": ["comunes", "privadas", "fiscales"], "correcta": 0, "explicacion": "Portal, escaleras, ascensor, jardín…"},
+        {"tipo": "texto", "md": "## Comunidad y contadores en la LAU\nLos gastos de comunidad solo pueden trasladarse al inquilino si se pacta **por escrito** y con el **importe anual** a la fecha del contrato. Lo que se mide con **contador** (luz, agua) va siempre a cargo del inquilino. En edificios sin comunidad de propietarios no se pueden repercutir gastos de comunidad. Fuente: LAU, art. 20 (BOE-A-1994-26003, consulta 9-12-2026)."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con la regla.", "pares": [["Comunidad", "Se traslada si se pacta por escrito con importe anual"], ["Luz y agua con contador", "A cargo del inquilino"], ["Gestión de la agencia", "No se te puede repercutir"], ["Fianza", "Una mensualidad en vivienda"]], "explicacion": "Cada partida tiene su regla; más detalle en las lecciones 9 y 12."},
+        {"tipo": "numero", "pregunta": "Pactas una comunidad de 50 € al mes. ¿Qué importe anual debe constar?", "respuesta": 600, "tolerancia": 0, "unidad": "€", "explicacion": "50 × 12 = 600 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué requisito tiene el pacto de trasladarte la comunidad?", "opciones": ["Solo de palabra", "Por escrito e indicando el importe anual", "Que lo apruebe un vecino", "Ninguno"], "correcta": 1, "explicacion": "Así sabes de antemano cuánto pagas."},
+        {"tipo": "texto", "md": "## El dinero de entrada\nEjemplo ficticio con renta de 600 €:\n\n→ Primer mes: 600 €.\n→ Fianza (una mensualidad): 600 €.\n→ Garantía adicional, si la piden (hasta 2 mensualidades, lección 9): 1.200 €.\n→ Mudanza: 150 €.\n→ Básicos del hogar: 300 €.\n\nTotal: **2.850 €**. Sin garantía adicional: **1.650 €**."},
+        {"tipo": "vf", "afirmacion": "El dinero de entrada es solo la renta del primer mes.", "correcta": false, "explicacion": "Suma la fianza, la garantía si existe, la mudanza y los básicos."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calculas tu entrada.", "pasos": ["Sumas primer mes y fianza", "Añades la garantía adicional si la hay", "Sumas mudanza y básicos", "Comparas con tus ahorros"], "explicacion": "Así sabes cuánto necesitas antes de enamorarte de un piso."},
+        {"tipo": "quiz", "pregunta": "Renta 600 €: primer mes, fianza, mudanza de 150 € y básicos de 300 € (sin garantía adicional). ¿Total?", "opciones": ["1.200 €", "1.350 €", "1.500 €", "1.650 €"], "correcta": 3, "explicacion": "600 + 600 + 150 + 300 = 1.650 €."},
+        {"tipo": "texto", "md": "## El colchón tras la entrada\nLo que te queda después de entrar debe cubrir imprevistos. Un punto de partida: **3 meses de gastos** guardados además de la entrada. Prueba la calculadora del fondo de emergencia con tus gastos."},
+        {"tipo": "calculadora", "id": "fondo-emergencia"},
+        {"tipo": "numero", "pregunta": "Tus gastos son 1.200 € al mes. ¿Cuánto son 3 meses?", "respuesta": 3600, "tolerancia": 0, "unidad": "€", "explicacion": "1.200 × 3 = 3.600 €."},
+        {"tipo": "vf", "afirmacion": "Tras pagar la entrada puedes quedarte sin ahorros: ya los repondrás.", "correcta": false, "explicacion": "Sin colchón, una avería o un mes sin cobrar te hunde."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 5: una visita sin ___ es una visita sin pruebas.", "opciones": ["fotos", "ventanas", "agenda"], "correcta": 0, "explicacion": "Las fotos con fecha son tu prueba del estado inicial."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 5: ¿qué haces con una mancha de humedad en el techo?", "opciones": ["Nada", "Pintar tú encima", "Preguntar y anotarla antes de firmar", "Pedir menos fianza"], "correcta": 2, "explicacion": "Preguntar y dejarlo escrito evita que luego te lo atribuyan."}
       ]
     },
     {
       "id": "m09-l07",
-      "titulo": "Garantías adicionales: aval, depósito y límites",
-      "minutos": 2,
+      "titulo": "El contrato: cláusulas clave",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Más allá de la fianza\nA veces el propietario quiere **más** seguridad y pide una **garantía adicional** del cumplimiento. La LAU lo permite, con límites.\n\n### Qué dice el art. 36.5 LAU\n→ Las partes **pueden pactar** una garantía adicional a la fianza.\n→ En vivienda, con contratos de hasta 5 años (o 7 si el arrendador es persona jurídica), **no puede superar dos mensualidades** de renta.\n→ En vivienda **temporal**, el máximo baja a **una mensualidad**.\n→ **No se puede exigir** al inquilino que contrate un **seguro de impago** de renta.\n\n### Formas habituales\nPor ejemplo, un **depósito** de dinero o un **aval bancario**. Si es un aval de tu familia, es una conversación seria (módulo 8, lección 23).\n\n### Cómo calcular\nRenta de 700 €:\n→ Fianza: 700 €.\n→ Garantía adicional máxima: 1.400 €.\n→ Total máximo de garantías: **2.100 €**.\n\n### Si te piden más\nSi te piden más de ese límite, puedes negarte y decir que contradice el art. 36.5. Si insisten, guarda las conversaciones y consulta con una OMIC o con Consumo.\n\nFuente: BOE-A-1994-26003 (LAU, art. 36), texto vigente a 9-12-2026 (tras el RDL 29/2026). Reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Te piden fianza y, además, cuatro mensualidades de garantía adicional en un contrato de 5 años. ¿Qué dice la LAU?",
-          "opciones": [
-            "La garantía adicional no puede superar dos mensualidades (art. 36.5), así que ese límite se excede",
-            "Cuatro mensualidades es lo normal",
-            "No hay límite si ambos lo aceptan",
-            "La garantía adicional solo se pide a extranjeros"
-          ],
-          "correcta": 0,
-          "explicacion": "El art. 36.5 limita la garantía adicional a dos mensualidades en contratos de hasta 5 o 7 años. Un pacto por encima de ese límite no se ajusta a la ley."
-        }
+        {"tipo": "texto", "md": "## Por escrito, siempre\nLa LAU permite que cualquiera de las partes exija que el contrato conste por escrito, con la identidad de las partes, la finca, la duración, la renta inicial y las demás cláusulas pactadas (art. 37, BOE-A-1994-26003, consulta 9-12-2026). Un contrato verbal también es válido, pero cualquiera puede exigir ponerlo por escrito. Pídelo siempre: lo verbal es muy difícil de probar."},
+        {"tipo": "quiz", "pregunta": "¿Qué puedes exigir según la LAU sobre la forma del contrato?", "opciones": ["Que sea solo verbal", "Que el casero no te dé copia", "Que lo firmes sin leer", "Que conste por escrito"], "correcta": 3, "explicacion": "Cualquiera de las partes puede exigirlo (art. 37)."},
+        {"tipo": "vf", "afirmacion": "Un contrato verbal es igual de fácil de probar que uno escrito.", "correcta": false, "explicacion": "Sin papel, todo se vuelve «tu palabra contra la mía»."},
+        {"tipo": "huecos", "frase": "El contrato recoge las partes, la finca, la duración y la ___ inicial.", "opciones": ["renta", "comunidad de vecinos", "nómina"], "correcta": 0, "explicacion": "Son los datos mínimos que debe incluir el escrito."},
+        {"tipo": "texto", "md": "## Las cláusulas que miras primero\n→ **Partes** y datos de la vivienda.\n→ **Duración** y prórrogas.\n→ **Renta**, forma de pago y actualización.\n→ **Fianza** y garantías.\n→ **Gastos**: comunidad y suministros.\n→ **Estado** de la vivienda e inventario.\n→ **Desistimiento** y preaviso."},
+        {"tipo": "parejas", "enunciado": "Une cada cláusula con lo que regula.", "pares": [["Partes", "Quién alquila y a quién"], ["Duración", "Cuánto tiempo y cómo se prorroga"], ["Actualización", "Cuándo y cómo sube la renta"], ["Inventario", "Muebles y estado de la vivienda"]], "explicacion": "Cada cláusula responde a una pregunta que luego querrás haber resuelto."},
+        {"tipo": "numero", "pregunta": "La renta es de 650 € al mes. ¿Cuánto pagas en un año?", "respuesta": 7800, "tolerancia": 0, "unidad": "€", "explicacion": "650 × 12 = 7.800 €. Es la cifra real del compromiso."},
+        {"tipo": "quiz", "pregunta": "¿Qué cláusula dice cuándo y cómo puede subir la renta?", "opciones": ["La de actualización de la renta", "La de las partes", "La del inventario", "La de la mudanza"], "correcta": 0, "explicacion": "La actualización solo existe si se pacta (lección 10)."},
+        {"tipo": "texto", "md": "## Cláusulas que huelen mal\n→ Renuncias a derechos que te da la ley.\n→ Gastos de **gestión o formalización** a tu cargo (lección 12).\n→ Garantías por encima de lo permitido (lección 9).\n→ Penalizaciones desproporcionadas por irte.\n→ «Se cobrará lo que decida el propietario».\n\nUna cláusula que te perjudique frente a la ley puede no valer, pero es más fácil negociar antes de firmar que reclamar después."},
+        {"tipo": "vf", "afirmacion": "Una cláusula que te traslada el cobro de gestión de la agencia puede no ser válida.", "correcta": true, "explicacion": "La gestión inmobiliaria y la formalización no pueden repercutirse al inquilino (LAU art. 20.2)."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo lees un contrato.", "pasos": ["Pides el contrato antes de firmar", "Lo lees completo y marcas lo que no entiendes", "Preguntas o lo consultas con alguien de confianza", "Firmas solo cuando todo está claro"], "explicacion": "Leer antes y preguntar es gratis. Firmar con prisa sale caro."},
+        {"tipo": "quiz", "pregunta": "Hay una cláusula que no entiendes. ¿Qué haces?", "opciones": ["La firmas por confianza", "La tachas tú con bolígrafo y firmas", "Preguntas y pides aclararla por escrito antes de firmar", "La ignoras"], "correcta": 2, "explicacion": "Se aclara antes de firmar y por escrito."},
+        {"tipo": "texto", "md": "## Copias y fechas\nFirma **dos ejemplares**, uno para cada parte, y guarda el tuyo en papel y en digital. Apunta las fechas clave: entrada, primer aniversario (actualización de renta) y plazo de preaviso de salida. Una alarma en el móvil te ahorra problemas."},
+        {"tipo": "numero", "pregunta": "El contrato tiene 9 cláusulas clave y has revisado 6. ¿Cuántas te faltan?", "respuesta": 3, "tolerancia": 0, "unidad": "cláusulas", "explicacion": "9 − 6 = 3."},
+        {"tipo": "vf", "afirmacion": "No necesitas copia del contrato: basta con que la tenga el casero.", "correcta": false, "explicacion": "Debes guardar tu ejemplar firmado. Es tu prueba de todo lo pactado."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 6: la comunidad se te traslada si se pacta por ___.", "opciones": ["escrito", "teléfono", "sorteo"], "correcta": 0, "explicacion": "Por escrito y con el importe anual (art. 20)."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 6: ¿qué incluye el dinero de entrada además del primer mes?", "opciones": ["Nada más", "Fianza, garantía adicional si la hay, mudanza y básicos", "Solo la mudanza", "El IRPF del casero"], "correcta": 1, "explicacion": "Suma todos los conceptos para saber cuánto necesitas."}
       ]
     },
     {
       "id": "m09-l08",
-      "titulo": "Práctica: calcula tu entrada y tu colchón",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Duración, prórrogas y desistimiento",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuánto necesitas ahorrado\nUsa la calculadora de fondo de emergencia y estos números (ficticios).\n\n### Ejemplo\n→ Gastos mensuales de independencia: **900 €**.\n→ Colchón de **3 meses**: 900 × 3 = **2.700 €**.\n→ Entrada (renta de 600 €, con garantía adicional de 2 mensualidades): fianza 600 + primera mensualidad 600 + garantía 1.200 = **2.400 €**.\n→ **Total a ahorrar**: 2.700 + 2.400 = **5.100 €**.\n\n### Cuánto tardas\nSi ahorras **200 €** al mes: 5.100 ÷ 200 = **25,5 meses**, es decir, unos **26 meses**.\n\n### Cómo acortarlo\n→ Un colchón de 3 meses es el mínimo habitual (módulo 4). Puedes empezar por **entrada + 1 mes** y subirlo.\n→ Una habitación compartida baja todo.\n→ Si no hay garantía adicional, la entrada baja a 1.200 €.\n\nHaz la tuya con **tus** cifras reales y apunta una fecha."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "fondo-emergencia"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Si tus gastos mensuales de independencia son 900 €, ¿cuánto es un colchón de 3 meses?",
-          "opciones": [
-            "900 €",
-            "1.800 €",
-            "2.700 €",
-            "5.400 €"
-          ],
-          "correcta": 2,
-          "explicacion": "900 × 3 = 2.700 €."
-        }
+        {"tipo": "texto", "md": "## Duración libre, prórroga mínima\nPuedes pactar la duración que quieras. Pero si es menor de **5 años** (7 si el arrendador es persona jurídica, por ejemplo una empresa), el contrato se prorroga cada año hasta llegar a ese mínimo, salvo que **tú** avises al arrendador con **30 días** de antelación como mínimo de que no quieres seguir. Fuente: LAU, art. 9.1 (BOE-A-1994-26003, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "Contrato de 1 año con arrendador persona física. ¿Hasta cuántos años puedes quedarte con prórrogas anuales?", "opciones": ["3", "5", "7", "10"], "correcta": 1, "explicacion": "Hasta completar 5 años, si tú quieres. El arrendador persona física no puede negarse."},
+        {"tipo": "vf", "afirmacion": "La prórroga hasta los 5 años la puedes evitar tú avisando con 30 días.", "correcta": true, "explicacion": "El inquilino puede decidir no continuar, avisando con al menos 30 días."},
+        {"tipo": "huecos", "frase": "La prórroga mínima es de 5 años, o ___ si el arrendador es persona jurídica.", "opciones": ["7", "3", "10"], "correcta": 0, "explicacion": "Persona jurídica: 7 años."},
+        {"tipo": "texto", "md": "## Después del mínimo\nTras los 5 (o 7) años, si nadie avisa, el contrato se prorroga por años hasta **3 más**. Para no renovar, el arrendador debe avisar con **4 meses** y el inquilino con **2 meses** (art. 10.1). Existen prórrogas extraordinarias por situaciones concretas (arts. 10.2 y 10.3) que se han modificado en 2026: si te afectan, léelas en el BOE."},
+        {"tipo": "parejas", "enunciado": "Une cada plazo con su significado.", "pares": [["Prórroga mínima", "5 años (7 si el arrendador es persona jurídica)"], ["Aviso del inquilino en la prórroga mínima", "30 días"], ["Preaviso del arrendador tras el mínimo", "4 meses"], ["Preaviso del inquilino tras el mínimo", "2 meses"]], "explicacion": "Cada plazo protege a una parte de forma distinta."},
+        {"tipo": "numero", "pregunta": "Contrato de 2 años con arrendador persona física. ¿Hasta cuántos años puedes quedarte con prórrogas anuales?", "respuesta": 5, "tolerancia": 0, "unidad": "años", "explicacion": "Hasta completar el mínimo de 5 años."},
+        {"tipo": "quiz", "pregunta": "Tras el mínimo, ¿con cuánta antelación debe avisar el arrendador de que no renueva?", "opciones": ["30 días", "2 meses", "4 meses", "1 año"], "correcta": 2, "explicacion": "4 meses, frente a los 2 meses del inquilino."},
+        {"tipo": "texto", "md": "## Irte antes: el desistimiento\nPuedes irte antes de que acabe el contrato si han pasado **al menos 6 meses** y avisas con **30 días** de antelación. No tienes que indemnizar al arrendador (art. 11, BOE, consulta 9-12-2026)."},
+        {"tipo": "vf", "afirmacion": "En un alquiler de vivienda habitual puedes desistir en el mes 3 sin esperar a los 6 meses.", "correcta": false, "explicacion": "La ley exige que hayan pasado al menos 6 meses."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos para irte antes.", "pasos": ["Compruebas que llevas 6 meses", "Avisas por escrito con 30 días", "Entregas la vivienda y las llaves", "Reclamas la fianza"], "explicacion": "Primero el requisito, luego el aviso y la entrega."},
+        {"tipo": "quiz", "pregunta": "Llevas 8 meses y quieres irte. ¿Qué debes hacer?", "opciones": ["Avisar con 30 días de antelación", "Pagar 6 meses de renta como penalización", "Esperar al aniversario", "Pedir permiso a un vecino"], "correcta": 0, "explicacion": "Superados los 6 meses, basta con avisar con 30 días."},
+        {"tipo": "texto", "md": "## Si el arrendador quiere recuperar el piso\nTras el **primer año**, un arrendador persona física puede recuperar la vivienda para sí o familiares de primer grado, **si lo hizo constar en el contrato**, y avisando con 2 meses. Si en 3 meses no la ocupa, tú eliges entre volver o cobrar una mensualidad por cada año que faltara hasta cinco (art. 9.3).\n\nEstas reglas se han tocado varias veces en 2026: lee siempre el texto vigente."},
+        {"tipo": "numero", "pregunta": "Llevas 8 meses y avisas con 30 días. ¿Cuántos meses habrás vivido en total hasta irte?", "respuesta": 9, "tolerancia": 0, "unidad": "meses", "explicacion": "8 meses más el mes de preaviso: 9."},
+        {"tipo": "vf", "afirmacion": "Para recuperar el piso para un familiar, el arrendador debe haberlo hecho constar en el contrato.", "correcta": true, "explicacion": "Es uno de los requisitos del art. 9.3."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 7: la LAU permite exigir que el contrato conste por ___.", "opciones": ["escrito", "sorteo", "teléfono"], "correcta": 0, "explicacion": "Por escrito, con las cláusulas pactadas."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 7: ¿qué haces ante una cláusula que no entiendes?", "opciones": ["La firmas por confianza", "La ignoras", "La tachas tú", "Preguntas y pides aclararla por escrito antes de firmar"], "correcta": 3, "explicacion": "Se aclara antes, no después."}
       ]
     },
     {
       "id": "m09-l09",
-      "titulo": "Buscar piso con cabeza",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
+      "titulo": "Fianza y garantías adicionales",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dónde y cómo\nLos pisos se encuentran en portales de anuncios, agencias, conocidos y grupos. En todos hay que tener los mismos filtros.\n\n### Qué mirar en cada anuncio\n→ **Precio total** y qué incluye (comunidad, suministros).\n→ **Zona** y tiempo de **transporte** a tu trabajo o estudios.\n→ **Estado** del piso, calefacción, ruido y luz.\n→ **Quién alquila**: persona o empresa (cambia la duración mínima: 5 o 7 años).\n→ **Certificado de eficiencia energética**: pídelo, te dice cuánto gastarás.\n\n### Visita\n→ Ve **siempre** antes de pagar nada.\n→ Haz **fotos** y pregunta por las facturas del último año.\n→ Habla con los vecinos si puedes.\n\n### La regla\n**No pagues nada** (ni «reserva» ni «señal») antes de ver el piso y de saber quién es el propietario."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuándo es sensato pagar una señal por un piso?",
-          "opciones": [
-            "En cuanto ves el anuncio, para no perderlo",
-            "Cuando el anunciante te dice que hay mucha gente interesada",
-            "Cuando te lo piden por mensaje de WhatsApp",
-            "Nunca antes de visitarlo y de comprobar quién es el propietario"
-          ],
-          "correcta": 3,
-          "explicacion": "Pagar antes de ver el piso es la base de muchas estafas. Primero visitas y compruebas; después hablas de dinero."
-        }
+        {"tipo": "texto", "md": "## La fianza\nEn alquiler de vivienda, la fianza en metálico es de **una mensualidad** de renta (LAU, art. 36.1, BOE-A-1994-26003, consulta 9-12-2026). Según tu comunidad autónoma, la fianza puede tener que depositarse en un organismo oficial: consulta la normativa de la tuya. Durante los primeros 5 años (7 si el arrendador es persona jurídica) no se actualiza (art. 36.2)."},
+        {"tipo": "quiz", "pregunta": "¿Cuánta fianza en metálico es obligatoria en un alquiler de vivienda?", "opciones": ["Dos mensualidades", "Una mensualidad", "Tres mensualidades", "Seis mensualidades"], "correcta": 1, "explicacion": "Una mensualidad en vivienda."},
+        {"tipo": "vf", "afirmacion": "Todas las comunidades exigen exactamente el mismo trámite de depósito de la fianza.", "correcta": false, "explicacion": "Depende de tu comunidad: consulta su normativa."},
+        {"tipo": "huecos", "frase": "La fianza se devuelve al terminar si no hay ___ ni deudas.", "opciones": ["desperfectos", "impuestos", "pagas"], "correcta": 0, "explicacion": "Se devuelve salvo daños que no sean por el uso normal o rentas pendientes."},
+        {"tipo": "texto", "md": "## Garantías adicionales\nAdemás de la fianza, el arrendador puede pedir una **garantía adicional** (aval, depósito…). En vivienda, con contratos de hasta 5 años (7 si es persona jurídica), **no puede superar 2 mensualidades**. En un arrendamiento temporal, el máximo es **1 mensualidad**. Y **no se puede exigir un seguro de impago** (art. 36.5)."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su límite.", "pares": [["Fianza", "1 mensualidad"], ["Garantía adicional en vivienda", "Máximo 2 mensualidades"], ["Garantía adicional en temporal", "Máximo 1 mensualidad"], ["Seguro de impago", "No se puede exigir"]], "explicacion": "Son los límites del art. 36."},
+        {"tipo": "numero", "pregunta": "La renta es de 650 €. ¿Cuánto es la garantía adicional máxima en vivienda?", "respuesta": 1300, "tolerancia": 0, "unidad": "€", "explicacion": "2 × 650 = 1.300 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué no puede exigirte el arrendador como garantía?", "opciones": ["Una fianza", "Un aval hasta el máximo", "Un depósito dentro del máximo", "Un seguro de impago de renta"], "correcta": 3, "explicacion": "El art. 36.5 lo prohíbe."},
+        {"tipo": "texto", "md": "## Caso con números\nRenta de 650 €. Entrada máxima por estos conceptos:\n\n→ Primer mes: 650 €.\n→ Fianza: 650 €.\n→ Garantía adicional máxima: 1.300 €.\n\nTotal: **2.600 €**. Si te piden más, puedes negociar o buscar otro piso."},
+        {"tipo": "vf", "afirmacion": "Pedir 3 mensualidades de garantía adicional en un contrato de vivienda está dentro del límite.", "correcta": false, "explicacion": "El máximo es 2 mensualidades."},
+        {"tipo": "ordenar", "enunciado": "Ordena el cálculo de tu entrada.", "pasos": ["Anotas la renta", "Calculas la fianza (1 mensualidad)", "Calculas la garantía adicional máxima (2)", "Sumas el primer mes"], "explicacion": "Renta, fianza, garantía y suma."},
+        {"tipo": "quiz", "pregunta": "Renta de 650 €. ¿Cuánto suman el primer mes, la fianza y la garantía adicional máxima?", "opciones": ["2.600 €", "1.950 €", "3.250 €", "1.300 €"], "correcta": 0, "explicacion": "650 + 650 + 1.300 = 2.600 €."},
+        {"tipo": "texto", "md": "## Tu ahorro antes de firmar\nSi la entrada te deja sin colchón, no estás listo. Apunta cuánto necesitas: entrada + 3 meses de gastos. Si no llegas, **compartir** reduce la renta y, con ella, la fianza y la garantía."},
+        {"tipo": "reto", "enunciado": "Calcula tu entrada máxima.", "accion": "Con la renta de un piso ficticio entre 600 y 800 €, calcula primer mes, fianza y garantía adicional máxima, y añade 3 meses de gastos. Compáralo con tus ahorros (o con tu meta) y apunta cuántos meses de ahorro te faltan."},
+        {"tipo": "numero", "pregunta": "Renta de 500 € en un alquiler temporal. ¿Cuánto es la garantía adicional máxima?", "respuesta": 500, "tolerancia": 0, "unidad": "€", "explicacion": "En temporal el máximo es 1 mensualidad."},
+        {"tipo": "vf", "afirmacion": "Compartir piso puede reducir la entrada que necesitas.", "correcta": true, "explicacion": "Con una renta menor, fianza y garantías son más bajas."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 8: puedes desistir si han pasado al menos ___ meses.", "opciones": ["3", "12", "6"], "correcta": 2, "explicacion": "Seis meses y 30 días de preaviso."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 8: ¿con cuánta antelación avisas para desistir?", "opciones": ["10 días", "15 días", "30 días", "4 meses"], "correcta": 2, "explicacion": "30 días de preaviso."}
       ]
     },
     {
       "id": "m09-l10",
-      "titulo": "¿Quién paga la agencia?",
-      "minutos": 2,
+      "titulo": "Actualización de la renta",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un cambio que te beneficia\nEl **art. 20.2 de la LAU**, introducido por el **RDL 7/2019** y vigente en la redacción tras el **RDL 29/2026** (texto vigente a 9-12-2026), dice que los **gastos de gestión inmobiliaria y de formalización del contrato** no pueden repercutirse al inquilino, ni directa ni indirectamente.\n\n### Qué significa\n→ Si la agencia trabaja para el **propietario**, la comisión la paga **él**.\n→ Si te piden «honorarios», «gastos de gestión» o «formalización del contrato» a ti, **no es legal**.\n\n### Matices\n→ Un servicio **no esencial** puede cobrarse al inquilino **solo si lo ha pedido expresamente por escrito**, tras saber que es opcional y cuánto cuesta.\n→ Si **tú** contratas a un agente para buscarte piso, es otro asunto: debe quedar por escrito y claro.\n\n### Qué hacer\n→ Pregunta **antes de visitar**: «¿Tengo que pagar algo a la agencia?».\n→ Si te lo cobran, pide **factura** y reclama a la OMIC o a Consumo de tu comunidad.\n\nFuente: BOE-A-1994-26003, art. 20.2 LAU, texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "La inmobiliaria que lleva el piso para el propietario te pide 500 € de «gastos de gestión» al firmar. ¿Qué dice el art. 20.2 LAU?",
-          "opciones": [
-            "Que debes pagarlos siempre",
-            "Que no pueden repercutírtelos: gestión y formalización corren a cargo del arrendador",
-            "Que puedes pagar la mitad",
-            "Que solo se pagan si eres menor de 25 años"
-          ],
-          "correcta": 1,
-          "explicacion": "Según el art. 20.2 LAU, los gastos de gestión inmobiliaria y de formalización corresponden al arrendador y no pueden trasladarse al inquilino."
-        }
+        {"tipo": "texto", "md": "## La renta no sube sola\nLa renta solo se actualiza **si lo habéis pactado** en el contrato, y en cada aniversario. Sin pacto, **no hay actualización** (LAU, art. 18.1, BOE-A-1994-26003, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "Tu contrato no dice nada de actualizar la renta. ¿Qué pasa?", "opciones": ["Sube cada mes", "Sube cuando decida el casero", "No hay actualización", "Sube igual que el IPC de tu comunidad"], "correcta": 2, "explicacion": "Sin pacto expreso no hay actualización."},
+        {"tipo": "vf", "afirmacion": "El casero puede subir la renta cuando quiera durante el contrato.", "correcta": false, "explicacion": "Solo en cada aniversario y si se pactó."},
+        {"tipo": "huecos", "frase": "La actualización solo puede aplicarse en cada ___ del contrato.", "opciones": ["aniversario", "trimestre", "semana"], "correcta": 0, "explicacion": "Una vez al año, en la fecha de aniversario."},
+        {"tipo": "texto", "md": "## Un tope: el IRAV\nSi hay pacto, la subida anual no puede superar la variación del **IRAV** (Índice de Referencia del Arrendamiento de Vivienda), un índice oficial que puedes consultar en la web del INE. No damos aquí su valor porque cambia: consulta el vigente."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su regla.", "pares": [["Sin pacto", "No hay actualización"], ["Con pacto", "Una vez al año, en el aniversario"], ["Tope de la subida", "Variación del IRAV"], ["Dónde ves el índice", "Web oficial del INE"]], "explicacion": "Sin pacto no sube; con pacto, solo hasta el tope."},
+        {"tipo": "numero", "pregunta": "La renta es 650 €. Con una subida permitida inventada del 2 %, ¿cuál es la renta nueva?", "respuesta": 663, "tolerancia": 0, "unidad": "€", "explicacion": "650 × 1,02 = 663 €. El 2 % es solo un ejemplo."},
+        {"tipo": "quiz", "pregunta": "¿Qué tope tiene la subida anual pactada?", "opciones": ["La variación del IRAV", "Un 10 % fijo", "El IPC más 5 puntos", "Ninguno"], "correcta": 0, "explicacion": "El art. 18 la limita a la variación del IRAV."},
+        {"tipo": "texto", "md": "## Cómo te lo tienen que comunicar\nLa renta actualizada se exige **desde el mes siguiente** a la notificación **por escrito** (art. 18.2). Si te avisan el 20 de abril, la nueva renta se paga desde mayo. Puede ir en una nota del recibo: pide siempre el cálculo."},
+        {"tipo": "vf", "afirmacion": "Si te avisan el 20 de abril de una subida, la pagas ya en abril.", "correcta": false, "explicacion": "Se exige desde el mes siguiente: mayo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se aplica una subida.", "pasos": ["Llega el aniversario del contrato", "El arrendador te notifica el cálculo por escrito", "Compruebas el IRAV y el cálculo", "Pagas la nueva renta desde el mes siguiente"], "explicacion": "Aniversario, notificación, comprobación y pago desde el mes siguiente."},
+        {"tipo": "quiz", "pregunta": "Te notifican por escrito el 12 de junio una subida pactada. ¿Desde cuándo la pagas?", "opciones": ["Desde el 1 de enero", "Desde el 12 de junio", "Con efecto retroactivo", "Desde el 1 de julio"], "correcta": 3, "explicacion": "Desde el mes siguiente a la notificación: julio."},
+        {"tipo": "texto", "md": "## Si no cuadra\n→ Pide el cálculo por escrito.\n→ Comprueba que estaba pactado y que es tu aniversario.\n→ Compara con el IRAV oficial.\n→ Si hay desacuerdo, deja constancia por escrito y consulta con la oficina de consumo de tu comunidad o con un profesional."},
+        {"tipo": "numero", "pregunta": "La renta es 800 € y la subida inventada es del 3 %. ¿Cuál es la renta nueva?", "respuesta": 824, "tolerancia": 0, "unidad": "€", "explicacion": "800 × 1,03 = 824 €."},
+        {"tipo": "vf", "afirmacion": "Si una subida no te cuadra, conviene dejar constancia por escrito.", "correcta": true, "explicacion": "Lo escrito es prueba. Lo hablado, no."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 9: la garantía adicional en vivienda no puede superar ___ mensualidades.", "opciones": ["cuatro", "seis", "dos"], "correcta": 2, "explicacion": "El máximo son 2 mensualidades."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 9: ¿qué no puede exigirte el arrendador como garantía?", "opciones": ["Un depósito dentro del máximo", "Un seguro de impago de renta", "Un aval dentro del máximo", "Una fianza de una mensualidad"], "correcta": 1, "explicacion": "El art. 36.5 prohíbe exigir seguro de impago."}
       ]
     },
     {
       "id": "m09-l11",
-      "titulo": "El contrato: cláusulas que debes entender",
-      "minutos": 2,
+      "titulo": "Zonas tensionadas",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## No firmes lo que no entiendes\nEl contrato es tu protección. Léelo **entero**, aunque sea largo.\n\n### Las cláusulas clave\n→ **Partes**: el arrendador y tú, con nombre y documento.\n→ **Vivienda**: dirección y qué incluye (garaje, trastero, muebles).\n→ **Renta y forma de pago**: cuánto, cuándo y cómo.\n→ **Duración** y prórrogas (lección 12).\n→ **Fianza y garantía** (lecciones 6 y 7).\n→ **Actualización de la renta** (lección 14).\n→ **Gastos**: los de comunidad solo pasan al inquilino si se **pacta por escrito**, con el **importe anual**, y únicamente en edificios en propiedad horizontal. El IBI y otros tributos de la vivienda no se te pueden imponer, salvo que seas tú el obligado tributario (art. 20.1, texto vigente a 9-12-2026 tras el RDL 29/2026; reforma reciente que puede cambiar).\n→ **Cesión y subarriendo**: requieren consentimiento por escrito (art. 8).\n→ **Obras y mascotas**: qué se permite.\n→ **Salida anticipada**: preaviso y condiciones (lección 13).\n\n### Qué pedir\n→ Una **copia firmada** para cada parte.\n→ Que **todo** lo pactado esté **por escrito**.\n→ Que el **inventario** y el **estado** del piso estén anexados.\n\nSi no entiendes una cláusula, pregunta antes de firmar. Una OMIC o una asociación de consumidores pueden orientarte."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "El propietario quiere que pagues la comunidad y el IBI. ¿Qué dice el art. 20.1 LAU vigente?",
-          "opciones": [
-            "La comunidad solo si se pacta por escrito, con importe anual y en propiedad horizontal; el IBI no se te puede cargar",
-            "Basta con decírtelo de palabra",
-            "Los dos los paga siempre el inquilino",
-            "Ninguno de los dos se puede pactar nunca"
-          ],
-          "correcta": 0,
-          "explicacion": "Los gastos de comunidad solo se trasladan al inquilino si se pacta por escrito, con el importe anual y en un edificio en propiedad horizontal. Los tributos de la vivienda, como el IBI, no se pueden imponer al inquilino salvo que él sea el obligado tributario."
-        }
+        {"tipo": "texto", "md": "## Qué es una zona tensionada\nLas administraciones competentes en vivienda (normalmente, la comunidad autónoma) pueden declarar una **zona de mercado residencial tensionado**. Debe apoyarse en datos: por ejemplo, que la carga del alquiler o la hipoteca, con gastos y suministros, supere el **30 %** de los ingresos medios de los hogares, o que el precio haya subido en 5 años al menos **3 puntos** por encima del IPC autonómico. Fuente: Ley 12/2023, art. 18 (BOE-A-2023-12203, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Quién declara una zona tensionada?", "opciones": ["Tu casero", "Tu comunidad de vecinos", "Cualquier persona que lo pida", "Las administraciones competentes en vivienda, con datos que lo justifiquen"], "correcta": 3, "explicacion": "Se declara con una resolución motivada y con datos públicos."},
+        {"tipo": "vf", "afirmacion": "Todas las ciudades de España son zona tensionada.", "correcta": false, "explicacion": "Solo lo son las zonas que se han declarado. Hay que comprobarlo en cada caso."},
+        {"tipo": "huecos", "frase": "La declaración dura ___ años y se puede prorrogar cada año.", "opciones": ["tres", "uno", "diez"], "correcta": 0, "explicacion": "Tres años, prorrogables anualmente si persisten las circunstancias."},
+        {"tipo": "texto", "md": "## Vigencia y plan\nLa declaración dura **3 años**, prorrogables **anualmente** si siguen las circunstancias, y lleva un plan con medidas correctoras. Para saber si tu zona está declarada, mira la relación oficial que publica el ministerio competente en vivienda y la web de tu comunidad: cambia con el tiempo."},
+        {"tipo": "parejas", "enunciado": "Une cada elemento con su contenido.", "pares": [["Vigencia", "3 años, prorrogable cada año"], ["Quién declara", "Administración competente en vivienda"], ["Criterio de carga", "Más del 30 % de ingresos medios"], ["Criterio de precio", "3 puntos sobre el IPC autonómico en 5 años"]], "explicacion": "Son los datos que justifican la declaración."},
+        {"tipo": "numero", "pregunta": "¿Cuántos años dura una declaración de zona tensionada antes de prorrogarse?", "respuesta": 3, "tolerancia": 0, "unidad": "años", "explicacion": "Tres años, prorrogables año a año."},
+        {"tipo": "quiz", "pregunta": "¿Dónde compruebas si una zona está declarada tensionada?", "opciones": ["En el anuncio del piso", "En la relación oficial del ministerio y en la web de tu comunidad", "Preguntando al vecino", "En tu banco"], "correcta": 1, "explicacion": "El dato oficial es el que vale, no el anuncio."},
+        {"tipo": "texto", "md": "## Qué cambia en un contrato\nEn zona tensionada, la **renta inicial** de un contrato nuevo no puede superar la última renta vigente en los **5 años anteriores**, tras la actualización anual. No se pueden repercutir conceptos que no figuraban en el contrato anterior. Hay supuestos con un incremento máximo del **10 %** (obras de mejora, ahorro energético, accesibilidad o contratos de 10 años o más). Fuente: LAU art. 17.6 (BOE, consulta 9-12-2026). Se modificó en 2026: confirma siempre el texto vigente."},
+        {"tipo": "vf", "afirmacion": "En zona tensionada, un contrato nuevo puede partir de la renta que quiera el casero.", "correcta": false, "explicacion": "Tiene un límite: la última renta vigente de los 5 años anteriores, actualizada, salvo supuestos tasados."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo compruebas el límite.", "pasos": ["Compruebas que la zona está declarada", "Pides la última renta del contrato anterior", "Calculas el límite con la actualización", "Comparas con la renta que te piden"], "explicacion": "Zona, renta anterior, límite y comparación."},
+        {"tipo": "quiz", "pregunta": "En zona tensionada, ¿con qué se compara la renta inicial de un contrato nuevo?", "opciones": ["Con tu sueldo", "Con la de un vecino", "Con la última renta vigente de los 5 años anteriores, actualizada", "Con el precio de venta"], "correcta": 2, "explicacion": "Es el criterio del art. 17.6."},
+        {"tipo": "texto", "md": "## Ojo con los matices\nEl límite no lo resuelve todo: existen los casos del +10 %, y no toda zona se aplica igual. Si crees que te piden de más, guarda el anuncio y, si puedes, el contrato anterior, y consulta con la oficina de consumo o de vivienda de tu comunidad."},
+        {"tipo": "numero", "pregunta": "La última renta vigente actualizada fue 700 € y te piden 800 €. ¿Cuánto se pasan, sin contar excepciones?", "respuesta": 100, "tolerancia": 0, "unidad": "€", "explicacion": "800 − 700 = 100 €."},
+        {"tipo": "vf", "afirmacion": "Se admite un incremento máximo del 10 % en algunos casos tasados, como obras de accesibilidad.", "correcta": true, "explicacion": "Son supuestos concretos del art. 17.6."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 10: sin pacto, la renta no se ___.", "opciones": ["actualiza", "paga", "firma"], "correcta": 0, "explicacion": "Sin pacto no hay actualización."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 10: ¿qué tope tiene la subida anual pactada?", "opciones": ["La variación del IRAV", "Un 20 % fijo", "El IPC más 5 puntos", "Ninguno"], "correcta": 0, "explicacion": "El art. 18 la limita a la variación del IRAV."}
       ]
     },
     {
       "id": "m09-l12",
-      "titulo": "Duración y prórrogas",
-      "minutos": 3,
+      "titulo": "Agencias y honorarios",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que dice la LAU\n→ **Duración libre** (art. 9.1): puedes pactar un año, dos, lo que sea.\n→ Pero si pactas **menos de 5 años** (o **7** si el arrendador es persona jurídica), el contrato se **prorroga por años** hasta llegar a ese mínimo, salvo que **tú** avises con **30 días** de antelación a la fecha de terminación (art. 9.1).\n→ **Sin plazo o plazo indefinido** (art. 9.2): se trata como un contrato de **un año**, con tu derecho a la prórroga anual.\n→ **Prórroga tácita** (art. 10.1): pasado ese mínimo, si nadie avisa a tiempo, el contrato se prorroga por años hasta **3 años más**. El arrendador debe avisar con al menos **4 meses** de antelación, y tú con al menos **2 meses**. Además, puedes terminar avisando **un mes** antes de que acabe cualquier prórroga anual.\n→ **Vivienda temporal** (art. 9.4): queda fuera de estas reglas y se rige por el art. 9 bis.\n\n### Qué significa en la práctica\nFirmas **1 año** con un propietario persona física. Si quieres, puedes quedarte hasta **5 años**, con prórrogas anuales, salvo que avises tú con 30 días. El propietario no puede echarte al año, salvo por las causas que prevé la ley (por ejemplo, necesitar la vivienda para sí o para un familiar, si constaba en el contrato, art. 9.3).\n\n### Prórrogas extraordinarias\nEl art. 10.2 y el art. 10.3 prevén prórrogas extraordinarias a petición del inquilino: hasta un año si acreditas vulnerabilidad social y económica (informe de servicios sociales), y hasta tres años en zona tensionada declarada. Son reformas de 2026 con cambios encadenados: antes de contar con ellas, lee el texto consolidado del BOE.\n\nFuente: BOE-A-1994-26003, arts. 9 y 10, texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Firmas un contrato de 1 año con un propietario persona física. ¿Cuánto tiempo mínimo puedes quedarte si quieres, según el art. 9 LAU?",
-          "opciones": [
-            "Solo 1 año",
-            "3 años",
-            "Hasta 5 años, con prórrogas anuales, salvo que avises tú con 30 días",
-            "10 años"
-          ],
-          "correcta": 2,
-          "explicacion": "Si el contrato dura menos de 5 años, se prorroga por años hasta llegar a 5 (7 si el arrendador es persona jurídica), salvo que el inquilino avise con 30 días."
-        }
+        {"tipo": "texto", "md": "## Quién paga la agencia\nLa gestión inmobiliaria y la formalización del contrato **no pueden repercutirse al inquilino**, ni directa ni indirectamente: las paga el arrendador (LAU, art. 20.2, texto según el RDL 29/2026, BOE-A-2026-20823, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Quién paga la gestión inmobiliaria y la formalización del contrato?", "opciones": ["El arrendador", "El inquilino", "A medias, siempre", "El vecino"], "correcta": 0, "explicacion": "La LAU no permite repercutírselas al inquilino."},
+        {"tipo": "vf", "afirmacion": "Una agencia puede cobrarte la formalización si lo pone en el contrato.", "correcta": false, "explicacion": "No puede repercutirse, aunque figure en un papel."},
+        {"tipo": "huecos", "frase": "La gestión inmobiliaria no puede repercutirse al ___.", "opciones": ["inquilino", "propietario", "banco"], "correcta": 0, "explicacion": "La paga quien contrata el servicio: el arrendador."},
+        {"tipo": "texto", "md": "## Servicios opcionales\nUna agencia solo puede cobrarte servicios **no esenciales** si **tú los pides por escrito**, tras ser informado de que son opcionales y de su coste. Si te lo imponen como condición para el piso, desconfía."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su regla.", "pares": [["Gestión inmobiliaria", "La paga el arrendador"], ["Formalización del contrato", "La paga el arrendador"], ["Servicio opcional pedido por escrito", "Puede cobrarse con coste informado"], ["Cobro oculto en el contrato", "Señal de alerta"]], "explicacion": "Lo esencial lo paga quien alquila su piso. Lo opcional, solo si tú lo eliges."},
+        {"tipo": "numero", "pregunta": "La agencia te pide 650 € de gestión. ¿Cuánto puede repercutirte legalmente por ese concepto?", "respuesta": 0, "tolerancia": 0, "unidad": "€", "explicacion": "Cero: no puede repercutirse al inquilino."},
+        {"tipo": "quiz", "pregunta": "La agencia dice que sin pagar «sus honorarios» no alquilas. ¿Qué es lo correcto?", "opciones": ["Pagar sin preguntar", "Pagar la mitad", "Pedir por escrito qué servicio es y recordar que la gestión no se te puede repercutir", "Aceptar sin leer"], "correcta": 2, "explicacion": "Dejar constancia por escrito te protege."},
+        {"tipo": "texto", "md": "## Cómo reclamar\n→ Guarda anuncio, mensajes, contrato y justificantes.\n→ Pide por escrito la devolución, citando el art. 20.2 de la LAU.\n→ Si no responden, acude a la oficina de consumo de tu comunidad o a la vía judicial.\n\nLa carga de probar es tuya: guarda todo desde el primer día."},
+        {"tipo": "vf", "afirmacion": "Para reclamar un cobro indebido conviene guardar anuncio, mensajes y justificantes.", "correcta": true, "explicacion": "Sin pruebas, el reclamo se debilita."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo reclamas.", "pasos": ["Guardas anuncio, contrato y justificante", "Pides la devolución por escrito", "Esperas una respuesta razonable", "Acudes a consumo si no responden"], "explicacion": "Primero pruebas, luego petición y, si hace falta, la oficina de consumo."},
+        {"tipo": "quiz", "pregunta": "¿A quién puedes acudir si no te devuelven un cobro indebido?", "opciones": ["A tu vecino", "A la oficina de consumo de tu comunidad", "Al banco del casero", "A nadie, ya está pagado"], "correcta": 1, "explicacion": "Consumo es la vía administrativa habitual."},
+        {"tipo": "texto", "md": "## Ejemplo con números\nEjemplo ficticio: renta de 650 €. La agencia cobra 650 € de gestión y tú pagas además la fianza (650 €) y el primer mes (650 €).\n\n→ Lo debido: 1.300 €.\n→ Lo cobrado: 1.950 €.\n→ Diferencia: **650 €**, que puedes reclamar."},
+        {"tipo": "numero", "pregunta": "Lo debido son 1.300 € y te han cobrado 1.950 €. ¿Cuánto reclamas?", "respuesta": 650, "tolerancia": 0, "unidad": "€", "explicacion": "1.950 − 1.300 = 650 €."},
+        {"tipo": "vf", "afirmacion": "La agencia puede cobrarte cualquier extra mientras lo explique con palabras bonitas.", "correcta": false, "explicacion": "Lo esencial no se puede repercutir y lo opcional exige tu petición por escrito."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 11: la declaración de zona tensionada dura ___ años.", "opciones": ["diez", "tres", "uno"], "correcta": 1, "explicacion": "Tres años, prorrogables cada año."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 11: ¿con qué se compara la renta inicial en zona tensionada?", "opciones": ["Con tu nómina", "Con el precio de venta", "Con la renta de tu vecino", "Con la última renta vigente de 5 años, actualizada"], "correcta": 3, "explicacion": "Art. 17.6 de la LAU."}
       ]
     },
     {
       "id": "m09-l13",
-      "titulo": "Irte antes de tiempo: el desistimiento",
-      "minutos": 2,
+      "titulo": "Piso compartido: contrato y reparto",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Puedes irte, con aviso\nEl **art. 11 LAU** (texto vigente a 9-12-2026, tras el RDL 29/2026) permite al inquilino **desistir** del contrato de vivienda una vez transcurridos al menos **seis meses**, siempre que lo comunique al arrendador con una antelación mínima de **treinta días** (art. 11.1).\n\n### Cómo hacerlo bien\n1. Comprueba que han pasado **6 meses**.\n2. Avisa **por escrito** y con un medio que deje constancia.\n3. Cuenta **30 días** como mínimo hasta tu salida.\n4. El desistimiento **no genera indemnización** para el arrendador (art. 11.3). Si tu contrato prevé una penalización, consulta en una OMIC.\n\n### Vivienda temporal\nEn los contratos de vivienda temporal (art. 11.2), puedes desistir pasado al menos un mes desde la firma, con 10 días de preaviso. Tampoco hay indemnización.\n\n### Qué ocurre con la fianza\nLa fianza se devuelve al acabar, si no hay desperfectos ni deudas (lección 29).\n\n### Y si me voy antes de 6 meses\nMira lo que firmaste y, si dudas, consulta en una OMIC.\n\nFuente: BOE-A-1994-26003, art. 11 LAU, texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Llevas 8 meses en el piso y quieres irte. ¿Qué haces?",
-          "opciones": [
-            "Te vas sin avisar y dejas el mes pagado",
-            "Esperas a que el propietario te eche",
-            "Avisas por escrito con al menos 30 días de antelación; el desistimiento no genera indemnización para el arrendador",
-            "Pides que te devuelvan toda la renta pagada"
-          ],
-          "correcta": 2,
-          "explicacion": "El art. 11.1 permite desistir tras 6 meses con un preaviso mínimo de 30 días, y el art. 11.3 dice que no genera indemnización para el arrendador. Hazlo por escrito."
-        }
+        {"tipo": "texto", "md": "## Un contrato o varios\nEn un piso compartido hay dos modelos:\n\n→ **Un contrato** para todos: todos firman y son inquilinos.\n→ **Contratos por habitación**: cada uno tiene el suyo y comparte zonas comunes.\n\nLa diferencia es quién responde de qué si alguien falla."},
+        {"tipo": "quiz", "pregunta": "¿Qué significa tener un contrato conjunto?", "opciones": ["Que solo firma uno", "Que nadie responde", "Que todos firman y son inquilinos del mismo contrato", "Que no hay fianza"], "correcta": 2, "explicacion": "Todos son parte del mismo contrato y comparten sus obligaciones."},
+        {"tipo": "vf", "afirmacion": "Si el contrato dice que los inquilinos responden solidariamente, el casero puede reclamar la deuda a cualquiera de ellos.", "correcta": true, "explicacion": "La solidaridad permite reclamar el total a cualquiera, aunque la deuda sea de otro."},
+        {"tipo": "huecos", "frase": "Un contrato por ___ da a cada uno el suyo.", "opciones": ["habitación", "año", "vecino"], "correcta": 0, "explicacion": "Cada habitación, su contrato."},
+        {"tipo": "texto", "md": "## La cláusula de solidaridad\nSi el contrato dice que los inquilinos responden **«solidariamente»**, el casero puede reclamar toda la renta a cualquiera, aunque la deuda sea de otro. Léelo antes de firmar con amigos. Con contratos individuales, cada uno responde de lo suyo."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Contrato conjunto", "Todos firman el mismo contrato"], ["Contrato por habitación", "Cada uno el suyo"], ["Solidaridad", "El casero puede reclamar a cualquiera"], ["Zonas comunes", "Se comparten según el contrato"]], "explicacion": "Son las piezas que decides al elegir el modelo."},
+        {"tipo": "numero", "pregunta": "Renta de 1.200 € entre 3 inquilinos a partes iguales. ¿Cuánto paga cada uno?", "respuesta": 400, "tolerancia": 0, "unidad": "€", "explicacion": "1.200 ÷ 3 = 400 €."},
+        {"tipo": "quiz", "pregunta": "Con responsabilidad solidaria, si uno de tres no paga, ¿qué puede hacer el casero?", "opciones": ["Nada", "Reclamar solo al que no paga", "Cobrar siempre un tercio a cada uno", "Reclamar toda la renta a cualquiera de los inquilinos"], "correcta": 3, "explicacion": "Esa es la consecuencia de la solidaridad."},
+        {"tipo": "texto", "md": "## Reparto sin peleas\nAcordad antes: **renta** (a partes iguales o según el tamaño de la habitación), **suministros** (reparto y quién los titula), una **cuenta común** o una app de gastos, **limpieza** y **normas** de visitas. Ponedlo por escrito entre vosotros."},
+        {"tipo": "vf", "afirmacion": "Un pacto escrito entre compañeros ayuda a evitar discusiones.", "correcta": true, "explicacion": "Lo hablado se olvida. Lo escrito se consulta."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo montáis el piso.", "pasos": ["Acordáis cómo repartir la renta", "Acordáis suministros y quién los titula", "Creáis la cuenta o la app de gastos común", "Ponéis por escrito las normas"], "explicacion": "Dinero primero, normas después."},
+        {"tipo": "quiz", "pregunta": "¿Para qué sirve una cuenta común del piso?", "opciones": ["Para ocultar gastos", "Para pagar suministros y compras comunes sin discusiones", "Para evitar el contrato", "Para no pagar fianza"], "correcta": 1, "explicacion": "Cada uno ingresa su parte y los gastos comunes salen de ahí."},
+        {"tipo": "texto", "md": "## Si alguien se va\nAvisad con tiempo. Ceder el contrato a otra persona requiere el **consentimiento escrito** del arrendador (LAU, art. 8, BOE, consulta 9-12-2026). Decidid antes cómo se devuelve la parte de la fianza. Lo vemos en un caso en la lección 23."},
+        {"tipo": "numero", "pregunta": "Suministros de 150 € entre 3 compañeros. ¿Cuánto es cada parte?", "respuesta": 50, "tolerancia": 0, "unidad": "€", "explicacion": "150 ÷ 3 = 50 €."},
+        {"tipo": "vf", "afirmacion": "Para ceder tu posición en el contrato a otra persona basta con avisar a tus compañeros.", "correcta": false, "explicacion": "Hace falta el consentimiento escrito del arrendador."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 12: la gestión inmobiliaria la paga el ___.", "opciones": ["inquilino", "vecino", "arrendador"], "correcta": 2, "explicacion": "Quien alquila su vivienda: el arrendador."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12: ¿qué puede cobrarte legalmente la agencia por gestión?", "opciones": ["Nada por ese concepto", "Una mensualidad", "Dos mensualidades", "Lo que ponga el anuncio"], "correcta": 0, "explicacion": "La gestión no puede repercutirse al inquilino."}
       ]
     },
     {
       "id": "m09-l14",
-      "titulo": "Actualización de la renta: el IRAV",
-      "minutos": 2,
+      "titulo": "Alquilar una habitación y empadronarte",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## ¿Pueden subirte el alquiler?\nSí, pero con reglas. El **art. 18 LAU** dice:\n\n→ La renta solo puede **actualizarse una vez al año**, en la fecha en que se cumple cada año del contrato.\n→ Se hace **en los términos pactados**. **Sin pacto expreso, no hay actualización.**\n→ La subida está limitada por el **IRAV** (Índice de Referencia para la Actualización Anual de los Contratos de Arrendamiento de Vivienda), que publica el INE.\n→ El arrendador debe **notificarlo por escrito**, y la renta actualizada se exige **desde el mes siguiente** a la notificación (art. 18.2).\n\n### Qué significa\n→ Si tu contrato **no tiene cláusula de actualización**, no te pueden subir la renta por este camino.\n→ Si la tiene, el aumento **no puede superar** lo que marca el IRAV.\n→ No pueden subirte a mitad de año.\n\n### Contratos antiguos\nLos contratos firmados antes de reformas recientes pueden regirse por reglas anteriores (por ejemplo, otro índice). Mira la cláusula y la fecha de tu contrato.\n\nFuente: BOE-A-1994-26003, art. 18 LAU, texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar. No se fijan porcentajes: el valor del IRAV lo publica el INE y cambia."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tu contrato no incluye ninguna cláusula de actualización de la renta. El propietario quiere subirla en el aniversario. ¿Qué dice el art. 18 LAU?",
-          "opciones": [
-            "Sin pacto expreso, no se aplica actualización de rentas",
-            "Puede subirla lo que quiera",
-            "Puede subirla el IPC",
-            "Puede subirla el doble"
-          ],
-          "correcta": 0,
-          "explicacion": "El art. 18.1 dice que, en defecto de pacto expreso, no se aplicará actualización de rentas."
-        }
+        {"tipo": "texto", "md": "## Una habitación también es un alquiler\nLa LAU incluye el arrendamiento de una **habitación** de la vivienda dentro del régimen de vivienda habitual (art. 2.1, BOE-A-1994-26003, consulta 9-12-2026). Pide siempre contrato por escrito."},
+        {"tipo": "quiz", "pregunta": "¿Se aplica la LAU al alquiler de una habitación?", "opciones": ["Sí, su art. 2 incluye el arrendamiento parcial de una habitación", "No, nunca", "Solo en verano", "Solo si hay agencia"], "correcta": 0, "explicacion": "El art. 2.1 recoge el arrendamiento parcial de una habitación."},
+        {"tipo": "vf", "afirmacion": "Alquilar una habitación sin contrato escrito es buena idea si te fías de la persona.", "correcta": false, "explicacion": "Sin contrato no tienes prueba de renta, fianza ni plazos."},
+        {"tipo": "huecos", "frase": "Aunque sea una habitación, conviene tener contrato por ___.", "opciones": ["escrito", "teléfono", "mensaje borrado"], "correcta": 0, "explicacion": "Lo escrito es tu prueba."},
+        {"tipo": "texto", "md": "## Empadronarte\nEl **padrón** es el registro de vecinos de un municipio. Toda persona que viva en España está obligada a inscribirse en el padrón del municipio donde resida habitualmente (Ley 7/1985, art. 15, BOE-A-1985-5392, consulta 9-12-2026). Si vive en varios, en el que pase más tiempo al año. Sus datos prueban la residencia y el domicilio habitual (art. 16)."},
+        {"tipo": "parejas", "enunciado": "Une cada elemento con su explicación.", "pares": [["Padrón", "Registro de vecinos del municipio"], ["Obligación", "Inscribirte donde resides habitualmente"], ["Qué prueba", "Residencia y domicilio habitual"], ["Si vives en dos sitios", "Donde pases más tiempo al año"]], "explicacion": "El padrón es una obligación y una prueba de residencia."},
+        {"tipo": "numero", "pregunta": "Pasas 7 meses al año en una ciudad y 5 en otra. ¿Cuántos meses pasas donde debes empadronarte?", "respuesta": 7, "tolerancia": 0, "unidad": "meses", "explicacion": "Donde pases más tiempo al año: 7 meses."},
+        {"tipo": "quiz", "pregunta": "Si vives en dos municipios, ¿dónde te empadronas?", "opciones": ["En el más caro", "En el que pases más tiempo al año", "En el que prefieras sin más", "En ninguno"], "correcta": 1, "explicacion": "La ley lo fija: donde residas más tiempo al año."},
+        {"tipo": "texto", "md": "## Para qué sirve y qué piden\nEl padrón suele pedirse para trámites, ayudas y servicios del municipio. Los documentos concretos para inscribirte los fija **cada ayuntamiento**: consulta su web o pide cita. Guarda el volante de empadronamiento."},
+        {"tipo": "vf", "afirmacion": "El padrón es opcional si vives más de un año en una ciudad.", "correcta": false, "explicacion": "La inscripción es una obligación de quien reside habitualmente en el municipio."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo te empadronas.", "pasos": ["Firmas el contrato de la habitación", "Consultas qué documentos pide tu ayuntamiento", "Haces el trámite o pides cita", "Guardas el volante de empadronamiento"], "explicacion": "Contrato, requisitos, trámite y volante."},
+        {"tipo": "quiz", "pregunta": "¿Quién fija los documentos concretos para empadronarte?", "opciones": ["El casero", "Tu banco", "Tu vecino", "Cada ayuntamiento"], "correcta": 3, "explicacion": "El padrón es municipal: consulta la web de tu ayuntamiento."},
+        {"tipo": "texto", "md": "## El dinero de una habitación\nEjemplo ficticio: habitación a 380 € más 55 € de gastos y un neto de 1.400 €. Son 435 €: un **31,1 %** del neto, dentro de la referencia del 30-35 % (lección 3). Pregunta siempre por la fianza y por lo que incluye el precio."},
+        {"tipo": "numero", "pregunta": "Habitación de 380 € más 55 € de gastos con un neto de 1.400 €. ¿Qué porcentaje del neto es?", "respuesta": 31.1, "tolerancia": 0.1, "unidad": "%", "explicacion": "435 ÷ 1.400 = 0,3107, un 31,1 %."},
+        {"tipo": "vf", "afirmacion": "Una habitación de 380 € con 55 € de gastos entra en la referencia del 35 % con un neto de 1.400 €.", "correcta": true, "explicacion": "Es un 31,1 %, por debajo del 35 %."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 13: con un contrato conjunto solidario, el casero puede reclamar a ___.", "opciones": ["nadie", "el vecino", "cualquiera"], "correcta": 2, "explicacion": "A cualquiera de los inquilinos."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 13: ¿para qué sirve una cuenta común del piso?", "opciones": ["Para ocultar gastos", "Para no firmar contrato", "Para pagar gastos comunes sin discutir", "Para no pagar renta"], "correcta": 2, "explicacion": "Ordena los gastos comunes."}
       ]
     },
     {
       "id": "m09-l15",
-      "titulo": "Zonas tensionadas",
-      "minutos": 2,
+      "titulo": "Suministros: luz, agua, gas e internet",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué es una zona tensionada\nUna **zona de mercado residencial tensionado** es un área donde el alquiler pesa mucho sobre los ingresos o ha subido de forma notable. La **Ley 12/2023** permite que las **comunidades autónomas** la declaren siguiendo un procedimiento.\n\n### Qué cambia dentro de una zona declarada\n→ La renta inicial de un contrato nuevo **no puede superar** la del último contrato de vivienda de esa casa en los últimos 5 años, tras aplicar su cláusula de actualización (art. 17.6 LAU). Hay excepciones tasadas (por ejemplo, obras de rehabilitación recientes o un contrato de 10 años o más), que permiten hasta un 10 % más.\n→ Los **grandes tenedores** tienen reglas más estrictas.\n→ Hay límites a determinadas subidas por mejoras.\n\n### Qué no hago aquí\nNo doy cifras de comunidades concretas: cada una decide si declara zonas, cuáles y cuándo.\n\n### Cómo averiguar si tu zona lo es\n→ Mira el **boletín oficial de tu comunidad** y la web de su consejería de vivienda.\n→ Consulta la web del **Ministerio de Vivienda**.\n→ Pregunta a la **OMIC**.\n\n### Qué hacer si lo es\nPide el **último contrato** de esa vivienda o el dato de renta anterior, y compara con lo que te piden.\n\nFuente: Ley 12/2023; BOE-A-1994-26003 (art. 17.6 LAU), texto vigente a 9-12-2026 (tras el RDL 29/2026); reforma reciente que puede cambiar. Estado de cada zona: consulta la fuente autonómica."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Quién puede declarar una zona de mercado residencial tensionado?",
-          "opciones": [
-            "Cualquier propietario",
-            "La comunidad autónoma, siguiendo el procedimiento de la Ley 12/2023",
-            "El banco",
-            "Una inmobiliaria"
-          ],
-          "correcta": 1,
-          "explicacion": "Las comunidades autónomas declaran las zonas tensionadas según el procedimiento que fija la Ley 12/2023."
-        }
+        {"tipo": "texto", "md": "## Luz, agua, gas e internet\nLos suministros que se miden con **contador** van siempre a cargo del inquilino (LAU, art. 20, BOE-A-1994-26003, consulta 9-12-2026). Normalmente los pones a tu nombre al entrar (cambio de titular) y los das de baja o los traspasas al salir."},
+        {"tipo": "quiz", "pregunta": "¿Quién paga los suministros con contador?", "opciones": ["El arrendador siempre", "La comunidad", "El vecino de arriba", "El inquilino"], "correcta": 3, "explicacion": "Lo que se mide con contador va a cargo del inquilino."},
+        {"tipo": "vf", "afirmacion": "Conviene anotar la lectura de los contadores el día que entras.", "correcta": true, "explicacion": "Así no pagas consumos que no son tuyos."},
+        {"tipo": "huecos", "frase": "El cambio de ___ pone los suministros a tu nombre.", "opciones": ["titular", "vecino", "fianza"], "correcta": 0, "explicacion": "Titular es quien figura en el contrato del suministro."},
+        {"tipo": "texto", "md": "## Qué te piden\nPara contratar un suministro suelen pedirte identificación, el contrato de alquiler y los datos del punto de suministro. **No envíes** fotos de documentos por canales inseguros ni a quien te llama sin que lo hayas pedido. Contrata solo por canales oficiales de la empresa."},
+        {"tipo": "parejas", "enunciado": "Une cada suministro con lo que miras.", "pares": [["Luz", "Potencia y consumo"], ["Agua", "Contador y consumo"], ["Internet", "Cuota y posible permanencia"], ["Gas", "Consumo y revisión de la instalación"]], "explicacion": "Cada suministro tiene su cifra clave."},
+        {"tipo": "numero", "pregunta": "Luz 55 €, agua 25 €, gas 20 € e internet 30 €. ¿Cuánto suman al mes?", "respuesta": 130, "tolerancia": 0, "unidad": "€", "explicacion": "55 + 25 + 20 + 30 = 130 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué debes vigilar al contratar internet?", "opciones": ["La permanencia y el coste total", "El color del router", "El número del vecino", "Nada"], "correcta": 0, "explicacion": "La permanencia te ata a pagar un tiempo mínimo."},
+        {"tipo": "texto", "md": "## Mercado regulado o libre\nPara la luz hay dos tipos de contrato: el **regulado**, con precio fijado por una fórmula oficial, y el **libre**, con una comercializadora y su oferta. El curso no te dice cuál elegir: **compara** con tu consumo real y lee la letra pequeña (precio, permanencia, condiciones)."},
+        {"tipo": "vf", "afirmacion": "Solo existe un tipo de contrato de luz.", "correcta": false, "explicacion": "Hay mercado regulado y mercado libre."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo eliges un contrato de luz.", "pasos": ["Anotas tu consumo medio", "Comparas ofertas por precio total y condiciones", "Lees la letra pequeña y la permanencia", "Contratas por un canal oficial"], "explicacion": "Datos propios, comparación, letra pequeña y contratación."},
+        {"tipo": "quiz", "pregunta": "¿Qué comparas al elegir un contrato de luz?", "opciones": ["Solo el logo", "Solo la publicidad", "Precio total, permanencia y condiciones", "El nombre del comercial"], "correcta": 2, "explicacion": "Lo que cuenta es el coste total y las condiciones."},
+        {"tipo": "texto", "md": "## Presupuesto de suministros\nSuma de verdad: luz, agua, gas, internet y móvil. Si compartes, decidid quién titula cada uno y cómo se reparte. Guarda las facturas: te sirven para comprobar consumos y para reclamar si hay un error."},
+        {"tipo": "numero", "pregunta": "Internet con permanencia de 12 meses a 30 € al mes. ¿Cuánto te comprometes a pagar?", "respuesta": 360, "tolerancia": 0, "unidad": "€", "explicacion": "30 × 12 = 360 €."},
+        {"tipo": "vf", "afirmacion": "Una permanencia es un compromiso de mantener el servicio un tiempo mínimo.", "correcta": true, "explicacion": "Si te vas antes, puede haber penalización."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 14: el padrón es el registro de ___ del municipio.", "opciones": ["fianzas", "vecinos", "coches"], "correcta": 1, "explicacion": "Es el registro de los vecinos del municipio."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 14: ¿quién fija los documentos para empadronarte?", "opciones": ["El casero", "Cada ayuntamiento", "Tu banco", "Tu comunidad de vecinos"], "correcta": 1, "explicacion": "Cada ayuntamiento los establece."}
       ]
     },
     {
       "id": "m09-l16",
-      "titulo": "Práctica: ¿se puede subir la renta?",
-      "minutos": 2,
+      "titulo": "Leer la factura de la luz",
+      "minutos": 9,
       "tipo": "practica",
       "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuatro casos (ficticios)\nDecide si la subida es válida según el art. 18 LAU.\n\n→ **Caso 1**: tu contrato no tiene cláusula de actualización y el propietario te sube un 5 % en el aniversario.\n→ **Caso 2**: tu contrato tiene cláusula de actualización con el IRAV y te suben en el aniversario según el IRAV vigente.\n→ **Caso 3**: te comunican una subida en junio, aunque tu aniversario es en octubre.\n→ **Caso 4**: tu aniversario es el 1 de marzo y te notifican la subida por escrito el **20 de marzo**.\n\n### Soluciones\n→ **Caso 1**: **no procede**. Sin pacto expreso, no hay actualización.\n→ **Caso 2**: **procede**, dentro del límite del IRAV.\n→ **Caso 3**: **no procede**: solo en el aniversario.\n→ **Caso 4**: procede, pero la renta actualizada se exige **desde el mes siguiente** a la notificación: **abril**.\n\n### La regla\nCláusula + aniversario + notificación escrita + límite del IRAV. Si falta una pieza, pregunta."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Caso 4: aniversario el 1 de marzo, notificación por escrito el 20 de marzo. ¿Desde cuándo se exige la renta actualizada?",
-          "opciones": [
-            "Desde marzo, con atrasos",
-            "Desde el aniversario del año siguiente",
-            "Nunca",
-            "Desde el mes siguiente a la notificación, es decir, abril"
-          ],
-          "correcta": 3,
-          "explicacion": "El art. 18.2 dice que la renta actualizada es exigible desde el mes siguiente a aquel en que se notifica por escrito."
-        }
+        {"tipo": "texto", "md": "## Las tres partes de la factura\nUna factura de luz tiene:\n\n→ **Potencia**: lo que pagas por tener contratada capacidad (kW).\n→ **Energía**: lo que consumes (kWh).\n→ **Impuestos y otros conceptos**, como el alquiler del contador.\n\nArriba verás el periodo facturado y la potencia contratada."},
+        {"tipo": "quiz", "pregunta": "¿En qué unidad se mide el consumo de energía?", "opciones": ["kW", "kWh", "Voltios", "Euros por día"], "correcta": 1, "explicacion": "El consumo se mide en kilovatios hora (kWh)."},
+        {"tipo": "vf", "afirmacion": "La potencia contratada es lo que consumes en el mes.", "correcta": false, "explicacion": "Es la capacidad que tienes contratada. El consumo se mide en kWh."},
+        {"tipo": "huecos", "frase": "El término de ___ es lo que pagas por tener contratada la capacidad.", "opciones": ["energía", "potencia", "impuestos"], "correcta": 1, "explicacion": "Pagas potencia aunque consumas poco."},
+        {"tipo": "texto", "md": "## Un ejemplo ficticio\n→ Potencia: **18,00 €**.\n→ Energía: 150 kWh × 0,14 €/kWh = **21,00 €**.\n→ Impuestos y otros: **6,00 €**.\n\nTotal: **45,00 €**. Los precios son inventados para practicar."},
+        {"tipo": "parejas", "enunciado": "Une cada parte de la factura con su significado.", "pares": [["Potencia", "Capacidad contratada, en kW"], ["Energía", "Consumo, en kWh"], ["Periodo", "Fechas que cubre la factura"], ["Impuestos y otros", "Conceptos añadidos al final"]], "explicacion": "Cada línea responde a algo distinto."},
+        {"tipo": "numero", "pregunta": "150 kWh a 0,14 € por kWh. ¿Cuánto es la energía?", "respuesta": 21, "tolerancia": 0, "unidad": "€", "explicacion": "150 × 0,14 = 21 €."},
+        {"tipo": "quiz", "pregunta": "En el ejemplo, ¿cuánto suma la factura (18 + 21 + 6 €)?", "opciones": ["39 €", "42 €", "45 €", "48 €"], "correcta": 2, "explicacion": "18 + 21 + 6 = 45 €."},
+        {"tipo": "texto", "md": "## Cómo revisarla\n→ ¿El periodo es el de un mes normal?\n→ ¿La lectura es real o estimada?\n→ ¿La potencia contratada es la que pediste?\n→ ¿Tu consumo se parece al de otros meses?\n\nSi algo salta, pregunta a la comercializadora **por escrito**."},
+        {"tipo": "vf", "afirmacion": "Una lectura estimada es siempre igual a la real.", "correcta": false, "explicacion": "Una estimación puede desviarse. Compara con la lectura real."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo revisas una factura.", "pasos": ["Miras el periodo y la potencia", "Comparas el consumo con otros meses", "Revisas el precio por kWh", "Compruebas el total y el cargo en cuenta"], "explicacion": "De lo general a lo concreto."},
+        {"tipo": "quiz", "pregunta": "Tu factura llega mucho más alta que la media. ¿Qué haces primero?", "opciones": ["Revisar si la lectura es real y el periodo", "Pagar sin mirar", "Cambiar de piso", "Cancelar el contrato ya"], "correcta": 0, "explicacion": "Muchas veces es una lectura estimada o un periodo largo."},
+        {"tipo": "texto", "md": "## Tu turno\nUna factura lleva datos personales: **no la subas** a sitios abiertos ni a la app. Hazlo con una factura tuya, de un familiar con su permiso o con la del ejemplo."},
+        {"tipo": "reto", "enunciado": "Lee una factura de luz.", "accion": "Coge una factura (la tuya, la de un familiar con su permiso o la del ejemplo) y apunta: periodo, potencia contratada, kWh consumidos, precio del kWh y total. Comprueba que potencia + energía + otros suman el total."},
+        {"tipo": "numero", "pregunta": "Potencia 20 €, energía 25 € y otros 7 €. ¿Cuál es el total?", "respuesta": 52, "tolerancia": 0, "unidad": "€", "explicacion": "20 + 25 + 7 = 52 €."},
+        {"tipo": "vf", "afirmacion": "Es buena idea subir tu factura a redes para pedir opinión.", "correcta": false, "explicacion": "Lleva datos personales: dirección, titular, referencia del suministro."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 15: los suministros con ___ van a cargo del inquilino.", "opciones": ["vecino", "contador", "escalera"], "correcta": 1, "explicacion": "Lo medido con contador va al inquilino."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 15: ¿qué es una permanencia?", "opciones": ["Una oferta gratis", "Un descuento fijo", "Una tasa del ayuntamiento", "Un compromiso de mantener el servicio un tiempo mínimo"], "correcta": 3, "explicacion": "Si te vas antes, puede haber penalización."}
       ]
     },
     {
       "id": "m09-l17",
-      "titulo": "Suministros y gastos de la casa",
-      "minutos": 2,
+      "titulo": "Seguro de hogar del inquilino",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que llega después del alquiler\nLuz, agua, gas e internet son gastos **del que vive** en el piso. El art. 20 LAU dice que los servicios que se miden con **contador individual** son **siempre a cargo del inquilino**.\n\n### Antes de firmar\n→ Pide las **facturas del último año** para saber el gasto real.\n→ Pregunta **qué suministros están incluidos** en la renta, si alguno lo está.\n→ Comprueba la **calefacción** y la **eficiencia energética**.\n\n### Al entrar\n→ **Lecturas** de contadores el día de entrada, con foto.\n→ **Cambio de titular** o alta a tu nombre.\n→ Compara tarifas con criterios objetivos: precio, permanencia, condiciones. No elijas por la primera oferta.\n\n### Para ahorrar\n→ Revisa tus facturas cada mes.\n→ Reparte los gastos en piso compartido de forma clara (lección 24).\n\nNo pongo cifras de consumo: dependen de la zona, del piso y de tus hábitos. Usa las de tus facturas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Antes de firmar un contrato, ¿qué pides para estimar tus gastos de suministros?",
-          "opciones": [
-            "Las facturas medias del último año y qué suministros están incluidos",
-            "Que el propietario te asegure que será barato",
-            "El teléfono del vecino",
-            "Nada, ya lo verás"
-          ],
-          "correcta": 0,
-          "explicacion": "Las facturas del último año son la mejor estimación. También hay que saber qué suministros van incluidos."
-        }
+        {"tipo": "texto", "md": "## Qué cubre un seguro del inquilino\nSuele cubrir tus **cosas** (contenido), la **responsabilidad civil** (daños a terceros, como una fuga que moje al vecino) y a veces daños por agua. El **edificio** lo suele asegurar el propietario o la comunidad: no es lo mismo."},
+        {"tipo": "quiz", "pregunta": "¿Qué suele cubrir el seguro de contenido?", "opciones": ["La estructura del edificio", "Tus pertenencias dentro del piso", "El sueldo del casero", "El IRPF"], "correcta": 1, "explicacion": "Tus muebles, ropa y aparatos."},
+        {"tipo": "vf", "afirmacion": "El seguro del edificio del propietario cubre automáticamente tus pertenencias.", "correcta": false, "explicacion": "Cubre el edificio. Lo tuyo lo cubre tu seguro de contenido."},
+        {"tipo": "huecos", "frase": "La ___ civil cubre daños que causes a otras personas.", "opciones": ["responsabilidad", "fianza", "nómina"], "correcta": 0, "explicacion": "Por ejemplo, el agua que baja al piso de abajo."},
+        {"tipo": "texto", "md": "## Qué miras al comparar\n→ **Capital** de contenido: cuánto vale lo tuyo.\n→ **Franquicia**: la parte que pagas tú.\n→ **Exclusiones**: lo que no cubre.\n→ **Límite** de responsabilidad civil.\n\nEl curso no recomienda ninguna póliza ni aseguradora: compara condiciones con tu caso."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Capital", "Cuánto vale lo asegurado"], ["Franquicia", "Parte que pagas tú de un siniestro"], ["Exclusión", "Lo que la póliza no cubre"], ["Prima", "Lo que pagas por el seguro"]], "explicacion": "Son las cuatro palabras que más aparecen en una póliza."},
+        {"tipo": "numero", "pregunta": "Ordenador 800 €, móvil 400 €, ropa 600 € y resto 700 €. ¿Cuánto vale tu contenido?", "respuesta": 2500, "tolerancia": 0, "unidad": "€", "explicacion": "800 + 400 + 600 + 700 = 2.500 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la franquicia?", "opciones": ["La renta", "El IRPF", "El precio del seguro", "La parte del daño que pagas tú"], "correcta": 3, "explicacion": "Es la parte de cada siniestro que queda a tu cargo."},
+        {"tipo": "texto", "md": "## Con números\nEjemplo ficticio: prima de 120 € al año, es decir **10 € al mes**. Un escape de agua causa 1.500 € de daños con una franquicia de 150 €: el seguro cubre 1.350 € y tú pagas 150 €."},
+        {"tipo": "vf", "afirmacion": "Con una franquicia de 150 €, tú pagas 150 € de ese siniestro.", "correcta": true, "explicacion": "El resto lo cubre la póliza, dentro de sus límites."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo eliges un seguro.", "pasos": ["Calculas el valor de tus cosas", "Comparas capital, franquicia y exclusiones", "Lees qué cubre la responsabilidad civil", "Contratas y guardas la póliza"], "explicacion": "Primero tus necesidades, luego la comparación."},
+        {"tipo": "quiz", "pregunta": "Daños de 1.500 € y franquicia de 150 €. ¿Cuánto cubre el seguro?", "opciones": ["1.350 €", "1.500 €", "150 €", "0 €"], "correcta": 0, "explicacion": "1.500 − 150 = 1.350 €."},
+        {"tipo": "texto", "md": "## Pruebas\nGuarda la póliza y fotos de tus cosas, con las facturas de las más caras. Si hay siniestro, avisa pronto. Y no lo confundas con el seguro de impago de renta: la LAU no permite exigírtelo como garantía (art. 36.5)."},
+        {"tipo": "numero", "pregunta": "Prima de 120 € al año. ¿Cuánto es al mes?", "respuesta": 10, "tolerancia": 0, "unidad": "€", "explicacion": "120 ÷ 12 = 10 €."},
+        {"tipo": "vf", "afirmacion": "Un seguro de impago de renta es lo mismo que un seguro de hogar.", "correcta": false, "explicacion": "Son productos distintos."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 16: la potencia se mide en ___.", "opciones": ["kWh", "euros", "kW"], "correcta": 2, "explicacion": "Potencia en kW; consumo en kWh."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 16: ¿qué es la energía en la factura?", "opciones": ["La capacidad contratada", "Los impuestos", "El consumo en kWh", "El periodo"], "correcta": 2, "explicacion": "La energía es lo que consumes."}
       ]
     },
     {
       "id": "m09-l18",
-      "titulo": "Seguros del piso",
-      "minutos": 2,
+      "titulo": "Reparaciones: quién paga qué",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué cubre cada seguro\n→ **Continente**: el edificio y sus instalaciones. Suele asegurarlo el **propietario**.\n→ **Contenido**: tus cosas dentro del piso. Es lo que te interesa como inquilino.\n→ **Responsabilidad civil**: si causas daños a otros (por ejemplo, una fuga que afecta al vecino). Suele ir incluida en el seguro de hogar.\n\n### Qué recuerda la LAU\nEl propietario **no puede exigirte** que contrates un **seguro de impago** de renta (art. 36.5).\n\n### Cómo elegir (criterios, no marcas)\n→ ¿Qué **cubre** y qué **excluye**?\n→ **Capital** asegurado de contenido y de responsabilidad civil.\n→ **Franquicias**: lo que pagas tú en cada siniestro.\n→ **Precio** y qué pasa si no pagas un recibo.\n→ Compara **varias** ofertas con las mismas coberturas.\n\n### En piso compartido\nPregunta si el seguro cubre a **todos** los que viven en el piso o solo al titular."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué cubre el seguro de contenido?",
-          "opciones": [
-            "La estructura del edificio",
-            "El impago de la renta",
-            "Tus pertenencias dentro del piso (y suele ir con responsabilidad civil)",
-            "El alquiler de todo el año"
-          ],
-          "correcta": 2,
-          "explicacion": "El contenido cubre tus cosas dentro de la vivienda. El continente, que cubre el edificio, suele asegurarlo el propietario."
-        }
+        {"tipo": "texto", "md": "## Quién repara qué\nEl arrendador debe hacer, **sin subir la renta**, las reparaciones necesarias para mantener la vivienda habitable, salvo que el deterioro sea imputable al inquilino. Las **pequeñas reparaciones** por el desgaste ordinario del uso corren a cargo del inquilino (LAU, art. 21, BOE-A-1994-26003, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Quién repara lo necesario para mantener la vivienda habitable?", "opciones": ["Siempre el inquilino", "El vecino", "El arrendador, salvo que el daño sea culpa del inquilino", "Nadie"], "correcta": 2, "explicacion": "Es una obligación del arrendador, sin subir la renta."},
+        {"tipo": "vf", "afirmacion": "El arrendador puede subir la renta por hacer reparaciones necesarias de habitabilidad.", "correcta": false, "explicacion": "Esas reparaciones las hace sin elevar la renta."},
+        {"tipo": "huecos", "frase": "Las pequeñas reparaciones por uso ordinario corren a cargo del ___.", "opciones": ["inquilino", "arrendador", "portero"], "correcta": 0, "explicacion": "Son las del desgaste normal del día a día."},
+        {"tipo": "texto", "md": "## Ejemplos\n→ Caldera averiada por antigüedad: **arrendador**.\n→ Tubería rota por el uso: **arrendador**.\n→ Bombilla fundida: **inquilino**.\n→ Persiana rota por un golpe tuyo: **inquilino**.\n\nLa frontera es la habitabilidad frente al desgaste pequeño y el daño causado."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con quién lo paga.", "pares": [["Caldera averiada por antigüedad", "Arrendador"], ["Bombilla fundida", "Inquilino"], ["Persiana rota por un golpe tuyo", "Inquilino"], ["Tubería rota por el uso", "Arrendador"]], "explicacion": "Habitabilidad, al arrendador. Pequeño desgaste o daño tuyo, al inquilino."},
+        {"tipo": "numero", "pregunta": "Tienes 5 incidencias: 2 por mal uso tuyo y el resto de habitabilidad. ¿Cuántas corresponden al arrendador?", "respuesta": 3, "tolerancia": 0, "unidad": "incidencias", "explicacion": "5 − 2 = 3."},
+        {"tipo": "quiz", "pregunta": "Hay una gotera en el techo por el tejado deteriorado. ¿Quién la repara?", "opciones": ["El arrendador", "El inquilino", "El vecino", "Nadie"], "correcta": 0, "explicacion": "Es una reparación necesaria para la habitabilidad."},
+        {"tipo": "texto", "md": "## Obras largas y avisos\nSi una obra de reparación dura más de **20 días**, la renta se reduce en proporción a la parte de la vivienda de la que te prives. Si la avería afecta a la habitabilidad, pide la reparación **por escrito con presupuesto**. Si en 15 días naturales no responde, puedes hacerla y descontar su coste de las rentas futuras (art. 21.5). En una urgencia puedes actuar avisando antes (art. 21.3)."},
+        {"tipo": "vf", "afirmacion": "Si una obra dura más de 20 días, la renta se reduce en proporción a la parte de vivienda de la que te privan.", "correcta": true, "explicacion": "Es la regla del art. 21 de la LAU."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo gestionas una avería.", "pasos": ["Detectas la avería y haces foto", "Pides la reparación por escrito con presupuesto", "Guardas su respuesta", "Si en 15 días naturales no responde, la haces y descuentas su coste"], "explicacion": "Foto, petición con presupuesto, prueba y, sin respuesta, reparación con descuento (art. 21.5)."},
+        {"tipo": "quiz", "pregunta": "Hay una avería que afecta a la habitabilidad. ¿Qué haces primero?", "opciones": ["Pagar la obra sin avisar", "Dejar de pagar la renta", "Esperar a final de contrato", "Avisar por escrito al arrendador"], "correcta": 3, "explicacion": "El aviso por escrito es tu primera prueba."},
+        {"tipo": "texto", "md": "## Con números\nEjemplo ficticio: renta de 600 € y una obra que te impide usar el 25 % de la vivienda durante un mes completo. La reducción proporcional sería de **150 €**. En tu caso, hazlo siempre hablándolo por escrito con el arrendador."},
+        {"tipo": "numero", "pregunta": "Renta de 600 € y pierdes el uso del 25 % de la vivienda durante un mes. ¿Cuánto sería la reducción proporcional?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "600 × 0,25 = 150 €."},
+        {"tipo": "vf", "afirmacion": "Si el arrendador no responde a una avería, puedes dejar de pagar la renta sin más.", "correcta": false, "explicacion": "Dejar de pagar puede acabar en un conflicto serio. Deja constancia y consulta tus opciones."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 17: la parte de un siniestro que pagas tú se llama ___.", "opciones": ["prima", "capital", "franquicia"], "correcta": 2, "explicacion": "La franquicia queda a tu cargo."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 17: ¿qué suele cubrir la responsabilidad civil?", "opciones": ["Tus muebles", "Daños que causes a otras personas", "El edificio", "La renta"], "correcta": 1, "explicacion": "Cubre daños a terceros."}
       ]
     },
     {
       "id": "m09-l19",
-      "titulo": "Derechos y deberes del inquilino",
-      "minutos": 2,
+      "titulo": "Subarrendar y alquiler turístico: límites",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué te toca y qué no\n### Tus derechos\n→ Una vivienda en **condiciones de habitabilidad**.\n→ Que el arrendador haga las **reparaciones necesarias** para conservarla, salvo que el daño lo hayas causado tú, y sin subirte la renta por ello (art. 21.1 LAU).\n→ Si unas obras de conservación urgentes duran más de 20 días, la renta baja en proporción a la parte de la casa que no puedas usar (art. 21.2).\n→ **Intimidad**: el propietario no entra sin tu permiso.\n→ Que la **fianza** se te devuelva al final.\n\n### Tus deberes\n→ **Pagar la renta** y los gastos pactados.\n→ **Cuidar** el piso y usarlo como vivienda.\n→ **Avisar** por escrito de las averías.\n→ Hacer las **pequeñas reparaciones** que se deban al uso ordinario de la casa (art. 21).\n→ No hacer **obras** sin consentimiento escrito del propietario.\n\n### Cómo actuar si hay una avería\n1. Avisa **por escrito** (correo o burofax) y guarda copia.\n2. Haz **fotos**.\n3. Si el daño afecta a la habitabilidad, la seguridad o la salubridad, el art. 21.5 (añadido por el RDL 29/2026) te permite requerirle por escrito con un presupuesto razonable. Tiene 15 días naturales para aceptarlo, proponer otra reparación o hacerla él. Si no responde o se niega sin justificar, puedes hacer la obra y descontar su coste, razonable y acreditado, de las rentas futuras. Consulta antes con una OMIC.\n\nFuente: BOE-A-1994-26003 (art. 21 LAU), texto vigente a 9-12-2026 (tras el RDL 29/2026). Es una reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "La caldera deja de funcionar por desgaste normal. ¿Qué haces?",
-          "opciones": [
-            "La arreglas tú y no dices nada",
-            "Dejas de pagar la renta",
-            "Cambias la cerradura",
-            "Avisas por escrito: salvo que la hayas roto tú, la reparación necesaria corresponde al arrendador"
-          ],
-          "correcta": 3,
-          "explicacion": "El art. 21 LAU obliga al arrendador a hacer las reparaciones necesarias, salvo daños causados por el inquilino. Avisar por escrito te da constancia."
-        }
+        {"tipo": "texto", "md": "## Ceder y subarrendar\nSin el **consentimiento escrito** del arrendador no puedes ceder el contrato ni subarrendar. El subarriendo solo puede ser **parcial** (una parte de la vivienda, como una habitación) y su precio no puede superar el del arrendamiento principal (LAU, art. 8, BOE-A-1994-26003, consulta 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué necesitas para subarrendar una habitación?", "opciones": ["Nada", "El permiso del vecino", "El permiso de la comunidad", "El consentimiento escrito del arrendador"], "correcta": 3, "explicacion": "Sin su consentimiento escrito no puedes."},
+        {"tipo": "vf", "afirmacion": "Puedes subarrendar todo el piso si te vas de viaje.", "correcta": false, "explicacion": "El subarriendo solo puede ser parcial."},
+        {"tipo": "huecos", "frase": "El subarriendo solo puede ser ___.", "opciones": ["parcial", "total", "gratuito"], "correcta": 0, "explicacion": "Parcial: una parte de la vivienda."},
+        {"tipo": "texto", "md": "## Alquiler turístico\nLa cesión temporal de una vivienda amueblada, comercializada en canales turísticos y con ánimo de lucro, se rige por la **normativa turística** de cada comunidad y queda fuera de la LAU solo si está sometida a régimen turístico y no supera **31 días** (art. 5.e). Si la estancia es más larga, es alquiler de temporada: más de 31 días y, como regla general, hasta 12 meses (arts. 2.3 y 9 bis). Como inquilino, no puedes convertir tu piso en turístico sin permiso del propietario."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su regla.", "pares": [["Cesión del contrato", "Requiere consentimiento escrito"], ["Subarriendo", "Solo parcial y con consentimiento escrito"], ["Alquiler turístico", "Normativa turística, no la LAU"], ["Precio del subarriendo", "No puede superar el de la renta principal"]], "explicacion": "Cada figura tiene su regla propia."},
+        {"tipo": "numero", "pregunta": "Pagas 900 € de renta y subarriendas por 1.100 €. ¿Cuánto excede del precio principal?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "1.100 − 900 = 200 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué rige un alquiler turístico de vivienda amueblada comercializado en canales turísticos?", "opciones": ["La LAU", "La normativa turística de cada comunidad", "El Código de Tráfico", "Ninguna norma"], "correcta": 1, "explicacion": "Queda fuera de la LAU y se somete a la normativa sectorial."},
+        {"tipo": "texto", "md": "## Riesgos de hacerlo sin permiso\nSubarrendar o ceder sin consentimiento escrito puede acabar en la **resolución del contrato**, con pérdida de la vivienda. Antes de subarrendar: **pide permiso por escrito**, revisa la normativa de tu comunidad y no cobres más de lo que pagas."},
+        {"tipo": "vf", "afirmacion": "Subarrendar sin consentimiento escrito no tiene consecuencias.", "correcta": false, "explicacion": "Puede justificar la resolución del contrato."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo subarriendas con garantías.", "pasos": ["Pides permiso por escrito al arrendador", "Confirmas que subarriendas solo una parte", "Fijas un precio que no supere la renta principal", "Firmas un contrato por escrito con quien entra"], "explicacion": "Permiso, parcialidad, precio y contrato."},
+        {"tipo": "quiz", "pregunta": "Quieres subarrendar una habitación. ¿Qué haces primero?", "opciones": ["Anunciarla sin avisar", "Cobrar el doble", "Pedir el consentimiento escrito del arrendador", "Esperar a ver si se entera"], "correcta": 2, "explicacion": "El consentimiento escrito es el primer paso."},
+        {"tipo": "texto", "md": "## Lo prudente\nSi necesitas ingresos con tu piso de alquiler, hay vías legales: subarriendo parcial con permiso o pactar con el propietario. Si es una habitación, contrato escrito, como en la lección 14."},
+        {"tipo": "numero", "pregunta": "Renta total de 900 € entre 3 amigos a partes iguales. ¿Cuánto paga cada uno?", "respuesta": 300, "tolerancia": 0, "unidad": "€", "explicacion": "900 ÷ 3 = 300 €."},
+        {"tipo": "vf", "afirmacion": "Tener un contrato escrito con quien subarriendas te protege a ti también.", "correcta": true, "explicacion": "Deja claros precio, plazo y normas."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 18: las pequeñas reparaciones por uso ordinario las paga el ___.", "opciones": ["arrendador", "inquilino", "vecino"], "correcta": 1, "explicacion": "Son las pequeñas reparaciones del uso ordinario."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 18: ¿qué haces ante una avería que afecta a la habitabilidad?", "opciones": ["Avisar por escrito al arrendador", "Dejar de pagar la renta", "Arreglarla sin avisar", "Esperar al final del contrato"], "correcta": 0, "explicacion": "Avisar por escrito y guardar la prueba."}
       ]
     },
     {
       "id": "m09-l20",
-      "titulo": "Si tienes 16 o 17 años",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 24,
+      "titulo": "Ayudas al alquiler para jóvenes",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué puedes hacer ahora\nCon 16 o 17 años **no firmas** un contrato de alquiler a tu nombre. Lo normal es que lo firme un adulto (tus padres o tu tutor). Pero hay mucho que puedes hacer.\n\n### Qué sí\n→ **Hacer números** con tu familia: el presupuesto de la lección 4 sirve igual.\n→ **Ahorrar** para tu entrada y tu colchón desde ya (módulo 4).\n→ **Aprender** a leer un contrato y a detectar estafas.\n→ Si vas a estudiar fuera, mirar **residencias o colegios mayores** con tu familia.\n\n### Qué no\n→ **Transferir dinero** a un anunciante sin que un adulto de confianza lo vea.\n→ Dar **datos personales** o fotos de documentos.\n→ Firmar nada sin que lo revise un adulto.\n\n### Cuando cumplas 18\nPodrás firmar a tu nombre. Ten tu entrada, tu colchón y este módulo hechos, y todo irá mejor."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 17 años y un anunciante te pide una transferencia de señal por un piso. ¿Qué haces?",
-          "opciones": [
-            "Transfieres para reservarlo",
-            "Se lo cuentas a un adulto de confianza, no transfieres nada y recuerdas que el contrato lo firma un adulto",
-            "Envías tu DNI por mensaje",
-            "Compartes el anuncio en tu grupo"
-          ],
-          "correcta": 1,
-          "explicacion": "Un menor no firma el contrato a su nombre. Pedir una señal antes de visitar es una señal de alarma: cuéntalo a un adulto y no pagues."
-        }
+        {"tipo": "texto", "md": "## Qué ayudas existen\nEl Plan Estatal de Vivienda 2026-2030 incluye ayudas para jóvenes. Las gestiona tu comunidad autónoma: consulta allí requisitos y plazos. **Este curso no da cuantías ni requisitos**: cambian y los fijan las convocatorias."},
+        {"tipo": "quiz", "pregunta": "¿Quién gestiona normalmente las convocatorias de ayudas al alquiler joven?", "opciones": ["Las comunidades autónomas", "Tu casero", "Tu banco", "Tu comunidad de vecinos"], "correcta": 0, "explicacion": "Tienen la competencia en vivienda."},
+        {"tipo": "vf", "afirmacion": "Las cuantías y requisitos de las ayudas son los mismos en toda España y no cambian.", "correcta": false, "explicacion": "Cambian según el territorio y la convocatoria."},
+        {"tipo": "huecos", "frase": "Los requisitos y plazos están en las ___ de cada convocatoria.", "opciones": ["bases", "fianzas", "rentas"], "correcta": 0, "explicacion": "Las bases son el documento oficial."},
+        {"tipo": "texto", "md": "## Qué suelen mirar\nLas convocatorias suelen mirar edad, ingresos, que sea tu **vivienda habitual**, que tengas contrato de alquiler y que estés empadronado. Algunas piden más. Mira siempre las **bases** vigentes. Si tienes 16 o 17 años, es para **cuando cumplas 18**."},
+        {"tipo": "parejas", "enunciado": "Une cada elemento con su explicación.", "pares": [["Quién convoca", "La comunidad autónoma"], ["Qué fija los requisitos", "Las bases de la convocatoria"], ["Qué suele pedirse", "Edad, ingresos y contrato"], ["Menores de 18", "Cuando cumplas 18"]], "explicacion": "La información vale cuando viene de la fuente oficial."},
+        {"tipo": "numero", "pregunta": "Tu comunidad tiene 3 convocatorias y solo una está abierta. ¿Cuántas están cerradas?", "respuesta": 2, "tolerancia": 0, "unidad": "convocatorias", "explicacion": "3 − 1 = 2."},
+        {"tipo": "quiz", "pregunta": "¿Dónde ves los requisitos exactos de una ayuda?", "opciones": ["En un anuncio de piso", "En redes sociales", "En las bases de la convocatoria oficial", "En un chat de amigos"], "correcta": 2, "explicacion": "Solo la convocatoria oficial es fiable."},
+        {"tipo": "texto", "md": "## Cómo buscarla\n→ Entra en la web de vivienda de tu comunidad.\n→ Busca convocatorias abiertas de ayuda al alquiler joven.\n→ Apunta plazos y documentos.\n→ Presenta la solicitud por la vía oficial.\n\nDesconfía de quien te cobre por «tramitarte» una ayuda."},
+        {"tipo": "vf", "afirmacion": "Es normal pagar a un desconocido para que te consiga la ayuda.", "correcta": false, "explicacion": "La solicitud se presenta gratis por la vía oficial."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo buscas una ayuda.", "pasos": ["Entras en la web de vivienda de tu comunidad", "Buscas convocatorias abiertas", "Apuntas plazos y documentos", "Presentas la solicitud por la vía oficial"], "explicacion": "De la fuente oficial a la solicitud."},
+        {"tipo": "quiz", "pregunta": "Alguien te cobra 100 € por «conseguirte» la ayuda. ¿Qué haces?", "opciones": ["Pagas", "Desconfías y vas a la web oficial", "Le mandas tu DNI", "Compartes el chat"], "correcta": 1, "explicacion": "La solicitud es oficial y no necesita intermediarios de pago."},
+        {"tipo": "texto", "md": "## Tu turno\nLas ayudas tienen plazo y pueden agotarse. Apunta una alarma para cuando abra la convocatoria. Una ayuda no es un derecho automático ni sustituye a un presupuesto que cuadre (lección 2)."},
+        {"tipo": "reto", "enunciado": "Busca la convocatoria de tu comunidad.", "accion": "Entra en la web de vivienda de tu comunidad autónoma y busca si hay convocatoria de ayudas al alquiler para jóvenes. Apunta el nombre, si está abierta, el plazo y los documentos que piden. No pongas datos personales en la app. Si tienes menos de 18 años, guárdalo para cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "Una convocatoria abre el 1 de marzo y cierra 2 meses después. ¿Cuántos meses tienes para solicitarla?", "respuesta": 2, "tolerancia": 0, "unidad": "meses", "explicacion": "Dos meses de plazo."},
+        {"tipo": "vf", "afirmacion": "Una ayuda puede agotarse antes de que acabe el plazo.", "correcta": true, "explicacion": "Por eso conviene preparar la documentación con antelación."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 19: el subarriendo solo puede ser ___.", "opciones": ["total", "verbal", "parcial"], "correcta": 2, "explicacion": "Parcial: una parte de la vivienda."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 19: ¿qué necesitas para subarrendar una habitación?", "opciones": ["Nada", "El permiso del vecino", "El de la comunidad", "El consentimiento escrito del arrendador"], "correcta": 3, "explicacion": "Sin consentimiento escrito no puedes."}
       ]
     },
     {
       "id": "m09-l21",
-      "titulo": "Ayudas al alquiler para jóvenes",
-      "minutos": 2,
+      "titulo": "Deducciones en la renta por alquiler",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué ayudas puede haber\nLas ayudas al alquiler para jóvenes han cambiado mucho con los años y dependen de **cada comunidad autónoma**. Por eso aquí no fijo cuantías: **consulta la convocatoria de tu comunidad**.\n\n### Cómo suelen funcionar\n→ Hay **convocatorias** con plazo de solicitud, y a veces se agotan.\n→ Piden **requisitos** típicos: una **edad máxima**, un **límite de ingresos**, un **contrato de alquiler vigente** y que sea tu **vivienda habitual**.\n→ Puede haber un **límite de renta** del piso.\n→ El Bono Alquiler Joven lo convocan las comunidades autónomas; varias convocatorias de 2026 ya han cerrado. Consulta la de tu comunidad.\n\n### Qué hacer\n→ Entra en la web de **vivienda de tu comunidad** y busca «ayudas al alquiler jóvenes».\n→ Lee las **bases**: quién puede, cuándo, qué documentos.\n→ Pide cita si necesitas ayuda para tramitar.\n\n### Avisos\n→ Tramitar la ayuda por la vía oficial es **gratis**. Desconfía de quien te cobra por «gestionarla».\n→ Una ayuda no garantiza nada: no cuentes con ella para firmar un alquiler que no puedes pagar.\n\n### Si tienes 16 o 17 años\nLas ayudas piden un contrato a tu nombre, así que serán para cuando cumplas 18."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Dónde compruebas la cuantía y los requisitos de una ayuda al alquiler?",
-          "opciones": [
-            "En un vídeo de redes sociales",
-            "En un grupo de mensajería",
-            "En la convocatoria oficial de tu comunidad autónoma",
-            "En una web que cobra por tramitarla"
-          ],
-          "correcta": 2,
-          "explicacion": "Las cuantías, plazos y requisitos están en la convocatoria oficial y cambian cada vez. No dependas de cifras de terceros."
-        }
+        {"tipo": "texto", "md": "## Alquilar y la declaración de la renta\nHay un **régimen transitorio** para contratos firmados antes del 1-1-2015 (AEAT, Manual práctico de Renta 2025, consulta 9-12-2026). Se ha informado de que el RDL 29/2026 (octubre de 2026) introduce una deducción estatal por alquiler; su vigencia y condiciones debes comprobarlas en la AEAT: **hazlo en su web antes de tu declaración**. Algunas comunidades tienen deducciones propias. Este curso no da cifras."},
+        {"tipo": "quiz", "pregunta": "¿Dónde compruebas hoy si puedes deducir tu alquiler en la renta?", "opciones": ["En el contrato de alquiler", "En un foro", "En la web de la AEAT", "En el recibo de la luz"], "correcta": 2, "explicacion": "La AEAT es la fuente oficial y la que actualiza las condiciones cada ejercicio."},
+        {"tipo": "vf", "afirmacion": "Si hay una deducción estatal por alquiler vigente y con qué condiciones, lo compruebas en la AEAT antes de declarar.", "correcta": true, "explicacion": "Depende de su tramitación y de cada ejercicio: la fuente oficial es la AEAT."},
+        {"tipo": "huecos", "frase": "Los requisitos de una deducción se consultan en la web de la ___.", "opciones": ["AEAT", "fianza", "escalera"], "correcta": 0, "explicacion": "La Agencia Tributaria publica los manuales y novedades de cada campaña."},
+        {"tipo": "texto", "md": "## Deducciones autonómicas\nAlgunas comunidades autónomas tienen **deducciones propias** por alquiler, normalmente con condiciones de edad, ingresos y contrato. Solo te decimos que **existen**: las condiciones y cuantías dependen de tu comunidad y del ejercicio (AEAT, Manual Renta 2025, deducciones autonómicas)."},
+        {"tipo": "parejas", "enunciado": "Une cada elemento con su explicación.", "pares": [["Régimen transitorio estatal", "Contratos anteriores a 1-1-2015"], ["Deducciones autonómicas", "Dependen de tu comunidad"], ["Dónde miras los requisitos", "Web de la AEAT y de tu comunidad"], ["Qué guardas", "Contrato y justificantes de pago"]], "explicacion": "Lo que puedas deducir depende de tu caso; lo que guardas es siempre lo mismo."},
+        {"tipo": "numero", "pregunta": "Pagas 650 € al mes durante 12 meses. ¿Cuánto debes poder justificar al año?", "respuesta": 7800, "tolerancia": 0, "unidad": "€", "explicacion": "650 × 12 = 7.800 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué dos documentos conviene guardar para justificar tu alquiler?", "opciones": ["Una foto del anuncio y de la zona", "El IBI del casero", "La nómina de un vecino", "El contrato y los justificantes de pago"], "correcta": 3, "explicacion": "El contrato prueba el alquiler y los justificantes prueban los pagos."},
+        {"tipo": "texto", "md": "## Paga para poder justificar\nPaga la renta por **transferencia o recibo bancario**, con un concepto claro (alquiler, mes y piso). El efectivo no deja rastro. Guarda también la copia del depósito de la fianza si te la entregan."},
+        {"tipo": "vf", "afirmacion": "Pagar la renta en efectivo es lo mejor para tener pruebas.", "correcta": false, "explicacion": "El efectivo no deja justificante. La transferencia sí."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo te organizas para la renta.", "pasos": ["Pagas por transferencia con concepto claro", "Guardas el justificante cada mes", "Archivas el contrato y la fianza", "Revisas en la AEAT las condiciones de tu ejercicio"], "explicacion": "Pagar bien, guardar y consultar la fuente oficial."},
+        {"tipo": "quiz", "pregunta": "¿Por qué conviene pagar el alquiler por transferencia?", "opciones": ["Porque es siempre más barato", "Porque deja justificante", "Porque evita la fianza", "Porque lo exige la LAU"], "correcta": 1, "explicacion": "Deja un justificante útil para probar el pago."},
+        {"tipo": "texto", "md": "## Antes de declarar\nSi ya has pagado alquiler un año, ordena tus papeles: contrato, justificantes de los 12 meses y, si te la entregaron, la copia del depósito de la fianza. Así, cuando consultes la AEAT y tu comunidad, sabrás en pocos minutos si cumples lo que piden. Si tienes menos de 18 años, esto es para tu primera declaración, cuando cumplas 18 y tengas ingresos."},
+        {"tipo": "numero", "pregunta": "Pagas la renta cada mes del año. ¿Cuántos justificantes de pago debes guardar?", "respuesta": 12, "tolerancia": 0, "unidad": "justificantes", "explicacion": "Uno por mes: 12."},
+        {"tipo": "vf", "afirmacion": "Algunas comunidades autónomas tienen deducciones propias por alquiler.", "correcta": true, "explicacion": "Existen, pero sus condiciones dependen de tu comunidad y del ejercicio."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 20: las ayudas al alquiler joven las convocan normalmente las ___ autónomas.", "opciones": ["empresas", "aseguradoras", "comunidades"], "correcta": 2, "explicacion": "Tienen la competencia en vivienda."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 20: ¿dónde ves los requisitos exactos de una ayuda?", "opciones": ["En las bases de la convocatoria oficial", "En redes sociales", "En un anuncio de piso", "En un chat"], "correcta": 0, "explicacion": "La fuente oficial es la única fiable."}
       ]
     },
     {
       "id": "m09-l22",
-      "titulo": "Reto: busca la convocatoria de tu comunidad",
-      "minutos": 2,
-      "tipo": "reto",
-      "xp": 60,
+      "titulo": "Conflictos con el casero y salida del piso",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu misión\nEncuentra cómo es la ayuda al alquiler para jóvenes **en tu comunidad**.\n\n### Pasos\n1. Entra en la web de **vivienda** de tu comunidad autónoma (la oficial).\n2. Busca **ayudas al alquiler** y filtra por **jóvenes**.\n3. Mira si hay una **convocatoria abierta** y cuándo termina el plazo.\n4. Lee las bases y apunta:\n→ Quién puede pedirla (edad, ingresos).\n→ Qué documentos piden.\n→ Hasta qué renta se admite.\n→ Cómo se solicita y cuándo se paga.\n5. Si no hay convocatoria abierta, apunta **cuándo salió la anterior**.\n\n### Reglas\n→ Usa solo la **web oficial**.\n→ **No pagues** a nadie por tramitarla.\n→ Si tienes menos de 18, hazlo **con tu familia** y para cuando cumplas 18."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Al buscar una ayuda al alquiler, ¿qué miras primero?",
-          "opciones": [
-            "Si hay una convocatoria abierta y cuál es su plazo de solicitud",
-            "Cuántos seguidores tiene la web",
-            "El color del formulario",
-            "Si te cobran por ayudarte"
-          ],
-          "correcta": 0,
-          "explicacion": "Sin una convocatoria abierta no puedes solicitar. Mira el plazo, y después los requisitos y la documentación."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Encuentra y resume la convocatoria de tu comunidad.",
-          "accion": "En la web oficial de vivienda de tu comunidad, busca la ayuda al alquiler para jóvenes. Apunta requisitos, documentos, plazo y renta máxima admitida; si no hay convocatoria abierta, apunta cuándo salió la anterior."
-        }
+        {"tipo": "texto", "md": "## Primero, por escrito\nCuando hay un conflicto (una subida que no cuadra, una avería, un cobro indebido), el primer paso es **comunicarlo por escrito** y de forma que quede prueba: correo, burofax o un mensaje que guardes. Describe el hecho, lo que pides y un plazo razonable."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el primer paso ante un conflicto con el casero?", "opciones": ["Comunicarlo por escrito, dejando prueba", "Dejar de pagar", "Cambiar la cerradura", "Publicarlo en redes"], "correcta": 0, "explicacion": "Lo escrito es prueba y baja la tensión."},
+        {"tipo": "vf", "afirmacion": "Un mensaje que guardas puede servir de prueba.", "correcta": true, "explicacion": "Guarda capturas y copias. Son la memoria de lo pactado."},
+        {"tipo": "huecos", "frase": "Describe el hecho, lo que pides y un ___ razonable.", "opciones": ["plazo", "sueldo", "vecino"], "correcta": 0, "explicacion": "Un plazo da una fecha para responder."},
+        {"tipo": "texto", "md": "## Siguientes pasos\n→ La oficina de **consumo** o de vivienda de tu comunidad.\n→ La **mediación**, si existe.\n→ La **vía judicial**, como último recurso.\n\nUn arrendador no puede echarte por su cuenta: el desalojo exige un procedimiento judicial. Y tú tampoco cambies cerraduras ni cortes suministros."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con su vía.", "pares": [["Conflicto leve", "Mensaje o correo con prueba"], ["No se resuelve", "Oficina de consumo o vivienda"], ["Último recurso", "Vía judicial"], ["Echarte por su cuenta", "No puede: exige procedimiento judicial"]], "explicacion": "De lo más sencillo a lo más formal."},
+        {"tipo": "numero", "pregunta": "Avisas el 10 de abril con 30 días de preaviso. ¿Qué día de mayo es el primero posible para irte?", "respuesta": 10, "tolerancia": 0, "unidad": "día de mayo", "explicacion": "10 de abril + 30 días = 10 de mayo."},
+        {"tipo": "quiz", "pregunta": "¿Puede el arrendador cambiar la cerradura para echarte?", "opciones": ["Sí, si quiere", "No: el desalojo exige un procedimiento judicial", "Solo en verano", "Solo si debes un mes"], "correcta": 1, "explicacion": "Hace falta un procedimiento judicial."},
+        {"tipo": "texto", "md": "## Si venden el piso\nSi el arrendador vende la vivienda, tienes derecho de **tanteo** (30 días naturales desde la notificación de la venta) y de **retracto** en los casos y plazos que fija el art. 25 (LAU, BOE-A-1994-26003, consulta 9-12-2026). Así puedes tener prioridad para comprarla en esas condiciones."},
+        {"tipo": "vf", "afirmacion": "Si venden el piso, tienes derecho de tanteo durante 30 días naturales desde la notificación.", "correcta": true, "explicacion": "Es el plazo del tanteo en el art. 25."},
+        {"tipo": "ordenar", "enunciado": "Ordena tu respuesta ante la venta del piso.", "pasos": ["Recibes la notificación de la venta", "Decides si quieres ejercer el tanteo", "Respondes dentro de los 30 días naturales", "Compruebas el resto de plazos del art. 25"], "explicacion": "Notificación, decisión, respuesta y comprobación."},
+        {"tipo": "quiz", "pregunta": "¿Cuántos días naturales tienes para el tanteo desde la notificación?", "opciones": ["10", "15", "20", "30"], "correcta": 3, "explicacion": "30 días naturales."},
+        {"tipo": "texto", "md": "## Salir bien\n→ Avisa con el **preaviso** del contrato (lección 8).\n→ Haz **fotos** y firma el **inventario** con el estado de salida.\n→ Entrega las llaves con constancia por escrito.\n→ Anota las lecturas de los contadores y da de baja o traspasa los suministros."},
+        {"tipo": "numero", "pregunta": "Avisas el 15 de mayo con 30 días de preaviso. ¿Qué día de junio es la fecha mínima de salida?", "respuesta": 14, "tolerancia": 0, "unidad": "día de junio", "explicacion": "15 de mayo + 30 días = 14 de junio."},
+        {"tipo": "vf", "afirmacion": "Entregar las llaves con constancia por escrito te protege.", "correcta": true, "explicacion": "Prueba la fecha de entrega y evita reclamaciones posteriores."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 21: para justificar el alquiler guardas el contrato y los ___ de pago.", "opciones": ["anuncios", "justificantes", "opiniones"], "correcta": 1, "explicacion": "Contrato y justificantes."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 21: ¿dónde compruebas hoy si puedes deducir tu alquiler?", "opciones": ["En un foro", "En el contrato", "En la web de la AEAT", "En el recibo de agua"], "correcta": 2, "explicacion": "La AEAT es la fuente oficial."}
       ]
     },
     {
       "id": "m09-l23",
-      "titulo": "Compartir piso: qué contrato firmas",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Caso: irnos de piso entre tres amigos",
+      "minutos": 9,
+      "tipo": "caso",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos formas de compartir\n→ **Un contrato para todo el piso**: todos sois titulares.\n→ **Un contrato por habitación**: cada uno paga su parte y tiene su contrato.\n\n### El detalle que importa: la solidaridad\nEn un contrato único, mira si dice que respondéis **«solidariamente»**. Si lo dice, el propietario puede reclamar **toda la renta a cualquiera** de los titulares si uno deja de pagar. Si no, se reparte según lo pactado.\n\n### Un contrato por habitación\n→ Cada uno responde de **lo suyo**.\n→ Lo práctico: que **todo conste por escrito**.\n\n### Antes de firmar\n→ Conoce a tus **compañeros** y habla del dinero y de las normas.\n→ Pregunta quién es el **titular** del contrato y que **coincida con el propietario** del piso.\n→ Pide ver el contrato principal si alquilas una habitación a un inquilino.\n→ La **fianza**: ¿quién la ha pagado, cuánto y a quién se devuelve?"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Contrato único con cláusula solidaria. Un compañero deja de pagar su parte. ¿Qué puede hacer el propietario?",
-          "opciones": [
-            "Solo reclamar a ese compañero",
-            "Reclamar la renta completa a cualquiera de los titulares",
-            "Nada",
-            "Cancelar el contrato sin aviso"
-          ],
-          "correcta": 1,
-          "explicacion": "Con la solidaridad, el acreedor puede reclamar la totalidad de la deuda a cualquiera de los deudores. Por eso hay que leer esa cláusula."
-        }
+        {"tipo": "texto", "md": "## El caso\nCaso **ficticio**. Irene, Marcos y Sofía comparten piso con **un solo contrato** firmado por los tres, con responsabilidad **solidaria**. Renta: **1.200 €** (400 € cada uno). Fianza: **1.200 €**. Llevan 9 meses. Marcos consigue trabajo en otra ciudad y quiere irse."},
+        {"tipo": "quiz", "pregunta": "¿Qué tipo de contrato tienen los tres?", "opciones": ["Uno por habitación", "Verbal", "Sin fianza", "Uno conjunto con responsabilidad solidaria"], "correcta": 3, "explicacion": "Un solo contrato firmado por los tres, con solidaridad."},
+        {"tipo": "vf", "afirmacion": "Con contrato conjunto y solidario, si Marcos se va sin más, Irene y Sofía pueden seguir debiendo la renta entera.", "correcta": true, "explicacion": "La solidaridad permite reclamar el total a cualquiera de los inquilinos que siguen."},
+        {"tipo": "huecos", "frase": "Marcos lleva ___ meses, así que ya pasó el mínimo de 6 para desistir.", "opciones": ["9", "3", "5"], "correcta": 0, "explicacion": "Nueve meses superan los seis del art. 11."},
+        {"tipo": "texto", "md": "## Las opciones de Marcos\n→ **Desistir**: tras 6 meses y con 30 días de aviso (art. 11). En un contrato conjunto puede afectar a todos: conviene hablarlo con el casero.\n→ **Ceder su posición** a un nuevo compañero, con consentimiento **escrito** del arrendador (art. 8).\n→ **Acordar** con el casero un contrato nuevo."},
+        {"tipo": "parejas", "enunciado": "Une cada opción con su condición.", "pares": [["Desistir", "Tras 6 meses con 30 días de aviso"], ["Ceder la posición", "Con consentimiento escrito del arrendador"], ["Contrato nuevo", "Se acuerda con el casero"], ["Fianza", "Se arregla entre compañeros y con el casero"]], "explicacion": "Cada vía tiene su requisito."},
+        {"tipo": "numero", "pregunta": "Si Marcos se va y nadie lo sustituye, ¿cuánto pagaría cada uno de los dos restantes de los 1.200 €?", "respuesta": 600, "tolerancia": 0, "unidad": "€", "explicacion": "1.200 ÷ 2 = 600 €."},
+        {"tipo": "quiz", "pregunta": "Si nadie sustituye a Marcos y el contrato sigue, ¿qué pasa con la renta?", "opciones": ["Los otros dos deben cubrir los 1.200 € entre ellos", "Se reduce a 800 €", "Desaparece la deuda", "La paga el casero"], "correcta": 0, "explicacion": "El contrato sigue igual y la renta es la misma."},
+        {"tipo": "texto", "md": "## Lo mejor para todos\nIrene y Sofía buscan a un tercero y lo presentan al casero. Firman la cesión **por escrito**. Marcos recupera su parte de la fianza (400 €), que le paga el nuevo compañero, y se anotan las fechas. El estado de la vivienda se documenta con fotos."},
+        {"tipo": "vf", "afirmacion": "Basta con que Marcos y el nuevo compañero se pongan de acuerdo: el casero no tiene que enterarse.", "correcta": false, "explicacion": "La cesión requiere el consentimiento escrito del arrendador."},
+        {"tipo": "ordenar", "enunciado": "Ordena la salida de Marcos.", "pasos": ["Marcos avisa a sus compañeros con tiempo", "Buscan un sustituto y lo presentan al casero", "Firman la cesión por escrito con consentimiento", "Acuerdan la devolución de su parte de la fianza"], "explicacion": "Aviso, sustituto, cesión escrita y fianza."},
+        {"tipo": "quiz", "pregunta": "¿Quién debe consentir por escrito la cesión del contrato?", "opciones": ["Los vecinos", "La comunidad", "El arrendador", "El banco"], "correcta": 2, "explicacion": "Lo exige el art. 8 de la LAU."},
+        {"tipo": "texto", "md": "## Lecciones del caso\n→ Firmar un contrato conjunto es un compromiso de todos.\n→ Hablar pronto reduce el coste.\n→ Ponerlo todo por escrito evita malentendidos.\n→ Antes de firmar con amigos, pregunta: ¿qué pasa si uno se va?"},
+        {"tipo": "numero", "pregunta": "Marcos aportó 400 € de los 1.200 € de fianza. ¿Qué porcentaje de la fianza es?", "respuesta": 33.3, "tolerancia": 0.1, "unidad": "%", "explicacion": "400 ÷ 1.200 = 0,333, un 33,3 %."},
+        {"tipo": "vf", "afirmacion": "Antes de firmar con amigos conviene hablar de qué pasa si uno se va.", "correcta": true, "explicacion": "Hablarlo antes evita discusiones después."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 22: el primer paso ante un conflicto es comunicarlo por ___.", "opciones": ["gritos", "escrito", "redes"], "correcta": 1, "explicacion": "Por escrito y dejando prueba."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 22: ¿puede el arrendador cambiar la cerradura para echarte?", "opciones": ["Sí", "No: el desalojo exige un procedimiento judicial", "Solo en verano", "Solo si debes un mes"], "correcta": 1, "explicacion": "Hace falta un procedimiento judicial."}
       ]
     },
     {
       "id": "m09-l24",
-      "titulo": "Compartir piso: dinero y convivencia",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Caso: la fianza que no vuelve",
+      "minutos": 9,
+      "tipo": "caso",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Hablar de dinero desde el primer día\nLos problemas en un piso compartido suelen venir de lo **no hablado**.\n\n### Qué acordar antes de empezar\n→ **Renta**: cuánto paga cada uno (habitaciones distintas pueden costar distinto).\n→ **Suministros e internet**: reparto igual o por uso.\n→ **Compras comunes**: limpieza, papel, menaje.\n→ **Fianza**: quién la pone y cómo se devuelve.\n→ **Normas**: visitas, ruido, limpieza, zonas comunes.\n\n### Cómo llevar el dinero\n→ Una **cuenta común** o una forma clara de dividir (por ejemplo, una app de gastos o una hoja compartida).\n→ Todos ven los **justificantes**.\n→ Pagos **a tiempo**: un retraso de uno afecta a todos.\n\n### Si alguien se va\nCeder el contrato o subarrendar requiere el **consentimiento escrito del propietario** (art. 8 LAU). Hay que hablar con él, y dejar por escrito quién entra y quién sale.\n\n### Si hay conflicto\nHabla pronto y por escrito. Si no se resuelve, consulta el contrato y a una OMIC."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un compañero se va y trae a un sustituto. ¿Qué se necesita?",
-          "opciones": [
-            "Nada, se hace entre vosotros",
-            "Solo el permiso de los demás compañeros",
-            "Que el sustituto pague la mitad",
-            "Hablar con el propietario y dejar el cambio por escrito, porque ceder el contrato requiere su consentimiento escrito (art. 8 LAU)"
-          ],
-          "correcta": 3,
-          "explicacion": "La cesión del contrato o el subarriendo necesitan el consentimiento escrito del arrendador."
-        }
+        {"tipo": "texto", "md": "## El caso\nCaso **ficticio**. Pablo alquiló un piso con renta de **700 €** y fianza de **700 €**. Tras 2 años se va. El casero dice que se queda la fianza «por desperfectos», pero no enseña facturas ni fotos."},
+        {"tipo": "quiz", "pregunta": "¿Qué debería poder enseñar el casero para quedarse parte de la fianza?", "opciones": ["Nada, basta con decirlo", "Pruebas de los daños y su coste", "Una foto del anuncio", "El recibo del IBI"], "correcta": 1, "explicacion": "Los daños y su importe se justifican con pruebas."},
+        {"tipo": "vf", "afirmacion": "El casero puede quedarse la fianza sin justificar ningún desperfecto.", "correcta": false, "explicacion": "Debe justificar el motivo y el importe."},
+        {"tipo": "huecos", "frase": "El casero debe ___ los daños que descuenta de la fianza.", "opciones": ["justificar", "olvidar", "ocultar"], "correcta": 0, "explicacion": "Con pruebas e importes."},
+        {"tipo": "texto", "md": "## Qué tiene Pablo\nPablo tiene fotos con fecha de la entrada y de la salida, el inventario firmado y los justificantes de pago de la renta. Pide por escrito la devolución y le pide al casero que justifique los daños con pruebas. Primer paso: carta o correo con constancia."},
+        {"tipo": "parejas", "enunciado": "Une cada prueba con lo que demuestra.", "pares": [["Fotos de entrada y salida", "Estado de la vivienda"], ["Inventario firmado", "Lo entregado"], ["Justificantes de renta", "Que estaba al corriente"], ["Carta o correo", "Reclamación con constancia"]], "explicacion": "Cada pieza cubre una parte de la historia."},
+        {"tipo": "numero", "pregunta": "El casero demuestra 300 € de daños reales. ¿Cuánto debe devolver de los 700 €?", "respuesta": 400, "tolerancia": 0, "unidad": "€", "explicacion": "700 − 300 = 400 €."},
+        {"tipo": "quiz", "pregunta": "Un espejo roto por ti, con factura de 120 €. ¿Puede descontarse de la fianza?", "opciones": ["No, nunca", "Sí, 1.000 €", "Sí, si está justificado", "Solo si lo dice un vecino"], "correcta": 2, "explicacion": "Un daño real y justificado puede descontarse, por su importe real."},
+        {"tipo": "texto", "md": "## Si no devuelve\nSiguientes pasos: reclamación por escrito con plazo, oficina de consumo o de vivienda de tu comunidad y, si sigue sin pagar, la vía judicial. Pide que conste el importe, el motivo y las pruebas. Guarda todo."},
+        {"tipo": "vf", "afirmacion": "Con pruebas del estado de la vivienda tu reclamación es más sólida.", "correcta": true, "explicacion": "Las pruebas deciden la mayoría de las discusiones de fianza."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo reclamas la fianza.", "pasos": ["Reúnes fotos, inventario y justificantes", "Reclamas por escrito con un plazo", "Acudes a consumo o vivienda de tu comunidad", "Valoras la vía judicial si no responde"], "explicacion": "Pruebas, reclamación, administración y, si hace falta, juzgado."},
+        {"tipo": "quiz", "pregunta": "¿Qué reúne Pablo antes de reclamar?", "opciones": ["Fotos, inventario firmado y justificantes", "Solo su memoria", "Un mensaje de un amigo", "Nada"], "correcta": 0, "explicacion": "Con pruebas, su reclamación es mucho más fuerte."},
+        {"tipo": "texto", "md": "## La lección\nLas pruebas se hacen **al entrar**, no al salir: fotos con fecha y un inventario firmado (lección 5). Pagar por transferencia deja rastro. Y al terminar, conviene firmar un documento del estado de la vivienda: si no se recoge ningún desperfecto, se presume que está en buen estado (art. 36.7). La fianza se protege con orden."},
+        {"tipo": "numero", "pregunta": "La fianza es de 700 € y el casero prueba 150 € de daños. ¿Cuánto debe devolver?", "respuesta": 550, "tolerancia": 0, "unidad": "€", "explicacion": "700 − 150 = 550 €."},
+        {"tipo": "vf", "afirmacion": "Las fotos de entrada son tu mejor prueba cuando hay discusión por la fianza.", "correcta": true, "explicacion": "Muestran el estado inicial con fecha."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 23: ceder el contrato requiere consentimiento ___ del arrendador.", "opciones": ["verbal", "tácito", "escrito"], "correcta": 2, "explicacion": "Por escrito, art. 8."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 23: ¿quién debe consentir por escrito la cesión?", "opciones": ["Los vecinos", "La comunidad", "El banco", "El arrendador"], "correcta": 3, "explicacion": "El arrendador."}
       ]
     },
     {
       "id": "m09-l25",
-      "titulo": "Estafas de alquiler: las señales",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un clásico que sigue funcionando\nEl alquiler es una estafa muy repetida porque hay prisa, hay poca oferta y hay dinero por delante. En el módulo 5 viste cómo funcionan las estafas; aquí, aplicado a un piso.\n\n### Las señales de alarma\n→ **Precio demasiado bajo** para la zona.\n→ **Prisa**: «hay muchos interesados, reserva ya».\n→ Piden **señal o reserva antes de que veas el piso**.\n→ El «propietario» está **en el extranjero** y envía las llaves por mensajería.\n→ **No hay visita** o solo por videollamada.\n→ Piden pagar por **transferencia inmediata, tarjetas regalo o cripto**.\n→ Fotos que **aparecen en otros anuncios**.\n→ Mensajes con **faltas** y que **cambian de tema** si preguntas por el contrato.\n\n### La regla\n**Un piso que no puedes visitar y un propietario que no puedes comprobar son motivo suficiente para parar.**\n\n### Si tienes dudas\n→ Busca las fotos en un buscador de imágenes.\n→ Pide ver al propietario y su documento.\n→ Pregunta a alguien de confianza."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué combinación es la señal más clara de una estafa de alquiler?",
-          "opciones": [
-            "Un piso con vistas y ascensor",
-            "Un anuncio con muchas fotos",
-            "Un propietario que responde rápido",
-            "Un piso muy barato, un «dueño» en el extranjero que no deja visitarlo y te pide una señal para reservar"
-          ],
-          "correcta": 3,
-          "explicacion": "Precio bajo, imposibilidad de visita y pago por adelantado son los tres elementos más habituales de la estafa."
-        }
-      ]
-    },
-    {
-      "id": "m09-l26",
-      "titulo": "Estafas de alquiler: casos típicos y qué hacer",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuatro casos que se repiten\n→ **El falso propietario**: usa un anuncio real, cobra la señal y desaparece.\n→ **La agencia fantasma**: te cobra «gastos de gestión» por adelantado (además, es ilegal que te los cobren, lección 10).\n→ **El subarriendo falso**: alguien alquila una habitación de un piso que **no es suyo**.\n→ **El anuncio copiado**: la misma foto en muchas ciudades.\n\n### Cómo comprobar que quien alquila es el propietario\n→ **Visita** presencial con el propietario.\n→ **Nota simple** del Registro de la Propiedad, que se puede pedir y te dice quién es el titular.\n→ Que el **titular del contrato** coincida con esa persona. Si alquilas una habitación, pide ver el **contrato principal**.\n→ Datos de contacto reales: teléfono y dirección que puedas comprobar.\n\n### Si caes\n1. **Para** de pagar.\n2. Haz **capturas** y guarda mensajes y justificantes.\n3. Avisa a **tu banco** cuanto antes (módulo 5).\n4. **Denuncia** a la Policía Nacional o la Guardia Civil.\n5. Avisa al **portal** donde estaba el anuncio.\n\nNo es culpa tuya: les pasa a personas listas. Lo importante es actuar rápido."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cómo compruebas que quien te alquila es el propietario del piso?",
-          "opciones": [
-            "Con su palabra",
-            "Con visita presencial, nota simple del Registro de la Propiedad y que el titular del contrato coincida",
-            "Con una captura de pantalla",
-            "Con un mensaje de voz"
-          ],
-          "correcta": 1,
-          "explicacion": "La visita presencial y la nota simple permiten comprobar la titularidad. La palabra o una captura no prueban nada."
-        }
-      ]
-    },
-    {
-      "id": "m09-l27",
-      "titulo": "Caso: el piso de Irene, Marcos y Sofía",
-      "minutos": 3,
-      "tipo": "caso",
-      "xp": 60,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres amigos, un piso (personajes y cifras ficticios)\nIrene (19), Marcos (21) y Sofía (20) quieren alquilar un piso de 3 habitaciones. La renta es de **900 €** al mes. Lo lleva una agencia.\n\nLa agencia les pide en la firma:\n→ **Fianza**: 900 €.\n→ **Garantía adicional**: 1.800 € (dos mensualidades).\n→ **Gastos de gestión**: 450 €.\n→ **Primera mensualidad**: 900 €.\n\n### Los números por persona\nSi se reparten a partes iguales:\n→ Fianza: 900 ÷ 3 = **300 €**.\n→ Garantía: 1.800 ÷ 3 = **600 €**.\n→ Primera mensualidad: 900 ÷ 3 = **300 €**.\n→ Suma: **1.200 €** por persona, sin los gastos de gestión.\n→ Con los gastos de gestión de 450 € (150 € cada uno): **1.350 €**.\n\n### Las preguntas\n1. ¿Qué pagos pueden negarse a asumir? **Los 450 € de gestión**: el art. 20.2 LAU los pone a cargo del arrendador.\n2. ¿La garantía adicional respeta el límite? Sí: 1.800 € = dos mensualidades, el máximo en un contrato de hasta 5 años (art. 36.5, texto vigente a 9-12-2026).\n3. ¿Es solidario el contrato? Hay que leerlo antes de firmar, porque afecta a los tres.\n4. ¿Quién guarda el recibo de la fianza? Lo pide uno, pero se reparte a los tres.\n\n### Qué hacen\nPiden por escrito que se quiten los gastos de gestión, leen la cláusula solidaria, y hacen un reparto de suministros y normas antes de firmar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el caso, ¿qué pago pueden negarse a asumir Irene, Marcos y Sofía?",
-          "opciones": [
-            "La fianza de 900 €",
-            "La primera mensualidad",
-            "Los 450 € de gastos de gestión, porque el art. 20.2 LAU los pone a cargo del arrendador",
-            "La garantía adicional de 1.800 €, que es ilegal en cualquier caso"
-          ],
-          "correcta": 2,
-          "explicacion": "La fianza (una mensualidad) y la garantía adicional (hasta dos mensualidades) respetan los límites. Los gastos de gestión corren a cargo del arrendador."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tú el reparto de un piso compartido.",
-          "accion": "Inventa un piso compartido con 3 personas y una renta, calcula lo que paga cada uno al firmar y decide cómo repartir los suministros."
-        }
-      ]
-    },
-    {
-      "id": "m09-l28",
-      "titulo": "Checklist antes de firmar",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Doce comprobaciones\nAntes de pagar nada y de firmar, revisa:\n\n1. El **titular** del contrato es el **propietario** (visita y nota simple).\n2. Has **visitado** el piso.\n3. El contrato está **por escrito** y tienes **copia** firmada.\n4. La **duración** y las prórrogas (lección 12).\n5. La **renta** y la forma de pago.\n6. La **fianza** es de **una mensualidad** (art. 36.1) y te dan **recibo**.\n7. La **garantía adicional**, si hay, **no pasa de dos mensualidades** (art. 36.5).\n8. **No te cobran** gestión ni formalización (art. 20.2).\n9. La **actualización** de la renta está clara (art. 18).\n10. Gastos de comunidad por escrito con importe anual; el IBI no se te puede cargar (art. 20.1).\n11. Tienes **inventario y fotos** del estado del piso.\n12. Pides el **certificado de eficiencia energética** y las **facturas** del último año.\n\n### Y una pregunta final\n¿Cabe este piso en mi presupuesto **sin tocar** mi colchón y mi ahorro?\n\nSi una respuesta es «no», pregunta o espera. Firmar con prisa es la causa de la mayoría de los problemas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Antes de firmar, ¿qué haces con el contrato?",
-          "opciones": [
-            "Lo lees entero, pides copia firmada y preguntas lo que no entiendas, sin prisa",
-            "Firmas rápido para no perder el piso",
-            "Firmas y lo lees después",
-            "Dejas que lo lea otro sin consultarte"
-          ],
-          "correcta": 0,
-          "explicacion": "Firmar con prisa es el origen de muchos problemas. Lee, pregunta y quédate con una copia."
-        }
-      ]
-    },
-    {
-      "id": "m09-l29",
-      "titulo": "Entrar y salir bien: inventario y fianza",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Que no te pasen la cuenta de lo que no hiciste\n### Al entrar\n→ **Fotos y vídeo** de cada habitación, con fecha.\n→ **Inventario** de muebles y electrodomésticos, firmado por las dos partes.\n→ **Lecturas** de contadores.\n→ **Avisa por escrito** de los desperfectos que ya existían.\n\n### Durante\n→ Guarda las **comunicaciones** (correos, mensajes).\n→ Paga con **justificante** (transferencia), no en mano.\n\n### Al salir\n1. **Preaviso** por escrito (lección 13).\n2. **Fotos** del estado final.\n3. **Lecturas** de contadores y baja o cambio de suministros.\n4. **Entrega de llaves** con acuse.\n\n### La fianza\nSi no te la devuelven pasado **un mes desde la entrega de llaves**, el saldo devenga el **interés legal** (art. 36.4 LAU). Si hay desperfectos, el arrendador puede descontar los que **no sean desgaste normal**, y debe poder justificarlos.\n\nSi no te la devuelven, reclama por escrito y, si hace falta, acude a una OMIC.\n\nFuente: BOE-A-1994-26003 (art. 36 LAU), texto vigente a 9-12-2026 (tras el RDL 29/2026). Reforma reciente que puede cambiar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Desde cuándo devenga interés legal la fianza no devuelta?",
-          "opciones": [
-            "Desde el primer día de contrato",
-            "Si pasa un mes desde la entrega de las llaves sin devolverla",
-            "Nunca",
-            "Desde que el propietario lo decida"
-          ],
-          "correcta": 1,
-          "explicacion": "El art. 36.4 dice que el saldo en metálico devenga interés legal si no se devuelve pasado un mes desde la entrega de las llaves."
-        }
-      ]
-    },
-    {
-      "id": "m09-l30",
-      "titulo": "Reto: tu presupuesto de independencia",
-      "minutos": 3,
+      "titulo": "Repaso: el contrato en 10 preguntas",
+      "minutos": 9,
       "tipo": "reto",
-      "xp": 105,
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu plan en una hoja\nHaz tu presupuesto de emancipación, con tus números reales (o los de un caso inventado si aún no tienes ingresos).\n\n### Paso a paso\n1. **Ingreso neto real** y estable. No cuentes extras que no son seguros.\n2. **Qué tipo de vivienda**: habitación compartida o piso entero. Mira alquileres reales de tu zona.\n3. **Gastos mensuales**: alquiler, suministros, comida, transporte, seguro, ocio.\n4. **Reparto 50/30/20** con la calculadora: ¿entra todo en el 50 %?\n5. **Dinero de entrada**: fianza + primera mensualidad + garantía, si la hay.\n6. **Colchón** de al menos 3 meses (módulo 4).\n7. **Plazo**: cuánto ahorras al mes y cuándo llegas.\n\n### Qué decides\nCon todo delante, ¿te independizas ahora, cuando ahorres más, o compartes piso? Cualquiera de las tres es una decisión válida si sale de los números.\n\n### Si tienes 16 o 17 años\nHazlo como un plan para cuando cumplas 18, con cifras aproximadas y con tu familia."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "50-30-20"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el paso 1 del presupuesto, ¿qué ingreso usas?",
-          "opciones": [
-            "Tu ingreso neto real y estable, sin contar extras que no son seguros",
-            "El sueldo bruto máximo que podrías cobrar",
-            "Tus ingresos del mejor mes",
-            "Lo que cobra tu amigo"
-          ],
-          "correcta": 0,
-          "explicacion": "Un presupuesto realista parte del dinero que de verdad entra cada mes. Contar extras inseguros te llevaría a un alquiler que no puedes pagar."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Monta tu presupuesto de independencia.",
-          "accion": "Haz una hoja con ingreso neto, tipo de vivienda, gastos mensuales, reparto 50/30/20, dinero de entrada, colchón y plazo para llegar. Termina con tu decisión en una frase."
-        }
-      ]
-    },
-    {
-      "id": "m09-l31",
-      "titulo": "Repaso: alquilar e independizarte",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 50,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo esencial\n→ **Presupuesto**: alquiler + suministros + comida + transporte + seguro + ahorro. Comprueba si cabe en el 50/30/20.\n→ **Entrada**: fianza (1 mensualidad, art. 36.1) + primera mensualidad + garantía adicional si se pacta (máx. 2 mensualidades, art. 36.5).\n→ **Agencia**: gestión y formalización a cargo del arrendador (art. 20.2 LAU).\n→ **Duración**: libre, pero con prórroga hasta 5 años (7 si el arrendador es persona jurídica) y 3 más (arts. 9 y 10).\n→ **Desistir**: tras 6 meses, con 30 días de aviso y sin indemnización (art. 11).\n→ **Todo con una nota**: texto vigente a 9-12-2026, tras el RDL 29/2026. Es una reforma reciente y puede cambiar.\n→ **Actualización**: solo con pacto, una vez al año y con el límite del IRAV (art. 18).\n→ **Zonas tensionadas**: las declara la comunidad autónoma; consulta su boletín.\n→ **Ayudas**: convocatoria de tu comunidad, nunca por cifras de terceros.\n→ **Estafas**: sin visita ni comprobación del propietario, no se paga nada.\n→ **Piso compartido**: habla del dinero antes y cuidado con la solidaridad.\n\n### Lo que te llevas\nIndependizarte es una decisión con números. Con la checklist en la mano y tu presupuesto hecho, firmas con calma."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál es el máximo legal de garantía adicional, en un contrato de vivienda de hasta 5 años con un arrendador persona física?",
-          "opciones": [
-            "Una mensualidad",
-            "Tres mensualidades",
-            "Seis mensualidades",
-            "Dos mensualidades"
-          ],
-          "correcta": 3,
-          "explicacion": "El art. 36.5 LAU limita la garantía adicional a dos mensualidades en contratos de hasta 5 o 7 años."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué necesitas para que el propietario pueda actualizar la renta en el aniversario?",
-          "opciones": [
-            "Una cláusula de actualización en el contrato y notificación por escrito, dentro del límite del IRAV",
-            "Solo que quiera",
-            "Que pase un mes sin que protestes",
-            "Que el piso esté en una zona tensionada"
-          ],
-          "correcta": 0,
-          "explicacion": "Sin pacto expreso no hay actualización, y la que haya está limitada por el IRAV y debe notificarse por escrito."
-        }
+        {"tipo": "texto", "md": "## Diez preguntas antes de firmar\n1. ¿Es por escrito?\n2. ¿Quiénes son las partes?\n3. ¿Cuánto dura y cómo se prorroga?\n4. ¿Cuánto es la renta y cómo sube?\n5. ¿Cuánto es la fianza y qué garantías piden?\n6. ¿Qué gastos son míos?\n7. ¿Me cobra gestión la agencia?\n8. ¿Cómo salgo antes?\n9. ¿Hay inventario y fotos?\n10. ¿Cabe en mi presupuesto?"},
+        {"tipo": "quiz", "pregunta": "¿Qué garantía adicional máxima permite la LAU en vivienda con contratos de hasta 5 años?", "opciones": ["1 mensualidad", "2 mensualidades", "3 mensualidades", "6 mensualidades"], "correcta": 1, "explicacion": "Máximo 2 mensualidades (art. 36.5)."},
+        {"tipo": "vf", "afirmacion": "Si el contrato no dice nada de actualizar la renta, el casero puede subirla cada año.", "correcta": false, "explicacion": "Sin pacto no hay actualización (art. 18)."},
+        {"tipo": "huecos", "frase": "La fianza en vivienda es de una ___.", "opciones": ["mensualidad", "paga extra", "comisión"], "correcta": 0, "explicacion": "Una mensualidad (art. 36.1)."},
+        {"tipo": "texto", "md": "## Números clave\n→ Prórroga mínima: **5 años** (7 con arrendador persona jurídica).\n→ Desistir: **6 meses** y **30 días** de preaviso.\n→ Fianza: **1** mensualidad.\n→ Garantía adicional: máximo **2**.\n→ Gestión de la agencia: **0 €** para ti.\n→ Renta sin pacto: **no se actualiza**.\n\nFuente: LAU, arts. 9, 11, 18, 20 y 36 (BOE-A-1994-26003, consulta 9-12-2026). Se modificó en 2026: confirma siempre el texto vigente."},
+        {"tipo": "parejas", "enunciado": "Une cada dato con su valor.", "pares": [["Prórroga mínima", "5 años (7 con persona jurídica)"], ["Desistir", "6 meses y 30 días de preaviso"], ["Garantía adicional", "Máximo 2 mensualidades"], ["Gestión de la agencia", "No se repercute al inquilino"]], "explicacion": "Son los cuatro datos que más usarás."},
+        {"tipo": "numero", "pregunta": "Renta de 600 €: primer mes, fianza y garantía adicional máxima. ¿Cuánto suman?", "respuesta": 2400, "tolerancia": 0, "unidad": "€", "explicacion": "600 + 600 + 1.200 = 2.400 €."},
+        {"tipo": "quiz", "pregunta": "Te piden pagar la reserva sin ver el piso. ¿Qué haces?", "opciones": ["Es lo habitual", "Pagas la mitad", "Pagas por transferencia", "Lo ves como señal de alerta y no pagas"], "correcta": 3, "explicacion": "Pagar sin ver es la señal de alerta más repetida."},
+        {"tipo": "texto", "md": "## Tu presupuesto final\nComprueba: ¿la vivienda cabe en el 30-35 % de tu neto? ¿Tienes entrada y colchón de 3 meses? ¿Sabes qué ayudas existen y dónde mirarlas? Si todo cuadra, adelante. Si no, ajusta: compartir, esperar o negociar."},
+        {"tipo": "vf", "afirmacion": "Si el presupuesto solo cuadra en tu mejor mes, es un presupuesto seguro.", "correcta": false, "explicacion": "Debe cuadrar con el peor mes."},
+        {"tipo": "ordenar", "enunciado": "Ordena tu decisión final.", "pasos": ["Calculas tu neto", "Aplicas la referencia del 30-35 %", "Sumas entrada y colchón", "Decides con el contrato en la mano"], "explicacion": "Neto, tope, entrada y contrato."},
+        {"tipo": "quiz", "pregunta": "Neto de 1.500 € y tope del 35 %. ¿Cuánto es el techo de vivienda?", "opciones": ["525 €", "450 €", "600 €", "750 €"], "correcta": 0, "explicacion": "1.500 × 0,35 = 525 €."},
+        {"tipo": "texto", "md": "## Tu reto final\nTe llevas una hoja con tu presupuesto de independencia, tu entrada y tu plan de ahorro. Es tuya: no subas datos reales a la app. Si eres menor de 18 años, es tu plan para cuando cumplas 18."},
+        {"tipo": "reto", "enunciado": "Tu presupuesto de independencia.", "accion": "En una hoja: neto, tope de vivienda (30-35 %), renta objetivo, entrada máxima (primer mes + fianza + garantía adicional), colchón de 3 meses y meses de ahorro que te faltan. Si tienes menos de 18 años, usa datos ficticios y guárdala para cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "Entrada de 2.400 € y colchón de 3.600 €. ¿Cuánto necesitas ahorrar en total?", "respuesta": 6000, "tolerancia": 0, "unidad": "€", "explicacion": "2.400 + 3.600 = 6.000 €."},
+        {"tipo": "vf", "afirmacion": "Puedes contar con una ayuda al alquiler como parte segura de tu presupuesto.", "correcta": false, "explicacion": "Las ayudas tienen plazo, requisitos y pueden agotarse. Presupuesta sin ellas."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 24: las pruebas del estado de la vivienda se hacen al ___.", "opciones": ["salir", "pagar", "entrar"], "correcta": 2, "explicacion": "Al entrar: fotos con fecha e inventario firmado."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 24: ¿qué prueba es clave para reclamar la fianza?", "opciones": ["Un rumor", "Un mensaje borrado", "Fotos con fecha e inventario firmado", "La opinión de un vecino"], "correcta": 2, "explicacion": "Son las pruebas que más pesan."}
       ]
     }
   ]

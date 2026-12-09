@@ -3,999 +3,646 @@
   "n": 20,
   "titulo": "Pedir una hipoteca",
   "nivel": "avanzado",
-  "horas": 1.33,
+  "horas": 3.6,
   "objetivos": [
-    "Calcular el ahorro previo de una compra (entrada, impuestos y gastos) y saber quién paga cada gasto según la Ley 5/2019 y el RDL 17/2018",
-    "Distinguir hipoteca a tipo fijo, variable y mixto, y explicar qué es el euríbor y dónde se publica, sin intentar predecirlo",
-    "Diferenciar TIN y TAE y usar la TAE para comparar ofertas con las mismas condiciones",
-    "Calcular la cuota con el sistema francés usando la calculadora y explicar cuánto es capital y cuánto interés al principio",
-    "Comparar el efecto del plazo en la cuota y en el coste total con números",
-    "Detectar vinculaciones y bonificaciones y calcular si compensan",
-    "Explicar para qué sirven la FEIN, la FiAE y el acta notarial de transparencia, y qué debes revisar antes de firmar",
-    "Calcular tu ratio de endeudamiento y entender que el límite lo fija cada banco",
-    "Describir en qué consiste el aval ICO para jóvenes y dónde comprobar sus requisitos vigentes",
-    "Explicar las opciones de amortizar anticipadamente, sus comisiones máximas legales, la subrogación y la novación",
-    "Valorar con criterios, y sin respuesta única, si te conviene comprar o alquilar en tu situación"
+    "Comparar comprar y alquilar con el coste total mensual y supuestos escritos, sabiendo que no hay una respuesta única",
+    "Calcular tu ratio de endeudamiento y un techo de cuota prudente, y el ahorro previo (entrada, impuestos, tasación y gastos) de un piso",
+    "Distinguir ITP, IVA y AJD, y saber quién paga cada gasto (art. 14.1.e de la Ley 5/2019 para notaría, registro, gestoría y tasación; RDL 17/2018 para el AJD del préstamo)",
+    "Explicar las fases del proceso: tasación, FEIN, FiAE, diez días de antelación, acta notarial, firma e inscripción",
+    "Diferenciar tipo fijo, variable y mixto, el euríbor (con fecha) y el diferencial, y comparar TIN y TAE",
+    "Calcular la cuota con el sistema francés (capital e intereses) y comparar plazos con el coste total",
+    "Detectar vinculaciones y bonificaciones, y valorar si compensan",
+    "Conocer tus derechos: oferta vinculante, comisiones de amortización anticipada (art. 23), vencimiento anticipado (art. 24) e intereses de demora (art. 25)",
+    "Entender la tasación y el LTV, qué mira el banco en tu solvencia, y qué son un avalista y el aval público para jóvenes (vigente hasta el 31-12-2027)",
+    "Explicar amortizar anticipadamente, subrogar y novar, y qué hacer si no puedes pagar",
+    "Revisar una vivienda de segunda mano (nota simple y cargas) y una de obra nueva (garantías y cantidades anticipadas), sabiendo que contratar una hipoteca llega cuando cumplas 18"
   ],
   "lecciones": [
     {
       "id": "m12-l01",
-      "titulo": "Una decisión grande, sin prisa",
-      "minutos": 2,
+      "titulo": "Comprar o alquilar: los números",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La mayor deuda de tu vida (si decides tenerla)\nUna hipoteca suele ser el compromiso financiero más largo y más grande que firma una persona: **20, 25 o 30 años** de cuotas.\n\n### Qué vas a aprender\n→ Cuánto tienes que ahorrar **antes** de comprar.\n→ Qué tipos de hipoteca existen y cómo se calcula la cuota.\n→ Qué te protege la ley cuando firmas.\n→ Cómo amortizar, cambiar de banco o renegociar.\n\n### Qué NO vas a encontrar\nNingún banco, ninguna hipoteca concreta y ninguna recomendación personalizada. Aprenderás **criterios** para decidir tú.\n\n### Si tienes 16 o 17 años\nNo puedes firmar una hipoteca. Lo planteamos como **planificación de futuro**: saber cómo funciona hoy te ahorra errores dentro de unos años."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Para qué sirve este módulo?",
-          "opciones": [
-            "Para elegir el banco con la mejor hipoteca",
-            "Para aprender a pedir una hipoteca siendo menor de edad",
-            "Para entender los criterios con los que decidir una hipoteca, sin recomendar productos concretos",
-            "Para prometer que comprar casa es siempre buena idea"
-          ],
-          "correcta": 2,
-          "explicacion": "El módulo es educativo: criterios, cálculos y derechos. No recomienda entidades ni productos, y a los 16-17 años se plantea como planificación."
-        }
+        {"tipo": "texto", "md": "## Comprar no es mejor ni peor\nNo hay respuesta única. Comprar o alquilar depende de tus números, de cuánto tiempo vas a quedarte y de cómo llevas el riesgo.\nEn este módulo aprendes a **calcular**, no a decidir por nadie. Si tienes menos de 18 años, es teoría: una hipoteca la contratas cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "¿Qué parte de la cuota de una hipoteca reduce tu deuda?", "opciones": ["Los intereses", "La comisión", "El capital amortizado", "El seguro de hogar"], "correcta": 2, "explicacion": "El capital amortizado es la parte de la cuota que baja lo que debes. Los intereses son el precio del préstamo."},
+        {"tipo": "vf", "afirmacion": "Alquilar es siempre tirar el dinero y comprar es siempre mejor opción.", "correcta": false, "explicacion": "Depende del plazo, de los precios y de tu situación. Ninguna de las dos gana siempre."},
+        {"tipo": "huecos", "frase": "Al comprar, además de la cuota, pagas costes como el IBI, la ___ y el mantenimiento.", "opciones": ["comunidad", "nómina", "inflación"], "correcta": 0, "explicacion": "La comunidad de propietarios, el IBI y las reparaciones son costes de tener la vivienda."},
+        {"tipo": "texto", "md": "## Qué cuesta cada opción\n**Comprar**: entrada, gastos de la compra, cuota de la hipoteca, IBI (impuesto municipal), comunidad, seguro y mantenimiento. Los intereses no vuelven; el capital amortizado sí reduce tu deuda.\n**Alquilar**: la renta y los suministros. No inmovilizas la entrada, pero tampoco construyes patrimonio en esa vivienda."},
+        {"tipo": "parejas", "enunciado": "Une cada pago con quien lo cobra.", "pares": [["Cuota de la hipoteca", "La entidad prestamista"], ["Renta del alquiler", "El propietario"], ["IBI", "El ayuntamiento"], ["Comunidad", "La comunidad de propietarios"]], "explicacion": "Cada coste de la vivienda va a un destinatario distinto. Sumarlos todos es lo que da el coste real."},
+        {"tipo": "quiz", "pregunta": "¿Qué comparación es más justa entre comprar y alquilar?", "opciones": ["El coste total mensual de cada opción y qué haces con la entrada", "Solo la cuota frente a la renta", "Solo el precio del piso", "Lo que paga tu entorno"], "correcta": 0, "explicacion": "Hay que mirar todos los costes y el destino de la entrada, no solo la cuota frente a la renta."},
+        {"tipo": "numero", "pregunta": "Ejemplo inventado: cuota de 800 €, IBI de 50 € al mes de media, comunidad de 40 € y seguro de 20 €. ¿Cuánto cuesta al mes tener esa vivienda, sin contar reparaciones?", "respuesta": 910, "tolerancia": 0, "unidad": "€", "explicacion": "800 + 50 + 40 + 20 = 910 €."},
+        {"tipo": "texto", "md": "## La comparación justa\nPara comparar, escribe los costes mensuales de cada opción y pregúntate qué haces con la entrada si alquilas. Si la dejas parada, la inflación le resta poder de compra (módulo 10).\nTodo con supuestos por escrito. Nadie puede predecir los precios de la vivienda ni del alquiler: una rentabilidad pasada no garantiza resultados futuros."},
+        {"tipo": "quiz", "pregunta": "Sabes que te mudarás de ciudad en dos años. ¿Qué pesa más en tu cuenta?", "opciones": ["Que el IBI sea municipal", "Que la cuota sea fija", "El color del piso", "La flexibilidad: comprar y vender también cuesta tiempo y gastos"], "correcta": 3, "explicacion": "Con un plazo corto, los gastos de comprar y vender y la falta de flexibilidad cuentan mucho."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparar comprar y alquilar.", "pasos": ["Anota los costes mensuales de comprar", "Anota el coste mensual de alquilar", "Decide qué harías con la entrada si alquilas", "Compara con supuestos escritos y con el plazo en que te quedarás"], "explicacion": "Primero los números de cada opción, luego la entrada y al final la comparación con tu plazo."},
+        {"tipo": "vf", "afirmacion": "Los intereses que pagas al banco no se recuperan, pero el capital amortizado sí reduce tu deuda.", "correcta": true, "explicacion": "Por eso en la cuota hay que distinguir capital e intereses (lección 10)."},
+        {"tipo": "texto", "md": "## Aviso del módulo\nSin suelo ni techo: la vivienda puede subir o bajar y el alquiler también. Comprar da estabilidad de uso, pero menos flexibilidad; alquilar da flexibilidad, pero depende del mercado.\nEste módulo es educación con ejemplos inventados: no nombra bancos ni productos y no es asesoramiento. Cifras legales: Ley 5/2019 (BOE-A-2019-3814, texto consolidado con última actualización del 25-11-2026), consultada el 09-12-2026."},
+        {"tipo": "huecos", "frase": "Si tienes menos de 18 años, esto es ___; la hipoteca llega cuando cumplas 18.", "opciones": ["un trámite", "teoría", "un seguro"], "correcta": 1, "explicacion": "Es teoría y práctica con números ficticios. Contratar una hipoteca llega a los 18."},
+        {"tipo": "quiz", "pregunta": "Repaso del módulo 10: ¿qué le pasa a una entrada guardada sin rentar durante años?", "opciones": ["Su valor sube con la inflación", "Pierde poder de compra con la inflación", "Se duplica sola", "Nada, el dinero no cambia"], "correcta": 1, "explicacion": "Con inflación, el mismo dinero compra menos con los años."},
+        {"tipo": "numero", "pregunta": "Vivienda de 200.000 € (ejemplo). Si pones una entrada del 20 %, ¿cuántos euros son?", "respuesta": 40000, "tolerancia": 0, "unidad": "€", "explicacion": "200.000 x 0,20 = 40.000 €."},
+        {"tipo": "vf", "afirmacion": "Si compras, la cuota de la hipoteca es el único gasto de la vivienda.", "correcta": false, "explicacion": "Hay que sumar IBI, comunidad, seguro y mantenimiento."}
       ]
     },
     {
       "id": "m12-l02",
-      "titulo": "Qué es una hipoteca",
-      "minutos": 2,
+      "titulo": "Cuánto puedes permitirte: ratios",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un préstamo con garantía\nUna **hipoteca** es un préstamo para comprar una vivienda en el que **la propia vivienda es la garantía**: si dejas de pagar de forma grave, el banco puede reclamar la deuda ejecutando esa garantía.\n\n### Las piezas\n→ **Capital**: lo que te prestan.\n→ **Intereses**: el precio del préstamo.\n→ **Plazo**: los años que tardas en devolverlo.\n→ **Cuota**: lo que pagas cada mes (parte capital, parte intereses).\n→ **Garantía**: la vivienda.\n\n### Dos ideas clave\n→ La hipoteca es **deuda** (módulo 8): se paga con tus ingresos de cada mes, no con el valor de la casa.\n→ Seguirás pagando **otros gastos** de tener casa: impuestos locales, comunidad, seguros, reparaciones.\n\n### Importante\nUna hipoteca no es mala ni buena: es una herramienta con un coste y un riesgo. Esta lección es educativa, no una recomendación de comprar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En una hipoteca, ¿qué papel tiene la vivienda?",
-          "opciones": [
-            "Es la garantía del préstamo",
-            "Es el interés que pagas cada mes",
-            "Es la cuota mensual",
-            "Es el plazo del préstamo"
-          ],
-          "correcta": 0,
-          "explicacion": "La vivienda es la garantía: respalda la devolución del préstamo. Los intereses, la cuota y el plazo son otras piezas del contrato."
-        }
+        {"tipo": "texto", "md": "## La ratio de endeudamiento\nEs una división: **cuotas mensuales de tus deudas ÷ ingresos netos mensuales**. Te dice qué parte de lo que cobras ya está comprometida.\nCada entidad aplica su propio criterio de riesgo. Eso sí, si no facilitas la información que necesita para evaluar tu solvencia, el préstamo no podrá concederse (Ley 5/2019, art. 12.3)."},
+        {"tipo": "quiz", "pregunta": "¿Cómo se calcula la ratio de endeudamiento?", "opciones": ["Cuota de la hipoteca entre el precio del piso", "Cuotas mensuales de tus deudas entre tus ingresos netos mensuales", "Ahorro entre ingresos", "Ingresos brutos anuales entre cuota"], "correcta": 1, "explicacion": "Son las cuotas de todas tus deudas dividas entre lo que cobras neto al mes."},
+        {"tipo": "vf", "afirmacion": "La ley fija un único porcentaje de ratio que todos los bancos deben aplicar.", "correcta": false, "explicacion": "Cada entidad decide su criterio de solvencia. El porcentaje que usamos aquí es solo un ejemplo."},
+        {"tipo": "huecos", "frase": "La ratio usa tus ingresos ___ mensuales.", "opciones": ["brutos", "anuales", "netos"], "correcta": 2, "explicacion": "Lo que de verdad cobras cada mes, después de impuestos y cotizaciones (módulo 6)."},
+        {"tipo": "texto", "md": "## Un techo de ejemplo\nEn el curso usamos un umbral de **35 %** como pauta de ejemplo: no es una norma ni lo que exige un banco concreto.\nEjemplo inventado: ingresos netos de 2.400 €. El 35 % son **840 €** al mes para todas tus cuotas juntas. Si ya pagas 100 € de otro préstamo, te quedan 740 € para la hipoteca."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Ingresos netos", "Lo que cobras después de impuestos"], ["Cuotas de deuda", "Lo que pagas cada mes a prestamistas"], ["Ratio", "Cuotas entre ingresos netos"], ["Solvencia", "Capacidad de devolver lo que pides"]], "explicacion": "Son las cuatro piezas que mira cualquier análisis de endeudamiento."},
+        {"tipo": "quiz", "pregunta": "Ingresos netos de 2.000 €, una cuota de 600 € y otro préstamo de 100 €. ¿Cuál es la ratio?", "opciones": ["30 %", "25 %", "40 %", "35 %"], "correcta": 3, "explicacion": "600 + 100 = 700 €; 700 ÷ 2.000 = 35 %."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 2.400 € y cuotas totales de 800 €. ¿Qué ratio sale, en %? Redondea a un decimal.", "respuesta": 33.3, "tolerancia": 0.1, "unidad": "%", "explicacion": "800 ÷ 2.400 = 0,333, es decir, 33,3 %."},
+        {"tipo": "texto", "md": "## Lo que la ratio no ve\nLa ratio no cuenta tu vida real: comunidad, IBI, suministros, comida, ocio y ahorro. Por eso, además de la ratio, comprueba que la vivienda cabe en el 50 % de necesidades de tu presupuesto 50/30/20 (módulo 2).\nUna ratio que \"cumple\" no garantiza que llegues cómodo a fin de mes."},
+        {"tipo": "quiz", "pregunta": "Con el umbral de ejemplo del 35 % y 3.000 € netos al mes, ¿cuántos euros máximos de cuotas salen?", "opciones": ["1.050 €", "1.500 €", "900 €", "1.200 €"], "correcta": 0, "explicacion": "3.000 x 0,35 = 1.050 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calcular tu techo de cuota.", "pasos": ["Suma tus ingresos netos mensuales", "Elige un porcentaje prudente para cuotas", "Multiplica: ese es tu techo de cuotas", "Resta las deudas que ya pagas"], "explicacion": "Ingresos, porcentaje, techo y, al final, lo que queda libre para la hipoteca."},
+        {"tipo": "vf", "afirmacion": "Si compartes un préstamo, el banco suele evaluar los ingresos y las deudas de todos los titulares.", "correcta": true, "explicacion": "Con varios titulares se valora la solvencia de cada uno."},
+        {"tipo": "texto", "md": "## Ingresos estables\nAdemás del importe, importa la **estabilidad**: un contrato indefinido pesa distinto que uno temporal o que ingresos irregulares.\nSi compras con otra persona, normalmente cada titular responde de toda la deuda: lee el contrato. Ejemplo inventado, sin dato de ninguna entidad."},
+        {"tipo": "huecos", "frase": "Si no facilitas la información para evaluar tu solvencia, el préstamo no podrá ___.", "opciones": ["concederse", "amortizarse", "tasarse"], "correcta": 0, "explicacion": "Lo dice el art. 12.3 de la Ley 5/2019."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 1: ¿qué parte de la cuota reduce tu deuda?", "opciones": ["Los intereses", "La comisión de apertura", "El capital amortizado", "El IBI"], "correcta": 2, "explicacion": "El capital amortizado baja la deuda; los intereses son el coste."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 2.500 €. Quieres que las cuotas no pasen del 30 %. ¿Cuántos euros al mes son?", "respuesta": 750, "tolerancia": 0, "unidad": "€", "explicacion": "2.500 x 0,30 = 750 €."},
+        {"tipo": "vf", "afirmacion": "Si tu ratio sale justo en el límite, tu día a día no se resiente nunca.", "correcta": false, "explicacion": "Una ratio ajustada deja poco margen para imprevistos. Un colchón (módulo 4) sigue haciendo falta."}
       ]
     },
     {
       "id": "m12-l03",
-      "titulo": "Comprar o alquilar: los criterios",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Ahorro necesario: entrada y gastos",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## No hay una respuesta única\n«Comprar es tirar menos dinero» y «alquilar es tirar el dinero» son frases que suenan bien y que **no son ciertas siempre**. Depende de tu caso.\n\n### Lo que pesa al decidir\n→ **Cuánto tiempo** te vas a quedar en esa casa (comprar suele tener costes de entrada altos).\n→ **Estabilidad** de tus ingresos y de tu trabajo.\n→ **Colchón** que te queda después de pagar la entrada y los gastos.\n→ **Flexibilidad** que necesitas (estudios, trabajo en otra ciudad).\n→ **Precio** de compra frente a lo que pagarías de alquiler en esa zona.\n\n### Lo que nadie sabe\nSi el precio de la vivienda subirá o bajará, ni cuánto. Cualquier plan que dependa de eso es una apuesta.\n\n### Tu parte\nMás adelante harás un caso con números (lección 35). Por ahora, apunta tus tres criterios más importantes."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué afirmación es correcta sobre comprar frente a alquilar?",
-          "opciones": [
-            "Comprar siempre sale más barato",
-            "Alquilar siempre es tirar el dinero",
-            "Solo se puede decidir sabiendo cuánto subirá la vivienda",
-            "Depende de tu situación: tiempo, estabilidad, colchón, flexibilidad y precios"
-          ],
-          "correcta": 3,
-          "explicacion": "No hay respuesta universal. Hay criterios personales y supuestos que conviene hacer explícitos, sin depender de predicciones."
-        }
+        {"tipo": "texto", "md": "## El ahorro previo: tres bolsas\n**1. La entrada**: lo que no financia el banco. Las entidades suelen financiar hasta el 80 % del valor de tasación, de modo que el resto sale de tu bolsillo (Banco de España, Guía de acceso al préstamo hipotecario, 2013; consultada el 09-12-2026). Es lo habitual, no una obligación del banco.\n**2. Impuestos y gastos de la compra** (lecciones 4 y 5).\n**3. La tasación** y otros gastos propios."},
+        {"tipo": "quiz", "pregunta": "Piso de 250.000 €. Si financian el 80 % de ese valor, ¿cuánto pones tú de entrada?", "opciones": ["25.000 €", "62.500 €", "200.000 €", "50.000 €"], "correcta": 3, "explicacion": "El 20 % restante: 250.000 x 0,20 = 50.000 €."},
+        {"tipo": "vf", "afirmacion": "Todos los bancos tienen que financiar el 80 % del valor de tasación.", "correcta": false, "explicacion": "El 80 % es lo habitual. Cada entidad decide según tu solvencia y la vivienda."},
+        {"tipo": "huecos", "frase": "Los gastos de ___ del inmueble los paga quien pide la hipoteca (Ley 5/2019, art. 14.1.e).", "opciones": ["gestoría", "tasación", "notaría de la hipoteca"], "correcta": 1, "explicacion": "La tasación corresponde al prestatario; gestoría, notaría del préstamo y registro de la garantía, al prestamista."},
+        {"tipo": "texto", "md": "## Ejemplo con números\nPiso ficticio de **200.000 €**. Entrada del 20 %: **40.000 €**. Impuestos y gastos de la compra (cifra inventada): **15.000 €**. Tasación: **400 €**.\nAhorro previo: 40.000 + 15.000 + 400 = **55.400 €**. El préstamo sería de 200.000 − 40.000 = **160.000 €**."},
+        {"tipo": "parejas", "enunciado": "Une cada partida con lo que es.", "pares": [["Entrada", "Parte del precio que aportas tú"], ["Tasación", "Valoración del inmueble que paga el prestatario"], ["Impuestos de la compra", "ITP o IVA, y AJD según el caso"], ["Colchón", "Fondo de emergencia que no se toca"]], "explicacion": "Cada bolsa tiene su función. El colchón va aparte."},
+        {"tipo": "quiz", "pregunta": "¿Qué incluye un cálculo completo del ahorro previo?", "opciones": ["Solo la entrada", "Entrada, impuestos y gastos de la compra, y tasación", "Solo los impuestos", "Las dos primeras cuotas"], "correcta": 1, "explicacion": "Hay que sumar las tres bolsas, no solo la entrada."},
+        {"tipo": "numero", "pregunta": "Precio de 200.000 €, entrada del 20 %, impuestos y gastos de 15.000 € y tasación de 400 € (ejemplo inventado). ¿Cuánto ahorro previo necesitas?", "respuesta": 55400, "tolerancia": 0, "unidad": "€", "explicacion": "40.000 + 15.000 + 400 = 55.400 €."},
+        {"tipo": "texto", "md": "## El colchón no se toca\nEl fondo de emergencia (módulo 4) no cuenta como ahorro previo. Si lo gastas en la entrada y se estropea la caldera o pierdes un ingreso, empiezas la hipoteca sin red.\nUna vivienda genera gastos nuevos desde el primer mes: ten un margen en tu plan."},
+        {"tipo": "quiz", "pregunta": "Precio de 200.000 € y entrada de 40.000 €. ¿De cuánto es el préstamo?", "opciones": ["40.000 €", "200.000 €", "160.000 €", "120.000 €"], "correcta": 2, "explicacion": "200.000 − 40.000 = 160.000 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo planificar tu ahorro previo.", "pasos": ["Calcula la entrada del 20 %", "Suma impuestos, gastos y tasación estimados", "Resta lo que ya tienes ahorrado", "Divide lo que falta entre los meses que tardarás"], "explicacion": "Total necesario, menos lo ahorrado, dividido entre los meses."},
+        {"tipo": "vf", "afirmacion": "El fondo de emergencia sigue aparte: no es parte del ahorro previo.", "correcta": true, "explicacion": "Sirve para imprevistos, no para la compra."},
+        {"tipo": "texto", "md": "## Cuánto ahorrar al mes\nDivide lo que te falta entre los meses que quieres tardar. Ejemplo inventado: te faltan 36.000 € y quieres tardar 36 meses: **1.000 € al mes**.\nSi es mucho, tienes dos palancas: más meses o una vivienda más barata. Ninguna es mala; es aritmética."},
+        {"tipo": "huecos", "frase": "Para saber cuánto ahorrar al mes, divides lo que ___ entre los meses.", "opciones": ["sobra", "pagas de renta", "te falta"], "correcta": 2, "explicacion": "Lo que te falta para llegar al total, entre los meses de plazo."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 2: ingresos netos de 2.000 € y cuotas de 700 €. ¿Cuál es la ratio?", "opciones": ["35 %", "30 %", "40 %", "20 %"], "correcta": 0, "explicacion": "700 ÷ 2.000 = 35 %."},
+        {"tipo": "numero", "pregunta": "Te faltan 36.000 € y quieres juntarlos en 36 meses. ¿Cuántos euros al mes?", "respuesta": 1000, "tolerancia": 0, "unidad": "€", "explicacion": "36.000 ÷ 36 = 1.000 €."},
+        {"tipo": "vf", "afirmacion": "Si alquilas mientras ahorras, ya no necesitas fondo de emergencia.", "correcta": false, "explicacion": "Los imprevistos existen también en alquiler. El colchón sigue haciendo falta."},
+        {"tipo": "reto", "enunciado": "Calcula el ahorro previo de un piso ficticio.", "accion": "En una hoja, apunta un precio de piso inventado. Calcula la entrada del 20 %, suma una estimación de impuestos y gastos y la tasación, y divide entre los meses que tardarías. Si tienes menos de 18 años, es un ejercicio: la hipoteca llega cuando cumplas 18."}
       ]
     },
     {
       "id": "m12-l04",
-      "titulo": "La entrada: cuánto financia el banco",
-      "minutos": 2,
+      "titulo": "Impuestos de la compra: ITP, IVA y AJD",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Nadie te presta el 100 % porque sí\nLo habitual es que una entidad **financie hasta cierto porcentaje** del valor de la vivienda (el menor entre el precio de compra y la **tasación**). El **80 %** es una práctica habitual del mercado, **no una norma**: cada entidad fija su porcentaje.\n\n### Qué significa\n→ Con una vivienda de 200.000 € y un 80 %, el banco presta **160.000 €** y tú pones **40.000 €** de entrada.\n→ Si la tasación sale por debajo del precio, el banco calcula sobre la tasación y la entrada que necesitas **sube**.\n\n### Y los gastos\nLa entrada **no incluye** impuestos ni gastos. Esos se suman (lecciones siguientes).\n\n### Algo importante\nSi pides más del porcentaje habitual, el banco puede exigir **más garantías** o rechazar. Existen programas públicos para jóvenes (lección 30)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Una vivienda cuesta 200.000 € y el banco financia el 80 %. ¿Cuánto pones tú de entrada?",
-          "opciones": [
-            "20.000 €",
-            "40.000 €",
-            "160.000 €",
-            "80.000 €"
-          ],
-          "correcta": 1,
-          "explicacion": "El 20 % restante es la entrada: 200.000 × 0,20 = 40.000 €. Los impuestos y gastos se suman aparte."
-        }
+        {"tipo": "texto", "md": "## Tres siglas que salen al comprar\n→ **ITP**: Impuesto de Transmisiones Patrimoniales. Se paga al comprar una vivienda de **segunda mano**.\n→ **IVA**: se paga al comprar una vivienda **nueva** a un promotor. En ese caso no se paga ITP.\n→ **AJD**: Actos Jurídicos Documentados, un impuesto sobre ciertos documentos notariales."},
+        {"tipo": "quiz", "pregunta": "¿De qué depende el tipo del ITP en una vivienda de segunda mano?", "opciones": ["De la comunidad autónoma donde está el inmueble", "Del banco que te presta", "Del notario que elijas", "Del color de la fachada"], "correcta": 0, "explicacion": "El ITP está cedido a las comunidades autónomas, que fijan su tipo. Mira la web de la hacienda de tu comunidad."},
+        {"tipo": "vf", "afirmacion": "Por la misma compra de una vivienda se pagan a la vez ITP e IVA.", "correcta": false, "explicacion": "Son excluyentes: ITP en segunda mano, IVA en vivienda nueva."},
+        {"tipo": "huecos", "frase": "En una vivienda nueva comprada al promotor se paga ___.", "opciones": ["IVA", "ITP", "IBI"], "correcta": 0, "explicacion": "La compra a un promotor tributa por IVA, no por ITP."},
+        {"tipo": "texto", "md": "## Sin cifras mágicas\nEl tipo del ITP y las reducciones (para jóvenes, familias numerosas, etc.) **cambian por comunidad y por año**. Por eso aquí no damos una cifra: consúltala en la hacienda de tu comunidad antes de calcular.\nEn obra nueva, además del IVA, suele haber AJD en la escritura de compra, con tipo también autonómico."},
+        {"tipo": "parejas", "enunciado": "Une cada impuesto con su caso.", "pares": [["ITP", "Compra de vivienda de segunda mano"], ["IVA", "Compra de vivienda nueva al promotor"], ["AJD", "Impuesto sobre documentos notariales"], ["IBI", "Impuesto municipal anual por tener el inmueble"]], "explicacion": "Los tres primeros pueden salir al comprar; el IBI lo pagas cada año por ser propietario."},
+        {"tipo": "quiz", "pregunta": "¿Quién paga el AJD de la escritura del préstamo hipotecario?", "opciones": ["Tú siempre", "El notario", "El banco, por el RDL 17/2018", "El vendedor"], "correcta": 2, "explicacion": "Desde noviembre de 2018, el RDL 17/2018 modificó el art. 29 del texto refundido del ITPAJD y considera sujeto pasivo al prestamista en las escrituras de préstamo con garantía hipotecaria (BOE-A-1993-25359, consultado el 09-12-2026). El impuesto de la compra (ITP o IVA) lo paga el comprador."},
+        {"tipo": "numero", "pregunta": "Ejemplo con un tipo inventado del 5 % sobre una compra de 150.000 €. ¿Cuántos euros de impuesto salen?", "respuesta": 7500, "tolerancia": 0, "unidad": "€", "explicacion": "150.000 x 0,05 = 7.500 €. El tipo real depende de tu comunidad."},
+        {"tipo": "texto", "md": "## Cómo averiguarlo sin errores\n1. Mira si la vivienda es nueva o de segunda mano. 2. Entra en la web de la hacienda de tu comunidad. 3. Busca el tipo vigente y las reducciones. 4. Súmalo a tu ahorro previo.\nDato y fecha: lo que valga hoy puede cambiar. Escribe siempre el año junto a la cifra."},
+        {"tipo": "quiz", "pregunta": "Compras una vivienda nueva a un promotor. ¿Qué impuesto grava la compra?", "opciones": ["ITP", "IVA", "IBI", "Ninguno"], "correcta": 1, "explicacion": "La vivienda nueva tributa por IVA."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calcular el impuesto de tu compra.", "pasos": ["Averigua si es vivienda nueva o de segunda mano", "Entra en la web de la hacienda de tu comunidad", "Busca el tipo vigente y las reducciones", "Suma el impuesto a tu ahorro previo"], "explicacion": "Primero el tipo de vivienda, después la norma de tu comunidad y al final tu cuenta."},
+        {"tipo": "vf", "afirmacion": "El tipo de ITP puede ser distinto en dos comunidades autónomas.", "correcta": true, "explicacion": "Cada comunidad fija el suyo dentro de lo que permite la ley."},
+        {"tipo": "texto", "md": "## Qué recuerdas de esta lección\nTres ideas: (1) ITP si es segunda mano, IVA si es nueva; (2) el tipo lo marca tu comunidad; (3) el impuesto de la compra (ITP, o IVA y AJD en obra nueva) lo paga el comprador, y el AJD de la escritura del préstamo lo paga el banco desde noviembre de 2018 (RDL 17/2018, que modificó el art. 29 del texto refundido del ITPAJD; BOE-A-1993-25359, consultado el 09-12-2026). La Ley 5/2019 (art. 14.1.e) reparte notaría, registro, gestoría y tasación, no ese impuesto.\nLos tipos no se incluyen a propósito: compruébalos en la hacienda autonómica."},
+        {"tipo": "huecos", "frase": "Los tipos cambian: consúltalos en la hacienda de tu ___.", "opciones": ["banco", "comunidad", "empresa"], "correcta": 1, "explicacion": "Cada comunidad autónoma publica los suyos."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 3: ¿qué gasto paga quien pide la hipoteca (art. 14.1.e)?", "opciones": ["La notaría de la hipoteca", "El registro de la garantía", "La gestoría", "La tasación"], "correcta": 3, "explicacion": "La tasación corresponde al prestatario."},
+        {"tipo": "numero", "pregunta": "Ejemplo con un tipo inventado del 6 % sobre 200.000 €. ¿Cuántos euros salen?", "respuesta": 12000, "tolerancia": 0, "unidad": "€", "explicacion": "200.000 x 0,06 = 12.000 €."},
+        {"tipo": "vf", "afirmacion": "Si compras con hipoteca, ya no pagas impuesto por la compra.", "correcta": false, "explicacion": "La hipoteca tiene sus propios gastos. La compra sigue pagando su impuesto (ITP o IVA)."}
       ]
     },
     {
       "id": "m12-l05",
-      "titulo": "Mapa de los gastos de compraventa",
-      "minutos": 2,
+      "titulo": "Notaría, registro, gestoría y tasación",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Además del precio, hay una factura detrás\nCuando compras una vivienda aparecen varios gastos. Conviene separar **dos bloques**:\n\n### 1. La compraventa (el piso)\n→ **Impuesto** de la compra (ITP si es de segunda mano, IVA si es nueva, lección 6).\n→ **Notaría y registro** de la escritura de compraventa.\n→ **Gestoría**, si la contratas.\n\n### 2. La hipoteca (el préstamo)\n→ **Tasación** del inmueble.\n→ **Notaría, registro y gestoría** de la escritura de hipoteca.\n→ **Impuesto de Actos Jurídicos Documentados (AJD)** de la hipoteca.\n\n### Por qué importa la distinción\nLa **Ley 5/2019** reparte los gastos **de la hipoteca**, no los de la compraventa. Los de la compraventa los pagas normalmente tú como comprador, salvo que se pacte otra cosa.\n\nFuente: Ley 5/2019, art. 14.1.e (BOE-A-2019-3814), consulta de 2026-12-09. El AJD a cargo del banco: art. 29 del texto refundido del ITPAJD (BOE-A-1993-25359), modificado por el RDL 17/2018."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "La Ley 5/2019 de contratos de crédito inmobiliario reparte los gastos de...",
-          "opciones": [
-            "La compraventa y la hipoteca por igual",
-            "Solo los impuestos locales",
-            "Únicamente la tasación",
-            "La escritura de la hipoteca, pero no los de la compraventa de la vivienda"
-          ],
-          "correcta": 3,
-          "explicacion": "La ley regula los gastos de formalizar el préstamo hipotecario. Los gastos propios de comprar la vivienda siguen otras reglas y se pagan por pacto."
-        }
+        {"tipo": "texto", "md": "## Quién es quién\n→ **Notaría**: autoriza la escritura pública.\n→ **Registro de la Propiedad**: inscribe la propiedad y la hipoteca.\n→ **Gestoría**: tramita papeles e impuestos.\n→ **Tasación**: valora el inmueble (la hacen sociedades homologadas por el Banco de España)."},
+        {"tipo": "quiz", "pregunta": "Según el art. 14.1.e de la Ley 5/2019, ¿quién paga los aranceles notariales de la escritura del préstamo hipotecario?", "opciones": ["El prestatario", "El prestamista", "Se reparten al 50 %", "El registrador"], "correcta": 1, "explicacion": "La ley dice que el prestamista asume el coste de los aranceles notariales de la escritura de préstamo hipotecario."},
+        {"tipo": "vf", "afirmacion": "El acta notarial de transparencia no genera coste arancelario para ti (art. 15.8).", "correcta": true, "explicacion": "El acta donde consta la entrega y el asesoramiento imparcial no tiene coste arancelario."},
+        {"tipo": "huecos", "frase": "La tasación del inmueble la paga el ___.", "opciones": ["prestamista", "notario", "prestatario"], "correcta": 2, "explicacion": "Los gastos de tasación corresponden al prestatario (art. 14.1.e)."},
+        {"tipo": "texto", "md": "## El reparto de la hipoteca\nLey 5/2019, art. 14.1.e (BOE consolidado, consultado el 09-12-2026): la **tasación** es del prestatario; la **gestoría**, la **notaría de la escritura del préstamo** y la **inscripción de la garantía** en el registro son del prestamista. Las copias las paga quien las pida.\nLa ley regula los gastos del préstamo, no los de la compraventa (Banco de España, Portal del Cliente Bancario)."},
+        {"tipo": "parejas", "enunciado": "Une cada profesional con su función.", "pares": [["Notaría", "Autoriza la escritura pública"], ["Registro de la Propiedad", "Inscribe la propiedad y la hipoteca"], ["Gestoría", "Tramita papeles e impuestos"], ["Tasadora", "Valora el inmueble"]], "explicacion": "Cuatro papeles distintos en una misma operación."},
+        {"tipo": "quiz", "pregunta": "¿Qué regula la Ley 5/2019 sobre gastos?", "opciones": ["Los gastos de formalización del préstamo hipotecario", "Los gastos de cualquier compraventa", "El precio de las viviendas", "Los gastos de un alquiler"], "correcta": 0, "explicacion": "La ley se centra en el préstamo; la compraventa tiene sus propios gastos."},
+        {"tipo": "numero", "pregunta": "Ejemplo inventado: tasación de 380 € y una copia de la escritura de 60 € que pides tú. ¿Cuánto pagas tú en total?", "respuesta": 440, "tolerancia": 0, "unidad": "€", "explicacion": "380 + 60 = 440 €."},
+        {"tipo": "texto", "md": "## El notario te asesora\nEl notario debe explicarte de forma **individualizada** las cláusulas de la FEIN y de la FiAE, sin que valga una afirmación genérica (art. 15.2.c). Si no se cumplen los requisitos, no puede autorizar la escritura (art. 15.5).\nAprovecha: pregunta todo lo que no entiendas. Es gratis."},
+        {"tipo": "quiz", "pregunta": "¿Qué pasa con el coste de la copia de la escritura del préstamo?", "opciones": ["La paga siempre el banco", "La paga el notario", "La paga el vendedor", "La asume quien la solicite"], "correcta": 3, "explicacion": "La ley deja las copias a cargo de quien las pida."},
+        {"tipo": "ordenar", "enunciado": "Ordena el recorrido de los papeles.", "pasos": ["Tasación del inmueble", "Oferta FEIN y documentación", "Firma ante notario", "Inscripción en el Registro de la Propiedad"], "explicacion": "Se valora, se ofrece, se firma y se inscribe."},
+        {"tipo": "vf", "afirmacion": "El registro de la garantía de la hipoteca lo paga siempre el comprador.", "correcta": false, "explicacion": "La inscripción de las garantías corresponde al prestamista."},
+        {"tipo": "texto", "md": "## Otros costes de la compra\nLa escritura de compraventa, su inscripción y una gestoría opcional son costes de la compra, no del préstamo. Pide presupuesto y pregunta qué incluye cada uno.\nEjemplo con cifras inventadas: gestoría de 350 €, notaría de 700 € y registro de 250 €."},
+        {"tipo": "huecos", "frase": "El notario debe informarte de las cláusulas de forma ___, no con una afirmación genérica.", "opciones": ["individualizada", "breve", "opcional"], "correcta": 0, "explicacion": "Art. 15.2.c: no es suficiente una afirmación genérica."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 4: ¿qué impuesto grava la compra de una vivienda de segunda mano?", "opciones": ["IVA", "IBI", "ITP", "IRPF"], "correcta": 2, "explicacion": "La segunda mano tributa por ITP."},
+        {"tipo": "numero", "pregunta": "Gestoría de 350 €, notaría de 700 € y registro de 250 € (ejemplo inventado). ¿Cuánto suman?", "respuesta": 1300, "tolerancia": 0, "unidad": "€", "explicacion": "350 + 700 + 250 = 1.300 €."},
+        {"tipo": "vf", "afirmacion": "La Ley 5/2019 regula los gastos del préstamo, no los de la compraventa.", "correcta": true, "explicacion": "Los gastos de la compraventa quedan fuera de esa ley."}
       ]
     },
     {
       "id": "m12-l06",
-      "titulo": "Impuestos de la compra: ITP o IVA",
-      "minutos": 2,
+      "titulo": "Fases del proceso de compra",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos caminos según la vivienda\n→ **Vivienda de segunda mano**: pagas el **Impuesto de Transmisiones Patrimoniales (ITP)**. Es un impuesto **autonómico**: el tipo depende de tu comunidad autónoma: cada una fija el suyo.\n→ **Vivienda nueva** (a un promotor): pagas **IVA** (el tipo general para vivienda es del **10 %** (art. 91.Uno.1.7.º de la Ley 37/1992)) más **Actos Jurídicos Documentados (AJD)**, cuyo tipo fija cada comunidad.\n\n### Ejemplo con tipos supuestos (200.000 €)\n→ Segunda mano con ITP del 8 %: **16.000 €**.\n→ Nueva con IVA del 10 % y AJD del 1,5 %: **20.000 € + 3.000 € = 23.000 €**.\n\n### Qué hacer\nNo te quedes con el ejemplo: **mira el tipo de tu comunidad en la web de su Hacienda autonómica** o en la AEAT antes de calcular.\n\nFuente: AEAT y haciendas autonómicas; cifras de ejemplo, no oficiales."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué impuesto pagas al comprar una vivienda de segunda mano?",
-          "opciones": [
-            "El ITP, cuyo tipo fija cada comunidad autónoma",
-            "El IVA siempre",
-            "El IRPF de la compraventa",
-            "Ninguno si pides hipoteca"
-          ],
-          "correcta": 0,
-          "explicacion": "La segunda mano tributa por ITP, de gestión autonómica. La vivienda nueva paga IVA más AJD."
-        }
+        {"tipo": "texto", "md": "## De la idea a las llaves\n1. Ahorro y presupuesto. 2. Búsqueda de la vivienda. 3. Solicitud al banco y tasación. 4. Oferta con la FEIN y la FiAE. 5. Notario: asesoramiento y test. 6. Firma de la escritura. 7. Inscripción en el Registro.\nSi tienes menos de 18 años, esto es un mapa para el futuro: contratar una hipoteca llega cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "¿Con cuánta antelación mínima debe darte el banco la documentación antes de firmar?", "opciones": ["Tres días", "El mismo día", "Cinco días hábiles", "Diez días naturales"], "correcta": 3, "explicacion": "El art. 14.1 de la Ley 5/2019 exige diez días naturales como mínimo antes de la firma."},
+        {"tipo": "vf", "afirmacion": "El notario te informa, hace un test para comprobar que lo entiendes y deja constancia en un acta.", "correcta": true, "explicacion": "Es el control de transparencia del art. 15. El asesoramiento se da como tarde el día anterior a la firma (Portal del Cliente Bancario)."},
+        {"tipo": "huecos", "frase": "La ___ es la oferta vinculante del banco durante el plazo pactado.", "opciones": ["FiAE", "FEIN", "nota simple"], "correcta": 1, "explicacion": "El art. 14.1.a da a la FEIN la consideración de oferta vinculante para la entidad."},
+        {"tipo": "texto", "md": "## Antes de la escritura\nPuedes pedir información general antes de solicitar nada. El banco evalúa tu solvencia, tasa la vivienda y consulta tus deudas en la CIRBE (módulo 8). Después decide.\nA veces se firma un contrato de **arras**: una señal que se entrega al reservar la vivienda. Léelo con calma y no lo firmes con prisa."},
+        {"tipo": "parejas", "enunciado": "Une cada fase con lo que ocurre.", "pares": [["Ahorro previo", "Antes de buscar piso"], ["Tasación", "Valoración del inmueble que pide el banco"], ["FEIN", "Oferta con las condiciones del préstamo"], ["Escritura", "Se firma ante notario"]], "explicacion": "Cada paso prepara el siguiente."},
+        {"tipo": "quiz", "pregunta": "¿Qué paso va justo antes de la firma de la escritura?", "opciones": ["Buscar piso", "Pagar la primera cuota", "Comparecer ante el notario para el acta y el test", "Declarar la renta"], "correcta": 2, "explicacion": "El notario comprueba la transparencia antes de autorizar la firma."},
+        {"tipo": "numero", "pregunta": "La documentación debe llegarte al menos 10 días naturales antes de la firma. Si firmas el día 30, ¿cuál es el último día para recibirla?", "respuesta": 20, "tolerancia": 0, "unidad": "día", "explicacion": "30 − 10 = día 20."},
+        {"tipo": "texto", "md": "## Tu margen de tiempo\nEsos diez días no son un trámite: sirven para comparar ofertas y leer con calma. Si algo no te cuadra, no hay prisa en firmar.\nFuentes: Ley 5/2019, arts. 14 y 15 (BOE-A-2019-3814, texto consolidado, consultado el 09-12-2026) y Portal del Cliente Bancario, «Contratación de la hipoteca» (consultado el 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "Tienes 17 años. ¿Qué haces con este proceso?", "opciones": ["Lo aprendes como teoría: la hipoteca llega cuando cumplas 18", "Pides una hipoteca a tu nombre", "Firmas con un amigo", "Pides una FEIN a tu nombre"], "correcta": 0, "explicacion": "Antes de los 18 aprendes y practicas con números ficticios; contratar llega después."},
+        {"tipo": "ordenar", "enunciado": "Ordena las fases principales.", "pasos": ["Calcular ahorro y presupuesto", "Buscar vivienda y tasarla", "Recibir la FEIN y la documentación con diez días", "Firmar ante notario e inscribir"], "explicacion": "Ahorro, búsqueda y tasación, oferta y, por último, firma e inscripción."},
+        {"tipo": "vf", "afirmacion": "El banco puede darte la documentación el mismo día de la firma.", "correcta": false, "explicacion": "Debe entregarla con diez días naturales de antelación como mínimo."},
+        {"tipo": "texto", "md": "## Si algo falla\nSi no se cumplen los requisitos de documentación o de comparecencia, el notario no puede autorizar la escritura (art. 15.5). Es una protección para ti, no una molestia.\nEn la lección 13 verás con detalle qué contiene la FEIN."},
+        {"tipo": "huecos", "frase": "El acta del notario sobre la entrega de documentos y el asesoramiento es ___ en aranceles.", "opciones": ["cara", "opcional", "gratuita"], "correcta": 2, "explicacion": "El art. 15.8 dice que no genera coste arancelario."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 5: ¿quién asume los aranceles notariales de la escritura del préstamo?", "opciones": ["El prestatario", "El prestamista", "El vendedor", "El tasador"], "correcta": 1, "explicacion": "Los asume el prestamista (art. 14.1.e)."},
+        {"tipo": "numero", "pregunta": "Si ahorras 900 € al mes, ¿cuántos meses necesitas para juntar 18.000 €?", "respuesta": 20, "tolerancia": 0, "unidad": "meses", "explicacion": "18.000 ÷ 900 = 20 meses."},
+        {"tipo": "vf", "afirmacion": "Las arras son una señal que se entrega al reservar la vivienda.", "correcta": true, "explicacion": "Son un pago a cuenta que se entrega al reservar. Lee sus condiciones antes de firmar."}
       ]
     },
     {
       "id": "m12-l07",
-      "titulo": "Quién paga qué: Ley 5/2019 y RDL 17/2018",
-      "minutos": 2,
+      "titulo": "Fija, variable o mixta",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El reparto actual de la hipoteca\nPara hipotecas firmadas desde el **16 de junio de 2019** (disposición final decimosexta de la Ley 5/2019), el artículo 14.1.e de la **Ley 5/2019** (BOE-A-2019-3814) dice, en general:\n\n| Gasto | Lo paga |\n|---|---|\n| Tasación | Tú (prestatario) |\n| Gestoría | El banco |\n| Notaría de la escritura de hipoteca | El banco (las copias, quien las pida) |\n| Inscripción en el Registro de la Propiedad | El banco |\n| Impuesto de AJD de la hipoteca | El banco, desde el **RDL 17/2018** (art. 29 del texto refundido del ITPAJD, en vigor desde el 10-11-2018) |\n\n### Ojo\n→ Lo anterior es **solo** de la hipoteca (lección 5).\n→ Si el banco te cobra algo de esa lista, **pregunta por qué** y compáralo con la ley.\n→ Los contratos anteriores a esa fecha siguen otras reglas.\n\nFuente: Ley 5/2019, art. 14.1.e (BOE-A-2019-3814), consulta de 2026-12-09. El AJD a cargo del banco: art. 29 del texto refundido del ITPAJD (BOE-A-1993-25359), modificado por el RDL 17/2018."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En una hipoteca firmada tras el 16 de junio de 2019, ¿quién paga la tasación?",
-          "opciones": [
-            "El banco",
-            "El notario",
-            "El prestatario",
-            "El registrador"
-          ],
-          "correcta": 2,
-          "explicacion": "La tasación corresponde al prestatario. La gestoría, la notaría de la hipoteca, el registro y el AJD los asume el banco."
-        }
+        {"tipo": "texto", "md": "## Tres formas de pagar intereses\n→ **Fija**: el tipo de interés es el mismo durante todo el plazo.\n→ **Variable**: el tipo es el euríbor más un diferencial y se revisa cada cierto tiempo (lo dice el contrato).\n→ **Mixta**: unos años a tipo fijo y después a variable."},
+        {"tipo": "quiz", "pregunta": "¿Qué pasa con el tipo en una hipoteca a tipo fijo?", "opciones": ["Cambia cada año con el euríbor", "Sube siempre", "Se mantiene durante todo el plazo", "Depende del mes"], "correcta": 2, "explicacion": "En fijo, el tipo no cambia durante el plazo pactado, así que la cuota tampoco."},
+        {"tipo": "vf", "afirmacion": "En un tipo variable, la cuota nunca cambia.", "correcta": false, "explicacion": "Cuando se revisa el tipo, la cuota puede subir o bajar."},
+        {"tipo": "huecos", "frase": "La hipoteca mixta empieza con un tramo ___.", "opciones": ["fijo", "variable", "gratuito"], "correcta": 0, "explicacion": "Primero un periodo a tipo fijo y luego pasa a variable."},
+        {"tipo": "texto", "md": "## Qué cambia en la cuota\nEjemplo con **100.000 €** a 25 años (cuotas redondeadas al euro): a un tipo del 3 %, unos **474 €** al mes; a un 4 %, unos **528 €**.\nUn punto más de tipo son unos 54 € más al mes en esa deuda. En fijo no lo notarías; en variable, sí, cuando se revise."},
+        {"tipo": "parejas", "enunciado": "Une cada tipo con su definición.", "pares": [["Fijo", "El tipo no cambia en el plazo pactado"], ["Variable", "Euríbor más diferencial"], ["Mixto", "Primero fijo y después variable"], ["Revisión", "Momento en que se actualiza el tipo variable"]], "explicacion": "Son las cuatro ideas para leer cualquier oferta."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el riesgo principal de un tipo variable?", "opciones": ["Que no se pueda amortizar", "Que el notario cobre más", "Que la tasación caduque", "Que la cuota suba si sube el índice"], "correcta": 3, "explicacion": "Si el euríbor sube, el tipo y la cuota suben en la siguiente revisión."},
+        {"tipo": "numero", "pregunta": "En 100.000 € a 25 años, la cuota pasa de unos 474 € (al 3 %) a unos 528 € (al 4 %). ¿Cuánto sube al mes?", "respuesta": 54, "tolerancia": 0, "unidad": "€", "explicacion": "528 − 474 = 54 €."},
+        {"tipo": "texto", "md": "## Cómo elegir\nNo hay un tipo mejor. Un fijo da **certeza** y suele empezar más alto; un variable puede empezar más bajo, pero tiene riesgo. Pregúntate: ¿qué pasa con mi presupuesto si la cuota sube 100 € al mes?\nNadie sabe lo que hará el euríbor. Aquí damos criterios, no una recomendación."},
+        {"tipo": "quiz", "pregunta": "¿Quién puede predecir con seguridad qué hará el euríbor?", "opciones": ["Las entidades", "Nadie", "El Banco de España", "Los notarios"], "correcta": 1, "explicacion": "Nadie puede predecirlo. Por eso se simulan escenarios en vez de adivinar."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo elegir tipo de interés.", "pasos": ["Mira tu margen de presupuesto", "Calcula la cuota con un tipo más alto", "Compara fijo, variable y mixto en la FEIN", "Decide con tu tolerancia al riesgo"], "explicacion": "Primero tu margen y el peor caso, luego la comparación y la decisión."},
+        {"tipo": "vf", "afirmacion": "En una hipoteca mixta hay que mirar qué ocurre cuando termina el tramo fijo.", "correcta": true, "explicacion": "Después pasa a variable: conviene simular la cuota con un tipo más alto."},
+        {"tipo": "texto", "md": "## El mixto, con lupa\nPregunta cuántos años dura el tramo fijo y con qué índice y diferencial se calcula después. Todo eso figura en la FEIN (lección 13).\nEjemplo inventado: 5 años fijos y luego euríbor más un diferencial. Simula la cuota del año 6 con un tipo un punto más alto."},
+        {"tipo": "huecos", "frase": "Un tipo fijo da ___ a cambio de renunciar a que la cuota baje.", "opciones": ["descuentos", "certeza", "impuestos"], "correcta": 1, "explicacion": "Sabes lo que pagarás, aunque el mercado baje."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 6: ¿con cuántos días naturales de antelación mínima debe darte el banco la documentación?", "opciones": ["Diez", "Tres", "Cinco", "Veinte"], "correcta": 0, "explicacion": "Diez días naturales, según el art. 14.1 de la Ley 5/2019."},
+        {"tipo": "numero", "pregunta": "Una cuota de 474 € durante 300 meses (25 años). ¿Cuánto suman todas las cuotas?", "respuesta": 142200, "tolerancia": 0, "unidad": "€", "explicacion": "474 x 300 = 142.200 €, con la cuota redondeada."},
+        {"tipo": "vf", "afirmacion": "Elegir un tipo fijo garantiza pagar menos intereses que con uno variable.", "correcta": false, "explicacion": "Puede salir más caro o más barato según lo que pase con el índice. Lo que garantiza es la cuota estable."}
       ]
     },
     {
       "id": "m12-l08",
-      "titulo": "Práctica: el ahorro previo de un piso de 200.000 €",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Euríbor y diferencial",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Con números de ejemplo\nSupón una vivienda de **segunda mano de 200.000 €**, con financiación del 80 %.\n\n| Concepto | Importe (ejemplo) |\n|---|---|\n| Entrada (20 %) | 40.000 € |\n| ITP (8 %, supuesto) | 16.000 € |\n| Tasación | 400 € |\n| Notaría y registro de la compraventa | 1.500 € |\n| **Total a tener ahorrado** | **57.900 €** |\n\n### Qué ves\n→ No son 40.000 €: son **casi el 29 %** del precio.\n→ Los gastos de la hipoteca (gestoría, notaría, registro, AJD) **no** están: los asume el banco.\n→ Falta además un **colchón** para mudanza, muebles e imprevistos, que no debería salir del fondo de emergencia (módulo 4).\n\nImportes de ejemplo, sin valor oficial. Cada comunidad, notaría y tasadora tiene los suyos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el ejemplo, ¿cuánto hay que tener ahorrado antes de comprar?",
-          "opciones": [
-            "40.000 €, solo la entrada",
-            "57.900 €, entre entrada, impuesto, tasación y gastos de la compraventa",
-            "160.000 €, el préstamo del banco",
-            "16.000 €, solo el impuesto"
-          ],
-          "correcta": 1,
-          "explicacion": "Hay que sumar la entrada (40.000), el ITP supuesto (16.000), la tasación (400) y notaría y registro de la compraventa (1.500): 57.900 €."
-        }
+        {"tipo": "texto", "md": "## Qué es el euríbor\nEs un **índice de referencia**: el tipo medio al que se prestan dinero los bancos europeos. Hay uno para cada plazo, y el de **12 meses** es el más usado en hipotecas.\nEl Banco de España publica cada mes los tipos oficiales de referencia del mercado hipotecario, y el BOE los recoge."},
+        {"tipo": "quiz", "pregunta": "¿Qué es el euríbor?", "opciones": ["Un índice de referencia: el tipo medio al que se prestan dinero los bancos europeos", "El tipo que fija cada banco para sus clientes", "Un impuesto sobre la hipoteca", "El interés de tu cuenta"], "correcta": 0, "explicacion": "Es un índice del mercado. El banco no lo fija: lo toma como referencia."},
+        {"tipo": "vf", "afirmacion": "El Banco de España publica cada mes los tipos oficiales de referencia hipotecarios, entre ellos el euríbor a un año.", "correcta": true, "explicacion": "Se publican mediante resolución del Banco de España en el BOE."},
+        {"tipo": "huecos", "frase": "El tipo variable se calcula como euríbor más ___.", "opciones": ["comisión", "TAE", "diferencial"], "correcta": 2, "explicacion": "El diferencial son los puntos que suma la entidad y que pactas en el contrato."},
+        {"tipo": "texto", "md": "## Un dato con fecha\nEuríbor a un año de **noviembre de 2026: 3,314 %** (Resolución de 1-12-2026 del Banco de España, BOE de 2-12-2026, BOE-A-2026-25354; consultado el 09-12-2026).\nEse dato cambia cada mes: no lo uses como si fuera de hoy ni como predicción. Un dato del euríbor sin fecha no sirve."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Euríbor", "Índice que no controla el banco"], ["Diferencial", "Puntos que suma la entidad"], ["TIN variable", "Euríbor más diferencial"], ["Revisión", "Fecha en que se actualiza el tipo"]], "explicacion": "El índice sube y baja con el mercado; el diferencial es lo que negocias."},
+        {"tipo": "quiz", "pregunta": "El euríbor a un año de noviembre de 2026 fue 3,314 %. Con un diferencial de 0,75 puntos, ¿qué tipo variable sale?", "opciones": ["3,314 %", "4,064 %", "3,564 %", "4,314 %"], "correcta": 1, "explicacion": "3,314 + 0,75 = 4,064 %. El diferencial es un ejemplo inventado."},
+        {"tipo": "numero", "pregunta": "Euríbor de 3,314 % y diferencial de 0,60 puntos (ejemplo). ¿Qué tipo variable sale, en %?", "respuesta": 3.914, "tolerancia": 0.001, "unidad": "%", "explicacion": "3,314 + 0,60 = 3,914 %."},
+        {"tipo": "texto", "md": "## Qué negocias y qué no\nEl **euríbor** no se negocia: lo marca el mercado. El **diferencial** sí: es la parte del precio que comparas entre ofertas.\nPor eso, a igual índice, un diferencial más bajo es una oferta más barata, y conviene ver qué vinculaciones exige (lección 12)."},
+        {"tipo": "quiz", "pregunta": "¿Qué parte del tipo variable puedes negociar con la entidad?", "opciones": ["El euríbor", "La fecha de publicación", "El diferencial", "El BOE"], "correcta": 2, "explicacion": "El diferencial se pacta; el euríbor es del mercado."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se forma tu cuota variable.", "pasos": ["Se publica el euríbor del mes", "Tu contrato indica cuándo se revisa el tipo", "Se suma el diferencial al euríbor", "Se recalcula tu cuota con el nuevo tipo"], "explicacion": "Índice, fecha de revisión, suma del diferencial y nueva cuota."},
+        {"tipo": "vf", "afirmacion": "Con el euríbor al 3,314 %, tu hipoteca variable tendrá siempre ese tipo.", "correcta": false, "explicacion": "El dato es de noviembre de 2026. En cada revisión se usa el índice que toque."},
+        {"tipo": "texto", "md": "## Simula, no adivines\nLa documentación de una hipoteca variable incluye un documento con la variación de las cuotas (art. 14.1.c de la Ley 5/2019). Tú además puedes simular: ¿y si el tipo sube un punto? ¿y dos?\nSi con ese escenario no llegas a fin de mes, el variable te queda grande."},
+        {"tipo": "huecos", "frase": "Un dato del euríbor siempre se acompaña de su ___.", "opciones": ["fecha", "color", "comisión"], "correcta": 0, "explicacion": "Cambia cada mes, así que sin fecha el dato caduca."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 7: ¿qué tipo de hipoteca empieza con un tramo fijo y luego pasa a variable?", "opciones": ["Fija", "Variable pura", "Vinculada", "Mixta"], "correcta": 3, "explicacion": "Es la mixta."},
+        {"tipo": "numero", "pregunta": "Si en 100.000 € a 25 años la cuota sube de 474 € a 528 €, ¿cuántos euros más pagas en un año?", "respuesta": 648, "tolerancia": 0, "unidad": "€", "explicacion": "54 x 12 = 648 €."},
+        {"tipo": "vf", "afirmacion": "El diferencial lo publica el Banco de España junto al euríbor.", "correcta": false, "explicacion": "El Banco de España publica el índice. El diferencial lo fija cada contrato."}
       ]
     },
     {
       "id": "m12-l09",
-      "titulo": "Reto: tu plan para ahorrar la entrada",
-      "minutos": 2,
-      "tipo": "reto",
-      "xp": 33,
+      "titulo": "TIN, TAE y TAE variable",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## De 57.900 € a una cuota mensual\nCon la cifra del ejemplo y **60 meses**, la cuenta sin rentabilidad es: 57.900 ÷ 60 = **965 € al mes**.\n\n### Pasos\n1. Elige el **precio** de una vivienda que te parezca realista en tu zona (pregunta a tu familia o mira anuncios, solo como referencia).\n2. Calcula la **entrada** (20 %), un ITP supuesto (usa el de tu comunidad) y suma 2.000 € de gastos.\n3. Divide entre el número de meses que te das.\n4. Comprueba con tu presupuesto (módulo 2) si ese ahorro mensual cabe.\n\n### Si no cabe\nNo es un fracaso: **cambia una variable**. Más meses, otra zona, otro tipo de vivienda, o más ingresos. Eso también es planificar.\n\n### Si tienes 16 o 17 años\nHazlo como ejercicio de futuro: cuánto tendrías que ahorrar dentro de unos años."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con 57.900 € que ahorrar en 60 meses y sin rentabilidad, ¿cuánto hay que apartar al mes?",
-          "opciones": [
-            "Unos 965 €",
-            "Unos 480 €",
-            "Unos 1.930 €",
-            "Unos 290 €"
-          ],
-          "correcta": 0,
-          "explicacion": "57.900 ÷ 60 = 965 € al mes. Si no cabe en tu presupuesto, puedes alargar el plazo o cambiar el objetivo."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula tu propio plan de entrada.",
-          "accion": "Con un precio de ejemplo, calcula entrada, impuesto y gastos, divídelo en meses y anota si cabe en tu presupuesto."
-        }
+        {"tipo": "texto", "md": "## Dos porcentajes, dos cosas\n→ **TIN** (tipo de interés nominal): solo el interés.\n→ **TAE** (tasa anual equivalente): el coste anual del préstamo, que añade otros costes obligatorios de la oferta, como comisiones.\nPara comparar ofertas con el mismo importe y plazo, la TAE es mejor guía que el TIN."},
+        {"tipo": "quiz", "pregunta": "¿Qué incluye la TAE que no incluye el TIN?", "opciones": ["Solo el euríbor", "El valor del piso", "El IBI", "Los intereses y otros costes obligatorios de la oferta"], "correcta": 3, "explicacion": "La TAE refleja el coste anual completo del préstamo según la oferta."},
+        {"tipo": "vf", "afirmacion": "Con dos ofertas del mismo TIN, la que tiene comisión de apertura suele tener la TAE más alta.", "correcta": true, "explicacion": "La comisión es un coste que entra en la TAE."},
+        {"tipo": "huecos", "frase": "Para comparar ofertas con las mismas condiciones, mira la ___.", "opciones": ["cuota sola", "TAE", "tasación"], "correcta": 1, "explicacion": "La TAE permite comparar el coste anual completo."},
+        {"tipo": "texto", "md": "## Ejemplo con dos ofertas\nOferta A: TAE de 3,2 %. Oferta B: TAE de 3,6 %. Mismo importe, plazo y condiciones (cifras inventadas). Gana la **A**: es más barata.\nSi las condiciones no son las mismas (otro plazo, otros productos exigidos), la TAE ya no compara bien."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["TIN", "Interés nominal sin costes extra"], ["TAE", "Coste anual con otros costes obligatorios"], ["TAE variable", "Calculada con el índice del momento"], ["Comisión de apertura", "Cobro único por formalizar el préstamo"]], "explicacion": "Cada porcentaje responde a una pregunta distinta."},
+        {"tipo": "quiz", "pregunta": "Dos ofertas del mismo importe y plazo: A tiene TAE del 3,2 % y B del 3,6 %. Con todo lo demás igual, ¿cuál sale más barata?", "opciones": ["A", "B", "Salen igual", "Depende del notario"], "correcta": 0, "explicacion": "A menor TAE, menor coste anual."},
+        {"tipo": "numero", "pregunta": "Comisión de apertura del 0,5 % sobre un préstamo de 200.000 € (ejemplo). ¿Cuántos euros son?", "respuesta": 1000, "tolerancia": 0, "unidad": "€", "explicacion": "200.000 x 0,005 = 1.000 €."},
+        {"tipo": "texto", "md": "## La TAE en un variable\nEn un préstamo variable, la TAE se calcula con el valor del índice del momento. Si el índice cambia en las revisiones, tu coste real cambia, y la TAE ya no es la de antes.\nPor eso en variable la TAE sirve para comparar, pero no predice lo que pagarás: nadie conoce el euríbor de dentro de unos años."},
+        {"tipo": "quiz", "pregunta": "¿Qué predice la TAE de un préstamo variable?", "opciones": ["Lo que valdrá el euríbor", "Nada: usa el índice del momento y puede cambiar", "El precio del piso", "La cuota exacta de por vida"], "correcta": 1, "explicacion": "Es una referencia con el índice actual, no una predicción."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparar dos ofertas.", "pasos": ["Pide ofertas del mismo importe y plazo", "Anota TIN, TAE y comisiones de cada una", "Compara la cuota y el coste total", "Elige la que mejor encaje con tu presupuesto"], "explicacion": "Mismas condiciones, datos por escrito, comparación y decisión."},
+        {"tipo": "vf", "afirmacion": "La TAE es una predicción exacta de lo que pagarás en total.", "correcta": false, "explicacion": "Es una medida del coste anual con los datos de la oferta. No predice cambios de índice."},
+        {"tipo": "texto", "md": "## Lo que la TAE no cuenta\nLa TAE no sustituye a leer la oferta: hay costes que no entran, como la tasación que pagas tú, y condiciones que conviene mirar aparte, como las vinculaciones.\nFuente: Portal del Cliente Bancario del Banco de España, «Contratación de la hipoteca», consultado el 09-12-2026. Pide siempre la TAE por escrito, en la FEIN."},
+        {"tipo": "huecos", "frase": "La TAE se expresa como porcentaje ___.", "opciones": ["mensual", "trimestral", "anual"], "correcta": 2, "explicacion": "Las siglas lo dicen: tasa anual equivalente."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 8: ¿qué suma la entidad al euríbor para formar el tipo variable?", "opciones": ["El IBI", "La TAE", "El diferencial", "La tasación"], "correcta": 2, "explicacion": "El diferencial."},
+        {"tipo": "numero", "pregunta": "Comisión de apertura del 0,25 % sobre 160.000 € (ejemplo). ¿Cuántos euros son?", "respuesta": 400, "tolerancia": 0, "unidad": "€", "explicacion": "160.000 x 0,0025 = 400 €."},
+        {"tipo": "vf", "afirmacion": "En una hipoteca variable, la TAE depende del valor del índice usado en el cálculo.", "correcta": true, "explicacion": "Si el índice cambia, el coste real cambia."}
       ]
     },
     {
       "id": "m12-l10",
-      "titulo": "Tipo fijo: la cuota que no se mueve",
-      "minutos": 2,
+      "titulo": "Sistema de amortización francés",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué es\nEn una hipoteca a **tipo fijo**, el tipo de interés **no cambia** durante toda la vida del préstamo (o durante el plazo pactado). Tu cuota mensual **es la misma** cada mes.\n\n### Ventajas y límites\n→ **Previsibilidad**: sabes lo que pagas cada mes durante años.\n→ Suele ofrecerse con un **tipo inicial más alto** que el variable en el momento de firmar (depende del mercado).\n→ Si los tipos bajan después, tu cuota **no baja sola**; para aprovecharlo tendrías que renegociar o cambiar de banco (lección 33).\n\n### Para qué perfil encaja\nPara quien valora **dormir tranquilo** y tiene un presupuesto ajustado, porque una subida de cuota sería difícil de asumir. Es un criterio, no una recomendación.\n\n### Pregunta al leer una oferta\n¿Es fijo **todo el plazo** o solo los primeros años?"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué caracteriza a una hipoteca a tipo fijo?",
-          "opciones": [
-            "La cuota sube cada año con el IPC",
-            "La cuota baja sola cuando bajan los tipos",
-            "No tiene intereses",
-            "El tipo y la cuota no cambian durante el periodo pactado"
-          ],
-          "correcta": 3,
-          "explicacion": "En un tipo fijo el tipo es constante: la cuota es predecible, aunque no se beneficia automáticamente de bajadas de tipos."
-        }
+        {"tipo": "texto", "md": "## Cuota constante, reparto cambiante\nEl sistema **francés** es el más habitual: la cuota es **constante**, pero su reparto cambia. Al principio pagas más **intereses** y poco capital; con los meses, cada vez más capital.\nFórmula: cuota = C · i ÷ (1 − (1 + i)^−n), con **C** el capital, **i** el tipo mensual (TIN ÷ 12) y **n** el número de cuotas."},
+        {"tipo": "quiz", "pregunta": "En el sistema francés, ¿cómo es la cuota mensual?", "opciones": ["Va bajando cada mes", "Constante, con más intereses al principio y más capital al final", "Sube cada mes", "Solo intereses"], "correcta": 1, "explicacion": "La cuota se mantiene; lo que cambia es cuánto de ella es capital y cuánto interés."},
+        {"tipo": "vf", "afirmacion": "En los primeros meses, buena parte de la cuota son intereses.", "correcta": true, "explicacion": "Se calculan sobre la deuda pendiente, que al principio es la mayor."},
+        {"tipo": "huecos", "frase": "En el sistema francés, la parte de ___ crece con los meses.", "opciones": ["capital", "intereses", "comisión"], "correcta": 0, "explicacion": "Como la deuda baja, los intereses bajan y queda más cuota para amortizar capital."},
+        {"tipo": "texto", "md": "## Un ejemplo, mes 1\n**100.000 €** al **3 %** a **25 años**: i = 3 % ÷ 12 = 0,25 % mensual y n = 300 cuotas. La cuota sale de **474,21 €**.\nMes 1: intereses = 100.000 x 0,0025 = **250 €**. Capital = 474,21 − 250 = **224,21 €**. Deuda tras la cuota: 99.775,79 €."},
+        {"tipo": "parejas", "enunciado": "Une cada símbolo con su significado.", "pares": [["C", "Capital prestado"], ["i", "Tipo mensual (TIN entre 12)"], ["n", "Número de cuotas"], ["Cuota", "Pago mensual constante"]], "explicacion": "Con C, i y n sale la cuota."},
+        {"tipo": "quiz", "pregunta": "En un préstamo al 3 % anual, ¿cuál es el tipo mensual?", "opciones": ["0,3 %", "3 %", "0,25 %", "0,025 %"], "correcta": 2, "explicacion": "3 ÷ 12 = 0,25 % cada mes."},
+        {"tipo": "numero", "pregunta": "Primer mes: deuda de 100.000 € y tipo mensual del 0,25 %. ¿Cuántos euros de intereses son?", "respuesta": 250, "tolerancia": 0, "unidad": "€", "explicacion": "100.000 x 0,0025 = 250 €."},
+        {"tipo": "texto", "md": "## Mes 2\nLa deuda es 99.775,79 €. Intereses: 99.775,79 x 0,0025 = **249,44 €**. Capital: 474,21 − 249,44 = **224,77 €**.\nCada mes los intereses bajan un poco y el capital sube un poco. Por eso al principio amortizas poco y, si vendes a los pocos años, aún debes casi todo."},
+        {"tipo": "quiz", "pregunta": "Con una cuota de 474,21 € y 250 € de intereses el primer mes, ¿cuánto capital se amortiza?", "opciones": ["250,00 €", "474,21 €", "100,00 €", "224,21 €"], "correcta": 3, "explicacion": "474,21 − 250 = 224,21 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calcular un mes de tu cuota.", "pasos": ["Divide el TIN entre 12", "Multiplica la deuda pendiente por ese tipo", "Resta esos intereses de la cuota", "El resto es capital y baja la deuda"], "explicacion": "Tipo mensual, intereses, capital y nueva deuda."},
+        {"tipo": "vf", "afirmacion": "En el sistema francés, la parte de capital es igual todos los meses.", "correcta": false, "explicacion": "Va creciendo: cada mes se amortiza algo más de capital."},
+        {"tipo": "texto", "md": "## Por qué importa\nSaber esto cambia decisiones: amortizar pronto ahorra más intereses que amortizar tarde (lección 20) y las primeras cuotas apenas reducen la deuda.\nCálculo propio con la fórmula del sistema francés, con cifras inventadas y redondeadas a céntimos."},
+        {"tipo": "huecos", "frase": "La cuota se mantiene constante en el sistema ___.", "opciones": ["alemán", "francés", "fiscal"], "correcta": 1, "explicacion": "Es el que se usa en la mayoría de hipotecas."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 9: ¿qué indica la TAE?", "opciones": ["El coste anual con otros costes obligatorios", "El interés nominal", "El valor del piso", "La comisión de apertura"], "correcta": 0, "explicacion": "Es el coste anual completo de la oferta."},
+        {"tipo": "numero", "pregunta": "La deuda es de 100.000 € y en el primer mes amortizas 224,21 € de capital. ¿Cuánto debes después de la primera cuota?", "respuesta": 99775.79, "tolerancia": 0.01, "unidad": "€", "explicacion": "100.000 − 224,21 = 99.775,79 €."},
+        {"tipo": "vf", "afirmacion": "Un préstamo a 25 años con cuota mensual tiene 300 cuotas.", "correcta": true, "explicacion": "25 x 12 = 300 cuotas."}
       ]
     },
     {
       "id": "m12-l11",
-      "titulo": "Tipo variable: euríbor más diferencial",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "La cuota: calculadora",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué es\nEn una hipoteca a **tipo variable**, el interés se calcula como:\n\n**tipo = índice de referencia + diferencial**\n\n→ El **índice** (normalmente el **euríbor**) cambia con el mercado.\n→ El **diferencial** es un porcentaje fijo que pone el banco.\n→ Cada cierto tiempo (**revisión**, normalmente cada 6 o 12 meses) se recalcula el tipo y, con él, tu cuota.\n\n### Un ejemplo con tipos supuestos\nEuríbor 2 % + diferencial 1 % = **3 %**. Si el euríbor sube al 3 %, el tipo pasa al **4 %**.\n\n### Qué implica\n→ Tu cuota puede **subir o bajar**.\n→ Un presupuesto muy justo se resiente con las subidas.\n→ Importa tanto el **diferencial** como el índice: el diferencial es lo que sí controlas al negociar.\n\nLos números son supuestos para entender el mecanismo; no son una previsión."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En una hipoteca variable, ¿de qué depende el tipo de interés?",
-          "opciones": [
-            "Solo del salario del cliente",
-            "Solo del precio de la vivienda",
-            "Del índice de referencia (por ejemplo el euríbor) más un diferencial fijo",
-            "Del número de años que llevas pagando"
-          ],
-          "correcta": 2,
-          "explicacion": "El tipo variable es índice más diferencial. El índice se mueve con el mercado; el diferencial lo pacta el banco al firmar."
-        }
+        {"tipo": "texto", "md": "## Calcula tú\nUsa la calculadora de abajo con tres datos: **importe**, **tipo de interés** y **plazo**. Prueba con 100.000 €, un 3 % y 25 años: debería salirte una cuota de unos 474 €.\nEs un cálculo orientativo con el sistema francés. La cifra definitiva es la de la FEIN."},
+        {"tipo": "calculadora", "id": "cuota-hipoteca"},
+        {"tipo": "quiz", "pregunta": "¿Qué tres datos necesitas para calcular la cuota?", "opciones": ["Precio, comunidad y banco", "Edad, nómina y piso", "Importe, tipo de interés y plazo", "Notario, registro y gestoría"], "correcta": 2, "explicacion": "Importe del préstamo, tipo de interés y plazo."},
+        {"tipo": "vf", "afirmacion": "Si duplicas el importe del préstamo, la cuota se multiplica por cuatro.", "correcta": false, "explicacion": "La cuota es proporcional al importe: si duplicas el importe, se duplica la cuota."},
+        {"tipo": "huecos", "frase": "La cuota de 100.000 € al 3 % a 25 años es de unos ___ al mes.", "opciones": ["550 €", "400 €", "474 €"], "correcta": 2, "explicacion": "474,21 €, redondeada a unos 474 €."},
+        {"tipo": "texto", "md": "## Tabla de práctica (por 100.000 €, 25 años, redondeo al euro)\n→ al **2 %**: unos 424 €\n→ al **3 %**: unos 474 €\n→ al **4 %**: unos 528 €\nPrueba también 20 años (unos 555 € al 3 %) y 30 años (unos 422 €). Más plazo, cuota menor; más tipo, cuota mayor."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su cuota aproximada.", "pares": [["100.000 € al 2 %, 25 años", "Unos 424 €"], ["100.000 € al 3 %, 25 años", "Unos 474 €"], ["100.000 € al 4 %, 25 años", "Unos 528 €"], ["200.000 € al 3 %, 25 años", "Unos 948 €"]], "explicacion": "La cuota sube con el tipo y con el importe."},
+        {"tipo": "quiz", "pregunta": "Con 100.000 € a 25 años, ¿en qué caso sale la cuota más alta?", "opciones": ["Al 2 %", "Al 4 %", "Al 3 %", "Igual en los tres"], "correcta": 1, "explicacion": "A más tipo, más cuota."},
+        {"tipo": "numero", "pregunta": "100.000 € al 3 % a 25 años dan una cuota de 474,21 €. ¿Cuánto sería para 200.000 € con las mismas condiciones?", "respuesta": 948.42, "tolerancia": 0.5, "unidad": "€", "explicacion": "474,21 x 2 = 948,42 €."},
+        {"tipo": "texto", "md": "## Ahora, compárala con tu techo\nSuma a la cuota lo que cuesta tener la vivienda (IBI, comunidad, seguro) y compárala con tu techo de la lección 2. La cuota sola no cuenta toda la historia.\nSi la cifra no te cuadra, prueba con un importe menor, más plazo o más entrada, y mira cuánto cambia."},
+        {"tipo": "quiz", "pregunta": "Para 300.000 € al 3 % a 25 años, ¿qué cuota aproximada sale?", "opciones": ["1.423 €", "948 €", "1.000 €", "2.000 €"], "correcta": 0, "explicacion": "474,21 x 3 = 1.422,63 €, unos 1.423 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo usar la calculadora.", "pasos": ["Escribe el importe del préstamo", "Elige el tipo de interés", "Elige el plazo en años", "Compara la cuota con tu techo de ratio"], "explicacion": "Tres datos y, después, comparar con tu presupuesto."},
+        {"tipo": "vf", "afirmacion": "Con el mismo importe y plazo, un tipo más alto da una cuota mayor.", "correcta": true, "explicacion": "Los intereses pesan más cuando el tipo es mayor."},
+        {"tipo": "texto", "md": "## Prueba con tu caso ficticio\nElige un piso inventado, calcula el préstamo (precio menos entrada) y mira tres cuotas: con un tipo bajo, uno medio y uno alto.\nSi tienes menos de 18 años, es práctica con números: la hipoteca la contratas cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Con un importe mayor y las mismas condiciones, la cuota es ___.", "opciones": ["mayor", "menor", "igual"], "correcta": 0, "explicacion": "Es proporcional al importe."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 10: ¿qué parte de la cuota crece con los meses en el sistema francés?", "opciones": ["Los intereses", "La comisión", "El seguro", "El capital"], "correcta": 3, "explicacion": "El capital amortizado."},
+        {"tipo": "numero", "pregunta": "Tu techo de cuotas es de 840 € y la hipoteca es de 474 € al mes. ¿Cuántos euros te quedan para otras deudas?", "respuesta": 366, "tolerancia": 0, "unidad": "€", "explicacion": "840 − 474 = 366 €."},
+        {"tipo": "vf", "afirmacion": "La cuota calculada ya incluye IBI, comunidad y seguro de hogar.", "correcta": false, "explicacion": "La cuota es solo capital e intereses. Lo demás se suma aparte."}
       ]
     },
     {
       "id": "m12-l12",
-      "titulo": "El euríbor: qué es y dónde se publica",
-      "minutos": 2,
+      "titulo": "Vinculaciones y bonificaciones",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un precio de referencia\nEl **euríbor** es el tipo de interés medio al que los grandes bancos europeos se prestan dinero entre ellos. Se calcula para varios plazos (1 semana, 1, 3, 6 y 12 meses) y lo **administra el European Money Markets Institute (EMMI)**.\n\n### Dónde lo consultas\n→ En la web del **EMMI**.\n→ En el **Banco de España**, que publica los índices de referencia para hipotecas, entre ellos el euríbor a un año.\n\n### Lo que NO vamos a hacer\n**Predecir hacia dónde irá.** Nadie lo sabe, y quien lo promete vende algo. Lo útil es otra pregunta: **¿qué pasa con mi cuota si sube 1 o 2 puntos?** (lección 14)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Para qué sirve consultar el euríbor al estudiar una hipoteca variable?",
-          "opciones": [
-            "Para predecir con seguridad cuándo conviene firmar",
-            "Para saber el índice sobre el que se calcula el tipo, y simular qué pasaría con la cuota si cambia",
-            "Para saber cuánto cuesta la vivienda",
-            "Para averiguar el diferencial que te ofrecerán"
-          ],
-          "correcta": 1,
-          "explicacion": "El euríbor es el índice de referencia. Sirve para entender y simular, no para adivinar el futuro, que nadie conoce."
-        }
+        {"tipo": "texto", "md": "## Producto a cambio de rebaja\nUna **vinculación** es un producto que contratas junto al préstamo (nómina, seguro, tarjeta). A cambio, la entidad **bonifica** el tipo: te baja el diferencial.\nLa pregunta no es si hay descuento, sino si **te compensa**."},
+        {"tipo": "quiz", "pregunta": "¿Qué prohíbe el art. 17.1 de la Ley 5/2019?", "opciones": ["La venta vinculada de préstamos, con las excepciones previstas", "Cualquier bonificación", "Los seguros de hogar", "La comisión de apertura"], "correcta": 0, "explicacion": "La venta vinculada es la que no ofrece el préstamo por separado. Está prohibida, con excepciones."},
+        {"tipo": "vf", "afirmacion": "El prestamista puede exigir un seguro, pero debe aceptar pólizas alternativas con condiciones equivalentes (art. 17.3).", "correcta": true, "explicacion": "Puedes buscar una póliza equivalente fuera de la entidad."},
+        {"tipo": "huecos", "frase": "En la venta ___ el préstamo también se ofrece por separado.", "opciones": ["vinculada", "combinada", "alternativa"], "correcta": 1, "explicacion": "Es la venta combinada, permitida con límites (art. 17.6 y 17.7)."},
+        {"tipo": "texto", "md": "## Lo que dice la ley\nLey 5/2019 (BOE consolidado, consultado el 09-12-2026): la **venta vinculada** está prohibida (art. 17.1) y la **venta combinada** está permitida con límites (art. 17.6). En la combinada, la entidad debe ofrecerte los productos juntos y por separado (art. 17.7).\nTraducido: puedes contratar el préstamo sin los extras, aunque sin la bonificación."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Venta vinculada", "El préstamo no se ofrece por separado"], ["Venta combinada", "El préstamo se ofrece también por separado"], ["Bonificación", "Rebaja del tipo por contratar productos"], ["Vinculación", "Producto asociado al préstamo"]], "explicacion": "La ley distingue entre una práctica prohibida y otra permitida con límites."},
+        {"tipo": "quiz", "pregunta": "Una bonificación te ahorra 20 € al mes y los productos exigidos cuestan 300 € al año. ¿Cómo queda el año?", "opciones": ["Ganas 540 €", "Ganas 60 €", "Ni ganas ni pierdes", "Pierdes 60 €"], "correcta": 3, "explicacion": "Ahorras 240 € y pagas 300 €: pierdes 60 €."},
+        {"tipo": "numero", "pregunta": "Ahorras 20 € al mes durante 12 meses y los productos cuestan 300 € al año. ¿Cuál es el saldo del año?", "respuesta": -60, "tolerancia": 0, "unidad": "€", "explicacion": "240 − 300 = −60 €."},
+        {"tipo": "texto", "md": "## Cómo saber si compensa\nPide la oferta **con** y **sin** bonificación. Anota cuánto baja la cuota y suma el coste anual de lo que te exigen. Si el ahorro supera el coste, compensa; si no, no.\nMira también las condiciones: si dejas de cumplirlas (por ejemplo, la nómina), la bonificación puede perderse."},
+        {"tipo": "quiz", "pregunta": "¿Qué comparas para saber si una bonificación compensa?", "opciones": ["El color del contrato", "El nombre del producto", "El ahorro en cuota frente al coste anual de los productos", "El horario de la oficina"], "correcta": 2, "explicacion": "Es una cuenta de ahorro frente a coste."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo evaluar una bonificación.", "pasos": ["Pide la oferta con y sin bonificación", "Anota cuánto baja la cuota", "Suma el coste anual de los productos exigidos", "Compara y decide si compensa"], "explicacion": "Dos ofertas, una resta y una decisión."},
+        {"tipo": "vf", "afirmacion": "Una bonificación se mantiene aunque dejes de cumplir sus condiciones.", "correcta": false, "explicacion": "Suele estar ligada a cumplirlas. Léelas en la oferta."},
+        {"tipo": "texto", "md": "## Dónde mirarlo\nLas obligaciones del prestatario y las condiciones de la oferta figuran en la FEIN (lección 13). Revisa cuánto duran, qué mínimos exigen y qué pasa si dejas de cumplirlos.\nNo hace falta decir que no a todo: se trata de decir sí solo a lo que te compensa."},
+        {"tipo": "huecos", "frase": "Las condiciones de la bonificación figuran en la ___.", "opciones": ["nota simple", "tasación", "FEIN"], "correcta": 2, "explicacion": "Es la oferta vinculante con las condiciones del préstamo."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 11: ¿qué ocurre con la cuota si el tipo sube del 3 % al 4 % con el mismo importe y plazo?", "opciones": ["Baja", "Sube", "Se queda igual", "Desaparece"], "correcta": 1, "explicacion": "A más tipo, más cuota."},
+        {"tipo": "numero", "pregunta": "La cuota sin bonificación es de 474 € y con ella de 454 €. ¿Cuánto ahorras al año?", "respuesta": 240, "tolerancia": 0, "unidad": "€", "explicacion": "20 x 12 = 240 €."},
+        {"tipo": "vf", "afirmacion": "Una oferta con vinculaciones puede tener menos cuota, pero hay que sumar el coste de los productos.", "correcta": true, "explicacion": "Solo así sabes el coste real de la oferta."}
       ]
     },
     {
       "id": "m12-l13",
-      "titulo": "Tipo mixto: fijo primero, variable después",
-      "minutos": 2,
+      "titulo": "FEIN, FiAE y oferta vinculante",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un híbrido\nLa hipoteca **mixta** tiene **dos fases**:\n\n→ **Fase fija**: durante los primeros años (por ejemplo, 5 o 10) pagas un tipo fijo.\n→ **Fase variable**: después, el tipo pasa a ser euríbor más diferencial.\n\n### Cosas a mirar\n→ **Cuántos años** dura la fase fija.\n→ Cuál es el **diferencial** de la fase variable (y si tiene condiciones).\n→ Qué pasa con tus ingresos y tu estabilidad **cuando termine** la fase fija.\n\n### El riesgo escondido\nEs fácil mirar solo la cuota de los primeros años y olvidar que **después se mueve**. Si en esa fecha tus finanzas están más justas, la subida duele más.\n\n### Cómo pensarla\nPuede encajar si esperas que tus ingresos suban o si planeas cambiar de vivienda antes de que acabe la fase fija. Es una idea de criterio, no una recomendación."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué riesgo conviene recordar en una hipoteca mixta?",
-          "opciones": [
-            "Que al acabar la fase fija la cuota puede cambiar, porque pasa a ser variable",
-            "Que la cuota fija sube cada año",
-            "Que no se puede amortizar nunca",
-            "Que el banco puede cambiar el plazo cuando quiera"
-          ],
-          "correcta": 0,
-          "explicacion": "Tras la fase fija, el tipo pasa a variable. Por eso hay que mirar tu capacidad de pago en ese momento, no solo en los primeros años."
-        }
+        {"tipo": "texto", "md": "## Los documentos de las dos semanas\nEl art. 14.1 de la Ley 5/2019 obliga al prestamista a entregarte, con diez días naturales de antelación como mínimo: (a) la **FEIN**, (b) la **FiAE**, (c) un documento aparte si el tipo es variable, (d) el proyecto de contrato, (e) información sobre gastos, (f) condiciones del seguro exigido y (g) la advertencia sobre el asesoramiento del notario."},
+        {"tipo": "quiz", "pregunta": "¿Qué documento es la oferta vinculante de la entidad según el art. 14.1.a?", "opciones": ["La FiAE", "La FEIN", "El contrato de arras", "La nota simple"], "correcta": 1, "explicacion": "La FEIN (Ficha Europea de Información Normalizada) es oferta vinculante durante el plazo pactado."},
+        {"tipo": "vf", "afirmacion": "La FEIN debe mantenerse como oferta vinculante durante, como mínimo, diez días.", "correcta": true, "explicacion": "Así lo recoge el art. 14.1.a de la Ley 5/2019."},
+        {"tipo": "huecos", "frase": "La ___ recoge advertencias como el vencimiento anticipado por impago.", "opciones": ["FiAE", "tasación", "nota simple"], "correcta": 0, "explicacion": "La Ficha de Advertencias Estandarizadas avisa de cláusulas delicadas (art. 14.1.b)."},
+        {"tipo": "texto", "md": "## FEIN y FiAE\nLa **FEIN** te da las condiciones personalizadas: importe, plazo, tipo, TAE, cuota, gastos y obligaciones. La **FiAE** son advertencias estándar sobre cláusulas delicadas: vencimiento anticipado, índices de referencia, reparto de gastos o préstamos en divisa.\nPide copia de las dos y léelas juntas, con calma."},
+        {"tipo": "parejas", "enunciado": "Une cada documento con su función.", "pares": [["FEIN", "Oferta vinculante con las condiciones"], ["FiAE", "Advertencias estandarizadas"], ["Documento de tipo variable", "Cómo varían las cuotas con el índice"], ["Proyecto de contrato", "Borrador de lo que firmarás"]], "explicacion": "Son piezas distintas del mismo paquete de información."},
+        {"tipo": "quiz", "pregunta": "Antes de firmar, ¿qué haces con la FEIN?", "opciones": ["Firmarla sin leer", "Tirarla", "Mirar solo el logo", "Compararla con lo hablado y revisar cuota, TIN, TAE, gastos y vinculaciones"], "correcta": 3, "explicacion": "Es tu oferta por escrito: comprueba que coincide con lo que te dijeron."},
+        {"tipo": "numero", "pregunta": "Recibes los documentos el día 5 y firmas el día 20. ¿Cuántos días naturales de margen tienes?", "respuesta": 15, "tolerancia": 0, "unidad": "días", "explicacion": "20 − 5 = 15 días, más de los 10 exigidos."},
+        {"tipo": "texto", "md": "## Si algo no cuadra\nSi la cuota, el tipo o los gastos no coinciden con lo hablado, no firmes. Pide que te lo aclaren por escrito: el prestamista debe responder a tus consultas (art. 14.2).\nGuarda copias de todo. El notario también te explicará cláusulas de forma individualizada (lección 5)."},
+        {"tipo": "quiz", "pregunta": "¿Qué documento adicional recibes si el préstamo es a tipo variable (art. 14.1.c)?", "opciones": ["La nota simple", "La escritura de compraventa", "Un documento aparte sobre cómo varían las cuotas", "El certificado energético"], "correcta": 2, "explicacion": "Es un documento aparte que muestra la variación de las cuotas según el índice."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo revisar la documentación.", "pasos": ["Recibe la documentación del art. 14.1", "Compara la FEIN con lo pactado", "Anota las dudas y pídelas por escrito", "Acude al notario con las dudas resueltas"], "explicacion": "Recibir, comparar, preguntar y llegar al notario preparado."},
+        {"tipo": "vf", "afirmacion": "La FiAE sustituye a la FEIN.", "correcta": false, "explicacion": "Son dos documentos distintos y complementarios."},
+        {"tipo": "texto", "md": "## Fuentes\nLey 5/2019, art. 14.1 (BOE-A-2019-3814, texto consolidado con última actualización del 25-11-2026), y Portal del Cliente Bancario del Banco de España, «Contratación de la hipoteca» (consultado el 09-12-2026).\nEl contenido exacto de la FEIN lo fija la norma: en tu caso, lee la que te entreguen."},
+        {"tipo": "huecos", "frase": "Si algo no cuadra, pide que te lo ___ antes de firmar.", "opciones": ["oculten", "aclaren", "cobren"], "correcta": 1, "explicacion": "Tienes derecho a preguntar y a que te respondan."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12: ¿qué es una venta combinada?", "opciones": ["Un préstamo que se ofrece también por separado", "Un préstamo solo con seguro", "La venta de dos pisos", "Un préstamo con dos bancos"], "correcta": 0, "explicacion": "Se permite con límites (art. 17.6): el préstamo existe también sin el producto añadido."},
+        {"tipo": "numero", "pregunta": "En la FEIN figura una cuota de 700 € y otros gastos mensuales de la vivienda son 150 €. ¿Cuánto cuesta tenerla al mes?", "respuesta": 850, "tolerancia": 0, "unidad": "€", "explicacion": "700 + 150 = 850 €."},
+        {"tipo": "vf", "afirmacion": "El notario te asesora sobre las cláusulas de la FEIN y la FiAE antes de firmar.", "correcta": true, "explicacion": "Es parte del control de transparencia del art. 15."}
       ]
     },
     {
       "id": "m12-l14",
-      "titulo": "Práctica: fijo o variable, qué le pasa a la cuota",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Ley de Crédito Inmobiliario: tus derechos",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un mismo préstamo con tres tipos\nPréstamo de **150.000 €** a **25 años**. Cuota aproximada según el tipo (como si se mantuviera todo el plazo, para comparar):\n\n| Tipo anual | Cuota mensual |\n|---|---|\n| 2 % | unos 636 € |\n| 3 % | unos 711 € |\n| 4 % | unos 792 € |\n\n### Qué ves\n→ Cada punto de interés cambia la cuota en unos **75-80 € al mes**.\n→ De un 2 % a un 4 %, son **unos 156 € más al mes**, casi 1.900 € al año.\n\n### La pregunta útil\nSi tu cuota subiera 150 €, ¿tu presupuesto seguiría funcionando sin tocar el fondo de emergencia?\n\n### Pruébalo tú\nAbre la calculadora y comprueba los tres casos.\n\nTipos supuestos, no son previsiones ni ofertas reales."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "cuota-hipoteca"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el ejemplo, ¿cuánto sube aproximadamente la cuota si el tipo pasa del 2 % al 4 %?",
-          "opciones": [
-            "Unos 15 € al mes",
-            "Unos 600 € al mes",
-            "Unos 156 € al mes",
-            "No cambia"
-          ],
-          "correcta": 2,
-          "explicacion": "636 € frente a 792 €: unos 156 € más al mes. Por eso se recomienda simular una subida antes de contratar una cuota variable."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Simula una subida de tipos.",
-          "accion": "Con la calculadora, calcula la cuota de 150.000 € a 25 años al 2 %, al 3 % y al 4 %, y anota la diferencia."
-        }
+        {"tipo": "texto", "md": "## La ley de tu hipoteca\nLa **Ley 5/2019, de 15 de marzo, reguladora de los contratos de crédito inmobiliario** (BOE-A-2019-3814) protege al prestatario con garantía hipotecaria sobre vivienda: transparencia, notario, reparto de gastos y límites a comisiones.\nTexto consolidado con última actualización del 25-11-2026, consultado el 09-12-2026."},
+        {"tipo": "quiz", "pregunta": "¿Qué ley regula los contratos de crédito inmobiliario actuales?", "opciones": ["Ley 35/2006", "Ley 38/1999", "Ley 5/2019", "Ley 37/1992"], "correcta": 2, "explicacion": "La Ley 5/2019 es la de contratos de crédito inmobiliario."},
+        {"tipo": "vf", "afirmacion": "El acta notarial de asesoramiento no tiene coste arancelario para el prestatario.", "correcta": true, "explicacion": "Lo dice el art. 15.8 de la Ley 5/2019."},
+        {"tipo": "huecos", "frase": "Solo pueden cobrarse comisiones por servicios ___ con el préstamo (art. 14.3).", "opciones": ["fiscales", "publicitarios", "relacionados"], "correcta": 2, "explicacion": "Las comisiones deben corresponder a servicios relacionados con el préstamo."},
+        {"tipo": "texto", "md": "## Tus derechos, en breve\n→ **Información** con diez días y oferta vinculante (art. 14).\n→ **Notario** que te asesora de forma individual, sin coste de acta (art. 15).\n→ **Gastos**: tasación, tuya; gestoría, notaría del préstamo y registro, del prestamista (art. 14.1.e).\n→ **Comisiones** de amortización con tope (art. 23) y vencimiento anticipado con umbrales (art. 24).\n→ **Demora**: remuneratorio más tres puntos (art. 25)."},
+        {"tipo": "parejas", "enunciado": "Une cada artículo con su tema.", "pares": [["Art. 14", "Documentación y gastos"], ["Art. 15", "Control notarial"], ["Art. 23", "Reembolso anticipado"], ["Art. 24", "Vencimiento anticipado"]], "explicacion": "Son los cuatro artículos que más vas a usar."},
+        {"tipo": "quiz", "pregunta": "Crees que tu entidad incumple la norma. ¿Cuál es el primer paso?", "opciones": ["Reclamar al servicio de atención al cliente de la entidad", "Dejar de pagar", "Ignorarlo", "Cambiar de notario"], "correcta": 0, "explicacion": "Se reclama primero a la entidad. Si no te responden o no te satisface, puedes acudir al Banco de España."},
+        {"tipo": "numero", "pregunta": "La documentación debe llegarte con 10 días de antelación y firmas el día 25. ¿Cuál es el último día en que debe haberte llegado?", "respuesta": 15, "tolerancia": 0, "unidad": "día", "explicacion": "25 − 10 = día 15."},
+        {"tipo": "texto", "md": "## Lo que la ley no hace\nNo te garantiza el mejor precio ni sustituye a leer la oferta. Te da herramientas: información, tiempo, un notario y límites.\nLas normas se modifican: comprueba siempre en el BOE el texto consolidado y su fecha."},
+        {"tipo": "quiz", "pregunta": "¿Qué fija el art. 25 sobre el interés de demora de un préstamo para vivienda?", "opciones": ["Lo deja libre", "El remuneratorio más tres puntos porcentuales", "Lo prohíbe", "Lo duplica"], "correcta": 1, "explicacion": "El interés de demora es el remuneratorio más tres puntos y se aplica sobre el capital vencido."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo reclamar.", "pasos": ["Reúne FEIN, contrato y comunicaciones", "Reclama al servicio de atención al cliente", "Espera su respuesta", "Acude al Banco de España si no te satisface"], "explicacion": "Primero documentos, luego la entidad y, si hace falta, el supervisor."},
+        {"tipo": "vf", "afirmacion": "La Ley 5/2019 te garantiza el mejor precio del mercado.", "correcta": false, "explicacion": "Garantiza transparencia y límites, no el mejor precio."},
+        {"tipo": "texto", "md": "## Dónde mirar\nEl texto oficial está en el BOE (texto consolidado). El Banco de España explica la ley en su Portal del Cliente Bancario con ejemplos y guías.\nSi dudas de una cláusula, consulta con un profesional del derecho: este curso es educación, no asesoramiento."},
+        {"tipo": "huecos", "frase": "La actualización del texto consolidado que hemos consultado es de noviembre de ___.", "opciones": ["2026", "2019", "2010"], "correcta": 0, "explicacion": "El BOE indica última actualización del 25-11-2026."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 13: ¿qué documento es la oferta vinculante?", "opciones": ["La FiAE", "La nota simple", "La tasación", "La FEIN"], "correcta": 3, "explicacion": "La FEIN, según el art. 14.1.a."},
+        {"tipo": "numero", "pregunta": "Interés remuneratorio del 3 % y demora igual al remuneratorio más tres puntos. ¿Qué tipo de demora sale, en %?", "respuesta": 6, "tolerancia": 0, "unidad": "%", "explicacion": "3 + 3 = 6 %."},
+        {"tipo": "vf", "afirmacion": "El prestamista debe responder a tus consultas sobre la documentación (art. 14.2).", "correcta": true, "explicacion": "Es parte de la información precontractual."}
       ]
     },
     {
       "id": "m12-l15",
-      "titulo": "TIN y TAE: el precio real",
-      "minutos": 2,
+      "titulo": "Comisiones: apertura, amortización y subrogación",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos siglas que no son lo mismo\n→ **TIN** (tipo de interés nominal): el interés puro del préstamo, **sin** comisiones ni otros costes.\n→ **TAE** (tasa anual equivalente): el coste total anual, que incluye el interés, la **periodicidad de los pagos** y **comisiones o gastos obligatorios** (como determinados seguros que condicionan la oferta). Lo viste en el módulo 3.\n\n### Un ejemplo\nUn préstamo al **TIN 3 %** con pagos mensuales ya tiene una TAE de **3,04 %** solo por la periodicidad. Si además exige un seguro como condición, la TAE **sube**.\n\n### Cómo usarla\n→ La TAE sirve para **comparar ofertas con las mismas condiciones** (mismo plazo y mismo tipo de hipoteca).\n→ En hipotecas variables, la TAE se calcula con un **supuesto** de índice, así que es orientativa.\n→ La **FEIN** (lección 23) te la da por escrito.\n\n### Ojo\nUna TAE baja con **vinculaciones** puede dejar de serlo si no las mantienes."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué incluye la TAE que no incluye el TIN?",
-          "opciones": [
-            "El precio de la vivienda",
-            "La inflación del año",
-            "Los impuestos de la compraventa",
-            "Comisiones y gastos obligatorios, además de la periodicidad de los pagos"
-          ],
-          "correcta": 3,
-          "explicacion": "La TAE recoge el coste total anual del préstamo, con comisiones y gastos obligatorios; el TIN es solo el interés nominal."
-        }
+        {"tipo": "texto", "md": "## Qué comisiones existen\n→ **Apertura**: cobro único al formalizar el préstamo, si figura en la oferta.\n→ **Amortización anticipada**: por devolver capital antes de tiempo, con topes legales (art. 23).\n→ **Subrogación**: ligada al cambio de entidad (lección 21).\nSolo pueden cobrarse comisiones por servicios relacionados con el préstamo (art. 14.3)."},
+        {"tipo": "quiz", "pregunta": "¿Sobre qué importe se calcula la comisión de amortización anticipada?", "opciones": ["Sobre el precio del piso", "Sobre la deuda total siempre", "Sobre tus ingresos", "Sobre el capital reembolsado anticipadamente"], "correcta": 3, "explicacion": "Los topes del art. 23 se aplican al capital que devuelves antes de tiempo."},
+        {"tipo": "vf", "afirmacion": "La comisión de amortización anticipada puede ser la que fije libremente el banco.", "correcta": false, "explicacion": "El art. 23.4 prohíbe cobrar más allá de los supuestos y topes que prevé el propio art. 23."},
+        {"tipo": "huecos", "frase": "La comisión de apertura se cobra una ___ vez.", "opciones": ["cada", "sola", "tercera"], "correcta": 1, "explicacion": "Es un cobro único al formalizar el préstamo."},
+        {"tipo": "texto", "md": "## Los topes del art. 23\n**Tipo variable**: el máximo es el **0,25 %** del capital reembolsado durante los primeros 3 años, o el **0,15 %** durante los primeros 5 años (dos opciones excluyentes).\n**Tipo fijo**: el **2 %** durante los primeros 10 años (o desde que se aplique el fijo) y el **1,5 %** después.\nFuente: Ley 5/2019, art. 23.5 y 23.7 (BOE consolidado, consultado el 09-12-2026)."},
+        {"tipo": "parejas", "enunciado": "Une cada comisión con su significado.", "pares": [["Apertura", "Cobro único al formalizar, si figura en la FEIN"], ["Amortización anticipada", "Cobro por devolver capital antes, con topes del art. 23"], ["Subrogación", "Cambio de entidad"], ["Art. 14.3", "Solo comisiones por servicios relacionados"]], "explicacion": "Cada comisión tiene su regla."},
+        {"tipo": "quiz", "pregunta": "En un préstamo variable, ¿qué máximos prevé el art. 23.5?", "opciones": ["2 % durante toda la vida", "0,25 % en 3 años o 0,15 % en 5 años del capital reembolsado", "10 % de la cuota", "No hay límite"], "correcta": 1, "explicacion": "Son dos opciones excluyentes (art. 23.5)."},
+        {"tipo": "numero", "pregunta": "Amortizas 20.000 € y la comisión máxima es del 0,25 %. ¿Cuántos euros son?", "respuesta": 50, "tolerancia": 0, "unidad": "€", "explicacion": "20.000 x 0,0025 = 50 €."},
+        {"tipo": "texto", "md": "## Un tope no es un precio\nEl máximo legal es un **techo**. Tu contrato puede tener una comisión menor o ninguna. Mírala en la FEIN antes de firmar y compárala entre ofertas.\nComprueba en el BOE si hay cambios recientes en estas comisiones antes de amortizar."},
+        {"tipo": "quiz", "pregunta": "En un préstamo fijo, ¿cuál es el máximo del art. 23.7 durante los primeros 10 años?", "opciones": ["2 %", "0,25 %", "10 %", "5 %"], "correcta": 0, "explicacion": "El 2 % del capital reembolsado, más 1,5 % después."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos antes de amortizar.", "pasos": ["Mira si tu tipo es fijo o variable", "Busca la comisión en la FEIN o el contrato", "Calcula la comisión máxima sobre el capital que amortizas", "Compárala con los intereses que ahorrarías"], "explicacion": "Tipo, comisión, coste y ahorro."},
+        {"tipo": "vf", "afirmacion": "La comisión máxima es un tope: la tuya puede ser menor o no existir.", "correcta": true, "explicacion": "El contrato puede pactar menos que el máximo legal."},
+        {"tipo": "texto", "md": "## Resumen\nPregunta siempre tres cosas: ¿hay comisión de apertura y de cuánto? ¿Qué comisión de amortización tengo? ¿Cuánto me cuesta cambiar de entidad?\nLas respuestas están en la FEIN y en el contrato, no en la publicidad."},
+        {"tipo": "huecos", "frase": "Fuera de lo previsto en el art. 23, no se puede cobrar ___ por amortizar antes.", "opciones": ["interés", "tasación", "comisión"], "correcta": 2, "explicacion": "El art. 23.4 prohíbe otras comisiones o compensaciones por reembolso anticipado."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 14: ¿qué fija el art. 25 para el interés de demora?", "opciones": ["Remuneratorio menos tres puntos", "El doble del remuneratorio", "Remuneratorio más tres puntos", "Un fijo del 10 %"], "correcta": 2, "explicacion": "El remuneratorio más tres puntos porcentuales."},
+        {"tipo": "numero", "pregunta": "Amortizas 20.000 € y la comisión máxima es del 2 %. ¿Cuántos euros son?", "respuesta": 400, "tolerancia": 0, "unidad": "€", "explicacion": "20.000 x 0,02 = 400 €."},
+        {"tipo": "vf", "afirmacion": "Antes de amortizar conviene comprobar en el BOE si ha habido cambios recientes en las comisiones del art. 23.", "correcta": true, "explicacion": "Las normas se modifican; por eso se mira el texto consolidado y su fecha."}
       ]
     },
     {
       "id": "m12-l16",
-      "titulo": "La cuota en el sistema francés",
-      "minutos": 2,
+      "titulo": "Tasación y LTV",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La fórmula de las cuotas constantes\nLa mayoría de hipotecas usan el **sistema francés**: **cuota fija** cada mes (si el tipo no cambia), con una parte para intereses y otra para capital.\n\n**Cuota = capital × i ÷ (1 − (1 + i)^−n)**\n\n→ **i**: el tipo mensual (tipo anual ÷ 12).\n→ **n**: el número de cuotas (años × 12).\n\n### Ejemplo\n**150.000 €**, **3 %**, **25 años** (300 cuotas): i = 0,0025.\nResultado: unos **711 € al mes**.\n\n### Cómo se reparte la primera cuota\n→ Intereses: 150.000 × 0,0025 = **375 €**.\n→ Capital: 711 − 375 = **unos 336 €**.\n\n### Lo importante\nNo hace falta que memorices la fórmula: **entiéndela** y usa la calculadora. Lo clave es que **al principio pagas sobre todo intereses**."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el ejemplo, ¿cuánto de los 711 € de la primera cuota son intereses?",
-          "opciones": [
-            "711 €",
-            "375 €",
-            "336 €",
-            "0 €"
-          ],
-          "correcta": 1,
-          "explicacion": "Los intereses del primer mes son el capital pendiente por el tipo mensual: 150.000 × 0,0025 = 375 €. El resto, unos 336 €, amortiza capital."
-        }
+        {"tipo": "texto", "md": "## La tasación\nEs la valoración oficial del inmueble. La hacen sociedades de tasación **homologadas y supervisadas por el Banco de España**. La paga quien pide la hipoteca (Ley 5/2019, art. 14.1.e).\nHacerla no significa que te concedan el préstamo. Si te lo deniegan, tienes derecho al original del informe (Portal del Cliente Bancario, consultado el 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué es el LTV (loan to value)?", "opciones": ["Préstamo dividido entre valor de tasación", "Cuota dividida entre ingresos", "Precio dividido entre metros", "Tasación dividida entre notaría"], "correcta": 0, "explicacion": "Mide qué parte del valor de la vivienda se financia."},
+        {"tipo": "vf", "afirmacion": "Si el banco tasa tu vivienda, ya te ha concedido el préstamo.", "correcta": false, "explicacion": "La tasación es un paso previo, no la concesión."},
+        {"tipo": "huecos", "frase": "El LTV de un préstamo de 160.000 € sobre una tasación de 200.000 € es del ___.", "opciones": ["80 %", "60 %", "90 %"], "correcta": 0, "explicacion": "160.000 ÷ 200.000 = 80 %."},
+        {"tipo": "texto", "md": "## Por qué el 80 %\nLas entidades suelen financiar hasta el 80 % del **valor de tasación**, no del precio pactado (Banco de España, Guía de acceso al préstamo hipotecario, 2013; consultada el 09-12-2026). Es lo habitual, no una obligación.\nEjemplo: precio 200.000 €, tasación 190.000 €. El 80 % de la tasación son **152.000 €**, y la entrada necesaria sube a 48.000 €."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["LTV", "Préstamo entre valor de tasación"], ["Tasación", "Valor que toma el banco como referencia"], ["Entrada", "Lo que no financia el banco"], ["Sociedad tasadora", "Homologada por el Banco de España"]], "explicacion": "Cuatro piezas que explican cuánto te prestan."},
+        {"tipo": "quiz", "pregunta": "Precio de 200.000 € y tasación de 190.000 €. Si financian el 80 % de la tasación, ¿cuál es el préstamo máximo?", "opciones": ["160.000 €", "190.000 €", "152.000 €", "200.000 €"], "correcta": 2, "explicacion": "190.000 x 0,80 = 152.000 €."},
+        {"tipo": "numero", "pregunta": "Tasación de 190.000 € y financiación del 80 %. ¿Cuántos euros te prestan como máximo?", "respuesta": 152000, "tolerancia": 0, "unidad": "€", "explicacion": "190.000 x 0,80 = 152.000 €."},
+        {"tipo": "texto", "md": "## Si la tasación sale baja\nTienes opciones: aportar más entrada, negociar el precio, pedir otra oferta en otra entidad o desistir si aún no has firmado nada vinculante (ojo con las arras).\nEl error es firmar con prisa asumiendo que \"ya se arreglará\"."},
+        {"tipo": "quiz", "pregunta": "La tasación sale por debajo del precio. ¿Qué opción tienes?", "opciones": ["Ignorarla", "Pedir al notario que la cambie", "Firmar igual sin más entrada", "Aportar más entrada, renegociar el precio o buscar otra oferta"], "correcta": 3, "explicacion": "Hay que cubrir la diferencia con ahorro, precio u otra entidad."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se fija el préstamo.", "pasos": ["Pides la hipoteca", "El banco encarga la tasación", "Se calcula el LTV sobre el valor de tasación", "El banco decide el importe que ofrece"], "explicacion": "La tasación entra antes de decidir el importe."},
+        {"tipo": "vf", "afirmacion": "Si te deniegan el préstamo, el banco debe darte el original del informe de tasación.", "correcta": true, "explicacion": "Así lo indica el Portal del Cliente Bancario. Puedes usarlo en otra entidad dentro de su vigencia."},
+        {"tipo": "texto", "md": "## Lo que debes recordar\nLa tasación ordena todo: define el préstamo, el LTV y tu entrada. Pídela por escrito, guarda el informe y compara si dos entidades te dan valores distintos.\nEste porcentaje del 80 % es una práctica habitual y puede variar por entidad y por tu perfil."},
+        {"tipo": "huecos", "frase": "Las sociedades de tasación están ___ por el Banco de España.", "opciones": ["creadas", "homologadas", "pagadas"], "correcta": 1, "explicacion": "Son entidades homologadas y supervisadas por el Banco de España."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 15: ¿sobre qué se calcula la comisión de amortización anticipada?", "opciones": ["Sobre el precio", "Sobre el capital reembolsado", "Sobre la cuota", "Sobre la tasación"], "correcta": 1, "explicacion": "Sobre el capital que devuelves antes de tiempo."},
+        {"tipo": "numero", "pregunta": "Préstamo de 120.000 € sobre una tasación de 150.000 €. ¿Qué LTV sale, en %?", "respuesta": 80, "tolerancia": 0, "unidad": "%", "explicacion": "120.000 ÷ 150.000 = 0,80, es decir, 80 %."},
+        {"tipo": "vf", "afirmacion": "El precio pactado manda siempre sobre la tasación en el cálculo del LTV.", "correcta": false, "explicacion": "El LTV se calcula sobre el valor de tasación."}
       ]
     },
     {
       "id": "m12-l17",
-      "titulo": "Práctica: calcula tu cuota",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Solvencia: qué mira el banco",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres casos con la calculadora\nUsa la calculadora de cuota de hipoteca con estos datos y apunta el resultado:\n\n| Caso | Capital | Tipo | Años |\n|---|---|---|---|\n| A | 150.000 € | 3 % | 25 |\n| B | 100.000 € | 3 % | 25 |\n| C | 150.000 € | 3 % | 30 |\n\n### Qué debes encontrar (aproximado)\n→ A: unos **711 €**.\n→ B: unos **474 €** (un tercio menos de capital, un tercio menos de cuota).\n→ C: unos **632 €** (más plazo, menos cuota).\n\n### Reflexiona\n¿Qué cuota podrías pagar sin tocar tu fondo de emergencia ni tus objetivos de ahorro? Anota esa cifra: la usarás en la lección 29.\n\nResultados orientativos con tipo constante, sin comisiones ni seguros."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "cuota-hipoteca"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué ocurre con la cuota si el capital baja de 150.000 € a 100.000 € con el mismo tipo y plazo?",
-          "opciones": [
-            "Baja en la misma proporción, unos 474 € frente a 711 €",
-            "No cambia",
-            "Se duplica",
-            "Baja un 90 %"
-          ],
-          "correcta": 0,
-          "explicacion": "La cuota es proporcional al capital si tipo y plazo no cambian: 100.000 es dos tercios de 150.000, y la cuota pasa de 711 € a unos 474 €."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula la cuota de tu escenario.",
-          "accion": "Con la calculadora, introduce un capital, un tipo y un plazo realistas para ti y anota la cuota y cuánto supone sobre tus ingresos."
-        }
+        {"tipo": "texto", "md": "## Qué evalúa la entidad\nAntes de prestarte, la entidad evalúa tu **solvencia**: ingresos y su estabilidad, deudas, ahorro y la vivienda que quedará como garantía. Si no aportas la información necesaria, no se concede el préstamo (art. 12.3).\nTambién consulta tus deudas en la **CIRBE** y en ficheros de impagos (Portal del Cliente Bancario, consultado el 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué consulta la entidad sobre tus deudas?", "opciones": ["Solo tu nómina", "La CIRBE y los registros de impagos", "El color de tu coche", "Nada"], "correcta": 1, "explicacion": "La CIRBE y los ficheros de morosidad forman parte del análisis."},
+        {"tipo": "vf", "afirmacion": "Tener ahorro y pocas deudas suele mejorar tu perfil de solvencia.", "correcta": true, "explicacion": "Muestran capacidad de pago y colchón."},
+        {"tipo": "huecos", "frase": "La CIRBE es la Central de Información de ___ del Banco de España.", "opciones": ["Cuentas", "Pagos", "Riesgos"], "correcta": 2, "explicacion": "Recoge los riesgos de crédito de personas y empresas (módulo 8)."},
+        {"tipo": "texto", "md": "## Cuatro piezas\n→ **Ingresos estables**: capacidad de pagar cada mes.\n→ **Deudas**: cuotas ya comprometidas.\n→ **Ahorro**: esfuerzo previo y colchón.\n→ **Tasación**: valor de la garantía.\nCada entidad pondera estas piezas a su manera: no hay una fórmula única."},
+        {"tipo": "parejas", "enunciado": "Une cada pieza con lo que indica.", "pares": [["Ingresos estables", "Capacidad de pagar cada mes"], ["Deudas", "Cuotas ya comprometidas"], ["Ahorro", "Esfuerzo previo y colchón"], ["Tasación", "Valor de la garantía"]], "explicacion": "El análisis combina las cuatro."},
+        {"tipo": "quiz", "pregunta": "A igualdad de ingresos, ¿qué suele valorarse mejor?", "opciones": ["Un contrato indefinido, por su estabilidad", "Un contrato temporal", "Da igual siempre", "Depende del piso"], "correcta": 0, "explicacion": "La estabilidad reduce el riesgo de que los ingresos caigan."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 2.400 €; cuotas actuales de 100 € y una hipoteca nueva de 700 €. ¿Qué ratio sale, en %? Redondea a un decimal.", "respuesta": 33.3, "tolerancia": 0.1, "unidad": "%", "explicacion": "800 ÷ 2.400 = 33,3 %."},
+        {"tipo": "texto", "md": "## Cómo prepararte\nNo hay trucos: reduce deudas pequeñas, evita impagos, mantén un ahorro regular y reúne documentos (nóminas, contrato, extractos). Revisa tu informe de la CIRBE antes de pedir nada.\nNada de esto garantiza que te concedan el préstamo: la decisión es de cada entidad."},
+        {"tipo": "quiz", "pregunta": "¿Qué acción suele mejorar tu perfil?", "opciones": ["Pedir muchos préstamos pequeños", "Retrasar pagos", "Cancelar deudas pequeñas y mantener un ahorro regular", "Cambiar de trabajo cada mes"], "correcta": 2, "explicacion": "Menos cuotas y un ahorro constante mejoran la capacidad de pago."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo preparar tu solicitud.", "pasos": ["Reúne nóminas, contrato y extractos", "Revisa tu CIRBE", "Calcula tu ratio con la cuota estimada", "Presenta la solicitud con la documentación"], "explicacion": "Documentos, revisión, cuentas y solicitud."},
+        {"tipo": "vf", "afirmacion": "Si ocultas una deuda, la entidad no se entera.", "correcta": false, "explicacion": "Puede consultarla en la CIRBE. Ocultarla solo perjudica tu solicitud."},
+        {"tipo": "texto", "md": "## Compartir préstamo\nSi compras con otra persona, se evalúan los ingresos y las deudas de ambos. Ejemplo inventado: 2.400 € y 1.600 € de ingresos netos suman 4.000 €; con cuotas de 800 € la ratio sería del 20 %.\nRecuerda que, en un préstamo compartido, ambos suelen responder de la deuda."},
+        {"tipo": "huecos", "frase": "Si no aportas la información que pide la entidad, el préstamo no podrá ___.", "opciones": ["concederse", "tasarse", "inscribirse"], "correcta": 0, "explicacion": "Art. 12.3 de la Ley 5/2019."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 16: ¿qué es el LTV?", "opciones": ["Cuota entre ingresos", "Precio entre metros", "Tasación entre notaría", "Préstamo entre valor de tasación"], "correcta": 3, "explicacion": "Qué parte del valor se financia."},
+        {"tipo": "numero", "pregunta": "Dos personas con ingresos netos de 2.400 € y 1.600 €, y cuotas totales de 800 €. ¿Qué ratio sale, en %?", "respuesta": 20, "tolerancia": 0, "unidad": "%", "explicacion": "800 ÷ 4.000 = 20 %."},
+        {"tipo": "vf", "afirmacion": "La entidad debe evaluar tu solvencia antes de concederte un préstamo para vivienda.", "correcta": true, "explicacion": "La Ley 5/2019 exige evaluar la solvencia y que aportes la información necesaria (art. 12)."},
+        {"tipo": "reto", "enunciado": "Haz tu perfil de solvencia con datos ficticios.", "accion": "En una hoja, inventa unos ingresos netos, tres deudas y un ahorro. Calcula la ratio con una cuota de hipoteca de ejemplo y escribe qué dos cosas mejorarías primero. Si tienes menos de 18 años, es un ejercicio: la hipoteca llega cuando cumplas 18. No pongas datos reales sensibles."}
       ]
     },
     {
       "id": "m12-l18",
-      "titulo": "Capital e intereses a lo largo del tiempo",
-      "minutos": 2,
+      "titulo": "Avalistas y avales públicos",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Al principio, casi todo son intereses\nEn el sistema francés, la cuota es constante pero **su composición cambia**.\n\n### Los primeros meses (150.000 €, 3 %, 25 años)\n| Mes | Intereses | Capital | Cuota |\n|---|---|---|---|\n| 1 | 375,00 € | 336,32 € | 711,32 € |\n| 2 | 374,16 € | 337,16 € | 711,32 € |\n\n### Qué significa\n→ En el mes 1, **más de la mitad** de la cuota (el 53 %) son intereses.\n→ Cada mes el capital pendiente baja un poco, los intereses bajan, y **más cuota se va a capital**.\n→ Si **vendes** o **amortizas** pronto, has pagado sobre todo intereses.\n\n### Por qué importa\nAmortizar anticipadamente **al principio** ahorra más intereses que hacerlo al final (lecciones 31 y 32).\n\nCifras calculadas con la fórmula de la lección 16, redondeadas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué en los primeros años de una hipoteca la mayor parte de la cuota son intereses?",
-          "opciones": [
-            "Porque el banco cobra más intereses al principio por contrato",
-            "Porque la cuota sube cada año",
-            "Porque los intereses se calculan sobre el capital pendiente, que al principio es alto",
-            "Porque el capital se paga primero siempre"
-          ],
-          "correcta": 2,
-          "explicacion": "Los intereses son el capital pendiente por el tipo. Al principio el capital pendiente es máximo, así que los intereses pesan más en la cuota."
-        }
+        {"tipo": "texto", "md": "## El avalista\nUn **avalista** (o fiador) es una persona que responde con su patrimonio si tú no pagas. Es un compromiso serio: puede perder dinero o su vivienda.\nSi tienes menos de 18 años, no puedes contratar una hipoteca: esto es teoría para cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "¿Qué es un avalista?", "opciones": ["Quien tasa el piso", "Quien cobra la comisión", "Una persona que responde con su patrimonio si tú no pagas", "El notario"], "correcta": 2, "explicacion": "Responde de la deuda si el titular no paga."},
+        {"tipo": "vf", "afirmacion": "El aval ICO es dinero que te regala el Estado y no tienes que devolver.", "correcta": false, "explicacion": "Es una garantía sobre parte del préstamo. La deuda sigue siendo tuya."},
+        {"tipo": "huecos", "frase": "La adenda del aval público prorroga la formalización hasta el 31 de diciembre de ___.", "opciones": ["2026", "2027", "2030"], "correcta": 1, "explicacion": "La adenda del convenio entre el Ministerio de Vivienda y el ICO la prorroga hasta el 31-12-2027."},
+        {"tipo": "texto", "md": "## El aval público\nEl Estado, con el ICO, avala una parte del préstamo para que la entidad financie más del 80 % habitual a **jóvenes y familias con menores a cargo** que compran su primera vivienda.\nFuente: Resolución de 23-6-2026 de la Subsecretaría (BOE núm. 160 de 2-7-2026, BOE-A-2026-14404), que publica la adenda firmada el 27-5-2026 al convenio del 23-4-2024. Consultada el 09-12-2026."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Avalista", "Persona que responde por tu deuda"], ["Aval ICO", "Garantía pública sobre parte del préstamo"], ["Edad", "35 años como máximo al formalizar"], ["Patrimonio neto", "Límite de 150.000 € según la adenda"]], "explicacion": "Son los requisitos más importantes de la adenda publicada en el BOE."},
+        {"tipo": "quiz", "pregunta": "Según la adenda, ¿qué edad máxima se exige a un joven en el momento de formalizar el préstamo?", "opciones": ["30 años", "25 años", "40 años", "35 años"], "correcta": 3, "explicacion": "No pueden tener más de 35 años. Si compran dos personas, deben cumplirlo ambas."},
+        {"tipo": "numero", "pregunta": "En una compra de dos jóvenes, ¿cuántos de los dos deben cumplir el límite de edad?", "respuesta": 2, "tolerancia": 0, "unidad": "personas", "explicacion": "Ambos."},
+        {"tipo": "texto", "md": "## Otros requisitos\nLa adenda fija además un límite de ingresos (como máximo 7,5 veces el IPREM por adquirente, que concreta la Comisión de Seguimiento) y un patrimonio neto de hasta 150.000 €, con declaración responsable.\nSegún la nota del Gobierno de 23-10-2024, el aval llegaba hasta el 20 % del préstamo (25 % con calificación energética D o superior); confirma las condiciones actuales en el ICO antes de calcular nada."},
+        {"tipo": "quiz", "pregunta": "Con un aval público sobre parte del préstamo, ¿quién sigue debiendo toda la deuda?", "opciones": ["El prestatario", "El Estado", "El notario", "El vendedor"], "correcta": 0, "explicacion": "El aval garantiza a la entidad. Tú sigues devolviendo el préstamo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comprobar si encajas.", "pasos": ["Comprueba tu edad y que sea tu primera vivienda", "Revisa ingresos y patrimonio frente a los límites", "Pregunta a la entidad si participa en la línea", "Compara la oferta con y sin aval"], "explicacion": "Requisitos, límites, entidad y comparación."},
+        {"tipo": "vf", "afirmacion": "Los requisitos y límites del aval pueden cambiar, así que hay que comprobarlos en el ICO y el BOE.", "correcta": true, "explicacion": "Las ayudas cambian con convenios y adendas; por eso se fecha el dato."},
+        {"tipo": "texto", "md": "## Criterio, no consejo\nUn aval puede facilitar el acceso a la primera vivienda, pero no baja la deuda ni la cuota por sí mismo. Más financiación significa más cuota y más intereses (lección 19).\nEste curso explica criterios: la decisión es tuya y de tu situación."},
+        {"tipo": "huecos", "frase": "Si tienes 16 o 17 años, estos avales son ___ por ahora.", "opciones": ["tuyos", "gratuitos", "teoría"], "correcta": 2, "explicacion": "Hasta los 18 no puedes contratar una hipoteca."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 17: ¿dónde figura tu historial de deudas con entidades?", "opciones": ["En el notario", "En la CIRBE", "En el IBI", "En el registro civil"], "correcta": 1, "explicacion": "La CIRBE del Banco de España."},
+        {"tipo": "numero", "pregunta": "Tu patrimonio neto es de 140.000 € y el límite es de 150.000 €. ¿Cuántos euros te faltan para llegar al límite?", "respuesta": 10000, "tolerancia": 0, "unidad": "€", "explicacion": "150.000 − 140.000 = 10.000 €."},
+        {"tipo": "vf", "afirmacion": "Un avalista no corre ningún riesgo.", "correcta": false, "explicacion": "Responde con su patrimonio si el titular no paga."}
       ]
     },
     {
       "id": "m12-l19",
-      "titulo": "Plazo y coste total",
-      "minutos": 2,
+      "titulo": "Ayudas para jóvenes",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Más años, menos cuota, más coste\nMismo préstamo (**150.000 €** al **3 %**), con tres plazos:\n\n| Plazo | Cuota | Intereses totales (aprox.) |\n|---|---|---|\n| 20 años | 832 € | 49.700 € |\n| 25 años | 711 € | 63.400 € |\n| 30 años | 632 € | 77.700 € |\n\n### Qué ves\n→ Pasar de 25 a 30 años **baja la cuota unos 79 €**, pero **sube el coste en unos 14.300 €** de intereses.\n→ Un plazo largo da **más aire** al mes, y cuesta más.\n→ Un plazo corto **ahorra intereses**, pero exige una cuota alta.\n\n### Cómo decidirlo\n→ Elige la cuota que puedas pagar con holgura (lección 27).\n→ Si puedes, **amortiza más adelante** y te quedas con la flexibilidad del plazo largo.\n→ Cuidado con el seguro y los impuestos locales: **suman al mes**.\n\nTipos constantes y sin comisiones."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Pasar de 25 a 30 años en el ejemplo, ¿qué efecto tiene?",
-          "opciones": [
-            "Baja la cuota y también los intereses",
-            "Sube la cuota y baja el coste",
-            "No cambia nada",
-            "Baja la cuota, pero sube el total de intereses"
-          ],
-          "correcta": 3,
-          "explicacion": "Con más plazo, cada cuota es menor, pero pagas intereses durante más tiempo: en el ejemplo, unos 14.300 € más."
-        }
+        {"tipo": "texto", "md": "## Las ayudas no se improvisan\nHay ayudas estatales (como el aval público de la lección 18), ayudas de tu comunidad (reducciones de impuestos de la compra, subvenciones) y información fiscal de la AEAT. Cambian con los años.\nPor eso se comprueban en **fuentes oficiales** y con fecha: ICO, BOE, la hacienda de tu comunidad y la AEAT."},
+        {"tipo": "quiz", "pregunta": "¿Dónde compruebas las ayudas vigentes para comprar vivienda?", "opciones": ["En un anuncio de redes", "Con alguien que dice tramitártelas por una tarifa", "En un foro", "En fuentes oficiales: ICO, BOE, tu comunidad y la AEAT"], "correcta": 3, "explicacion": "Las ayudas oficiales se consultan en organismos oficiales. Quien cobra por «conseguírtelas» es una señal de alerta (módulo 5)."},
+        {"tipo": "vf", "afirmacion": "Las ayudas, sus requisitos y sus plazos cambian, así que hay que fecharlos.", "correcta": true, "explicacion": "La adenda del aval, por ejemplo, prorrogó el plazo hasta el 31-12-2027."},
+        {"tipo": "huecos", "frase": "El aval público permite que la entidad financie ___ del 80 % habitual.", "opciones": ["más", "menos", "lo mismo que"], "correcta": 0, "explicacion": "Según la nota del Gobierno de 23-10-2024, el préstamo podía llegar hasta el 100 % de la tasación o del precio, con condiciones; confirma las condiciones actuales en el ICO."},
+        {"tipo": "texto", "md": "## Ejemplo con números\nPiso de 200.000 €. Con una financiación del 80 %, el préstamo sería de 160.000 €. Si una ayuda permitiera financiar el 100 %, sería de 200.000 €, pero los impuestos y gastos de la compra no desaparecen.\nCuota al 3 % a 25 años (redondeada): 160.000 € son unos **759 €** al mes y 200.000 € son unos **948 €**."},
+        {"tipo": "parejas", "enunciado": "Une cada organismo con su papel.", "pares": [["ICO", "Gestiona los avales públicos"], ["BOE", "Publica convenios y normas"], ["Hacienda de tu comunidad", "Reducciones del ITP y ayudas autonómicas"], ["AEAT", "Información fiscal estatal"]], "explicacion": "Cada fuente cubre una parte de las ayudas."},
+        {"tipo": "quiz", "pregunta": "Si una ayuda permite financiar el 100 % de un piso de 200.000 €, ¿cuánto sería el préstamo?", "opciones": ["160.000 €", "180.000 €", "200.000 €", "100.000 €"], "correcta": 2, "explicacion": "El 100 % de 200.000 € son 200.000 €."},
+        {"tipo": "numero", "pregunta": "La cuota de 160.000 € es de unos 759 € y la de 200.000 € de unos 948 € (3 %, 25 años). ¿Cuántos euros más al mes es financiar 200.000 €?", "respuesta": 189, "tolerancia": 0, "unidad": "€", "explicacion": "948 − 759 = 189 €."},
+        {"tipo": "texto", "md": "## Ojo con lo que parece gratis\nMás financiación significa más cuota y más intereses durante años. Una ayuda abre la puerta; no baja la deuda.\nAntes de decidir, calcula la cuota con y sin ayuda y comprueba que cabe en tu techo (lección 2)."},
+        {"tipo": "quiz", "pregunta": "¿Por qué hay que tener cuidado al financiar más del 80 %?", "opciones": ["Baja la cuota", "Sube la cuota y la deuda total", "Desaparece el IBI", "No cambia nada"], "correcta": 1, "explicacion": "Pides más dinero: más cuota, más intereses y más deuda."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo evaluar una ayuda.", "pasos": ["Comprueba requisitos de edad e ingresos", "Mira las ayudas de tu comunidad", "Pide a la entidad la oferta con y sin ayuda", "Calcula cuota y ahorro previo con cada escenario"], "explicacion": "Requisitos, ayudas, oferta y cuentas."},
+        {"tipo": "vf", "afirmacion": "Si alguien te cobra por conseguirte una ayuda oficial, es un trámite normal.", "correcta": false, "explicacion": "Las ayudas oficiales se solicitan por canales oficiales. Cobrar por «conseguirlas» es una señal de fraude."},
+        {"tipo": "texto", "md": "## Si tienes menos de 18 años\nTodo esto es planificación: cuando cumplas 18 podrás contratar una hipoteca y entonces comprobarás qué hay vigente. Mientras tanto, ahorra y aprende a calcular.\nCurso educativo: sin recomendación de productos ni de entidades."},
+        {"tipo": "huecos", "frase": "Una ayuda no es un regalo: sigues debiendo el ___.", "opciones": ["IBI", "préstamo", "alquiler"], "correcta": 1, "explicacion": "El aval garantiza parte del préstamo, pero la deuda es tuya."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 18: ¿qué es un avalista?", "opciones": ["Alguien que responde de la deuda si tú no pagas", "El tasador", "El notario", "El banco"], "correcta": 0, "explicacion": "Responde con su patrimonio."},
+        {"tipo": "numero", "pregunta": "Si ahorras 6.000 € al año, ¿cuántos años necesitas para juntar 30.000 €?", "respuesta": 5, "tolerancia": 0, "unidad": "años", "explicacion": "30.000 ÷ 6.000 = 5 años."},
+        {"tipo": "vf", "afirmacion": "El aval público garantiza parte del préstamo a la entidad: tú sigues devolviendo toda la deuda.", "correcta": true, "explicacion": "Es una garantía, no una condonación."}
       ]
     },
     {
       "id": "m12-l20",
-      "titulo": "Vinculaciones y bonificaciones",
-      "minutos": 2,
+      "titulo": "Amortización anticipada",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un tipo más bajo a cambio de algo\nMuchas ofertas ofrecen un **tipo más bajo si contratas otros productos**: nómina domiciliada, seguro de hogar o de vida, tarjeta, plan de pensiones.\n\n### Qué dice la ley (en general)\nLa ley prohíbe la venta vinculada, salvo excepciones (art. 17.1). El banco puede exigir una póliza que garantice el préstamo y un seguro de daños del inmueble, pero tiene que aceptar pólizas alternativas equivalentes (art. 17.3). Las ventas combinadas están permitidas si los productos también se ofrecen por separado y con información (art. 17.6-7).\n\n### Cómo valorarlo\n1. Pide el tipo **con** y **sin** bonificaciones.\n2. Suma el **coste anual** de esos productos.\n3. Compara con lo que **ahorras** en cuota.\n4. Mira **cuánto duran** y qué pasa si dejas de cumplirlas.\n\n### Ejemplo\nSi una bonificación te rebaja 0,5 puntos en un préstamo de 150.000 € (unos 40 € al mes) y los productos cuestan 600 € al año (50 € al mes), **no compensa**.\n\nCifras de ejemplo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un banco bonifica 0,5 puntos del tipo si contratas productos que cuestan más de lo que ahorras en cuota. ¿Qué te conviene?",
-          "opciones": [
-            "Aceptar siempre, porque el tipo es más bajo",
-            "Comparar el ahorro en cuota con el coste anual de esos productos, y valorarlo",
-            "No mirar los productos, solo el tipo",
-            "Contratar todo lo que ofrezcan"
-          ],
-          "correcta": 1,
-          "explicacion": "Una bonificación solo compensa si lo que ahorras supera lo que pagas por los productos y durante el tiempo que los mantengas."
-        }
+        {"tipo": "texto", "md": "## Devolver antes\n**Amortizar anticipadamente** es devolver capital antes de lo previsto. Puede ser **total** (cancelas) o **parcial**. La ley reconoce el derecho a reembolsar antes del plazo (art. 23.1 de la Ley 5/2019), con los topes de comisión de la lección 15.\nEn la amortización parcial, lo habitual es poder elegir entre **reducir la cuota** o **reducir el plazo**."},
+        {"tipo": "quiz", "pregunta": "¿Qué es amortizar anticipadamente?", "opciones": ["Devolver capital antes de lo previsto", "Cambiar de banco", "Subir el tipo", "Pedir otra hipoteca"], "correcta": 0, "explicacion": "Pagar capital por encima de las cuotas pactadas."},
+        {"tipo": "vf", "afirmacion": "El art. 23.1 reconoce el derecho a reembolsar anticipadamente, total o parcialmente.", "correcta": true, "explicacion": "El prestatario puede reembolsar antes del plazo, con los topes de comisión del propio art. 23."},
+        {"tipo": "huecos", "frase": "Al amortizar parcialmente puedes reducir la cuota o reducir el ___.", "opciones": ["tipo", "IBI", "plazo"], "correcta": 2, "explicacion": "Cuota menor con el mismo plazo, o mismo pago con menos años."},
+        {"tipo": "texto", "md": "## Dos caminos\nEjemplo con 100.000 € al 3 % a 25 años (cuota de 474,21 €). Tras la primera cuota debes 99.775,79 €. Si amortizas 10.000 € de golpe:\n→ **Reducir cuota**: te quedan 89.775,79 € y 299 meses; la cuota baja a unos **427 €**.\n→ **Reducir plazo**: mantienes 474 € y terminas antes, con menos intereses en total."},
+        {"tipo": "parejas", "enunciado": "Une cada opción con su efecto.", "pares": [["Reducir cuota", "Mismo plazo y pago mensual menor"], ["Reducir plazo", "Misma cuota y menos años"], ["Amortización total", "Cancelas el préstamo"], ["Amortización parcial", "Devuelves una parte del capital"]], "explicacion": "Son las cuatro piezas de cualquier amortización."},
+        {"tipo": "quiz", "pregunta": "Quieres pagar menos cada mes. ¿Qué opción eliges al amortizar?", "opciones": ["Reducir plazo", "Reducir cuota", "Subir el plazo", "Cambiar de tasación"], "correcta": 1, "explicacion": "Reducir la cuota baja el pago mensual."},
+        {"tipo": "numero", "pregunta": "Amortizas 10.000 € y la comisión máxima es del 0,25 %. ¿Cuántos euros de comisión son?", "respuesta": 25, "tolerancia": 0, "unidad": "€", "explicacion": "10.000 x 0,0025 = 25 €."},
+        {"tipo": "texto", "md": "## Antes de amortizar\nPrimero el colchón (módulo 4): no lo vacíes para amortizar. Luego, las deudas más caras (módulo 8). Después, compara la comisión con los intereses que te ahorras.\nCuanto antes amortizas, más intereses ahorras: los primeros años la cuota es sobre todo interés (lección 10)."},
+        {"tipo": "quiz", "pregunta": "Quieres ahorrar el máximo de intereses y puedes mantener la misma cuota. ¿Qué eliges?", "opciones": ["Reducir cuota", "Nada", "Subir el tipo", "Reducir plazo"], "correcta": 3, "explicacion": "Mantener la cuota y acortar el plazo es lo que más intereses ahorra."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decidir una amortización.", "pasos": ["Revisa tu colchón y las deudas más caras", "Mira la comisión máxima de tu tipo", "Decide cuánto amortizas", "Elige reducir cuota o plazo y pídelo por escrito"], "explicacion": "Primero seguridad, luego coste y al final la forma."},
+        {"tipo": "vf", "afirmacion": "Siempre conviene amortizar antes de tener fondo de emergencia.", "correcta": false, "explicacion": "Sin colchón, un imprevisto te obliga a endeudarte otra vez."},
+        {"tipo": "texto", "md": "## Un recordatorio fiscal y legal\nAmortizar no es obligatorio. Es una decisión entre tus ahorros y tus intereses. Fuente: Ley 5/2019, art. 23 (BOE consolidado, consultado el 09-12-2026).\nSi tienes menos de 18 años, es teoría: la hipoteca llega cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Antes de amortizar, mantén tu ___ de emergencia.", "opciones": ["fondo", "bono", "depósito"], "correcta": 0, "explicacion": "El colchón es lo primero."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 19: ¿dónde se comprueban las ayudas vigentes?", "opciones": ["En redes sociales", "En un intermediario que cobra", "En fuentes oficiales como el ICO, el BOE y tu comunidad", "En un chat"], "correcta": 2, "explicacion": "Las fuentes oficiales y con fecha."},
+        {"tipo": "numero", "pregunta": "La cuota baja a un 90 % de 474 € al amortizar 10.000 € y reducir cuota. ¿Cuántos euros son, aproximadamente?", "respuesta": 427, "tolerancia": 1, "unidad": "€", "explicacion": "474 x 0,90 = 426,6, es decir, unos 427 €."},
+        {"tipo": "vf", "afirmacion": "Amortizar al principio ahorra más intereses que hacerlo al final.", "correcta": true, "explicacion": "Al principio la deuda es mayor y, por tanto, los intereses también."}
       ]
     },
     {
       "id": "m12-l21",
-      "titulo": "Cómo comparar ofertas",
-      "minutos": 2,
+      "titulo": "Subrogación y novación",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 28,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Compara lo comparable\nUna buena comparación mira **el conjunto**, no el titular.\n\n### Checklist\n→ **Tipo**: fijo, variable o mixto, y su duración.\n→ **TIN y TAE**, con y sin bonificaciones.\n→ **Diferencial** e índice de referencia (variables).\n→ **Plazo** y cuota mensual.\n→ **Comisiones**: apertura, amortización anticipada, subrogación.\n→ **Vinculaciones**: qué piden, cuánto cuestan, cuánto duran.\n→ **Gastos que asumes tú**: normalmente solo la tasación.\n\n### Hazlo con calma\n→ Pide la **FEIN** a cada entidad: es un documento **homogéneo**, hecho para comparar.\n→ Pregunta si la oferta es **vinculante** y cuánto tiempo vale.\n→ Apunta todo en una **tabla** (lección siguiente).\n\n### Un consejo\nNo te cases con la primera. **Pide varias ofertas** y negocia. Este módulo no nombra ninguna entidad: la decisión es tuya."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué documento está pensado para comparar de forma homogénea las ofertas de hipoteca?",
-          "opciones": [
-            "La FEIN (Ficha Europea de Información Normalizada)",
-            "El anuncio publicitario",
-            "El recibo de la luz",
-            "El contrato de compraventa"
-          ],
-          "correcta": 0,
-          "explicacion": "La FEIN tiene un formato común por ley y sirve para comparar ofertas de distintas entidades en las mismas condiciones."
-        }
+        {"tipo": "texto", "md": "## Dos formas de cambiar tu hipoteca\n→ **Subrogación**: pasas tu préstamo a otra entidad que te ofrece mejores condiciones; la nueva ocupa el lugar de la antigua.\n→ **Novación**: cambias condiciones (tipo, plazo) con tu mismo banco.\nSe regulan en la Ley 2/1994, cuyo art. 2 fue modificado por la disposición final 3.ª de la Ley 5/2019 (BOE consolidado, consultado el 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué es subrogar una hipoteca?", "opciones": ["Pagarla antes", "Cambiar de piso", "Pasarla a otra entidad en mejores condiciones", "Pedir una segunda"], "correcta": 2, "explicacion": "La nueva entidad sustituye a la actual en tu préstamo."},
+        {"tipo": "vf", "afirmacion": "En una novación cambias de entidad.", "correcta": false, "explicacion": "La novación cambia condiciones con la misma entidad."},
+        {"tipo": "huecos", "frase": "En la ___ cambias condiciones con tu mismo banco.", "opciones": ["subrogación", "novación", "tasación"], "correcta": 1, "explicacion": "Es una novación modificativa del préstamo."},
+        {"tipo": "texto", "md": "## Cómo va\nLa nueva entidad te presenta una **oferta vinculante** y se notifica a la actual. La entidad actual puede ofrecerte mejorar sus condiciones y debe emitir un certificado de la deuda; los plazos concretos figuran en el art. 2 de la Ley 2/1994.\nSi no mejora, se formaliza la subrogación ante notario."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Subrogación", "Cambio de entidad"], ["Novación", "Cambio de condiciones con la misma entidad"], ["Oferta vinculante", "La que presenta la nueva entidad"], ["Certificado de deuda", "Lo emite la entidad actual"]], "explicacion": "Piezas del proceso de cambio."},
+        {"tipo": "quiz", "pregunta": "¿Qué conviene calcular antes de cambiar de hipoteca?", "opciones": ["Solo la cuota nueva", "El ahorro total frente a los costes del cambio", "El color del contrato", "El IBI"], "correcta": 1, "explicacion": "Hay que restar los costes del ahorro que consigues."},
+        {"tipo": "numero", "pregunta": "Ahorras 40 € al mes durante 60 meses y el cambio cuesta 1.500 €. ¿Cuál es el saldo?", "respuesta": 900, "tolerancia": 0, "unidad": "€", "explicacion": "40 x 60 = 2.400; 2.400 − 1.500 = 900 €."},
+        {"tipo": "texto", "md": "## Cuándo tiene sentido\nCuando quedan muchos años, la diferencia es clara y los costes (comisiones y gastos) son menores que el ahorro. Mira también la TAE y las vinculaciones de la oferta nueva.\nTen en cuenta que al cambiar vuelve a pesar más el interés en las primeras cuotas (lección 10). Sin recomendación de entidades."},
+        {"tipo": "quiz", "pregunta": "Tras la oferta vinculante de otra entidad, tu banco te mejora las condiciones. ¿Qué puedes hacer?", "opciones": ["Nada", "Está prohibido", "Irte igualmente", "Quedarte con tu banco si te interesa, con una novación"], "correcta": 3, "explicacion": "Puedes comparar y decidir. Si te quedas, se hace una novación con las nuevas condiciones."},
+        {"tipo": "ordenar", "enunciado": "Ordena la subrogación.", "pasos": ["Pide una oferta vinculante a otra entidad", "Se notifica a tu entidad actual", "Tu entidad puede ofrecerte mejorar (novación)", "Si no, se formaliza la subrogación ante notario"], "explicacion": "Oferta, notificación, posible mejora y firma."},
+        {"tipo": "vf", "afirmacion": "Un cambio de hipoteca puede suponer costes que hay que restar del ahorro.", "correcta": true, "explicacion": "Hay comisiones y gastos que debes contar."},
+        {"tipo": "texto", "md": "## Qué hacer con la información\nGuarda la FEIN de cada oferta, compara las TAE y los costes y haz la cuenta total. La decisión depende de tu caso: este curso no recomienda ninguna entidad ni producto.\nSi tienes menos de 18 años, es teoría; contratar una hipoteca llega a los 18."},
+        {"tipo": "huecos", "frase": "El ahorro del cambio debe superar sus ___.", "opciones": ["ingresos", "intereses", "costes"], "correcta": 2, "explicacion": "Si los costes superan el ahorro, no compensa."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 20: ¿qué opción baja la cuota al amortizar?", "opciones": ["Reducir cuota", "Reducir plazo", "Subir el tipo", "Ninguna"], "correcta": 0, "explicacion": "Reducir cuota baja el pago mensual."},
+        {"tipo": "numero", "pregunta": "Una comisión máxima del 0,25 % sobre 80.000 € de capital reembolsado. ¿Cuántos euros son?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "80.000 x 0,0025 = 200 €."},
+        {"tipo": "vf", "afirmacion": "Cambiar de banco siempre sale gratis.", "correcta": false, "explicacion": "Puede haber comisiones y gastos. Hay que contarlos."}
       ]
     },
     {
       "id": "m12-l22",
-      "titulo": "Práctica: dos ofertas ficticias",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 45,
+      "titulo": "Impago, ejecución y dación",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Oferta A y oferta B (ficticias)\nPréstamo de **150.000 €** a **25 años**.\n\n| | Oferta A | Oferta B |\n|---|---|---|\n| Tipo | Fijo 3,2 % | Fijo 2,8 % con bonificación |\n| Bonificación | Ninguna | Nómina, seguro hogar y de vida |\n| Coste anual de los productos | 0 € | 540 € |\n| Cuota | unos 727 € | unos 696 € |\n\n### Cuentas (a mano)\n→ Diferencia de cuota: 727 − 696 = **31 € al mes**, **372 € al año**.\n→ Pero la oferta B cuesta **540 € al año** en productos.\n→ Neto: **−168 € al año** en contra de la oferta B.\n\n### Qué te llevas\nLa oferta con el tipo más bajo **no es siempre la más barata**. Hay que mirar el coste total anual y las condiciones de mantenerla.\n\n### Si ya quieres nómina y seguro\nPuede salirte mejor, pero porque **ya los necesitas**, no por la bonificación.\n\nDatos inventados para practicar."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "cuota-hipoteca"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el ejemplo, ¿cuál es el resultado neto anual de elegir la oferta B?",
-          "opciones": [
-            "Ahorras 372 € al año",
-            "Ahorras 540 € al año",
-            "Es igual de cara",
-            "Sale unos 168 € al año peor que la oferta A"
-          ],
-          "correcta": 3,
-          "explicacion": "Ahorras 372 € al año en cuota, pero pagas 540 € en productos: el neto es −168 €, salvo que esos productos ya los quisieras."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tu tabla comparativa.",
-          "accion": "Inventa dos ofertas con tipos y productos distintos, calcula la diferencia de cuota anual con la calculadora y réstale el coste de los productos."
-        }
+        {"tipo": "texto", "md": "## Si no puedes pagar\nLo primero: **habla con la entidad antes del primer impago**. Hay opciones de reestructuración y suelen valorarse mejor si avisas pronto. Ignorar las cartas es lo peor que puedes hacer.\nEsta lección es información general: no sustituye a un abogado ni a los servicios sociales de tu comunidad."},
+        {"tipo": "quiz", "pregunta": "Prevés que no podrás pagar un par de cuotas. ¿Qué es lo más sensato?", "opciones": ["Esperar", "Hablar pronto con la entidad y buscar opciones", "Ignorar las cartas", "Dejar de contestar"], "correcta": 1, "explicacion": "Avisar antes abre más opciones."},
+        {"tipo": "vf", "afirmacion": "El interés de demora de un préstamo para vivienda es el remuneratorio más tres puntos (art. 25 de la Ley 5/2019).", "correcta": true, "explicacion": "Se aplica sobre el capital vencido."},
+        {"tipo": "huecos", "frase": "El vencimiento anticipado exige que la entidad ___ el pago y te dé al menos un mes.", "opciones": ["requiera", "ignore", "tase"], "correcta": 0, "explicacion": "El art. 24 exige requerimiento previo y al menos un mes para pagar."},
+        {"tipo": "texto", "md": "## Vencimiento anticipado (art. 24)\nLa entidad solo puede reclamar toda la deuda si hay impago y se alcanzan estos umbrales: en la **primera mitad** del plazo, el **3 %** del capital concedido (12 cuotas impagadas); en la **segunda mitad**, el **7 %** (15 cuotas).\nAdemás, debe requerirte el pago y darte al menos un mes. Fuente: Ley 5/2019, art. 24 (BOE consolidado, consultado el 09-12-2026)."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Mora", "Retraso en el pago"], ["Vencimiento anticipado", "La entidad reclama toda la deuda"], ["Interés de demora", "Remuneratorio más tres puntos"], ["Dación en pago", "Entregar la vivienda para saldar la deuda"]], "explicacion": "Son los términos que más aparecen en un impago."},
+        {"tipo": "quiz", "pregunta": "Estás en la primera mitad del plazo. ¿Cuándo puede darse el vencimiento anticipado?", "opciones": ["Con una cuota impagada", "Con tres meses de retraso", "Si el impago alcanza el 3 % del capital o 12 cuotas", "Nunca"], "correcta": 2, "explicacion": "Es el umbral del art. 24 para la primera mitad."},
+        {"tipo": "numero", "pregunta": "Capital concedido de 100.000 €. ¿Cuántos euros es el 3 % del capital?", "respuesta": 3000, "tolerancia": 0, "unidad": "€", "explicacion": "100.000 x 0,03 = 3.000 €."},
+        {"tipo": "texto", "md": "## Ejecución y dación\nSi no se resuelve, la entidad puede acudir a la **ejecución**: la venta forzosa de la vivienda. La **dación en pago** (entregar la vivienda para saldar la deuda) no es automática: depende de lo que se haya pactado y de las medidas de protección que prevea la norma.\nInfórmate en el Portal del Cliente Bancario del Banco de España y consulta a un profesional antes de decidir."},
+        {"tipo": "quiz", "pregunta": "En la segunda mitad del plazo, ¿qué umbral marca el art. 24?", "opciones": ["El 7 % del capital o 15 cuotas", "El 3 % del capital", "Una cuota", "El 50 %"], "correcta": 0, "explicacion": "El 7 % del capital concedido, equivalente a quince cuotas."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo actuar ante dificultades.", "pasos": ["Avisas a la entidad de tu situación", "Pides alternativas por escrito", "Si hay impago, la entidad te requiere el pago", "Si no se paga tras el plazo, puede reclamar la deuda"], "explicacion": "Avisar y pedir alternativas va antes del requerimiento."},
+        {"tipo": "vf", "afirmacion": "La dación en pago es automática en todas las hipotecas.", "correcta": false, "explicacion": "Depende de lo pactado y de las medidas de protección aplicables."},
+        {"tipo": "texto", "md": "## Prevención\nLa mejor defensa es un colchón de varios meses de cuotas, una ratio prudente y un tipo que aguante un escenario peor (lección 8). Revisa tu FEIN y tu contrato para saber qué pasa si fallas.\nSi tienes menos de 18 años, es teoría: tu primera hipoteca llegará cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Para evitar la mora, habla con la entidad antes del ___ impago.", "opciones": ["tercer", "primer", "último"], "correcta": 1, "explicacion": "Cuanto antes avises, más opciones tendrás."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 21: ¿qué es la novación?", "opciones": ["Cambio de entidad", "Pagar antes", "Un impuesto", "Cambio de condiciones con la misma entidad"], "correcta": 3, "explicacion": "La novación modifica condiciones con la misma entidad."},
+        {"tipo": "numero", "pregunta": "Si se impagan 15 cuotas de 700 €, ¿cuántos euros suman las cuotas impagadas?", "respuesta": 10500, "tolerancia": 0, "unidad": "€", "explicacion": "15 x 700 = 10.500 €."},
+        {"tipo": "vf", "afirmacion": "Antes de los 18 años estos contenidos son teoría: tu primera hipoteca llegará cuando cumplas 18.", "correcta": true, "explicacion": "Hasta entonces, aprendes a prevenir y a calcular."}
       ]
     },
     {
       "id": "m12-l23",
-      "titulo": "La FEIN: la ficha que debes leer",
-      "minutos": 2,
+      "titulo": "Segunda mano: nota simple y cargas",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué es\nLa **FEIN** (Ficha Europea de Información Normalizada) es el documento donde la entidad te entrega **por escrito las condiciones financieras** de la hipoteca. Es **obligatoria** por la Ley 5/2019.\n\n### Qué incluye, entre otras cosas\n→ Importe, plazo, **tipo de interés** (TIN) y **TAE**.\n→ **Cuota** inicial y cómo cambia en las variables.\n→ **Comisiones** (apertura, amortización anticipada, subrogación).\n→ **Gastos** que paga cada parte.\n→ **Vinculaciones** y bonificaciones.\n→ Un **ejemplo de escenarios** de subidas de tipos en las variables.\n\n### Cómo usarla\n→ Léela **entera**, no solo la primera página.\n→ **Subraya** lo que no entiendas y pregunta.\n→ Compárala con la de otra entidad.\n\n### Importante\nUna **oferta vinculante** tiene un plazo de vigencia. Anota cuántos días tienes para decidir.\n\nLa FEIN obliga a la entidad durante un plazo mínimo de diez días (art. 14.1.a; el modelo está en el Anexo I de la ley).\n\nFuente: Ley 5/2019, art. 14 (BOE-A-2019-3814)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Para qué sirve la FEIN?",
-          "opciones": [
-            "Para pagar los gastos de notaría",
-            "Para sustituir a la escritura",
-            "Para recoger por escrito las condiciones financieras de la hipoteca de forma homogénea",
-            "Para demostrar tus ingresos al banco"
-          ],
-          "correcta": 2,
-          "explicacion": "La FEIN es la ficha informativa con las condiciones financieras de la oferta. No es el contrato ni un trámite de pago."
-        }
+        {"tipo": "texto", "md": "## Antes de pagar una señal\nEn una vivienda de segunda mano, comprueba **quién es el titular** y **qué cargas tiene**. Para eso se pide la **nota simple** al Registro de la Propiedad: un informe con el titular, la descripción y las cargas del inmueble.\nUna **carga** es una hipoteca previa, un embargo u otra limitación sobre la vivienda."},
+        {"tipo": "quiz", "pregunta": "¿Qué información te da la nota simple?", "opciones": ["Cuánto cobra el dueño", "El valor de tasación", "El tipo de tu hipoteca", "Titular, descripción y cargas del inmueble"], "correcta": 3, "explicacion": "Informa de quién es el titular y de las cargas registradas."},
+        {"tipo": "vf", "afirmacion": "La nota simple se pide al Registro de la Propiedad.", "correcta": true, "explicacion": "Es el registro que recoge la titularidad y las cargas."},
+        {"tipo": "huecos", "frase": "Una hipoteca anterior o un embargo son ___ del inmueble.", "opciones": ["ingresos", "impuestos", "cargas"], "correcta": 2, "explicacion": "Las cargas limitan o afectan a la vivienda."},
+        {"tipo": "texto", "md": "## Qué revisar\n→ Nota simple: titular y cargas.\n→ Certificado de la comunidad: si hay deudas pendientes.\n→ Recibos del IBI al día.\nSi hay una hipoteca previa, que se cancele con el dinero de la venta o antes de firmar. Pide siempre que quede por escrito."},
+        {"tipo": "parejas", "enunciado": "Une cada documento con su utilidad.", "pares": [["Nota simple", "Informe del Registro de la Propiedad"], ["Carga", "Hipoteca, embargo u otra limitación"], ["Certificado de comunidad", "Indica si hay deudas pendientes"], ["Escritura", "Título de propiedad"]], "explicacion": "Son documentos para comprar sin sorpresas."},
+        {"tipo": "quiz", "pregunta": "Antes de pagar una señal por un piso de segunda mano, ¿qué compruebas?", "opciones": ["El titular y las cargas con la nota simple", "Solo el precio", "Solo las fotos", "El color"], "correcta": 0, "explicacion": "Titular y cargas son lo primero."},
+        {"tipo": "numero", "pregunta": "Piso de 180.000 € con una hipoteca anterior de 40.000 € pendiente. Si el vendedor la cancela con el dinero de la venta, ¿cuánto le queda antes de gastos?", "respuesta": 140000, "tolerancia": 0, "unidad": "€", "explicacion": "180.000 − 40.000 = 140.000 €."},
+        {"tipo": "texto", "md": "## Si aparece algo raro\nSi en la nota simple hay un embargo, un titular distinto al que te vende u otra carga inesperada, **para**. Pide explicaciones por escrito y consulta con un profesional (abogado o gestor) antes de entregar dinero.\nUna señal pagada a la ligera puede perderse."},
+        {"tipo": "quiz", "pregunta": "En la nota simple aparece un embargo. ¿Qué haces?", "opciones": ["Firmas igualmente", "Lo ignoras", "Pides explicaciones y consultas con un profesional antes de seguir", "Pagas la señal"], "correcta": 2, "explicacion": "Un embargo condiciona la compra. No avances sin entenderlo."},
+        {"tipo": "ordenar", "enunciado": "Ordena la comprobación previa.", "pasos": ["Pides la nota simple", "Compruebas titular y cargas", "Pides certificado de comunidad y recibos de IBI", "Solo entonces negocias señal y firma"], "explicacion": "Primero comprobar, después comprometerte."},
+        {"tipo": "vf", "afirmacion": "Si el vendedor dice que no hay cargas, no hace falta comprobarlo.", "correcta": false, "explicacion": "Se comprueba siempre con la nota simple."},
+        {"tipo": "texto", "md": "## Resumen de la lección\nSegunda mano: nota simple, comunidad e IBI. Después, impuesto (ITP en la compra de segunda mano) y gastos (lección 4).\nSi tienes menos de 18 años, es teoría: todo esto lo harás cuando cumplas 18 y compres."},
+        {"tipo": "huecos", "frase": "El registro informa de los datos del inmueble mediante la nota ___.", "opciones": ["simple", "fiscal", "cara"], "correcta": 0, "explicacion": "Se llama nota simple."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 22: ¿cuál es el máximo del interés de demora del art. 25?", "opciones": ["Remuneratorio más 10 puntos", "Remuneratorio más tres puntos", "El doble", "Libre"], "correcta": 1, "explicacion": "El remuneratorio más tres puntos porcentuales."},
+        {"tipo": "numero", "pregunta": "La comunidad tiene una deuda pendiente de 300 € y hay un recibo de IBI de 250 € sin pagar. ¿Cuánto suman?", "respuesta": 550, "tolerancia": 0, "unidad": "€", "explicacion": "300 + 250 = 550 €. Aclara quién los paga antes de firmar."},
+        {"tipo": "vf", "afirmacion": "Una señal pagada sin comprobar las cargas puede costarte dinero.", "correcta": true, "explicacion": "Si luego surge una carga, recuperarla puede ser difícil."}
       ]
     },
     {
       "id": "m12-l24",
-      "titulo": "La FiAE: las advertencias",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 24,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un documento de avisos\nLa **FiAE** (Ficha de Advertencias Estandarizadas) es otro documento obligatorio que acompaña a la FEIN. Resume los **riesgos y cláusulas más relevantes** del préstamo en un formato común.\n\n### Qué avisa\nSegún el art. 14.1.b de la Ley 5/2019, incluye, entre otras cosas:\n→ Los **índices oficiales de referencia** del tipo de interés.\n→ Los **límites mínimos** del tipo de interés.\n→ El **vencimiento anticipado por impago** y sus gastos.\n→ El **reparto de gastos** entre las partes.\n→ Los **préstamos en moneda extranjera**.\n\n### Cómo leerla\nLéela con **lápiz**: es la lista de cosas que, si salen mal, te cuestan dinero.\n\n### Regla útil\nSi algo de la FEIN o la FiAE **no te cuadra con lo que te dijeron de palabra**, exige que te lo aclaren **por escrito**."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué recoge, en general, la FiAE?",
-          "opciones": [
-            "Una lista de ofertas de otros bancos",
-            "Los riesgos y cláusulas más relevantes del préstamo, en formato estandarizado",
-            "El tipo de interés de mercado",
-            "Tus datos fiscales"
-          ],
-          "correcta": 1,
-          "explicacion": "La FiAE destaca los riesgos y cláusulas importantes, como el vencimiento anticipado por impago o los límites mínimos del tipo, para que los veas antes de firmar."
-        }
-      ]
-    },
-    {
-      "id": "m12-l25",
-      "titulo": "El notario y el acta de transparencia",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El control previo\nAntes de firmar la hipoteca, la **Ley 5/2019** exige un trámite ante notario para comprobar que **entiendes lo que firmas**.\n\n### Cómo funciona, en general\n1. La entidad te entrega la **FEIN, la FiAE y el borrador del contrato** con **al menos 10 días naturales** de antelación a la firma (art. 14.1). El acta notarial, con su test, está en el art. 15; tienes que comparecer ante el notario como tarde el día anterior a la escritura (art. 15.3).\n2. Tú puedes **consultar al notario** y pedir el borrador, sin coste.\n3. El notario te explica el contenido y puede hacerte **preguntas** (un test) para comprobar que has entendido lo esencial.\n4. El notario **levanta acta** (acta de transparencia) y la **firma** del préstamo es posterior.\n\n### Para qué sirve\nPara que no firmes **algo que no has visto** ni entendido. Es un derecho.\n\n### Qué debes llevar\n→ Tu **documento de identidad**.\n→ La **FEIN, la FiAE y el borrador** leídos y subrayados.\n→ Las **dudas** anotadas.\n\nFuente: Ley 5/2019, arts. 14 y 15 (BOE-A-2019-3814)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Para qué sirve el acta notarial previa a la firma?",
-          "opciones": [
-            "Para dejar constancia de que has recibido la documentación y comprendes sus riesgos",
-            "Para que el notario negocie el tipo de interés",
-            "Para sustituir a la tasación",
-            "Para cobrar menos impuestos"
-          ],
-          "correcta": 0,
-          "explicacion": "El acta documenta que has tenido la información, el tiempo y las explicaciones necesarias antes de firmar. No negocia el tipo."
-        }
-      ]
-    },
-    {
-      "id": "m12-l26",
-      "titulo": "Caso: Lucía y la firma",
-      "minutos": 3,
-      "tipo": "caso",
-      "xp": 35,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El caso\nLucía recibe la FEIN el lunes y el borrador del contrato **ese mismo día**. El banco le insiste: «Firma esta semana, que la oferta caduca». Lucía no ha leído la FiAE.\n\n### Qué hace bien\n→ **No firma bajo presión**: pide los documentos con tiempo.\n→ Lee la FiAE y **subraya** tres cosas: el interés de demora, una vinculación con seguro de vida y la comisión por amortizar.\n→ Va al **notario** a preguntar antes del día de la firma.\n→ Pide que la vinculación y la comisión estén **por escrito** y compara con otra oferta.\n\n### Qué aprendes\n→ La **prisa** es un riesgo.\n→ Tienes **derecho** a tiempo y a explicaciones.\n→ Los **documentos por escrito** valen más que las promesas verbales.\n\n### Y si algo no cuadra\nPide **corrección por escrito** antes de firmar. Y si el banco no te da tiempo suficiente, puede ser señal para **replantearte**."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un banco te apremia a firmar «hoy o se pierde la oferta» sin haber leído la FiAE. ¿Qué es lo más prudente?",
-          "opciones": [
-            "Firmar para no perder la oferta",
-            "Firmar y leer después",
-            "Pedir que el banco te explique solo de palabra",
-            "Pedir tiempo, leer los documentos y consultar al notario antes de firmar"
-          ],
-          "correcta": 3,
-          "explicacion": "La ley te da documentación y un plazo antes de firmar. La presión es una señal de alerta: lo prudente es leer y consultar al notario."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Lee un documento como si fuera tu FiAE.",
-          "accion": "Elige un contrato de servicios que tengas (móvil, gimnasio) y subraya tres cláusulas que te costarían dinero si fallas."
-        }
-      ]
-    },
-    {
-      "id": "m12-l27",
-      "titulo": "Ratio de endeudamiento",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 28,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuánto de tus ingresos se va en deudas\nEl **ratio de endeudamiento** (o esfuerzo) es:\n\n**(todas tus cuotas de deuda ÷ ingresos netos mensuales) × 100**\n\n### Ejemplo\nIngresos netos: **2.400 €/mes**. Cuota de hipoteca: **711 €**. Otras deudas: **100 €**.\n→ (711 + 100) ÷ 2.400 = **34 %**.\n\n### Qué referencia hay\nNo hay una cifra legal única. **Cada banco aplica sus propios criterios** de riesgo.\n\n### Qué hacer tú\n→ Calcula **tu** ratio con los números de cada oferta.\n→ Que el banco te lo apruebe **no significa** que te convenga.\n→ Mira también si te queda para tu **fondo, tus objetivos y tu vida** (módulos 2 y 4).\n\nCifras de ejemplo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Ingresos netos de 2.000 € y cuotas de deuda de 600 €. ¿Cuál es el ratio de endeudamiento?",
-          "opciones": [
-            "20 %",
-            "30 %",
-            "60 %",
-            "3 %"
-          ],
-          "correcta": 1,
-          "explicacion": "600 ÷ 2.000 = 0,30, es decir, el 30 %. Cada banco decide qué ratio acepta; no existe un límite legal único."
-        }
-      ]
-    },
-    {
-      "id": "m12-l28",
-      "titulo": "Cómo evalúa el banco si te presta",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 28,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Los criterios, sin misterio\nAntes de concederte la hipoteca, la entidad **evalúa tu solvencia**. La **Ley 5/2019** obliga a valorarla de forma rigurosa, mirando la capacidad de pago.\n\n### Qué suele mirar\n→ **Ingresos** y su **estabilidad** (contrato indefinido, antigüedad, autónomo…).\n→ **Deudas actuales** y gastos fijos.\n→ **Historial de pagos** y ficheros (CIRBE, ficheros de morosos, módulo 8).\n→ **Edad** y plazo (el préstamo debe acabar a una edad razonable).\n→ **Ahorro** que aportas y la tasación.\n→ **Avalistas** o garantías adicionales, si los hay.\n\n### Qué puedes hacer para llegar mejor\n→ **No acumular** deudas pequeñas antes de pedir.\n→ **Pagar en plazo** durante meses.\n→ Tener **ahorro** demostrable.\n→ Revisar tu **CIRBE** (gratis, en el Banco de España).\n\n### Importante\nUna **denegación** no es un juicio sobre ti. Cada entidad tiene sus criterios; puede que otra decida distinto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué puedes hacer para mejorar la valoración de tu solvencia ante un banco?",
-          "opciones": [
-            "Pedir muchos préstamos pequeños para tener historial",
-            "Esconder tus deudas",
-            "Mantener pagos al día, evitar deudas innecesarias y demostrar ahorro",
-            "Cambiar de nómina el día antes de la solicitud"
-          ],
-          "correcta": 2,
-          "explicacion": "La solvencia se construye con ingresos estables, pocas deudas y buen historial de pago. Ocultar información es un riesgo legal y práctico."
-        }
-      ]
-    },
-    {
-      "id": "m12-l29",
-      "titulo": "Práctica: tu ratio y tu techo",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 35,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Calcula tu límite prudente\nCon tus datos (o con unos de ejemplo), sigue estos pasos:\n\n1. **Ingresos netos** al mes: ______ €.\n2. **Otras cuotas de deuda**: ______ €.\n3. **Cuota máxima de hipoteca** que cubriría un ratio del 30 % de tus ingresos: (ingresos × 0,30) − otras cuotas.\n4. Con la calculadora, **cuánto capital** te permite esa cuota a 25 años y a un tipo supuesto del 3 %.\n\n### Ejemplo\nIngresos netos 2.400 €, otras deudas 100 €.\n→ 2.400 × 0,30 = 720 €; 720 − 100 = **620 € de cuota máxima**.\n→ A 25 años y 3 %, una cuota de 620 € corresponde a **unos 130.700 €** de préstamo.\n→ Con un 80 % de financiación, una vivienda de **unos 163.400 €**.\n\n### Cuidado\nEste es un ejercicio de **orden de magnitud**, no una concesión. Cada banco decide.\n\nCifras calculadas con la fórmula del sistema francés, redondeadas."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "cuota-hipoteca"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Ingresos netos 2.400 €, otras deudas 100 € y un ratio objetivo del 30 %. ¿Cuál es la cuota máxima de hipoteca?",
-          "opciones": [
-            "620 €",
-            "720 €",
-            "2.300 €",
-            "100 €"
-          ],
-          "correcta": 0,
-          "explicacion": "El 30 % de 2.400 € son 720 €; restando las otras cuotas (100 €), quedan 620 € para la hipoteca."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula tu techo de cuota.",
-          "accion": "Con tus ingresos netos de ejemplo, calcula la cuota máxima al 30 % y el capital que le corresponde en la calculadora a 25 años."
-        }
-      ]
-    },
-    {
-      "id": "m12-l30",
-      "titulo": "Avales ICO para jóvenes",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una ayuda para la entrada\nLa **línea de avales ICO** es un programa público: el Estado, a través del **Instituto de Crédito Oficial (ICO)**, avala parte del préstamo para que **una entidad pueda financiar por encima de su porcentaje habitual** a jóvenes y familias con menores que cumplan requisitos. Es una cobertura parcial por cuenta del Estado; consulta el porcentaje vigente en la web del ICO.\n\n### Plazo\nLa **adenda al convenio entre el Ministerio de Vivienda y el ICO** (BOE-A-2026-14404, publicada el 2-7-2026) **prorroga hasta el 31-12-2027** el plazo para formalizar préstamos con este aval.\n\n### Requisitos\nSon varios (edad, ingresos, precio de la vivienda, que sea habitual y primera vivienda…). No puedes tener más de 35 años en la fecha de firma (BOE-A-2026-14404). **No fijamos aquí límites de ingresos ni de precio**: consulta la web oficial del **ICO** y del **Ministerio de Vivienda** antes de contar con ella.\n\n### Ojo\nEl aval **no es una subvención**: sigues devolviendo el préstamo entero. Cada entidad decide si lo concede.\n\nFuente: BOE y prensa especializada, consulta de 2026-12-09."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué es el aval ICO para jóvenes?",
-          "opciones": [
-            "Una subvención que paga la entrada",
-            "Una garantía pública que permite financiar más del porcentaje habitual, pero no regala dinero",
-            "Una hipoteca del Estado sin intereses",
-            "Un seguro que paga tus cuotas"
-          ],
-          "correcta": 1,
-          "explicacion": "El aval respalda parte del préstamo ante el banco. Tú devuelves todo el préstamo con sus intereses. Los requisitos están en las webs oficiales."
-        }
-      ]
-    },
-    {
-      "id": "m12-l31",
-      "titulo": "Amortizar: reducir cuota o reducir plazo",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Devolver capital antes de tiempo\n**Amortizar anticipadamente** es pagar capital por encima de la cuota. Puedes hacerlo de dos formas (si el contrato lo permite):\n\n→ **Reducir la cuota**: el plazo se mantiene y la cuota baja.\n→ **Reducir el plazo**: la cuota se mantiene y acabas antes.\n\n### Efecto en intereses\nReducir **plazo** suele ahorrar **más intereses** en total. Reducir **cuota** da **más holgura mensual**.\n\n### Ejemplo\nPréstamo de 150.000 € al 3 % a 25 años. Si amortizas **10.000 €** al inicio y mantienes la cuota, acabas **unos 2 años y medio antes** (cálculo propio, aproximado).\n\n### Antes de amortizar\n→ Ten tu **fondo de emergencia** intacto (módulo 4).\n→ Mira si tienes **deudas más caras** (módulo 8).\n→ Compara con **otras opciones de uso del dinero**, sin que ninguna sea un consejo universal.\n→ Revisa la **comisión** (lección siguiente).\n\nEstimación redondeada, tipo constante y sin comisiones."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué ventaja suele tener amortizar reduciendo el plazo en lugar de la cuota?",
-          "opciones": [
-            "La cuota mensual baja mucho más",
-            "No hay comisión nunca",
-            "Siempre sale mejor que cualquier otra opción",
-            "Suele ahorrar más intereses en total"
-          ],
-          "correcta": 3,
-          "explicacion": "Mantener la cuota y acortar el plazo reduce el tiempo de pago de intereses. Reducir cuota, en cambio, da más margen mensual."
-        }
-      ]
-    },
-    {
-      "id": "m12-l32",
-      "titulo": "Comisión por amortización anticipada: los límites legales",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un máximo fijado por ley\nLa **Ley 5/2019** (art. 23) limita la **compensación** que el banco puede cobrarte por devolver capital antes de tiempo. Son **máximos sobre el capital reembolsado**, no obligaciones de cobrar.\n\n### Tipo variable (art. 23.5)\n→ **0,25 %** durante los **3 primeros años**, o\n→ **0,15 %** durante los **5 primeros años**.\nUna u otra, según lo pactado en el contrato.\n\n### Tipo fijo (art. 23.7)\n→ **2 %** durante los **10 primeros años** (o desde que se aplica el tipo fijo).\n→ **1,5 %** desde entonces hasta el final.\n\n### Ejemplo\nAmortizas **10.000 €** en el año 2 de una hipoteca variable con 0,25 %: máximo **25 €**. En una fija en el año 2, con 2 %: máximo **200 €**.\n\n### Ojo\n→ El texto legal condiciona la compensación a una **pérdida financiera** para el banco. La compensación no puede superar la pérdida financiera del banco, calculada según el art. 23.8.\n\n→ Mira qué dice tu **FEIN**.\n\nFuente: Ley 5/2019, art. 23 (BOE-A-2019-3814), consulta de 2026-12-09."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Amortizas 10.000 € en una hipoteca a tipo fijo dentro de los 10 primeros años. ¿Cuál es el máximo legal de comisión?",
-          "opciones": [
-            "25 €",
-            "15 €",
-            "200 €",
-            "1.000 €"
-          ],
-          "correcta": 2,
-          "explicacion": "El límite para el tipo fijo en los primeros 10 años es el 2 % del capital reembolsado: 2 % de 10.000 € son 200 €."
-        }
-      ]
-    },
-    {
-      "id": "m12-l33",
-      "titulo": "Subrogación y novación",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cambiar las condiciones de tu hipoteca\nCon el tiempo pueden cambiar los tipos o tu situación. Hay dos caminos:\n\n### Novación\nPactas con **tu mismo banco** una **modificación**: otro tipo, otro plazo, quitar vinculaciones…\n\n### Subrogación\n**Otra entidad** compra tu préstamo y te ofrece mejores condiciones: pasas a deber a la nueva entidad, **sin cancelar y firmar de cero** (Ley 2/1994, modificada por la Ley 5/2019). Si el nuevo tipo es fijo, o fijo durante al menos 3 años, la comisión no puede superar el 0,05 % del capital reembolsado en los 3 primeros años; después, no hay comisión (art. 23.6).\n\n### Cómo valorarlo\n→ Compara el **ahorro en cuota** con **todos los costes** (comisiones, gastos que corresponda pagar, tasación).\n→ Compara la **TAE** de la nueva oferta con la tuya actual.\n→ Pregunta al banco actual: a veces **negociar** basta.\n\n### Ojo\nNo te dejes llevar por una oferta que cambie el plazo para bajar la cuota sin que ahorres en total. Mira el **coste total**, no solo la cuota."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿En qué se diferencian la novación y la subrogación?",
-          "opciones": [
-            "La novación se pacta con el mismo banco y la subrogación implica cambiar de entidad",
-            "Son lo mismo con distinto nombre",
-            "La novación cambia la vivienda",
-            "La subrogación cancela la deuda sin pagar"
-          ],
-          "correcta": 0,
-          "explicacion": "En la novación modificas condiciones con tu banco; en la subrogación otra entidad pasa a ser tu acreedora con nuevas condiciones."
-        }
-      ]
-    },
-    {
-      "id": "m12-l34",
-      "titulo": "Si no puedes pagar: qué hacer",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 26,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Sin dramatismo y sin esperar\nSi ves que no vas a llegar a una cuota, **actúa antes del impago**.\n\n### Pasos\n1. **Habla con tu banco** cuanto antes: pide opciones (carencia temporal, ampliar plazo, reestructurar).\n2. **Revisa tu presupuesto** y tu fondo de emergencia (módulos 2 y 4).\n3. Informa si tienes **ayudas** o protecciones para situaciones de vulnerabilidad (por ejemplo, el Código de Buenas Prácticas del RDL 6/2012, si tu banco está adherido).\n4. **Busca asesoramiento** gratuito en oficinas de consumo o servicios sociales de tu ayuntamiento.\n5. **Guarda toda la documentación** por escrito.\n\n### Ojo\nNo firmes nada sin entenderlo ni pagues a quien te prometa «borrar deudas»: es una vía habitual de **estafa** (módulo 5).\n\n### Con empatía\nNadie planea no llegar. Perder un empleo o una enfermedad pueden pasar. Lo importante es **no quedarse solo** y hablarlo pronto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Si prevés que no podrás pagar la próxima cuota, ¿qué es lo más aconsejable?",
-          "opciones": [
-            "Esperar a que el banco te llame",
-            "Dejar de contestar los mensajes",
-            "Pagar a una web que promete eliminar la deuda",
-            "Hablar con el banco y buscar asesoramiento antes de impagar"
-          ],
-          "correcta": 3,
-          "explicacion": "Actuar antes del impago deja más opciones. Las ofertas de «borrar deudas» suelen ser estafas."
-        }
-      ]
-    },
-    {
-      "id": "m12-l35",
-      "titulo": "Caso: Marcos, comprar o alquilar",
-      "minutos": 3,
+      "titulo": "Obra nueva: avales y garantías",
+      "minutos": 9,
       "tipo": "caso",
       "xp": 45,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El caso (con supuestos)\nMarcos, 28 años, estudia un piso de **200.000 €**. Compara con alquilar uno parecido por **800 € al mes**.\n\n### Comprar\n→ Desembolso inicial: **57.900 €** (lección 8).\n→ Cuota: financia 160.000 € (80 %) al 3 % a 25 años: unos **759 €**.\n→ Más gastos de vivienda (comunidad, impuestos locales, seguros, reparaciones): unos **90 € al mes** (supuesto).\n→ Total al mes: unos **849 €**, de los que una parte amortiza capital.\n\n### Alquilar\n→ Pagas **800 €** y un seguro de unos 15 €.\n→ Mantienes **57.900 €** disponibles.\n→ Si ese dinero diera un 4 % anual (supuesto), serían unos **2.300 € al año**. Esto **no garantiza resultados futuros**.\n\n### Lo que decide\n→ **Años** que se queda: con pocos años, los costes de compra pesan.\n→ **Evolución del precio** de la vivienda y del alquiler: **nadie lo sabe**.\n→ **Flexibilidad**, estabilidad y colchón.\n\n### Conclusión honesta\nNo hay ganador general: Marcos debe decidir con sus **datos y sus criterios**. Este caso no recomienda ni comprar ni alquilar."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "cuota-hipoteca"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el caso de Marcos, ¿qué factor NO se puede saber con certeza al decidir?",
-          "opciones": [
-            "Cuánto cuesta la escritura de hipoteca",
-            "Cuánto subirá o bajará el precio de la vivienda y del alquiler",
-            "Cuál es el importe de la cuota con tipo fijo",
-            "Cuánto dinero necesita ahorrar como entrada"
-          ],
-          "correcta": 1,
-          "explicacion": "Los costes y la cuota se pueden calcular. La evolución futura de los precios es incierta, por eso no debe ser el único argumento."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tu comparativa propia.",
-          "accion": "Con un precio de compra y un alquiler de tu zona, calcula el desembolso inicial, la cuota con la calculadora y la diferencia mensual; anota cuántos años tendrías que quedarte para que compense."
-        }
-      ]
-    },
-    {
-      "id": "m12-l36",
-      "titulo": "Si tienes 16 o 17 años",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Planificación, no firma\n→ **No puedes firmar** una hipoteca siendo menor: no tienes capacidad para contratarla por tu cuenta.\n→ Esto es **planificación de futuro**: entender lo que costará dentro de unos años.\n\n### Qué sí puedes hacer\n→ **Calcular** cuánto tendrías que ahorrar para una entrada en 8 o 10 años.\n→ **Ver** cómo cambia la cuota con el tipo y el plazo.\n→ **Hablar** con tu familia de cómo lo vivieron: qué les sorprendió, qué harían distinto.\n→ **Cuidar tu historial**: trabajar con contrato y alta cotiza para tu futuro (módulo 13).\n\n### Lo que NO hace falta\nDecidir ya si vas a comprar. **Primero** viene tu fondo de emergencia, tus hábitos y tus estudios.\n\n### Cuando cumplas 18\nPodrás ver con calma ofertas, FEIN y condiciones. Hasta entonces, tu ventaja es el **tiempo**."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué puedes hacer con 16 o 17 años en relación a una hipoteca?",
-          "opciones": [
-            "Firmarla con permiso de un amigo",
-            "Pedirla a tu nombre sin tutor",
-            "Planificar y calcular, pero no contratarla",
-            "Contratarla si tienes un contrato de verano"
-          ],
-          "correcta": 2,
-          "explicacion": "Los menores no pueden contratar una hipoteca por su cuenta. Sí pueden aprender y calcular para decidir mejor cuando llegue el momento."
-        }
-      ]
-    },
-    {
-      "id": "m12-l37",
-      "titulo": "Repaso del módulo",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo esencial en una pantalla\n→ **Ahorro previo**: entrada (habitualmente 20 %) + impuestos (ITP o IVA+AJD) + tasación + gastos de compraventa. En el ejemplo, unos **57.900 €** para un piso de 200.000 €.\n→ **Gastos de la hipoteca**: tasación del prestatario; gestoría, notaría, registro y AJD, del banco (Ley 5/2019 y RDL 17/2018).\n→ **Tipos**: fijo, variable (índice + diferencial; euríbor, publicado por el EMMI) y mixto.\n→ **TIN y TAE**: la TAE incluye comisiones y gastos obligatorios.\n→ **Cuota**: sistema francés; al principio, sobre todo intereses.\n→ **Plazo**: más años, menos cuota y más coste total.\n→ **Protección**: FEIN, FiAE y acta notarial; no firmes con prisa.\n→ **Endeudamiento**: lo decide cada banco; calcula el tuyo.\n→ **Aval ICO**: formalización hasta el 31-12-2027, requisitos en fuentes oficiales.\n→ **Amortizar**: máximos del 0,25 % o 0,15 % (variable) y 2 % o 1,5 % (fijo).\n\n### Antes de usarlo\nLas cifras con año o fuente pueden cambiar: consulta el BOE, el Banco de España y el ICO.\n\n### Siguiente paso\nEl módulo 14 reúne todo en tu plan financiero."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué afirmación resume mejor el módulo?",
-          "opciones": [
-            "Una hipoteca se decide con criterios, números y documentos leídos, no con prisas ni predicciones",
-            "La hipoteca con menor TIN siempre es la mejor",
-            "El euríbor permite saber el futuro de tu cuota",
-            "La entrada es el único gasto de comprar una vivienda"
-          ],
-          "correcta": 0,
-          "explicacion": "Hay que sumar todos los costes, comparar la TAE, leer FEIN y FiAE y calcular tu capacidad de pago; nadie puede predecir los tipos."
-        }
+        {"tipo": "texto", "md": "## Caso inventado: comprar sobre plano\nAroa, personaje ficticio de 24 años, quiere comprar un piso de **200.000 €** sobre plano. El promotor le pide una entrega a cuenta de **20.000 €** antes de acabar la obra.\nEn obra nueva hay dos riesgos: perder lo que entregas si la obra no se termina y recibir defectos. La ley tiene garantías para ambos."},
+        {"tipo": "quiz", "pregunta": "Aroa entrega dinero antes de acabar la obra. ¿Qué debe garantizar el promotor?", "opciones": ["La devolución de lo entregado más el interés legal", "Que el piso suba de valor", "Un descuento en el precio", "Nada"], "correcta": 0, "explicacion": "La disposición adicional 1.ª de la Ley 38/1999 exige garantizar la devolución más interés legal mediante seguro de caución o aval solidario."},
+        {"tipo": "vf", "afirmacion": "Las cantidades entregadas a cuenta deben ingresarse en una cuenta especial, separada de otros fondos del promotor.", "correcta": true, "explicacion": "Lo exige la disposición adicional 1.ª de la Ley 38/1999."},
+        {"tipo": "huecos", "frase": "La garantía por defectos que afecten a la estructura dura ___ años.", "opciones": ["3", "10", "1"], "correcta": 1, "explicacion": "El art. 19 de la Ley 38/1999 fija 10 años para defectos de estructura."},
+        {"tipo": "texto", "md": "## Dos protecciones\n**Dinero entregado**: seguro de caución o aval solidario de una entidad de crédito y cuenta especial (Ley 38/1999 de Ordenación de la Edificación, disp. adic. 1.ª).\n**Defectos**: 1 año en acabados, 3 años en habitabilidad y 10 años en estructura (art. 19). Sin acreditarlas no se autorizan ni se inscriben escrituras de obra nueva (art. 20). Fuente: BOE-A-1999-21567, texto consolidado con última actualización del 15-6-2022, consultado el 09-12-2026."},
+        {"tipo": "parejas", "enunciado": "Une cada plazo o garantía con lo que cubre.", "pares": [["1 año", "Defectos de acabados"], ["3 años", "Defectos de habitabilidad"], ["10 años", "Defectos de estructura"], ["Seguro de caución o aval", "Devolución de cantidades entregadas"]], "explicacion": "Dos tipos de protección: la del dinero y la de la construcción."},
+        {"tipo": "quiz", "pregunta": "Aroa entrega 20.000 € a cuenta. ¿Qué debe pedir?", "opciones": ["Nada", "Un recibo verbal", "Una foto del solar", "Copia del aval o de la póliza individual y que el dinero vaya a la cuenta especial"], "correcta": 3, "explicacion": "Sin aval o seguro y cuenta especial, el dinero no está protegido como exige la ley."},
+        {"tipo": "numero", "pregunta": "Aroa entrega 20.000 € sobre un precio de 200.000 €. ¿Qué porcentaje del precio es?", "respuesta": 10, "tolerancia": 0, "unidad": "%", "explicacion": "20.000 ÷ 200.000 = 10 %."},
+        {"tipo": "texto", "md": "## La hipoteca y la obra nueva\nPregunta a la entidad cómo y cuándo se financia la compra y de dónde salen las entregas previas. Calcula tu ahorro previo con el IVA (en vez del ITP) y con el AJD de la escritura de compra (lección 4), y comprueba que aguantas hasta la entrega.\nEjemplo con la cuota redondeada: 160.000 € al 3 % a 25 años, unos **759 €** al mes."},
+        {"tipo": "quiz", "pregunta": "En la póliza de cantidades anticipadas, ¿quién es el asegurado?", "opciones": ["El promotor", "El adquirente", "El notario", "La entidad de crédito"], "correcta": 1, "explicacion": "El promotor es el tomador y el adquirente es el asegurado."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos de Aroa.", "pasos": ["Pide al promotor el aval o la póliza individual", "Comprueba la cuenta especial", "Revisa las garantías de la edificación", "Firma la escritura con la documentación al día"], "explicacion": "Primero proteger el dinero, después la obra y, al final, la firma."},
+        {"tipo": "vf", "afirmacion": "En obra nueva no se necesita ninguna garantía si compras con hipoteca.", "correcta": false, "explicacion": "Las garantías de la Ley 38/1999 se exigen siempre, con o sin hipoteca."},
+        {"tipo": "texto", "md": "## Checklist del módulo\n1) Compara comprar y alquilar con tus números. 2) Calcula ratio y ahorro previo. 3) Comprueba impuestos y gastos. 4) Lee FEIN y FiAE. 5) Compara TAE, vinculaciones y comisiones. 6) Revisa tasación, cargas y garantías.\nEste módulo es educación con ejemplos inventados: no recomienda ningún banco ni producto. Si tienes menos de 18 años, contratar llega cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Sin acreditar las garantías, no se autorizan ni inscriben escrituras de ___ nueva.", "opciones": ["venta", "vivienda", "obra"], "correcta": 2, "explicacion": "El art. 20 de la Ley 38/1999 lo exige para las escrituras de obra nueva."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 23: ¿qué informa la nota simple?", "opciones": ["Solo el precio", "La cuota", "Titular y cargas", "El IBI futuro"], "correcta": 2, "explicacion": "Titular, descripción y cargas."},
+        {"tipo": "numero", "pregunta": "Un préstamo de 160.000 € a 25 años, al 3 %, tiene una cuota de unos 759 €. ¿Cuánto suman las 300 cuotas?", "respuesta": 227700, "tolerancia": 0, "unidad": "€", "explicacion": "759 x 300 = 227.700 €, con la cuota redondeada."},
+        {"tipo": "vf", "afirmacion": "Antes de los 18 años, esto es teoría: contratar una hipoteca llega cuando cumplas 18.", "correcta": true, "explicacion": "Hasta entonces practicas con números ficticios."}
       ]
     }
   ]

@@ -3,835 +3,643 @@
   "n": 8,
   "titulo": "Deuda y crédito",
   "nivel": "intermedio",
-  "horas": 1.12,
+  "horas": 3.7,
   "objetivos": [
-    "Calcular el coste total de un préstamo (lo que devuelves menos lo que recibes) y compararlo con otra oferta",
-    "Distinguir TIN y TAE y elegir entre dos ofertas usando la TAE y las comisiones",
-    "Simular con la calculadora cómo crece una deuda que no pagas y cuánto tarda en pagarse con una cuota baja",
-    "Explicar cómo funciona una tarjeta revolving y qué ha dicho el Tribunal Supremo sobre la usura (sentencias de 2015, 2020 y 2022)",
-    "Reconocer las señales de una financiación «compra ahora, paga después» o de un microcrédito peligroso",
-    "Pedir tu informe CIRBE y explicar la diferencia entre la CIRBE y un fichero de morosos",
-    "Clasificar una deuda como buena o mala con tres preguntas y calcular tu ratio de endeudamiento",
-    "Ordenar un conjunto de deudas con bola de nieve y con avalancha, y montar tu mapa de deudas"
+    "Distinguir deuda útil de deuda dañina con tres preguntas (qué consigues, cuánto cuesta en total, si la cuota cabe en tu presupuesto) y calcular tu ratio de endeudamiento",
+    "Diferenciar TIN y TAE, calcular el coste total de un préstamo y comparar ofertas por importe total adeudado y no por la cuota",
+    "Calcular una cuota, los intereses de cada mes y el efecto de amortizar antes, con la compensación máxima por reembolso anticipado de la Ley 16/2011",
+    "Reconocer los productos trampa (tarjeta revolving, descubierto, microcréditos, «compra ahora, paga después») y calcular su coste real con ejemplos inventados",
+    "Explicar la usura, la CIRBE, los ficheros de morosos y el scoring, y qué derechos tienes ante cada uno (Banco de España, LOPDGDD)",
+    "Aplicar un método para salir de deudas (mapa de deudas, bola de nieve o avalancha, refinanciar con criterio) y conocer a nivel de nociones la Ley de Segunda Oportunidad y los riesgos de avalar",
+    "Resolver dos casos completos (una tarjeta que se disparó y un móvil a plazos), sabiendo que esto es educación con ejemplos inventados y que pedir crédito de verdad llega cuando cumplas 18"
   ],
   "lecciones": [
     {
       "id": "m08-l01",
-      "titulo": "Qué es deber dinero y por qué existe el crédito",
-      "minutos": 2,
+      "titulo": "Qué es la deuda y cuándo tiene sentido",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una deuda es dinero de mañana usado hoy\nCuando pides un crédito, alguien te deja dinero **ahora** y tú se lo devuelves **después**, con un extra. Ese extra son los **intereses**, y a veces también comisiones.\n\n### Por qué existe\n→ Hay cosas que no puedes pagar de golpe: estudios, un coche para trabajar, una casa.\n→ El banco cobra por el riesgo y por esperar.\n\n### La cuenta que importa: el coste total\n**Coste total = lo que devuelves − lo que recibes.**\n\nEjemplo: recibes 1.000 € y devuelves 1.120 €. La deuda te ha costado **120 €**.\n\n### Sin culpa\nDeber dinero no te hace peor persona. Lo que cuenta es saber **cuánto cuesta**, **para qué sirve** y **si puedes pagarlo** sin romperte el mes.\n\n### Si tienes 16 o 17 años\nLa Constitución (art. 12) fija la mayoría de edad en 18 años. Hasta entonces no firmas un crédito a tu nombre: si hay una deuda, la firma un adulto. Este módulo te sirve para llegar a los 18 sabiendo lo que hay detrás."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Recibes 1.000 € y acabas devolviendo 1.120 €. ¿Cuánto te ha costado la deuda?",
-          "opciones": [
-            "1.000 €",
-            "120 €",
-            "1.120 €",
-            "12 €"
-          ],
-          "correcta": 1,
-          "explicacion": "El coste total es lo que devuelves menos lo que recibes: 1.120 − 1.000 = 120 €."
-        }
+        {"tipo": "texto", "md": "## Dinero de mañana, gastado hoy\nUna **deuda** es dinero que te prestan hoy y que devuelves más tarde, casi siempre con algo de más. Eso de más es el **coste**: intereses, comisiones y a veces seguros.\n\nCuatro palabras que vas a oír siempre: **capital** (lo que te prestan), **interés** (el precio del dinero), **plazo** (el tiempo para devolver) y **cuota** (cada pago periódico)."},
+        {"tipo": "quiz", "pregunta": "Pides 1.000 € y devuelves 1.060 €. ¿Cómo se llama esa diferencia de 60 €?", "opciones": ["El coste de la deuda (intereses y comisiones)", "El capital", "La cuota", "El plazo"], "correcta": 0, "explicacion": "El capital son los 1.000 € que te prestan. Los 60 € de más son el coste de la deuda."},
+        {"tipo": "vf", "afirmacion": "En un préstamo con intereses, devuelves solo el capital que te prestaron.", "correcta": false, "explicacion": "Devuelves el capital más el coste: intereses, comisiones y otros gastos."},
+        {"tipo": "huecos", "frase": "El tiempo que tienes para devolver una deuda se llama ___.", "opciones": ["plazo", "interés", "capital"], "correcta": 0, "explicacion": "El plazo es la duración de la deuda: 12 meses, 36 meses, etc."},
+        {"tipo": "texto", "md": "## Tres preguntas antes de endeudarte\n→ ¿**Para qué** es? ¿Algo que dura, algo que necesitas, o un capricho?\n→ ¿**Cuánto cuesta en total**, no al mes?\n→ ¿La cuota cabe en mi presupuesto **sin tocar lo básico**?\nEl presupuesto lo montaste en el módulo 2 y el colchón en el módulo 4: la deuda no debería comerse ninguno de los dos."},
+        {"tipo": "parejas", "enunciado": "Une cada palabra con su significado.", "pares": [["Capital", "El dinero que te prestan"], ["Interés", "El precio de usar ese dinero"], ["Plazo", "El tiempo para devolverlo"], ["Cuota", "Cada pago periódico"]], "explicacion": "Capital, interés, plazo y cuota son las cuatro piezas básicas de cualquier préstamo."},
+        {"tipo": "quiz", "pregunta": "¿Qué pregunta es más útil antes de pedir dinero prestado?", "opciones": ["¿Qué entidad sale más en los anuncios?", "¿Me lo conceden muy rápido?", "¿Cuánto voy a devolver en total y cabe la cuota en mi presupuesto?", "¿Lo han pedido mis amigos?"], "correcta": 2, "explicacion": "Importa el coste total y que la cuota quepa. La rapidez o la popularidad no dicen nada del coste."},
+        {"tipo": "numero", "pregunta": "Ejemplo inventado: pides 2.000 € y devuelves 2.150 €. ¿Cuántos euros de coste tiene la deuda?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "2.150 − 2.000 = 150 €."},
+        {"tipo": "texto", "md": "## Cuándo tiene sentido\nTiene sentido cuando el coste es **bajo**, lo que consigues **dura** o te da ingresos, y la cuota cabe sin vaciar tu fondo de emergencia. No tiene sentido cuando financias consumo que no podrías pagar sin deuda.\n\nAhora lo importante: la ley fija la mayoría de edad en los **18 años** (Constitución, art. 12). Si eres menor, esto es teoría: pedir crédito, cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "¿Qué señal indica que una deuda no tiene sentido para ti?", "opciones": ["La cuota cabe en tu presupuesto", "Tienes que vaciar el fondo de emergencia o dejar de pagar lo básico para pagarla", "Conoces el coste total y es bajo", "La has comparado con otra oferta"], "correcta": 1, "explicacion": "Si la cuota te obliga a tocar el colchón o lo básico, te aprieta demasiado."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos antes de endeudarte.", "pasos": ["Define para qué lo necesitas", "Calcula cuánto cuesta en total", "Comprueba que la cuota cabe en tu presupuesto", "Compara con otra opción y decide"], "explicacion": "Primero el motivo, luego el coste, luego tu presupuesto y al final la comparación."},
+        {"tipo": "vf", "afirmacion": "Si una cuota te obliga a dejar de pagar lo básico, la deuda ha dejado de tener sentido.", "correcta": true, "explicacion": "Lo básico va primero: vivienda, comida, suministros y transporte."},
+        {"tipo": "texto", "md": "## Aviso y fuentes\nEste módulo es educación con ejemplos inventados: no recomienda ninguna entidad ni producto ni es asesoramiento personalizado. Para dudas reales, el Portal del Cliente Bancario del Banco de España (clientebancario.bde.es) explica los productos, y el texto de la Constitución está en el BOE (BOE-A-1978-31229). Consultados el 09-12-2026."},
+        {"tipo": "huecos", "frase": "La cuota es el pago ___ con el que devuelves la deuda.", "opciones": ["único", "periódico", "anual"], "correcta": 1, "explicacion": "La cuota se paga cada cierto tiempo, normalmente cada mes."},
+        {"tipo": "quiz", "pregunta": "Repaso del módulo 2: ¿qué gastos deben estar cubiertos antes de pagar una cuota?", "opciones": ["Los caprichos del mes", "Solo las suscripciones", "El ahorro para las vacaciones", "Lo básico: vivienda, comida, suministros y transporte"], "correcta": 3, "explicacion": "Lo básico es lo primero. La cuota sale de lo que queda."},
+        {"tipo": "numero", "pregunta": "Cuota de 90 € al mes durante 12 meses, sin intereses. ¿Cuántos euros devuelves en total?", "respuesta": 1080, "tolerancia": 0, "unidad": "€", "explicacion": "90 x 12 = 1.080 €."},
+        {"tipo": "vf", "afirmacion": "Hacerse mayor de edad a los 18 es lo que permite firmar un contrato de crédito por tu cuenta.", "correcta": true, "explicacion": "Antes de los 18, la teoría; después, con criterio. Es la razón por la que este módulo no te invita a pedir nada."}
       ]
     },
     {
       "id": "m08-l02",
       "titulo": "Deuda buena y deuda mala",
-      "minutos": 2,
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## No toda la deuda es igual\nHay una forma sencilla de separarlas: mira **qué financia**.\n\n→ **Deuda buena**: financia algo que puede devolverte ingresos o valor. Un ordenador para trabajar, una formación con salida laboral, una herramienta de trabajo.\n→ **Deuda mala**: financia consumo que no devuelve nada. Un móvil nuevo a 24 plazos, ropa a plazos, unas vacaciones sin ahorro.\n\n### Tres preguntas antes de endeudarte\n1. ¿Esto me puede dar ingresos o valor en el futuro?\n2. ¿Puedo pagar la cuota sin tocar mi colchón (módulo 4)?\n3. ¿Cuánto cuesta (TAE) frente a lo que me aporta?\n\n### Ojo con el autoengaño\nFinanciar un gasto de consumo es decirte «tengo un dinero que no tengo». La regla de siempre: **si no llegas, no llegas. Espera, ahorra y cuando llegues, cómpralo.**\n\n### Matiz importante\n«Buena» no significa «sin riesgo». Un máster también puede no salir como esperabas. Y la hipoteca tiene su propio módulo (el 12): ahí se decide con más datos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué criterio separa mejor una deuda buena de una mala?",
-          "opciones": [
-            "Que la cuota mensual sea pequeña",
-            "Que te la ofrezca un banco conocido",
-            "Que se pueda pedir con una sola firma",
-            "Que financie algo que puede devolverte ingresos o valor, y que puedas pagarla sin tocar tu colchón"
-          ],
-          "correcta": 3,
-          "explicacion": "Una cuota pequeña o un banco conocido no dicen nada de si la deuda tiene sentido. Lo que importa es qué financia, si puedes pagarla con holgura y cuánto cuesta."
-        }
+        {"tipo": "texto", "md": "## Dos deudas, dos historias\nDeuda A: 3.000 € para un curso que te permite optar a trabajos mejor pagados. Deuda B: 3.000 € a plazos para un viaje que ya no puedes pagar de golpe.\n\nLas etiquetas «buena» y «mala» simplifican. Lo que cuenta son tres preguntas: **qué consigues** (algo que dura o que sube tus ingresos), **cuánto cuesta** y **si la cuota cabe**."},
+        {"tipo": "quiz", "pregunta": "¿Qué pregunta ayuda más a distinguir una deuda útil de una dañina?", "opciones": ["¿Es popular entre mis amigos?", "¿Es una cantidad pequeña?", "¿Qué consigo con ella y cuánto cuesta en total?", "¿Me la dan sin papeles?"], "correcta": 2, "explicacion": "Lo que consigues y lo que cuesta en total son los dos criterios. Lo demás es ruido."},
+        {"tipo": "vf", "afirmacion": "Una deuda que financia algo que te da ingresos futuros puede tener sentido, pero solo si su coste y su cuota son razonables.", "correcta": true, "explicacion": "El motivo no basta: también cuentan el coste total y la cuota."},
+        {"tipo": "huecos", "frase": "Una deuda puede ser útil si financia algo que dura o que aumenta tus ___.", "opciones": ["gastos", "ingresos", "comisiones"], "correcta": 1, "explicacion": "Por eso la formación o una herramienta de trabajo pueden tener sentido; un capricho a plazos, menos."},
+        {"tipo": "texto", "md": "## La ratio de endeudamiento\nEs un número sencillo: **cuotas mensuales de deuda ÷ ingresos netos mensuales**.\n\nEjemplo inventado: ingresos netos de 1.500 € y cuotas de 300 €. Ratio: 300 ÷ 1.500 = **20 %**. Cada entidad usa su propio criterio para conceder crédito; el que importa para ti es cuánto margen te queda cada mes."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con su lectura.", "pares": [["Deuda para estudios que mejoran tus ingresos", "Puede tener sentido si coste y cuota son razonables"], ["Financiar un capricho que no puedes pagar", "Consumo que te aprieta"], ["Pagar una deuda con otra sin plan", "Solo aplaza el problema"], ["Cuota que ocupa casi todo el sueldo", "Riesgo alto"]], "explicacion": "Mismo mecanismo (deuda), lecturas distintas según para qué es y cuánto cuesta."},
+        {"tipo": "quiz", "pregunta": "Ingresos netos de 1.600 € y cuotas de deuda de 320 € al mes. ¿Qué ratio de endeudamiento tienes?", "opciones": ["10 %", "32 %", "25 %", "20 %"], "correcta": 3, "explicacion": "320 ÷ 1.600 = 0,20, es decir, 20 %."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 1.500 € y cuotas de 300 €. ¿Qué ratio de endeudamiento es, en %?", "respuesta": 20, "tolerancia": 0, "unidad": "%", "explicacion": "300 ÷ 1.500 = 0,20: un 20 %."},
+        {"tipo": "texto", "md": "## Tu propio tope\nEn vez de fiarte del criterio de una entidad, fija el tuyo con tu presupuesto (módulo 2): la cuota debe salir de lo que queda tras los gastos básicos y tu ahorro, no del ahorro ni del fondo de emergencia.\n\nSi el margen es pequeño, mejor un plazo más corto con una cuota que dejes de notar que una deuda larga que te ate."},
+        {"tipo": "quiz", "pregunta": "Según lo visto, ¿de dónde debería salir la cuota de una deuda?", "opciones": ["Del fondo de emergencia", "De lo que queda tras gastos básicos y ahorro", "De retrasar otros recibos", "De pedir otra deuda"], "correcta": 1, "explicacion": "La cuota sale de la parte flexible del presupuesto, no del colchón."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo evaluar una deuda.", "pasos": ["Anota qué vas a conseguir con ella", "Calcula el coste total", "Calcula tu ratio de endeudamiento con la nueva cuota", "Decide o busca otra alternativa"], "explicacion": "Objetivo, coste, capacidad y decisión, en ese orden."},
+        {"tipo": "vf", "afirmacion": "Toda deuda es mala, sea cual sea su coste y su finalidad.", "correcta": false, "explicacion": "Depende de para qué es, cuánto cuesta y si la cuota cabe. Lo malo es la deuda que no puedes sostener."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nEjemplos inventados, sin recomendar ningún producto. Para entender cada producto de crédito: Portal del Cliente Bancario del Banco de España, clientebancario.bde.es (consulta del 09-12-2026). Si eres menor de 18 años, esto es teoría: pedir crédito, cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "La ratio de endeudamiento divide las cuotas entre los ingresos ___.", "opciones": ["brutos anuales", "de la entidad", "netos mensuales"], "correcta": 2, "explicacion": "Se compara lo que pagas al mes con lo que cobras neto al mes."},
+        {"tipo": "quiz", "pregunta": "¿Qué debes proteger antes de asumir una cuota nueva?", "opciones": ["Tu fondo de emergencia y tus gastos básicos", "Tu saldo para las vacaciones", "Tu límite de tarjeta", "Tu número de seguidores"], "correcta": 0, "explicacion": "El colchón (módulo 4) y lo básico van primero."},
+        {"tipo": "numero", "pregunta": "Cuotas de 270 € e ingresos netos de 1.800 €. ¿Qué ratio de endeudamiento es, en %?", "respuesta": 15, "tolerancia": 0, "unidad": "%", "explicacion": "270 ÷ 1.800 = 0,15: un 15 %."},
+        {"tipo": "vf", "afirmacion": "Si una cuota te obliga a vaciar el fondo de emergencia, la deuda sigue siendo segura.", "correcta": false, "explicacion": "Vaciar el colchón para pagar una cuota te deja sin red ante cualquier imprevisto."}
       ]
     },
     {
       "id": "m08-l03",
-      "titulo": "Cuánta deuda es demasiada: tu ratio de endeudamiento",
-      "minutos": 2,
+      "titulo": "TIN, TAE y coste real",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un número para saber si te aprieta\nEl **ratio de endeudamiento** es la parte de tu sueldo neto que se va en cuotas de deuda cada mes.\n\n**Ratio = cuotas mensuales de deuda ÷ ingresos netos mensuales × 100**\n\nEjemplo: cobras 1.200 € netos y pagas 180 € en cuotas (tarjeta, préstamo del móvil). 180 ÷ 1.200 = **15 %**.\n\n### Qué referencia usar\n→ Muchas entidades usan como referencia que tus deudas no pasen de en torno al 35 % de tus ingresos; es un criterio de cada banco, no una norma.\n→ Para ti, lo que cuenta es otra cosa: después de las cuotas debe quedar espacio para vivir, para el ahorro automático y para tu fondo de emergencia.\n\n### Cuántas cuotas llevas\nSuma **todas**: préstamos, tarjetas, aplazados de tiendas, «pago en 3 veces». Lo que no cuentas, igualmente se cobra.\n\n**Reto rápido:** calcula el tuyo hoy. Si no tienes deudas, tu ratio es 0 %, y es un buen punto de partida."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Cobras 1.500 € netos al mes y pagas 300 € en cuotas de deuda. ¿Cuál es tu ratio de endeudamiento?",
-          "opciones": [
-            "20 %",
-            "5 %",
-            "30 %",
-            "50 %"
-          ],
-          "correcta": 0,
-          "explicacion": "300 ÷ 1.500 = 0,20, es decir, un 20 %."
-        }
+        {"tipo": "texto", "md": "## El precio de una deuda, en dos números\nEl **TIN** (tipo de interés nominal) es el precio de los intereses, sin más. La **TAE** (tasa anual equivalente) es el coste total del crédito expresado como porcentaje anual: incluye intereses, comisiones y gastos, y cómo se reparten los pagos.\n\nLa Ley 16/2011 define el **coste total del crédito** (intereses, comisiones e impuestos, salvo gastos de notaría) y la TAE en su art. 6; la fórmula está en el art. 32 y su anexo I (BOE-A-2011-10970, consultada el 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué número te sirve para comparar el coste de dos ofertas de préstamo similares?", "opciones": ["El TIN", "La TAE", "La cuota más baja", "El importe del anuncio"], "correcta": 1, "explicacion": "La TAE incluye intereses, comisiones y gastos. El TIN solo recoge los intereses."},
+        {"tipo": "vf", "afirmacion": "El TIN incluye todas las comisiones del préstamo.", "correcta": false, "explicacion": "El TIN solo es el precio de los intereses. Las comisiones entran en la TAE."},
+        {"tipo": "huecos", "frase": "La TAE expresa el coste total del crédito como porcentaje ___.", "opciones": ["mensual", "del TIN", "anual"], "correcta": 2, "explicacion": "TAE significa tasa anual equivalente: todo expresado en un año."},
+        {"tipo": "texto", "md": "## TIN 12 % no es TAE 12 %\nSi el TIN es del 12 % anual y pagas cada mes, el tipo mensual es 1 %. Tras 12 meses, 1,01 elevado a 12 es 1,1268: la TAE es **12,68 %**. Pagar cada mes encarece un poco frente a pagar al año.\n\nSi además hay comisiones, la TAE sube más. El Banco de España recuerda que incluso un préstamo con TIN del 0 % puede tener TAE mayor que 0 si lleva comisiones (Portal del Cliente Bancario, consulta del 09-12-2026)."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["TIN", "Precio nominal de los intereses"], ["TAE", "Coste anual con comisiones y gastos"], ["Importe total adeudado", "Capital más coste total"], ["Coste total del crédito", "Intereses, comisiones e impuestos que pagas"]], "explicacion": "El importe total adeudado es el capital más el coste total (Ley 16/2011, art. 6)."},
+        {"tipo": "quiz", "pregunta": "Un préstamo tiene TIN del 0 % y una comisión de apertura. ¿Qué pasa con la TAE?", "opciones": ["Es 0 %", "Es negativa", "No existe", "Es mayor que 0 %"], "correcta": 3, "explicacion": "La comisión es un coste que entra en la TAE aunque el TIN sea 0 %."},
+        {"tipo": "numero", "pregunta": "TIN del 12 % anual con cuotas mensuales (1 % al mes). ¿Cuál es la TAE aproximada, en %?", "respuesta": 12.68, "tolerancia": 0.05, "unidad": "%", "explicacion": "1,01 elevado a 12 = 1,1268. TAE ≈ 12,68 %."},
+        {"tipo": "texto", "md": "## Compara por total, no por cuota\nOferta A: 4.000 € en 24 cuotas de 175 € = 4.200 € (coste: 200 €).\nOferta B: 4.000 € en 24 cuotas de 170 € + 150 € de comisión = 4.230 € (coste: 230 €).\n\nB tiene la cuota más baja y es **más cara**. Compara siempre con el mismo importe y el mismo plazo."},
+        {"tipo": "quiz", "pregunta": "A: 24 cuotas de 175 €. B: 24 cuotas de 170 € más 150 € de comisión. ¿Cuál cuesta menos en total?", "opciones": ["La A: 4.200 € frente a 4.230 €", "La B porque la cuota es menor", "Cuestan igual", "No se puede saber nunca"], "correcta": 0, "explicacion": "A: 175 x 24 = 4.200 €. B: 170 x 24 + 150 = 4.230 €. Ganan los 30 € de diferencia."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparar dos ofertas.", "pasos": ["Fija el mismo importe y plazo", "Anota la TAE y el importe total adeudado de cada una", "Suma comisiones y gastos que no estén en la cuota", "Elige la de menor coste total que cuadre con tu presupuesto"], "explicacion": "Mismo punto de partida, mismos datos y decisión por coste total y presupuesto."},
+        {"tipo": "vf", "afirmacion": "Una cuota más baja significa siempre que el préstamo es más barato.", "correcta": false, "explicacion": "La cuota puede ser menor porque hay comisión aparte o porque dura más. Mira el total."},
+        {"tipo": "texto", "md": "## Una nota de actualidad\nLa Ley 16/2011 está vigente a 09-12-2026. El RDL 44/2026 (BOE de 25-11-2026) sustituirá a la Ley 16/2011. Entra en vigor con carácter general el 25-01-2027, pero algunas partes llegan más tarde (25-02 y 25-05-2027) y parte de la Ley 16/2011 sigue aplicándose durante la transición. Compruébalo en el BOE antes de firmar. Los conceptos de este módulo (TIN, TAE, coste total, comparar ofertas) siguen siendo la base."},
+        {"tipo": "huecos", "frase": "Un préstamo con TIN del 0 % puede tener una ___ superior al 0 %.", "opciones": ["TAE", "cuota", "carencia"], "correcta": 0, "explicacion": "La TAE recoge comisiones y gastos aunque no haya intereses."},
+        {"tipo": "quiz", "pregunta": "Según la ley, ¿qué incluye el coste total del crédito?", "opciones": ["Solo los intereses", "Solo las comisiones", "Intereses, comisiones e impuestos, sin los gastos de notaría", "El capital que te prestan"], "correcta": 2, "explicacion": "El capital no es coste: el coste total son los gastos que pagas por el crédito (art. 6)."},
+        {"tipo": "numero", "pregunta": "Pides 1.000 € y devuelves 12 cuotas de 90 €. ¿Cuántos euros de coste total tiene el préstamo?", "respuesta": 80, "tolerancia": 0, "unidad": "€", "explicacion": "90 x 12 = 1.080 €. Menos 1.000 € de capital: 80 €."},
+        {"tipo": "vf", "afirmacion": "Para comparar la TAE de dos ofertas, deben tener el mismo importe y el mismo plazo.", "correcta": true, "explicacion": "Con importes o plazos distintos, la comparación pierde sentido."}
       ]
     },
     {
       "id": "m08-l04",
-      "titulo": "TIN y TAE: dos números, dos cosas distintas",
-      "minutos": 2,
+      "titulo": "Cómo se amortiza un préstamo",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El truco del número bonito\nLas ofertas de crédito enseñan primero el número que mejor queda. Hay que saber leer los dos.\n\n→ **TIN** (tipo de interés nominal): solo el interés que te cobran sobre el dinero prestado, en un año.\n→ **TAE** (tasa anual equivalente): el coste anual **completo**. Incluye el interés y las comisiones y gastos que te imponen, y tiene en cuenta cuándo pagas.\n\n### Por qué la TAE compara mejor\nEjemplo con 3.000 € a 12 meses (cifras ficticias, redondeadas):\n\n→ **Oferta A**: TIN 8 %, sin comisión. TAE ≈ **8,3 %**. Pagas unos 131 € de intereses.\n→ **Oferta B**: TIN 6 %, comisión de apertura del 3 % (90 €). TAE ≈ **12,4 %**. Pagas unos 188 € entre intereses y comisión.\n\nLa B tiene el TIN más bajo y sale **más cara**. La comisión se comía la ventaja.\n\n### Regla\nPara comparar dos ofertas del mismo plazo, mira la **TAE** y el **coste total en euros**. El TIN solo no te dice cuánto pagarás.\n\nFecha del dato: cálculo propio con fórmula estándar, 2026-12-09. Las ofertas reales cambian cada semana: compruébalas en la web de la entidad."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Dos préstamos del mismo importe y plazo. El A tiene TIN 6 % con comisión de apertura. El B tiene TIN 8 % sin comisiones. ¿Qué haces para saber cuál cuesta menos?",
-          "opciones": [
-            "Eliges el de menor TIN, que siempre es el más barato",
-            "Eliges el que te suene más del banco",
-            "Comparas la TAE y el coste total en euros de los dos",
-            "Eliges el de la cuota mensual más pequeña sin mirar el plazo"
-          ],
-          "correcta": 2,
-          "explicacion": "La TAE incluye las comisiones y por eso compara mejor. El coste total en euros te confirma la diferencia real. El TIN solo o la cuota sola pueden engañarte."
-        }
+        {"tipo": "texto", "md": "## Cada cuota tiene dos partes\nAl pagar una cuota, una parte son **intereses** (el coste de ese mes) y otra es **capital** (lo que reduce tu deuda). En un préstamo de cuota fija, la cuota no cambia, pero el reparto sí.\n\nEjemplo inventado: **3.000 €, TIN 8 %, 12 meses**. Cuota: **260,96 €**. Mes 1: interés = 3.000 x 0,08 ÷ 12 = **20,00 €**; capital = 240,96 €; saldo pendiente = 2.759,04 €."},
+        {"tipo": "quiz", "pregunta": "En la primera cuota del ejemplo (3.000 €, TIN 8 %), ¿cuánto es interés?", "opciones": ["10,00 €", "20,00 €", "240,96 €", "260,96 €"], "correcta": 1, "explicacion": "3.000 x 0,08 = 240 al año; entre 12 meses, 20 € al mes."},
+        {"tipo": "vf", "afirmacion": "En un préstamo de cuota fija, al principio pagas más intereses y al final más capital.", "correcta": true, "explicacion": "Los intereses se calculan sobre el saldo pendiente, que es mayor al principio."},
+        {"tipo": "huecos", "frase": "La parte de la cuota que reduce lo que debes se llama ___.", "opciones": ["capital", "comisión", "seguro"], "correcta": 0, "explicacion": "La parte de capital amortizado es la que baja el saldo pendiente."},
+        {"tipo": "texto", "md": "## Mes a mes\n**Mes 2**: saldo 2.759,04 €. Interés: 2.759,04 x 0,08 ÷ 12 = 18,39 €. Capital: 260,96 − 18,39 = 242,57 €. Saldo: 2.516,47 €.\n\nLos intereses bajan porque la deuda baja. Tras las 12 cuotas habrás pagado 260,96 x 12 = **3.131,52 €**: 131,52 € de coste (cifras redondeadas, cálculo propio)."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Cuota", "Pago periódico completo"], ["Interés del mes", "Saldo pendiente por el tipo mensual"], ["Capital amortizado", "Parte que reduce la deuda"], ["Saldo pendiente", "Lo que aún debes"]], "explicacion": "El interés se calcula siempre sobre el saldo pendiente."},
+        {"tipo": "quiz", "pregunta": "En el mes 2 del ejemplo el saldo es 2.759,04 €. ¿Cuál es el interés de ese mes, aproximadamente?", "opciones": ["18,39 €", "20,00 €", "25,00 €", "240,96 €"], "correcta": 0, "explicacion": "2.759,04 x 0,08 ÷ 12 = 18,39 €. Es menor que el del mes 1."},
+        {"tipo": "numero", "pregunta": "Cuota de 260,96 € con 20,00 € de interés en el mes 1. ¿Cuántos euros de capital se amortizan?", "respuesta": 240.96, "tolerancia": 0.01, "unidad": "€", "explicacion": "260,96 − 20,00 = 240,96 €."},
+        {"tipo": "texto", "md": "## Pruébalo tú\nLa fórmula de la cuota constante es la misma para un préstamo personal y para una hipoteca. Abajo tienes la calculadora de hipoteca de la app: úsala para ver cómo cambian cuota y coste total al variar importe, plazo y tipo (es una aproximación, sin comisiones ni seguros).\n\nFuente del cálculo: fórmula de cuota constante, cálculo propio; simulador de TAE del Portal del Cliente Bancario (consulta del 09-12-2026)."},
+        {"tipo": "calculadora", "id": "cuota-hipoteca"},
+        {"tipo": "quiz", "pregunta": "¿Por qué baja el interés cada mes en un préstamo de cuota fija?", "opciones": ["Porque el banco reduce el tipo", "Porque pagas comisiones", "Porque cambia el TIN", "Porque cada mes debes menos capital"], "correcta": 3, "explicacion": "El tipo es el mismo, pero se aplica sobre un saldo cada vez menor."},
+        {"tipo": "ordenar", "enunciado": "Ordena lo que ocurre al pagar una cuota.", "pasos": ["Se calcula el interés sobre el saldo pendiente", "Se resta ese interés de la cuota", "El resto reduce el capital", "El saldo pendiente baja para el mes siguiente"], "explicacion": "Primero el interés, después el capital y el nuevo saldo."},
+        {"tipo": "vf", "afirmacion": "La suma de todas las cuotas es mayor que el capital que te prestaron.", "correcta": true, "explicacion": "La diferencia es el coste del préstamo: intereses, comisiones y gastos."},
+        {"tipo": "texto", "md": "## Aviso\nEl ejemplo es inventado y redondeado: no corresponde a ninguna entidad ni producto, y un préstamo real puede llevar comisiones o seguros que cambian el resultado. Si eres menor de 18 años, esto es teoría de cálculo: pedir un préstamo, cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Con cuota fija, el interés baja cada mes porque baja el ___ pendiente.", "opciones": ["tipo", "plazo", "saldo"], "correcta": 2, "explicacion": "Menos saldo, menos interés."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 3: ¿qué incluye la TAE que no incluye el TIN?", "opciones": ["El nombre de la entidad", "Los intereses", "Las comisiones y gastos del crédito", "El capital"], "correcta": 2, "explicacion": "La TAE suma comisiones y gastos al efecto de los intereses."},
+        {"tipo": "numero", "pregunta": "12 cuotas de 260,96 €. ¿Cuántos euros devuelves en total?", "respuesta": 3131.52, "tolerancia": 0.1, "unidad": "€", "explicacion": "260,96 x 12 = 3.131,52 €."},
+        {"tipo": "vf", "afirmacion": "Si pagas una cuota más grande de lo normal, el saldo pendiente no cambia.", "correcta": false, "explicacion": "Pagar de más reduce el saldo antes. En la lección 17 verás cuándo compensa."}
       ]
     },
     {
       "id": "m08-l05",
-      "titulo": "Práctica: compara tres ofertas de préstamo",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Préstamo personal: qué mirar",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres ofertas, mismo préstamo\nNecesitas **3.000 €** a devolver en **12 meses**. Te llegan tres ofertas (ficticias):\n\n→ **A**: TIN 8 %, sin comisión. Cuota ≈ 261 €. Total devuelto ≈ 3.131 €.\n→ **B**: TIN 6 %, comisión de apertura 3 % (90 €). Cuota ≈ 258 €. Total devuelto ≈ 3.098 €, más 90 € de comisión.\n→ **C**: 12 cuotas fijas de 265 €, sin comisión.\n\n### Tu trabajo\n1. Calcula el **coste total** de cada una: lo que pagas de más sobre los 3.000 €.\n2. Ordénalas de la más barata a la más cara.\n3. ¿Cuál tiene la cuota mensual más cómoda? ¿Compensa?\n\n### Solución\n→ A: 3.131 − 3.000 = **131 €**.\n→ B: 3.098 + 90 − 3.000 = **188 €**.\n→ C: 12 × 265 = 3.180 − 3.000 = **180 €**.\n\nOrden: **A < C < B**. La cuota más baja es la de B (258 €), pero la comisión la deja la más cara. Una diferencia de 3 € al mes no compensa 57 € más de coste total."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con los datos de la práctica, ¿en qué orden quedan las ofertas, de más barata a más cara?",
-          "opciones": [
-            "B, C, A",
-            "C, A, B",
-            "A, C, B",
-            "A, B, C"
-          ],
-          "correcta": 2,
-          "explicacion": "Costes totales: A 131 €, C 180 €, B 188 €. El orden es A, C, B."
-        }
+        {"tipo": "texto", "md": "## Antes de firmar\nUn préstamo personal te da un importe cerrado para devolver en cuotas. Antes de firmar, mira: la **TAE**, el **importe total adeudado**, el plazo, la **comisión de apertura o estudio**, si te exigen **vinculación** (abrir una cuenta o contratar un seguro) y si la cuota es fija o cambia.\n\nFuente: Portal del Cliente Bancario del Banco de España, préstamo personal y crédito al consumo (consulta del 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estos datos es el más útil para comparar el coste de dos préstamos?", "opciones": ["La TAE", "El eslogan del anuncio", "El color del contrato", "El número de oficinas"], "correcta": 0, "explicacion": "La TAE recoge intereses, comisiones y gastos en un porcentaje anual comparable."},
+        {"tipo": "vf", "afirmacion": "La comisión de apertura no encarece el préstamo porque se paga una sola vez.", "correcta": false, "explicacion": "Se paga una vez, pero es un coste más del préstamo y sube la TAE."},
+        {"tipo": "huecos", "frase": "Cuando te exigen abrir una cuenta o contratar un seguro para darte el préstamo, hablamos de ___.", "opciones": ["bonificación", "vinculación", "carencia"], "correcta": 1, "explicacion": "La vinculación son productos que te piden contratar junto al préstamo. Pregunta cuánto cuestan."},
+        {"tipo": "texto", "md": "## La información previa\nAntes de firmar, el prestamista debe darte, de forma gratuita y con antelación, la **información normalizada europea (SECCI)** con la TAE, el importe total adeudado, las cuotas y las consecuencias del impago (Ley 16/2011, art. 10). También debe evaluar tu solvencia antes de concederte el crédito (art. 14).\n\nEl Banco de España recomienda comprobar al firmar que las condiciones del contrato coinciden con las de esa ficha."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["SECCI", "Ficha estándar de información previa"], ["TAE", "Coste anual con comisiones y gastos"], ["Comisión de apertura", "Pago único al conceder el préstamo"], ["Vinculación", "Cuenta o seguro que te exigen contratar"]], "explicacion": "Son los cuatro conceptos que más veces vas a ver en una oferta de préstamo."},
+        {"tipo": "quiz", "pregunta": "¿Qué debes comprobar al firmar, según el Banco de España?", "opciones": ["Que el contrato sea lo más largo posible", "Que haya letra pequeña", "Que incluya una comisión", "Que las condiciones del contrato coincidan con las de la información previa"], "correcta": 3, "explicacion": "Contrato e información previa deben decir lo mismo. Si no, pregunta antes de firmar."},
+        {"tipo": "numero", "pregunta": "Préstamo de 3.000 € con comisión de apertura del 1,5 %. ¿Cuántos euros de comisión son?", "respuesta": 45, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,015 = 45 €."},
+        {"tipo": "texto", "md": "## Desistir en 14 días\nSi firmas y te arrepientes, la Ley 16/2011 (art. 28) te permite **desistir en 14 días naturales**, sin dar motivos y sin penalización. Debes devolver el capital, y los intereses de los días que lo tuviste, en un máximo de 30 días naturales desde que lo notificas. El plazo cuenta desde la firma o desde que recibes las condiciones, si es posterior.\n\nEjemplo: firmas el 1 de marzo; tienes hasta el 15 de marzo."},
+        {"tipo": "quiz", "pregunta": "Según la Ley 16/2011 (vigente a 09-12-2026), ¿cuántos días naturales tienes para desistir de un crédito al consumo?", "opciones": ["7", "14", "30", "60"], "correcta": 1, "explicacion": "El art. 28 fija 14 días naturales para desistir sin indicar motivos."},
+        {"tipo": "ordenar", "enunciado": "Ordena el recorrido de un préstamo personal.", "pasos": ["Pides la información previa (SECCI)", "Comparas TAE e importe total adeudado", "La entidad evalúa tu solvencia y firmas", "Tienes 14 días naturales para desistir si cambias de opinión"], "explicacion": "Información, comparación, firma y, si quieres, desistimiento."},
+        {"tipo": "vf", "afirmacion": "Si desistes dentro del plazo, la entidad puede cobrarte una penalización.", "correcta": false, "explicacion": "El desistimiento es «sin penalización alguna» (art. 28), aunque debes devolver el capital y los intereses de los días que lo usaste."},
+        {"tipo": "texto", "md": "## La ley que viene\nLa Ley 16/2011 está vigente a 09-12-2026. El RDL 44/2026 (BOE de 25-11-2026) la sustituirá, con entrada en vigor general el 25-01-2027 y partes posteriores; durante la transición parte de la Ley 16/2011 sigue aplicándose. Compruébalo en el BOE antes de firmar. Los contratos de menos de 200 € quedan hoy fuera de la ley (art. 3.c). Si eres menor de 18 años, esto es teoría: pedir crédito, cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Si cambias de opinión, puedes ___ del contrato en 14 días naturales.", "opciones": ["desistir", "anular al banco", "renegociar"], "correcta": 0, "explicacion": "Se llama derecho de desistimiento."},
+        {"tipo": "quiz", "pregunta": "Préstamo del ejemplo: 12 cuotas de 260,96 €. ¿Cuál es el importe total adeudado, sin comisiones?", "opciones": ["3.000,00 €", "3.260,96 €", "3.131,52 €", "2.739,04 €"], "correcta": 2, "explicacion": "260,96 x 12 = 3.131,52 €. Es el capital más 131,52 € de intereses."},
+        {"tipo": "numero", "pregunta": "¿Cuántos días naturales tienes para desistir de un crédito al consumo con la Ley 16/2011?", "respuesta": 14, "tolerancia": 0, "unidad": "días", "explicacion": "Art. 28: 14 días naturales."},
+        {"tipo": "vf", "afirmacion": "Antes de firmar, la entidad debe entregarte información previa gratuita sobre el crédito.", "correcta": true, "explicacion": "Es la SECCI: gratuita y con antelación suficiente (art. 10)."}
       ]
     },
     {
       "id": "m08-l06",
-      "titulo": "El interés compuesto en tu contra",
-      "minutos": 2,
+      "titulo": "Tarjeta de débito, crédito y prepago",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La bola que crece sola\nEn el módulo 1 viste el interés compuesto trabajando **a tu favor**. Con una deuda que no pagas, trabaja **en tu contra**: pagas intereses sobre el capital **y** sobre los intereses anteriores.\n\n### Ejemplo: 1.000 € al 24 % de TAE, sin pagar nada\n→ A 1 año: **1.240 €**.\n→ A 2 años: **1.537,60 €** (1,24 × 1,24 = 1,5376).\n→ A 3 años: **1.906,62 €**.\n\nEn tres años la deuda casi se duplica sin que hayas gastado un euro más.\n\n### Qué lo empeora\n→ Un tipo alto (la TAE).\n→ Pasar mucho tiempo sin pagar.\n→ Pagar cuotas tan pequeñas que casi todo es interés.\n\n### Qué lo frena\n→ Pagar más que el mínimo.\n→ Elegir tipos bajos.\n→ Acortar el plazo.\n\nPrueba la calculadora: pon 1.000 € de capital, 24 % de tasa y 2 años."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Debes 1.000 € al 24 % de TAE y no pagas nada durante 2 años. ¿Cuánto debes?",
-          "opciones": [
-            "1.537,60 €",
-            "1.480 €",
-            "1.240 €",
-            "2.000 €"
-          ],
-          "correcta": 0,
-          "explicacion": "Es interés compuesto: 1.000 × 1,24 × 1,24 = 1.537,60 €. Si cuentas el 24 % cada año solo sobre el capital inicial (interés simple) salen 1.480 €, que es el error típico."
-        }
+        {"tipo": "texto", "md": "## Tres tarjetas, tres funcionamientos\n→ **Débito**: el pago se carga en tu cuenta casi al momento; gastas lo que tienes.\n→ **Crédito**: la entidad te presta hasta un límite; pagas después (a fin de mes o a cuotas con intereses).\n→ **Prepago**: cargas un saldo y gastas ese saldo.\nFuente: Portal del Cliente Bancario del Banco de España, tipos de tarjeta (consulta del 09-12-2026). Si eres menor de 18 años, cualquier tarjeta es con tutor."},
+        {"tipo": "quiz", "pregunta": "¿Qué tarjeta gasta directamente el dinero que ya tienes en la cuenta?", "opciones": ["Crédito", "Revolving", "Ninguna: todas son préstamos", "Débito"], "correcta": 3, "explicacion": "La de débito se carga contra tu saldo."},
+        {"tipo": "vf", "afirmacion": "Con una tarjeta de crédito usas dinero que te presta la entidad hasta un límite.", "correcta": true, "explicacion": "Por eso hay una fecha de pago y, si aplazas, intereses."},
+        {"tipo": "huecos", "frase": "Con la tarjeta de ___ gastas solo el saldo que has cargado antes.", "opciones": ["débito", "crédito", "prepago"], "correcta": 2, "explicacion": "El prepago funciona como un monedero con saldo limitado."},
+        {"tipo": "texto", "md": "## Crédito no es gratis\nCon el **pago a fin de mes**, las compras se cargan juntas y no hay intereses si pagas todo (según las condiciones de tu contrato). Con el **pago aplazado**, eliges pagar a cuotas y se cobran intereses.\n\nEjemplo inventado: límite 1.000 €, gastado 640 €: te quedan 360 €. El Banco de España avisa de que una tarjeta «gratis» suele significar sin comisión de emisión, no sin intereses por aplazar."},
+        {"tipo": "parejas", "enunciado": "Une cada tarjeta o concepto con su significado.", "pares": [["Débito", "Cargo directo contra tu saldo"], ["Crédito", "Te presta la entidad y pagas después"], ["Prepago", "Gastas el saldo que cargaste"], ["Límite", "Máximo que puedes disponer"]], "explicacion": "La diferencia clave es de dónde sale el dinero cuando pagas."},
+        {"tipo": "quiz", "pregunta": "Compras 420 € con tarjeta de crédito y eliges pagar el total a fin de mes. ¿Qué cargo recibes ese mes?", "opciones": ["Una cuota mínima", "420 € el día de cargo", "Los intereses de un año", "Nada hasta que lo pidas"], "correcta": 1, "explicacion": "Si pagas el total en la fecha de cargo, devuelves lo gastado sin intereses de aplazamiento."},
+        {"tipo": "numero", "pregunta": "Límite de 1.000 € y llevas gastados 640 €. ¿Cuántos euros te quedan disponibles?", "respuesta": 360, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 − 640 = 360 €."},
+        {"tipo": "texto", "md": "## Qué mirar\n→ Comisiones de emisión y mantenimiento.\n→ TAE del pago aplazado, si existe.\n→ Seguros asociados.\n→ Seguridad: límites bajos, avisos de cada pago y bloqueo inmediato si la pierdes. Nunca compartas tu PIN ni tus claves.\nUn hábito simple: usa el crédito como un débito con fecha de pago y paga siempre el total."},
+        {"tipo": "quiz", "pregunta": "¿Qué hábito reduce el riesgo si usas una tarjeta de crédito?", "opciones": ["Elegir siempre la cuota mínima", "Subir el límite", "Pagar el total cada mes", "Usarla para pagar otra tarjeta"], "correcta": 2, "explicacion": "Pagar el total evita los intereses de aplazamiento."},
+        {"tipo": "ordenar", "enunciado": "Ordena el ciclo de una tarjeta de crédito con pago a fin de mes.", "pasos": ["Compras durante el mes", "La entidad suma las compras", "Se carga el total en tu cuenta en la fecha de cargo", "Si pagas el total, no hay intereses de aplazamiento"], "explicacion": "Compras, suma, cargo y, si pagas todo, sin intereses."},
+        {"tipo": "vf", "afirmacion": "Una tarjeta de crédito «gratis» puede cobrar intereses si aplazas el pago.", "correcta": true, "explicacion": "Gratis suele referirse a la comisión de emisión, no al coste de aplazar."},
+        {"tipo": "texto", "md": "## Menores y tarjetas\nSi eres menor de 18 años, una tarjeta se gestiona con tu tutor y con el producto que él contrate. Una tarjeta de crédito, con su límite y sus intereses, es cosa de cuando cumplas 18 y hayas visto este módulo entero."},
+        {"tipo": "huecos", "frase": "Si aplazas el pago de una tarjeta de crédito, pagas ___ por ese aplazamiento.", "opciones": ["nada", "intereses", "un seguro"], "correcta": 1, "explicacion": "El aplazamiento es crédito y el crédito tiene coste."},
+        {"tipo": "quiz", "pregunta": "Repaso: la TAE de una tarjeta en pago aplazado te dice...", "opciones": ["El coste anual de aplazar esa deuda", "El límite de la tarjeta", "La comisión del cajero", "El día de cargo"], "correcta": 0, "explicacion": "Es el coste anual del aplazamiento, comparable a cualquier otro crédito."},
+        {"tipo": "numero", "pregunta": "Límite de 600 €. Gastas 150 € y después 275 €. ¿Cuántos euros te quedan?", "respuesta": 175, "tolerancia": 0, "unidad": "€", "explicacion": "150 + 275 = 425 €. 600 − 425 = 175 €."},
+        {"tipo": "vf", "afirmacion": "Con una tarjeta de prepago puedes gastar más de lo que has cargado.", "correcta": false, "explicacion": "El prepago se limita al saldo cargado."}
       ]
     },
     {
       "id": "m08-l07",
-      "titulo": "Práctica con la calculadora: cuánto cuesta deber",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Tarjeta revolving: la trampa",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tus tres simulaciones\nAbre la calculadora de interés compuesto y haz estas tres pruebas con **1.000 €**:\n\n1. Tasa **24 %**, **1 año**, **3 años** y **5 años**.\n2. Misma cantidad, tasa **12 %**, **3 años**.\n3. Misma cantidad, tasa **6 %**, **3 años**.\n\n### Apunta los resultados\nTe deberían salir, aproximadamente:\n→ 24 % a 3 años: unos **1.907 €** (907 € de intereses).\n→ 12 % a 3 años: unos **1.405 €** (405 € de intereses).\n→ 6 % a 3 años: unos **1.191 €** (191 € de intereses).\n\n### Lo que enseña\nBajar el tipo a la mitad **recorta los intereses más que a la mitad**: de 907 € a 405 €. Y el tiempo pesa mucho: pasar de 3 a 5 años al 24 % lleva la deuda de 1.907 € a unos 2.932 €.\n\nCifras calculadas con la fórmula del interés compuesto, 2026-12-09. Son ejemplos de cálculo, no ofertas."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Si el tipo baja de 24 % a 12 % en una deuda de 1.000 € sin pagar durante 3 años, ¿los intereses se reducen a la mitad?",
-          "opciones": [
-            "Sí, exactamente a la mitad",
-            "Sí, a la mitad más la comisión",
-            "No, aumentan",
-            "No, se reducen a menos de la mitad (unos 405 € frente a unos 907 €)"
-          ],
-          "correcta": 3,
-          "explicacion": "Al ser compuesto, los intereses sobre intereses se reducen mucho al bajar el tipo: unos 405 € frente a unos 907 €, que es menos de la mitad."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tus tres simulaciones y anota los resultados.",
-          "accion": "Abre la calculadora, simula 1.000 € a 24 %, 12 % y 6 % durante 3 años y apunta los intereses de cada una en tus notas."
-        }
+        {"tipo": "texto", "md": "## Una modalidad de crédito\nEl Banco de España explica que «revolving» es más una **modalidad de crédito** que un tipo de tarjeta: pagas cuotas que tú eliges y, con cada cuota, **se repone** el crédito disponible. Si la cuota es baja respecto a la deuda, se alarga mucho y los intereses se acumulan (Portal del Cliente Bancario, consulta del 09-12-2026).\n\nEjemplo inventado: deuda de **1.200 €**, interés del **2 % mensual** (TIN 24 %), cuota de **40 €**."},
+        {"tipo": "quiz", "pregunta": "¿Qué hace especialmente peligrosa una tarjeta revolving con cuota baja?", "opciones": ["No tiene límite", "No cobra intereses", "No se puede cancelar", "La deuda se alarga mucho y los intereses se acumulan"], "correcta": 3, "explicacion": "Con cuotas bajas, buena parte de cada pago son intereses y la deuda baja muy despacio."},
+        {"tipo": "vf", "afirmacion": "En una tarjeta revolving, pagar una cuota baja liquida la deuda en pocos meses.", "correcta": false, "explicacion": "Con una cuota baja, la deuda puede durar años."},
+        {"tipo": "huecos", "frase": "En una tarjeta revolving, cada cuota que pagas ___ parte del crédito disponible.", "opciones": ["repone", "anula", "bloquea"], "correcta": 0, "explicacion": "Por eso se llama revolving: el crédito «da vueltas» y puedes volver a usarlo."},
+        {"tipo": "texto", "md": "## Los números\nPrimer mes: 1.200 € x 2 % = **24 €** de interés. De tu cuota de 40 €, solo **16 €** bajan la deuda.\n→ Cuota de **40 €**: tardas **47 meses** (casi 4 años) y pagas unos **1.851 €**, es decir, unos **651 €** de intereses.\n→ Cuota de **100 €**: tardas **14 meses** y pagas unos **1.386 €**: unos **186 €** de intereses.\nCálculo propio con interés compuesto mensual, redondeado. El 2 % mensual equivale a una TAE de 26,82 %."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con su efecto.", "pares": [["Cuota baja", "Deuda larga y más intereses"], ["Cuota más alta", "Terminas antes y pagas menos"], ["Interés del 2 % mensual", "TIN del 24 % anual"], ["Crédito que se repone", "Puedes volver a gastar lo que pagas"]], "explicacion": "La cuota que elijas decide cuánto tarda y cuánto cuesta la deuda."},
+        {"tipo": "quiz", "pregunta": "Deuda de 1.200 € al 2 % mensual. ¿Cuánto interés se genera el primer mes?", "opciones": ["12 €", "40 €", "24 €", "1.200 €"], "correcta": 2, "explicacion": "1.200 x 0,02 = 24 €."},
+        {"tipo": "numero", "pregunta": "Con cuota de 40 € y 24 € de interés el primer mes, ¿cuántos euros de capital amortizas?", "respuesta": 16, "tolerancia": 0, "unidad": "€", "explicacion": "40 − 24 = 16 €."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "texto", "md": "## Pruébalo\nCon la calculadora de interés compuesto de arriba puedes ver cómo crece una deuda cuando no la reduces: es el mismo mecanismo que en el ahorro, pero jugando en tu contra.\n\nAdemás, si sigues usando la tarjeta mientras pagas la cuota, la deuda no baja: pagas intereses y vuelves a gastar."},
+        {"tipo": "quiz", "pregunta": "Con cuota de 40 € (ejemplo), ¿cuántos meses tardas en liquidar 1.200 € al 2 % mensual?", "opciones": ["47", "24", "12", "30"], "correcta": 0, "explicacion": "Con 40 € al mes, 24 € de los primeros pagos son intereses. Hacen falta unos 47 meses."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo salir de una deuda revolving.", "pasos": ["Consulta saldo, TAE y cuota actual", "Deja de usar la tarjeta", "Sube la cuota todo lo que tu presupuesto permita", "Pide cancelar el crédito cuando liquides"], "explicacion": "Primero ver el problema, luego frenarlo y después atacarlo con una cuota mayor."},
+        {"tipo": "vf", "afirmacion": "Subir la cuota no cambia cuántos intereses pagas en total.", "correcta": false, "explicacion": "Una cuota mayor reduce el saldo antes y los intereses totales bajan."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nEjemplo ficticio: no es la oferta de ninguna entidad. Información sobre cómo funciona el revolving y qué preguntar (TAE aplicada al pago aplazado): Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). Si eres menor de 18 años, esto es teoría; con 18, comparar antes de contratar nada."},
+        {"tipo": "huecos", "frase": "Cuanto más baja es la cuota de un revolving, más ___ pagas en total.", "opciones": ["rápido", "intereses", "ahorro"], "correcta": 1, "explicacion": "Más meses con deuda significa más intereses."},
+        {"tipo": "quiz", "pregunta": "Con cuota de 100 € (mismo ejemplo), ¿cuántos intereses pagas aproximadamente?", "opciones": ["651 €", "186 €", "24 €", "1.200 €"], "correcta": 1, "explicacion": "Son unos 186 €, frente a los 651 € de la cuota de 40 €."},
+        {"tipo": "numero", "pregunta": "Intereses con cuota de 40 € (unos 651 €) frente a cuota de 100 € (unos 186 €). ¿Cuántos euros más pagas con la cuota baja?", "respuesta": 465, "tolerancia": 2, "unidad": "€", "explicacion": "651 − 186 = 465 €."},
+        {"tipo": "vf", "afirmacion": "Un interés del 2 % mensual equivale a una TAE de aproximadamente el 26,82 %.", "correcta": true, "explicacion": "1,02 elevado a 12 = 1,2682: una TAE de 26,82 %."}
       ]
     },
     {
       "id": "m08-l08",
-      "titulo": "El préstamo personal: qué mirar antes de firmar",
-      "minutos": 2,
+      "titulo": "Pago aplazado y «compra ahora, paga después»",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El crédito más normal\nUn **préstamo personal** te da una cantidad cerrada que devuelves en cuotas fijas durante un plazo. No va ligado a una compra concreta.\n\n### Qué mirar en la oferta\n→ **Importe y plazo**: a más plazo, cuota más pequeña, pero más intereses totales.\n→ **TAE y coste total** en euros.\n→ **Comisión de apertura** (si la hay).\n→ **Seguros vinculados**: ¿es obligatorio para concederte el préstamo o es opcional?\n→ **Amortización anticipada**: qué te cobran si pagas antes.\n→ **Información normalizada europea**: antes de firmar te la deben dar. Es una hoja con las condiciones, para que compares.\n\n### Tus derechos (Ley 16/2011 de contratos de crédito al consumo)\n→ **Desistir en 14 días naturales** sin penalización y sin dar motivos (art. 28). Devuelves el capital y los intereses desde que dispusiste del dinero.\n→ **Pagar antes de tiempo** (art. 30). La compensación para el prestamista es como máximo el **1 %** del importe reembolsado anticipadamente (**0,5 %** si quedan 12 meses o menos), y **solo en tipo fijo** (art. 30 Ley 16/2011).\n\nFuente: BOE-A-2011-10970, texto consolidado con última actualización 25-11-2026, consultado el 2026-12-09."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Firmas un préstamo personal y a los 10 días te arrepientes. ¿Qué dice la Ley 16/2011?",
-          "opciones": [
-            "Que ya no puedes echarte atrás una vez firmado",
-            "Que puedes desistir en 14 días naturales sin penalización, devolviendo el capital y los intereses devengados",
-            "Que solo puedes desistir si el banco lo acepta",
-            "Que debes pagar la mitad de todos los intereses del plazo"
-          ],
-          "correcta": 1,
-          "explicacion": "El art. 28 de la Ley 16/2011 da 14 días naturales para desistir sin motivo ni penalización, devolviendo el capital y los intereses devengados desde la disposición."
-        }
+        {"tipo": "texto", "md": "## Pagar después, comprar hoy\nMuchas tiendas te dejan **aplazar** el pago: en 3 o 4 plazos, o en cuotas. A veces no cuesta nada; otras lleva comisión o intereses.\n\nEl riesgo no está en una compra: está en **sumar** varias. Cada una pone una cuota nueva en tu mes."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el riesgo principal de aplazar muchas compras pequeñas?", "opciones": ["Que no tienen límite de edad", "Que siempre son ilegales", "Que las cuotas se acumulan y se comen el presupuesto del mes", "Que no se pueden devolver"], "correcta": 2, "explicacion": "Cada cuota es pequeña, pero la suma ocupa parte de tu presupuesto."},
+        {"tipo": "vf", "afirmacion": "Pagar una compra en 4 plazos nunca puede tener coste.", "correcta": false, "explicacion": "Puede ser sin coste, pero algunas ofertas llevan comisión o intereses. Mira el total."},
+        {"tipo": "huecos", "frase": "Aplazar un pago no es gratis si hay comisión o ___.", "opciones": ["descuento", "interés", "garantía"], "correcta": 1, "explicacion": "El total a pagar es lo que decide si hay coste."},
+        {"tipo": "texto", "md": "## Dos ejemplos inventados\n→ 600 € en **4 pagos de 150 €**: total 600 €. Coste: 0 €.\n→ 600 € en **6 cuotas de 105 €**: total 630 €. Coste: **30 €** (un 5 % del precio).\nAntes de aceptar, compara el precio al contado con el total a plazos y suma la cuota a las que ya tienes."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su coste.", "pares": [["4 pagos de 150 € por 600 €", "Coste 0 €"], ["6 cuotas de 105 € por 600 €", "Coste 30 €"], ["Varias compras aplazadas a la vez", "Cuotas que se suman"], ["Pagar al contado", "Sin coste financiero"]], "explicacion": "El coste es lo que pagas por encima del precio al contado."},
+        {"tipo": "quiz", "pregunta": "Una compra de 600 € se paga en 6 cuotas de 105 €. ¿Cuánto cuesta financiarla?", "opciones": ["30 €", "105 €", "0 €", "630 €"], "correcta": 0, "explicacion": "105 x 6 = 630 €. Menos el precio de 600 €: 30 €."},
+        {"tipo": "numero", "pregunta": "Tres compras aplazadas con cuotas de 40 €, 25 € y 35 € al mes. ¿Cuántos euros pagas al mes entre las tres?", "respuesta": 100, "tolerancia": 0, "unidad": "€", "explicacion": "40 + 25 + 35 = 100 € cada mes."},
+        {"tipo": "texto", "md": "## Qué dice la ley\nSi el crédito financia un bien o servicio concreto, es un **crédito vinculado** (Ley 16/2011, art. 29): si desistes del contrato de compra, quedas libre del crédito sin penalización, y puedes reclamar al prestamista si el bien no llega o no es conforme, tras reclamar antes al vendedor. Los contratos de menos de 200 € quedan fuera de la ley (art. 3.c).\nFuente: BOE-A-2011-10970, consulta del 09-12-2026."},
+        {"tipo": "quiz", "pregunta": "Compras un bien con crédito vinculado y desistes de la compra. ¿Qué ocurre con el crédito?", "opciones": ["Sigues pagando", "Pagas doble", "Se convierte en préstamo personal", "Quedas libre de él, sin penalización"], "correcta": 3, "explicacion": "Así lo dice el art. 29: el desistimiento del contrato de suministro libera del crédito vinculado."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos antes de aplazar una compra.", "pasos": ["Mira el precio al contado", "Comprueba si hay comisión o intereses", "Suma la cuota a tus cuotas actuales", "Decide si cabe en el presupuesto del mes"], "explicacion": "Precio, coste, suma de cuotas y decisión."},
+        {"tipo": "vf", "afirmacion": "Si una compra aplazada lleva un crédito vinculado, desistir de la compra puede liberarte del crédito.", "correcta": true, "explicacion": "Es lo que establece el art. 29 de la Ley 16/2011."},
+        {"tipo": "texto", "md": "## Avisos\nSin nombrar ninguna entidad: las condiciones cambian y no son recomendación. El RDL 44/2026 sustituirá a la Ley 16/2011 (entra en vigor en 2027 por fases); compruébalo en el BOE antes de firmar. Si eres menor de 18 años, no puedes contratar aplazamientos por tu cuenta: esto es teoría, y contratar, cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Antes de aplazar, compara el precio al contado con el total a ___.", "opciones": ["plazos", "crédito", "contado"], "correcta": 0, "explicacion": "La diferencia entre ambos es el coste del aplazamiento."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué recorta tu margen mensual cuando aplazas varias compras?", "opciones": ["El precio al contado", "La suma de las cuotas de cada una", "La TAE de tu cuenta", "El plazo de la tarjeta de débito"], "correcta": 1, "explicacion": "Cada cuota se suma a las demás."},
+        {"tipo": "numero", "pregunta": "Un producto de 600 € se paga en 8 cuotas de 80 €. ¿Cuántos euros pagas de más?", "respuesta": 40, "tolerancia": 0, "unidad": "€", "explicacion": "80 x 8 = 640 €. Menos 600 €: 40 €."},
+        {"tipo": "vf", "afirmacion": "Los pequeños aplazamientos no cuentan para tu ratio de endeudamiento.", "correcta": false, "explicacion": "Cada cuota que pagas al mes cuenta, sea pequeña o no."}
       ]
     },
     {
       "id": "m08-l09",
-      "titulo": "Práctica: lee una oferta de préstamo como un profesional",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Microcréditos y préstamos rápidos",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La oferta «Préstamo Exprés» (ficticia)\n→ Importe: **2.000 €**, plazo **24 meses**.\n→ TIN **7 %**.\n→ Comisión de apertura **4 %** (80 €).\n→ Seguro de protección de pagos: **28 € al mes**, «recomendado».\n→ Comisión por pagar antes de tiempo: **1 %**.\n\n### Tu lista de comprobación\n1. ¿Cuánto me cuesta **de verdad**? Suma intereses + comisión + seguro, si lo acepto.\n2. ¿El seguro es **obligatorio** para concederme el préstamo? Pregunta por escrito.\n3. ¿Cuál es la **TAE** con seguro y sin seguro?\n4. ¿Qué pasa si pago antes? Compáralo con los límites de la ley (1 % o 0,5 % con tipo fijo).\n5. ¿Tengo 14 días para desistir? Sí, por ley.\n\n### Lo que revela\nSi aceptas el seguro, 28 € × 24 meses = **672 €** más. Es un coste enorme sobre 2.000 €. Por eso la TAE «con seguro» y «sin seguro» pueden ser muy distintas, y por eso se pregunta."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "El seguro de protección de pagos sale como «recomendado», pero no sabes si es obligatorio. ¿Qué haces?",
-          "opciones": [
-            "Preguntas si es obligatorio para concederte el préstamo y pides la TAE con y sin seguro, antes de aceptarlo",
-            "Lo aceptas por si acaso, porque es «recomendado»",
-            "Firmas y lo cancelas al mes",
-            "No lo preguntas para no parecer desconfiado"
-          ],
-          "correcta": 0,
-          "explicacion": "Un seguro opcional encarece el préstamo. Se pregunta si es obligatorio y se compara la TAE con y sin él. Decidir con esos datos es tu derecho."
-        }
+        {"tipo": "texto", "md": "## Dinero rápido, dinero caro\n«Dinero en 10 minutos, sin papeles.» Los préstamos rápidos son importes pequeños a plazos muy cortos, a menudo de 30 días. El coste se anuncia en euros, como una comisión fija, y parece pequeño. Medido como TAE, puede ser enorme."},
+        {"tipo": "quiz", "pregunta": "¿Por qué un coste pequeño en un préstamo a 30 días puede ser muy caro?", "opciones": ["Porque el plazo es tan corto que, en términos anuales, la TAE se dispara", "Porque la ley lo prohíbe", "Porque siempre incluye seguros", "Porque se paga en efectivo"], "correcta": 0, "explicacion": "Un coste fijo sobre un plazo corto equivale, al año, a un porcentaje altísimo."},
+        {"tipo": "vf", "afirmacion": "En un préstamo de 30 días, un coste de pocos euros puede equivaler a una TAE altísima.", "correcta": true, "explicacion": "La TAE traslada el coste a un año completo; con plazos cortos, se dispara."},
+        {"tipo": "huecos", "frase": "Cuanto más corto es el plazo, más se dispara la ___ de un coste fijo.", "opciones": ["cuota", "comisión", "TAE"], "correcta": 2, "explicacion": "La TAE anualiza el coste. A menos días, más se multiplica."},
+        {"tipo": "texto", "md": "## El ejemplo\nEjemplo inventado: pides **300 €** y devuelves **360 €** a los 30 días. Coste: 60 €, un **20 %** en un mes. Si ese precio se repitiera todo el año: 1,2 elevado a 365/30 menos 1 da un **819 %** aproximado de TAE.\n\nNo significa que pagues un 819 % de verdad: significa que ese es el precio del dinero. Por eso la TAE sirve para comparar."},
+        {"tipo": "parejas", "enunciado": "Une cada idea con su significado.", "pares": [["Coste de 60 € por 300 € a 30 días", "Un 20 % en un mes"], ["Anuncio «sin papeles, al instante»", "Señal para frenar y mirar el coste"], ["TAE", "Lo que costaría ese precio mantenido un año"], ["Renovar el préstamo cada mes", "Cadena de deudas"]], "explicacion": "El mensaje es siempre el mismo: mira el coste total y la TAE, no la rapidez."},
+        {"tipo": "quiz", "pregunta": "Pides 300 € y devuelves 360 € a los 30 días. ¿Qué % del importe es el coste?", "opciones": ["6 %", "12 %", "20 %", "60 %"], "correcta": 2, "explicacion": "60 ÷ 300 = 0,20: un 20 % en solo un mes."},
+        {"tipo": "numero", "pregunta": "Pides 300 € y devuelves 360 € a los 30 días. ¿Cuántos euros de coste son?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "360 − 300 = 60 €."},
+        {"tipo": "texto", "md": "## Qué hacer\nSi alguien te mete prisa, frena. Comprueba que el prestamista es una **entidad autorizada** (consulta el registro de entidades del Banco de España), pide la información previa y mira la TAE. Alternativas: hablar con tu entidad antes de que haya un problema, un acuerdo claro por escrito con tu familia o la OMIC de tu ayuntamiento.\n\nComprueba que el prestamista es una entidad autorizada (consulta del 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "Un anuncio promete dinero al instante sin mirar nada. ¿Qué haces primero?", "opciones": ["Firmas para no perder la oferta", "Pides la información previa y miras la TAE y quién es el prestamista", "Pides más dinero del que necesitas", "Compartes tus claves bancarias"], "correcta": 1, "explicacion": "Información previa, TAE y comprobar que el prestamista está autorizado. Nunca compartas claves."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo revisar una oferta de préstamo rápido.", "pasos": ["Anota importe, plazo y lo que devolverás", "Calcula el coste en euros y en %", "Comprueba que el prestamista es una entidad autorizada", "Busca una alternativa más barata antes de decidir"], "explicacion": "Datos, coste, autorización y alternativa."},
+        {"tipo": "vf", "afirmacion": "Si el coste es de solo 60 €, no merece la pena mirar la TAE.", "correcta": false, "explicacion": "60 € por 300 € a 30 días es un 20 % en un mes. El importe pequeño engaña."},
+        {"tipo": "texto", "md": "## Aviso\nNo se nombra ninguna marca ni se juzga a ninguna entidad: los ejemplos son inventados. Si ya has pedido uno de estos préstamos y no puedes pagar, la lección 20 te da primeros pasos. Si eres menor de 18 años, esto es teoría: no puedes pedirlo, y nunca des tus datos personales a un prestamista que no conoces."},
+        {"tipo": "huecos", "frase": "Antes de pedir dinero, comprueba que el prestamista es una entidad ___.", "opciones": ["autorizada", "famosa", "nueva"], "correcta": 0, "explicacion": "Que esté autorizada es lo mínimo."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué muestra la TAE en un préstamo de 30 días?", "opciones": ["El coste solo del primer mes", "Los intereses de un día", "Solo la comisión de apertura", "Lo que costaría ese precio mantenido durante un año"], "correcta": 3, "explicacion": "La TAE traslada el coste a un año para poder comparar."},
+        {"tipo": "numero", "pregunta": "Pides 200 € y devuelves 230 € a los 30 días. ¿Qué % del importe es el coste?", "respuesta": 15, "tolerancia": 0, "unidad": "%", "explicacion": "30 ÷ 200 = 0,15: un 15 %."},
+        {"tipo": "vf", "afirmacion": "Un préstamo rápido de 30 días suele ser la forma más barata de pedir dinero.", "correcta": false, "explicacion": "Suele ser de las más caras si lo mides en TAE."}
       ]
     },
     {
       "id": "m08-l10",
-      "titulo": "Tarjetas: débito, crédito y pago aplazado",
-      "minutos": 2,
+      "titulo": "Descubierto y comisiones",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres tarjetas, tres comportamientos\n→ **Débito**: pagas con dinero que ya tienes. El cargo sale de tu cuenta.\n→ **Crédito con pago a final de mes**: el banco te adelanta el gasto y lo cobra de golpe el mes siguiente. Si pagas todo, normalmente **sin intereses**.\n→ **Aplazado o revolving**: pagas una cuota mensual y el resto del saldo se queda pendiente **con intereses**.\n\n### Dónde está el riesgo\nLa misma tarjeta puede traer una u otra modalidad. A veces la modalidad aplazada viene **activada por defecto** o se te ofrece al pagar. Al contratar, pregunta: **¿en qué modalidad pago por defecto y qué TAE tiene el aplazado?**\n\n### Si tienes 16 o 17 años\nLas tarjetas de débito o prepago para menores van asociadas a un tutor (módulo 3). El crédito, con la mayoría de edad. Cuando cumplas 18, empieza por pago a final de mes y paga siempre el 100 %."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué modalidad de tarjeta cobra intereses cada mes sobre el saldo pendiente?",
-          "opciones": [
-            "Débito",
-            "Crédito con pago a final de mes, pagando todo",
-            "Aplazado o revolving",
-            "Prepago"
-          ],
-          "correcta": 2,
-          "explicacion": "En el aplazado o revolving el saldo que no pagas sigue generando intereses mes a mes. En débito y prepago usas dinero que ya tienes."
-        }
+        {"tipo": "texto", "md": "## Gastar más de lo que tienes\nUn **descubierto** es gastar más dinero del que hay en tu cuenta. Puede ser **expreso** (lo pactas con tu entidad) o **tácito** (sin pacto previo). Es crédito, y con comisiones y intereses suele salir caro.\n\nLa Ley 16/2011 (art. 20) dice que el descubierto tácito no puede tener una TAE superior a 2,5 veces el interés legal del dinero, y que si se prolonga más de un mes la entidad debe informarte (BOE-A-2011-10970, consulta del 09-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué es un descubierto?", "opciones": ["Una cuenta sin comisiones", "Un ahorro programado", "Gastar más dinero del que hay en tu cuenta", "Un seguro de la tarjeta"], "correcta": 2, "explicacion": "Es disponer de más saldo del que tienes: la entidad te adelanta el resto."},
+        {"tipo": "vf", "afirmacion": "Un descubierto es una cuenta con intereses a tu favor.", "correcta": false, "explicacion": "Es una deuda con la entidad, con intereses y comisiones a tu cargo."},
+        {"tipo": "huecos", "frase": "Un descubierto que no habías pactado con tu entidad se llama ___.", "opciones": ["tácito", "expreso", "vinculado"], "correcta": 0, "explicacion": "Tácito: sin acuerdo previo. Expreso: pactado."},
+        {"tipo": "texto", "md": "## Comisiones\nAdemás de intereses, un descubierto puede llevar **comisiones**. Ejemplo inventado: descubierto de **200 €** durante 10 días con una comisión fija de **30 €**: un **15 %** del importe en solo 10 días.\n\nLas comisiones de tu cuenta están en el **folleto de tarifas** de la entidad. Léelo antes de que haga falta."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Descubierto tácito", "Sin pacto previo con la entidad"], ["Descubierto expreso", "Acordado con la entidad"], ["Comisión de 30 € sobre 200 €", "Un 15 % del importe"], ["Folleto de tarifas", "Donde figuran las comisiones"]], "explicacion": "Pactado o no, el descubierto es crédito y tiene coste."},
+        {"tipo": "quiz", "pregunta": "Descubierto de 200 € con una comisión fija de 30 €. ¿Qué % del importe es?", "opciones": ["3 %", "30 %", "1,5 %", "15 %"], "correcta": 3, "explicacion": "30 ÷ 200 = 0,15: un 15 %."},
+        {"tipo": "numero", "pregunta": "Descubierto de 400 € con una comisión de 24 €. ¿Qué % del importe es la comisión?", "respuesta": 6, "tolerancia": 0, "unidad": "%", "explicacion": "24 ÷ 400 = 0,06: un 6 %."},
+        {"tipo": "texto", "md": "## Cómo evitarlo\nLa mejor defensa es tener un **colchón en la cuenta de gasto** y fechar bien los recibos (que no coincidan todos justo antes de cobrar). Activa los avisos de saldo. Si ves que no llegas, habla con tu entidad **antes** de entrar en rojo.\n\nEl fondo de emergencia del módulo 4 es el antídoto: tener ahorrado evita pedir prestado."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es la mejor defensa contra el descubierto?", "opciones": ["Pedir una tarjeta nueva", "Tener colchón y fechar bien los recibos", "Domiciliar todo el mismo día", "Ignorar los avisos"], "correcta": 1, "explicacion": "Un colchón y un buen calendario de recibos evitan quedarte sin saldo."},
+        {"tipo": "ordenar", "enunciado": "Ordena qué hacer si te quedas sin saldo antes de fin de mes.", "pasos": ["Revisa los recibos que quedan por cargarse", "Pausa los gastos no esenciales", "Habla con tu entidad si prevés que no llegas", "Ajusta el presupuesto del mes siguiente"], "explicacion": "Revisar, recortar, hablar y ajustar."},
+        {"tipo": "vf", "afirmacion": "Según la Ley 16/2011, si un descubierto tácito importante se prolonga más de un mes, la entidad debe informarte.", "correcta": true, "explicacion": "Así lo recoge el art. 20."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nLey 16/2011, art. 20 (BOE-A-2011-10970, consulta del 09-12-2026). El RDL 44/2026 (BOE de 25-11-2026) sustituirá a la Ley 16/2011 con entrada en vigor por fases desde el 25-01-2027; compruébalo en el BOE antes de firmar. Si eres menor de 18 años, tu cuenta es con tutor y no admite descubierto: esto es teoría."},
+        {"tipo": "huecos", "frase": "Las comisiones de una cuenta se detallan en el folleto de ___.", "opciones": ["intereses", "seguros", "tarifas"], "correcta": 2, "explicacion": "El folleto de tarifas recoge las comisiones y gastos."},
+        {"tipo": "quiz", "pregunta": "¿Qué tope marca la Ley 16/2011 para la TAE de un descubierto tácito?", "opciones": ["2,5 veces el interés legal del dinero", "El doble del TIN de tu cuenta", "La TAE que fije la entidad", "El 50 % del saldo"], "correcta": 0, "explicacion": "El art. 20 limita la TAE del descubierto tácito a 2,5 veces el interés legal del dinero."},
+        {"tipo": "numero", "pregunta": "Tienes 120 € en la cuenta y se cargan 180 €. ¿Cuántos euros de descubierto se generan?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "180 − 120 = 60 €."},
+        {"tipo": "vf", "afirmacion": "Un colchón en tu cuenta de gasto reduce el riesgo de entrar en descubierto.", "correcta": true, "explicacion": "Con colchón, un recibo inesperado no te deja en rojo."}
       ]
     },
     {
       "id": "m08-l11",
-      "titulo": "Tarjeta revolving: cómo funciona la trampa",
-      "minutos": 2,
+      "titulo": "Usura: cuándo un interés es ilegal",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un crédito que se rellena solo\nUna tarjeta **revolving** es un crédito rotativo. Pagas una cuota mensual pequeña (un importe fijo o un porcentaje del saldo). Lo que no pagas sigue generando intereses. Y cuando pagas algo, **vuelve a haber crédito disponible** para gastar otra vez.\n\n### El ejemplo (ficticio, cálculo propio)\nDebes **1.200 €** a un TIN del 24 % (un 2 % al mes, TAE ≈ 26,8 %). Pagas **50 €** al mes.\n\n→ Primer mes: de tus 50 €, **24 € son intereses** (1.200 × 2 %). Solo 26 € bajan la deuda.\n→ Para liquidarla tardas unos **33 meses**.\n→ Pagas unos **450 €** de intereses.\n\n### La señal de alarma\nUna cuota baja da sensación de control. En realidad es lo que alarga la deuda. Si además vuelves a gastar con la misma tarjeta, **la deuda no baja nunca**.\n\n### Qué hacer\n→ Mira si tu tarjeta está en modalidad aplazada.\n→ Pasa a pagar el 100 % cada mes.\n→ Si tienes saldo, págalo cuanto antes. Pagar más que la cuota mínima es la palanca."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el ejemplo, deber 1.200 € con cuota de 50 € tarda unos 33 meses en pagarse. ¿Por qué?",
-          "opciones": [
-            "Porque el banco aumenta la cuota cada mes",
-            "Porque una parte importante de cada cuota, sobre todo al principio, se va en intereses (24 € de los primeros 50 €)",
-            "Porque la deuda se calcula con interés simple",
-            "Porque las tarjetas revolving no se pueden pagar antes"
-          ],
-          "correcta": 1,
-          "explicacion": "En el primer mes los intereses son 1.200 × 2 % = 24 €. Más de la mitad de la cuota no reduce el capital. Por eso tarda tanto."
-        }
+        {"tipo": "texto", "md": "## La ley de 1908\nLa **Ley de 23 de julio de 1908 sobre nulidad de los contratos de préstamos usurarios** (art. 1) declara nulo el préstamo con un interés **notablemente superior al normal del dinero** y **manifiestamente desproporcionado** con las circunstancias, o en condiciones leoninas, si hay motivos para estimar que el prestatario lo aceptó por su situación angustiosa, su inexperiencia o lo limitado de sus facultades mentales.\nFuente: BOE-A-1908-5579, consulta del 09-12-2026."},
+        {"tipo": "quiz", "pregunta": "¿Qué ley permite declarar nulo un préstamo con un interés abusivo?", "opciones": ["Ley de crédito al consumo de 2011", "Ley de 1908 sobre nulidad de préstamos usurarios", "Ley Concursal", "Ley de protección de datos"], "correcta": 1, "explicacion": "La ley de 1908 es la de la usura. La de 2011 regula el crédito al consumo."},
+        {"tipo": "vf", "afirmacion": "La ley no da un porcentaje fijo: un juez valora si el interés es notablemente superior al normal y desproporcionado.", "correcta": true, "explicacion": "La ley habla de conceptos («notablemente superior», «manifiestamente desproporcionado»), no de una cifra."},
+        {"tipo": "huecos", "frase": "Un préstamo usurario es ___ según la ley de 1908.", "opciones": ["más caro que la media", "nulo", "obligatorio"], "correcta": 1, "explicacion": "La consecuencia es la nulidad del contrato."},
+        {"tipo": "texto", "md": "## ¿Quién decide?\nUn **juez**, caso por caso. Se compara con el interés normal del dinero para ese tipo de crédito (por ejemplo, con las estadísticas de tipos del Banco de España) y se miran las circunstancias.\n\nNo puedes decir «a partir de tal TAE hay usura» sin conocer el caso. El Tribunal Supremo declaró usurario un crédito revolving en su sentencia 149/2020, de 4 de marzo; si crees que es el tuyo, acude a la OMIC o a un abogado."},
+        {"tipo": "parejas", "enunciado": "Une cada idea con su significado.", "pares": [["Interés notablemente superior al normal", "Primer rasgo de la usura"], ["Manifiestamente desproporcionado", "Segundo rasgo, según las circunstancias"], ["Quién decide", "Un juez, caso por caso"], ["OMIC", "Oficina municipal de información al consumidor"]], "explicacion": "La OMIC puede orientarte antes de acudir a un abogado."},
+        {"tipo": "quiz", "pregunta": "¿Quién declara que un préstamo es usurario?", "opciones": ["La propia entidad", "Cualquier asociación", "El Banco de España automáticamente", "Un juez, mirando el caso"], "correcta": 3, "explicacion": "Es una decisión judicial."},
+        {"tipo": "numero", "pregunta": "Pagaste 900 € de un préstamo del que recibiste 600 €. Si se anula por usura, ¿cuántos euros debe devolverte el prestamista?", "respuesta": 300, "tolerancia": 0, "unidad": "€", "explicacion": "Solo debes devolver el capital recibido (600 €); como pagaste 900 €, te corresponde la diferencia: 300 €."},
+        {"tipo": "texto", "md": "## Qué pasa si se anula\nSi el juez anula el préstamo (art. 3), el prestatario solo debe devolver la suma que **recibió**. Si ya ha pagado más, el prestamista le devuelve el exceso. También es nulo el contrato en que figura una cantidad recibida mayor que la que se entregó (art. 1).\n\nLa ley de usura es de 1908 y sigue en el BOE (consulta del 09-12-2026). El RDL 44/2026 (BOE de 25-11-2026) cambia el crédito al consumo por fases desde el 25-01-2027; compruébalo en el BOE antes de firmar."},
+        {"tipo": "quiz", "pregunta": "Pagaste 900 € de un préstamo con 600 € de capital y se anula por usura. ¿Qué ocurre?", "opciones": ["Te devuelven 300 €: solo debes el capital recibido", "Tienes que pagar otros 600 €", "Pagas 1.500 € en total", "No cambia nada"], "correcta": 0, "explicacion": "Se devuelve solo lo recibido, y el prestamista te devuelve lo pagado de más."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo actuar si sospechas que un interés es abusivo.", "pasos": ["Reúne el contrato y la información previa", "Calcula el coste total y la TAE", "Consulta a una OMIC o a un abogado", "Reclama a la entidad o acude al juez si procede"], "explicacion": "Documentos, cálculo, orientación y reclamación."},
+        {"tipo": "vf", "afirmacion": "No existe una cifra mágica que decida por sí sola que un interés es usurario.", "correcta": true, "explicacion": "Depende de comparar con el interés normal y de las circunstancias del caso."},
+        {"tipo": "texto", "md": "## Aviso\nNo afirmamos que ningún tipo concreto sea ilegal: no es un dictamen jurídico y los ejemplos son inventados. Si tienes una duda real, consulta a un abogado o a la OMIC. Si eres menor de 18 años, esto es teoría para cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Que un interés sea usurario depende de las ___ del caso.", "opciones": ["circunstancias", "modas", "marcas"], "correcta": 0, "explicacion": "La ley habla de circunstancias, no de una cifra."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué nos dice la TAE de un microcrédito a 30 días?", "opciones": ["Nada", "El interés legal", "Cuánto costaría ese precio mantenido un año", "La comisión del primer día"], "correcta": 2, "explicacion": "Traslada el coste a un año para poder compararlo."},
+        {"tipo": "numero", "pregunta": "Un prestamista dice que te ha entregado 1.000 €, pero solo recibiste 800 €. ¿Cuántos euros no te entregó?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 − 800 = 200 €. La ley anula el contrato en el que figura más de lo entregado."},
+        {"tipo": "vf", "afirmacion": "Un préstamo caro es usurario automáticamente.", "correcta": false, "explicacion": "Caro no es lo mismo que usurario: lo decide un juez según el caso."}
       ]
     },
     {
       "id": "m08-l12",
-      "titulo": "Revolving y usura: lo que ha dicho el Tribunal Supremo",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Scoring, CIRBE y ficheros de morosos",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Existe un límite legal, pero no es un número fijo\nLa **Ley de Represión de la Usura** (23 de julio de 1908) dice que es nulo el préstamo con un interés **notablemente superior al normal del dinero** y **manifiestamente desproporcionado** (art. 1). Si un juez lo declara usurario, solo devuelves el **capital prestado**, descontando lo ya pagado (art. 3).\n\n### Tres sentencias que conviene conocer\n→ **2015**: el Tribunal Supremo ya declaró usurario un crédito revolving.\n→ **STS 149/2020, de 4 de marzo** (Pleno): compara con el **tipo medio de las tarjetas de crédito y revolving** que publica el Banco de España.\n→ **STS 367/2022, de 4 de mayo**: reitera el criterio de la 149/2020.\n\n### Lo que no significa\n→ No es automático: decide un juez, caso por caso.\n→ No vale solo con que la TAE te parezca alta.\n\nSi crees que tu contrato puede ser usurario, consulta con una OMIC, una asociación de consumidores o un abogado. Esto es educación financiera, **no asesoramiento legal**.\n\nFuentes: Ley de 23-07-1908 y sentencias del Tribunal Supremo (Sala 1.ª), consultadas el 2026-12-09 a través de resúmenes jurídicos. Los fallos judiciales se aplican caso a caso."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Según la doctrina del Tribunal Supremo sobre tarjetas revolving, ¿con qué se compara la TAE de tu tarjeta para ver si es usuraria?",
-          "opciones": [
-            "Con un 10 % fijo que marca la ley",
-            "Con la inflación del año",
-            "Con el tipo del Euríbor",
-            "Con el tipo medio de las tarjetas de crédito y revolving que publica el Banco de España"
-          ],
-          "correcta": 3,
-          "explicacion": "La STS 149/2020 fijó como referencia el tipo medio de las tarjetas de crédito y revolving del Banco de España, y la 367/2022 reitera ese criterio. No hay un número fijo en la ley."
-        }
+        {"tipo": "texto", "md": "## Tres cosas que se confunden\n→ **Scoring**: puntuación interna de cada entidad para decidir si te presta. No es una nota oficial y no hay una fórmula pública.\n→ **CIRBE**: la central de información de riesgos del **Banco de España**. Recoge los préstamos, créditos y avales declarados por las entidades. No es un registro de morosos.\n→ **Ficheros de morosos**: registros privados de deudas impagadas."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la CIRBE?", "opciones": ["Un fichero privado de morosos", "La base de datos del Banco de España con préstamos, créditos y avales declarados por las entidades", "Una puntuación oficial de crédito", "Un registro de tarjetas"], "correcta": 1, "explicacion": "El Banco de España aclara que no es un registro de morosos."},
+        {"tipo": "vf", "afirmacion": "La CIRBE es un registro de morosos.", "correcta": false, "explicacion": "Es una base de datos de riesgos declarados por las entidades. No es un registro de morosos."},
+        {"tipo": "huecos", "frase": "La CIRBE es una base de datos del Banco de ___.", "opciones": ["Hacienda", "Seguros", "España"], "correcta": 2, "explicacion": "Central de Información de Riesgos del Banco de España."},
+        {"tipo": "texto", "md": "## Tu informe\nPuedes pedir **gratis** tu informe de la CIRBE en la sede electrónica del Banco de España, y solo tú puedes verlo. Muestra qué entidad declara qué operación. Si hay un error, puedes pedir su corrección a la entidad o reclamar al Banco de España.\nFuente: Portal del Cliente Bancario, CIRBE (consulta del 09-12-2026)."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Scoring", "Puntuación interna de cada entidad"], ["CIRBE", "Base de datos del Banco de España"], ["Fichero de morosos", "Registro privado de impagos"], ["Informe CIRBE", "Gratuito y solo para ti"]], "explicacion": "Tres cosas distintas, con dueños y reglas distintas."},
+        {"tipo": "quiz", "pregunta": "¿Cuánto cuesta pedir tu propio informe de la CIRBE?", "opciones": ["Es gratuito", "Una cuota anual", "La mitad de tu deuda", "Lo cobra tu entidad"], "correcta": 0, "explicacion": "El Banco de España lo ofrece de forma gratuita."},
+        {"tipo": "numero", "pregunta": "Una deuda venció hace 2 años y sigue sin pagarse. ¿Cuántos años más puede estar como máximo en un fichero de morosos (tope de 5 años)?", "respuesta": 3, "tolerancia": 0, "unidad": "años", "explicacion": "5 − 2 = 3 años, siempre que el impago persista."},
+        {"tipo": "texto", "md": "## Ficheros de morosos: reglas\nLa Ley Orgánica 3/2018 (art. 20.1) exige que la deuda sea **cierta, vencida y exigible** y que no esté discutida. Antes de incluirte te deben avisar (contrato o requerimiento previo de pago). Los datos solo se mantienen mientras persista el impago y un **máximo de 5 años** desde el vencimiento. El sistema te notifica la inclusión en **30 días**. Las deudas con principal inferior a **50 €** no se incorporan (disposición adicional sexta).\nPuedes ejercer tus derechos de acceso y rectificación y reclamar ante la AEPD. BOE-A-2018-16673, consulta del 09-12-2026."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el plazo máximo en un fichero de morosos desde el vencimiento de la deuda?", "opciones": ["1 año", "2 años", "10 años", "5 años"], "correcta": 3, "explicacion": "Un máximo de 5 años y solo mientras persista el impago."},
+        {"tipo": "ordenar", "enunciado": "Ordena el camino de una deuda hasta un fichero de morosos.", "pasos": ["La deuda vence y no se paga", "El acreedor te reclama y te avisa de que puede incluirte", "Si sigue impagada, se incluye en el fichero", "El sistema te notifica la inclusión"], "explicacion": "Primero el impago y el aviso; después la inclusión y su notificación."},
+        {"tipo": "vf", "afirmacion": "Una deuda discutida con una reclamación pendiente puede entrar siempre en un fichero de morosos.", "correcta": false, "explicacion": "Uno de los requisitos es que la deuda sea cierta y no esté discutida."},
+        {"tipo": "texto", "md": "## Y el scoring\nCada entidad pondera sus propios factores: historial de pagos, ingresos, estabilidad, deudas actuales. No hay fórmula oficial ni nota única. Lo que sí controlas: pagar en fecha, no acumular cuotas y revisar tus datos para corregir errores. Si eres menor de 18 años, aún no tienes historial: esto es teoría."},
+        {"tipo": "huecos", "frase": "Antes de incluirte en un fichero, deben haberte hecho un ___ de pago.", "opciones": ["descuento", "requerimiento", "regalo"], "correcta": 1, "explicacion": "El aviso previo de pago es un requisito."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿cuál de estas deudas NO puede incluirse en un fichero de morosos?", "opciones": ["Una vencida y no discutida", "Una con requerimiento previo", "Una con principal inferior a 50 €", "Una impagada desde hace 3 años"], "correcta": 2, "explicacion": "La disposición adicional sexta excluye las deudas con principal inferior a 50 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos días tiene el sistema para notificarte tu inclusión en el fichero?", "respuesta": 30, "tolerancia": 0, "unidad": "días", "explicacion": "30 días."},
+        {"tipo": "vf", "afirmacion": "Puedes solicitar tu informe de la CIRBE sin coste.", "correcta": true, "explicacion": "Es gratuito en la sede electrónica del Banco de España."},
+        {"tipo": "reto", "enunciado": "Conoce tu mapa de riesgos.", "accion": "Si tienes 18 años o más, entra en la sede electrónica del Banco de España y solicita tu informe de la CIRBE (es gratis y puede salir vacío si nunca has tenido préstamos). Si eres menor de 18 años o prefieres no hacerlo, lee el modelo de informe del Banco de España y rellena una hoja con un ejemplo ficticio de 3 operaciones. No compartas capturas con datos personales."}
       ]
     },
     {
       "id": "m08-l13",
-      "titulo": "Práctica: simula una revolving y verás cómo crece",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Construir tu historial crediticio",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos escenarios con la misma tarjeta\n**Escenario 1: no pagas nada.** Usa la calculadora con 1.200 €, tasa 27 % y 3 años. Debería salir unos **2.458 €** (1.200 × 1,27³).\n\n**Escenario 2: pagas 50 € al mes y vuelves a gastar 50 € al mes.** Lo que pagas lo vuelves a gastar. El saldo no baja y los intereses (unos 24 € al mes al principio) se siguen sumando. La deuda **crece**.\n\n### Qué sacas\n→ La cuota baja engaña: lo que cuenta es si el saldo **baja**.\n→ Tienes que parar de usar la tarjeta para poder bajar la deuda.\n→ Cuanto antes pagues más que el mínimo, menos intereses.\n\n### Para tu vida\nPuedes mirar tu tarjeta o la de tu familia para ver si hay modalidad aplazada activada. Mira el contrato o la app del banco. Si no tienes tarjeta, haz solo la simulación."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Pagas 50 € al mes a tu tarjeta revolving, pero vuelves a gastar 50 € al mes con ella. ¿Qué pasa con la deuda?",
-          "opciones": [
-            "Baja 50 € al mes",
-            "Se queda igual, sin intereses",
-            "Desaparece al cabo de un año",
-            "No baja y sigue creciendo, porque lo pagado se vuelve a gastar y los intereses se suman"
-          ],
-          "correcta": 3,
-          "explicacion": "Si el saldo no baja, se siguen generando intereses cada mes. La deuda crece aunque cada mes pagues."
-        }
+        {"tipo": "texto", "md": "## Qué es tu historial\nTu historial es lo que las entidades saben de cómo has pagado: las operaciones que ellas declaran (la CIRBE), si has estado en un fichero de morosos y su propio scoring. No hay una fórmula oficial única.\n\nQuien nunca ha pedido un crédito tiene el historial **vacío**: no es una mala nota, es «sin datos»."},
+        {"tipo": "quiz", "pregunta": "Si nunca has pedido un crédito, ¿cómo es tu historial?", "opciones": ["Vacío: no hay datos, no es una mala nota", "Malo", "Bloqueado", "Negativo"], "correcta": 0, "explicacion": "Sin operaciones no hay datos, pero eso no equivale a un mal historial."},
+        {"tipo": "vf", "afirmacion": "Cada entidad usa su propio modelo para valorar tu historial.", "correcta": true, "explicacion": "El scoring es interno y distinto en cada entidad."},
+        {"tipo": "huecos", "frase": "No existe una fórmula ___ única del scoring.", "opciones": ["privada", "oficial", "gratuita"], "correcta": 1, "explicacion": "Cada entidad pondera lo suyo; no hay una nota oficial."},
+        {"tipo": "texto", "md": "## Hábitos que ayudan, sin promesas\n→ Pagar **en fecha**: domicilia las cuotas para no olvidarlas.\n→ Mantener tu **ratio de deuda** bajo (módulo 2 y lección 2).\n→ No pedir lo que no necesitas.\n→ Revisar tu informe de la CIRBE y corregir errores.\nNo es un truco: es un hábito. Ninguno de estos pasos te garantiza que una entidad te conceda nada."},
+        {"tipo": "parejas", "enunciado": "Une cada hábito con su efecto.", "pares": [["Pagar en fecha", "Evita retrasos e impagos"], ["Ratio de deuda bajo", "Más margen en tu presupuesto"], ["Revisar tu informe", "Detectar errores"], ["Domiciliar la cuota", "Menos olvidos"]], "explicacion": "Hábitos pequeños y repetidos."},
+        {"tipo": "quiz", "pregunta": "¿Qué hábito ayuda a cuidar tu historial?", "opciones": ["Pedir créditos que no necesitas para «tener historial»", "Retrasar un poco los pagos", "Ocultar deudas", "Pagar las cuotas en fecha"], "correcta": 3, "explicacion": "Pagar en fecha es lo básico. Lo demás o cuesta dinero o perjudica."},
+        {"tipo": "numero", "pregunta": "Cuotas de 250 € e ingresos netos de 1.250 €. ¿Qué ratio de endeudamiento es, en %?", "respuesta": 20, "tolerancia": 0, "unidad": "%", "explicacion": "250 ÷ 1.250 = 0,20: un 20 %."},
+        {"tipo": "texto", "md": "## El mito del «endéudate para tener historial»\nPedir un crédito que no necesitas para «construir historial» es pagar intereses sin necesidad. Tu historial se cuida con lo que ya haces: pagar a tiempo y, cuando una deuda sea útil, pagarla bien.\n\nSi eres menor de 18 años, tu historial empezará cuando cumplas 18 y contrates algo. Hasta entonces, nada que construir pidiendo deuda."},
+        {"tipo": "quiz", "pregunta": "¿Es buena idea pedir un préstamo que no necesitas solo para construir historial?", "opciones": ["Sí, siempre", "No: pagas intereses sin necesidad", "Sí, si es muy pequeño", "Solo si es muy rápido"], "correcta": 1, "explicacion": "El coste es seguro; el beneficio, no."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo cuidar tu historial.", "pasos": ["Lleva un calendario de pagos", "Domicilia las cuotas", "Revisa tu informe de la CIRBE si tienes deudas", "Corrige errores pidiéndolo a la entidad o al Banco de España"], "explicacion": "Calendario, domiciliación, revisión y corrección."},
+        {"tipo": "vf", "afirmacion": "Para tener buen historial debes tener siempre deudas abiertas.", "correcta": false, "explicacion": "No hace falta endeudarte para tener historial."},
+        {"tipo": "texto", "md": "## Fuentes\nInformación sobre la CIRBE: Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). Ficheros de morosos: Ley Orgánica 3/2018, art. 20 (lección 12). Los ejemplos son inventados."},
+        {"tipo": "huecos", "frase": "Un historial sin deudas es un historial ___, no necesariamente malo.", "opciones": ["vacío", "bloqueado", "caducado"], "correcta": 0, "explicacion": "Sin datos no es lo mismo que mal historial."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿quién puede pedir tu informe de la CIRBE?", "opciones": ["Cualquier persona", "Tu casero", "Tú mismo, sin coste", "Solo tu empresa"], "correcta": 2, "explicacion": "Solo tú puedes pedirlo y es gratuito."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 2.000 € y cuotas de 500 €. ¿Qué ratio de endeudamiento es, en %?", "respuesta": 25, "tolerancia": 0, "unidad": "%", "explicacion": "500 ÷ 2.000 = 0,25: un 25 %."},
+        {"tipo": "vf", "afirmacion": "Pagar siempre una deuda en fecha empeora tu historial.", "correcta": false, "explicacion": "Pagar en fecha es justo lo que se espera."}
       ]
     },
     {
       "id": "m08-l14",
-      "titulo": "«Compra ahora, paga después»",
-      "minutos": 2,
+      "titulo": "Avalar a otro: riesgos",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Pagar en 3 plazos, sin intereses\nEs el botón que ves al pagar online: «divídelo en 3 plazos sin intereses». Se llama **compra ahora, paga después** (BNPL, por sus siglas en inglés).\n\n### Por qué engancha\n→ Es rápido y parece gratis.\n→ La compra duele menos porque ves una cuota, no el precio.\n→ Puedes acumular varias a la vez sin darte cuenta.\n\n### Qué puede llevar escondido\n→ Hay modalidades **con intereses** o con recargo por retraso.\n→ Sumadas, te comen el mes. Cuenta **todos los plazos pendientes**.\n→ Si dejas de pagar, la deuda se puede reclamar y registrar en un fichero de morosos (lección 20).\n\n### Preguntas antes de pulsar el botón\n1. ¿Compraría esto si tuviera que pagarlo hoy entero?\n2. ¿Cuántos plazos tengo ya pendientes en total?\n3. ¿Hay recargo si me retraso?\n\n### Qué está pasando con la regulación\nLa Directiva (UE) 2023/2225 sobre créditos al consumo se aplica desde el 20-11-2026 y alcanza a algunas fórmulas de este tipo. A 9-12-2026, la ley española que la transpone no consta aprobada definitivamente."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "«Paga en 3 plazos sin intereses» sigue siendo mala idea cuando…",
-          "opciones": [
-            "El comercio es conocido",
-            "No lo comprarías o no podrías pagarlo si tuvieras que desembolsarlo hoy, o ya acumulas otros plazos",
-            "La compra son 3 cuotas iguales",
-            "Pagas con el móvil"
-          ],
-          "correcta": 1,
-          "explicacion": "El plazo no cambia que el gasto sea más grande que tu margen. Si sin plazos no lo comprarías o no puedes pagarlo, estás usando el crédito para ignorar tu presupuesto."
-        }
+        {"tipo": "texto", "md": "## Qué es avalar\nAvalar es ser **fiador**. El Código Civil (art. 1822) lo define así: por la fianza se obliga uno a pagar o cumplir por un tercero en caso de que este no lo haga. Si el deudor no paga, pagas **tú**.\n\nEjemplo inventado: avalas un préstamo de 6.000 € de un amigo. Parece una firma de cortesía; es una deuda posible."},
+        {"tipo": "quiz", "pregunta": "¿Qué significa avalar un préstamo de otra persona?", "opciones": ["Cobrar una comisión", "Garantizar solo el primer mes", "Compartir los intereses", "Comprometerte a pagar tú si el deudor no paga"], "correcta": 3, "explicacion": "Es una garantía personal: respondes si el deudor falla."},
+        {"tipo": "vf", "afirmacion": "Si avalas, nunca tendrás que pagar nada.", "correcta": false, "explicacion": "Tendrás que pagar si el deudor no lo hace."},
+        {"tipo": "huecos", "frase": "Quien avala un préstamo se llama ___.", "opciones": ["prestamista", "titular", "fiador"], "correcta": 2, "explicacion": "El fiador responde si el deudor principal no paga."},
+        {"tipo": "texto", "md": "## Solidaria o no\nSi el fiador se obliga **solidariamente** (art. 1822), la entidad puede reclamarte sin esperar a agotar los bienes del deudor. Si no lo es, el fiador puede pedir que antes se agoten los bienes del deudor: es el **beneficio de excusión** (art. 1830). Muchos contratos lo excluyen. Lee qué firmas.\nFuente: BOE-A-1889-4763, consulta del 09-12-2026."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Fiador", "Quien avala"], ["Deudor principal", "Quien pidió el préstamo"], ["Fianza solidaria", "Pueden reclamarte sin agotar antes al deudor"], ["Beneficio de excusión", "Pedir que antes se agoten los bienes del deudor"]], "explicacion": "Dos papeles y dos reglas para decidir a quién reclaman primero."},
+        {"tipo": "quiz", "pregunta": "Si la fianza es solidaria, ¿qué puede hacer la entidad?", "opciones": ["Reclamar solo al deudor", "Reclamarte a ti sin esperar a agotar los bienes del deudor", "Anular el préstamo", "Perdonarte los intereses"], "correcta": 1, "explicacion": "La solidaridad permite reclamar a cualquiera de los obligados."},
+        {"tipo": "numero", "pregunta": "Avalas un préstamo de 6.000 € y el deudor ya ha pagado 1.500 € de capital. ¿Cuántos euros de capital quedan?", "respuesta": 4500, "tolerancia": 0, "unidad": "€", "explicacion": "6.000 − 1.500 = 4.500 €."},
+        {"tipo": "texto", "md": "## Los riesgos\nPagas con tu patrimonio. Además, la Ley de Segunda Oportunidad (lección 21) permite al deudor exonerar deudas, pero, según el texto refundido de la Ley Concursal, esa exoneración no libera a fiadores y avalistas (art. 492.1 TRLC).\n\nUna regla clara: **avala solo lo que podrías pagar tú entero**. Si no podrías, la respuesta es no, y puedes ofrecer otra ayuda más pequeña."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es una buena regla antes de avalar?", "opciones": ["Avalar si insiste mucho", "Firmar sin leer", "Avalar solo si podrías asumir tú la deuda entera", "Avalar a varias personas a la vez"], "correcta": 2, "explicacion": "Si no podrías pagarla, el riesgo es demasiado."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo evaluar si avalar.", "pasos": ["Pide el contrato completo y léelo", "Calcula la cuota y el total que tendrías que pagar", "Comprueba si podrías asumirlo con tu presupuesto", "Decide y, si dudas, di que no"], "explicacion": "Leer, calcular, comprobar y decidir."},
+        {"tipo": "vf", "afirmacion": "Quien avala responde con su patrimonio si el deudor no paga.", "correcta": true, "explicacion": "Es el riesgo de la fianza."},
+        {"tipo": "texto", "md": "## Menores y avales\nPara avalar hay que ser mayor de edad (Constitución, art. 12). Si eres menor de 18 años, nadie debería pedirte que firmes un aval; si pasa, habla con un adulto de confianza. Esto es teoría: avalar, nunca por compromiso.\nFuentes: Código Civil, arts. 1822 y 1830 (BOE-A-1889-4763) y texto refundido de la Ley Concursal (BOE-A-2020-4859), consultados el 09-12-2026."},
+        {"tipo": "huecos", "frase": "Si el deudor no paga, el ___ responde de la deuda.", "opciones": ["notario", "fiador", "registrador"], "correcta": 1, "explicacion": "El fiador es quien avala."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué es el beneficio de excusión?", "opciones": ["Pedir que antes se agoten los bienes del deudor principal", "Un descuento del banco", "Un seguro de impago", "Anular la fianza"], "correcta": 0, "explicacion": "Está en el art. 1830 del Código Civil."},
+        {"tipo": "numero", "pregunta": "Avalas el 100 % de un préstamo de 8.000 € y el deudor no paga nada. ¿Cuántos euros de capital puede reclamarte la entidad?", "respuesta": 8000, "tolerancia": 0, "unidad": "€", "explicacion": "Los 8.000 € de capital, además de intereses y gastos si los hay."},
+        {"tipo": "vf", "afirmacion": "Antes de avalar conviene leer el contrato completo.", "correcta": true, "explicacion": "Ahí está si la fianza es solidaria y qué cubre."}
       ]
     },
     {
       "id": "m08-l15",
-      "titulo": "Caso: el móvil de Hugo a 24 plazos",
-      "minutos": 3,
-      "tipo": "caso",
-      "xp": 60,
+      "titulo": "Financiar estudios y másteres",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Hugo, 22 años (personaje ficticio)\nHugo trabaja a media jornada y cobra **900 € netos al mes**. Quiere un móvil de **900 €**. La tienda se lo financia en **24 cuotas de 42,50 €**.\n\n### Los números\n→ Total a pagar: 24 × 42,50 = **1.020 €**.\n→ Coste de financiar: 1.020 − 900 = **120 €**.\n→ TAE aproximada: **13 %**.\n→ La cuota pesa **4,7 %** de su sueldo (42,50 ÷ 900) durante dos años.\n\n### Alternativas\n→ **A**: ahorrar 75 € al mes durante 12 meses y comprarlo con dinero propio. Coste de financiación: 0 €. (Ojo: el móvil de hoy valdrá menos en un año.)\n→ **B**: comprar uno más barato, o reacondicionado, con parte del dinero ahorrado.\n→ **C**: financiar, pero solo si ya tiene su colchón de emergencia (módulo 4) y la cuota cabe de sobra.\n\n### Preguntas del caso\n1. ¿Cuánto le cuesta de verdad financiar?\n2. ¿Qué pasa si pierde horas de trabajo el mes 10?\n3. ¿Es una deuda buena o mala? ¿Por qué?\n\n### Cierre\nHugo no hace nada «mal» si financia. Lo que importa es que lo decida con los números delante. Si el móvil es solo consumo, es deuda mala: mejor con colchón y con una cuota que no le asuste."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué decisión protege más el colchón de Hugo?",
-          "opciones": [
-            "Ahorrar parte, valorar un móvil más barato o esperar, antes de comprometerse 24 meses",
-            "Financiar en 24 plazos para no tocar nada",
-            "Financiar en 24 plazos y pedir otro préstamo para pagar la primera cuota",
-            "Comprar dos móviles a plazos para repartir el riesgo"
-          ],
-          "correcta": 0,
-          "explicacion": "Ahorrar o comprar algo más barato evita 120 € de coste y una cuota fija con ingresos justos. Pedir otro crédito para pagar el primero agranda el problema."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Aplícalo a una compra tuya que tengas en mente.",
-          "accion": "Elige una compra que estés pensando financiar. Calcula coste total, ratio sobre tu ingreso mensual y cuántos meses tardarías en ahorrarla. Decide con los tres números."
-        }
+        {"tipo": "texto", "md": "## Estudiar cuesta\nAntes de pensar en un préstamo, el orden es: **lo que no hay que devolver** (ahorro, becas y ayudas que se ajusten a tu caso, ingresos de un trabajo a tiempo parcial), después la ayuda familiar con un acuerdo claro y, **al final**, el préstamo.\n\nConsulta las becas y ayudas del Ministerio de Educación y de tu comunidad autónoma, que cambian cada curso."},
+        {"tipo": "quiz", "pregunta": "¿Qué opción conviene mirar antes que un préstamo para estudiar?", "opciones": ["Un microcrédito", "Una tarjeta revolving", "Aplazar con tarjeta", "Becas y ayudas que no hay que devolver"], "correcta": 3, "explicacion": "Lo que no se devuelve va primero."},
+        {"tipo": "vf", "afirmacion": "Las becas concedidas, si cumples sus requisitos, no se devuelven; por eso se miran antes que un préstamo.", "correcta": true, "explicacion": "Pierdes poco por mirarlas y puedes evitar deuda."},
+        {"tipo": "huecos", "frase": "Un préstamo para estudios debe compararse por su ___ y su coste total.", "opciones": ["TAE", "color", "nombre"], "correcta": 0, "explicacion": "Se compara como cualquier préstamo."},
+        {"tipo": "texto", "md": "## Un ejemplo con números\nEjemplo inventado: **6.000 €** a **36 meses** con TIN del **6 %** (0,5 % al mes). Cuota: **182,53 €**. Total: unos **6.571 €**: unos **571 €** de intereses (cálculo propio con la fórmula de cuota constante).\n\nCuidado con la **carencia**: un periodo inicial en el que pagas menos o nada. Según las condiciones del contrato, los intereses pueden seguir sumándose durante ese tiempo."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Beca", "Ayuda que no se devuelve si cumples requisitos"], ["Préstamo para estudios", "Dinero que devuelves con intereses"], ["Carencia", "Periodo inicial con pagos reducidos o aplazados"], ["Ingreso esperado", "Lo que cobrarás al terminar, siendo prudente"]], "explicacion": "Cada pieza cambia cuánto debes y cuándo."},
+        {"tipo": "quiz", "pregunta": "Préstamo de 6.000 € a 36 meses con cuota de 182,53 €. ¿Cuánto pagas en total, aproximadamente?", "opciones": ["6.000 €", "6.182 €", "6.571 €", "7.200 €"], "correcta": 2, "explicacion": "182,53 x 36 = 6.571,08 €."},
+        {"tipo": "numero", "pregunta": "36 cuotas de 182,53 € para devolver 6.000 €. ¿Cuántos euros de intereses son, aproximadamente?", "respuesta": 571, "tolerancia": 1, "unidad": "€", "explicacion": "6.571,08 − 6.000 = 571,08 €."},
+        {"tipo": "texto", "md": "## ¿Compensa?\nCompara la cuota con el ingreso **neto** que esperas cobrar, y usa el escenario prudente. Con una cuota de 182,53 € y 1.300 € netos al mes, la ratio es de un 14 %.\n\nNo dependas de una promesa de empleo. Si el coste es alto, mira alternativas: otro formato, otro centro o ahorrar un año más. Si eres menor de 18 años, esto es teoría: una deuda, cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "Cuota de 182,53 € e ingreso neto esperado de 1.300 €. ¿Qué ratio de endeudamiento aproximado supone?", "opciones": ["14 %", "25 %", "40 %", "2 %"], "correcta": 0, "explicacion": "182,53 ÷ 1.300 = 0,14: un 14 %."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo planificar la financiación de unos estudios.", "pasos": ["Calcula el coste total del curso", "Resta lo que cubren ahorros y becas", "Compara las opciones de préstamo por TAE y coste total", "Comprueba que la cuota cabe con tu ingreso esperado más prudente"], "explicacion": "Coste, ayudas, préstamo y comprobación de capacidad."},
+        {"tipo": "vf", "afirmacion": "Al comparar un préstamo para estudios conviene usar el ingreso más prudente que esperas cobrar.", "correcta": true, "explicacion": "Si sale mejor, bien; si sale peor, no te hunde."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nEjemplo con cálculo propio. Criterios de comparación de préstamos: Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). No se recomienda ningún producto ni entidad."},
+        {"tipo": "huecos", "frase": "Una ___ es un periodo inicial con pagos reducidos o aplazados.", "opciones": ["comisión", "TAE", "carencia"], "correcta": 2, "explicacion": "Durante la carencia puede que sigan sumándose intereses."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué mide la ratio de endeudamiento?", "opciones": ["Intereses entre capital", "Cuotas mensuales entre ingresos netos mensuales", "Plazo entre cuota", "Ahorro entre gasto"], "correcta": 1, "explicacion": "Es lo que pagas de deuda cada mes frente a lo que cobras neto."},
+        {"tipo": "numero", "pregunta": "Un máster cuesta 9.000 €. Tienes 4.000 € ahorrados y una beca de 1.500 €. ¿Cuántos euros te faltan?", "respuesta": 3500, "tolerancia": 0, "unidad": "€", "explicacion": "9.000 − 4.000 − 1.500 = 3.500 €."},
+        {"tipo": "vf", "afirmacion": "Si el préstamo es para estudiar, no hace falta comparar su TAE.", "correcta": false, "explicacion": "El motivo no cambia el coste. Compara siempre."}
       ]
     },
     {
       "id": "m08-l16",
-      "titulo": "Microcréditos y créditos rápidos",
-      "minutos": 2,
-      "tipo": "leccion",
+      "titulo": "Comparar ofertas con criterios",
+      "minutos": 9,
+      "tipo": "practica",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dinero en 10 minutos, caro de verdad\nLos **microcréditos** o **créditos rápidos** son préstamos pequeños, a muy corto plazo, que se piden online y se conceden casi al instante. Resuelven un apuro, pero suelen costar muchísimo.\n\n### El truco de los plazos cortos\nEjemplo ficticio: te prestan **300 €** a **30 días** y devuelves **360 €**. Son 60 € de coste.\n\nEl 20 % parece poco. Pero es el **20 % en un solo mes**. Si lo anualizas, la TAE sale en **unos 820 %** (1,2^(365/30) − 1 ≈ 819 %). Elevar 1,2 a 12 daría un 790 %, pero es una capitalización mensual aproximada, no es la TAE. Por eso hay que mirar la **TAE** y no el coste «por euro» o «por día».\n\n### Riesgos\n→ Recargos por retraso y refinanciaciones que alargan la deuda.\n→ Entrar en un círculo: pides otro para pagar el anterior.\n→ La Ley de Usura también se aplica a estos créditos.\n\n### Antes de pedir uno\n1. ¿Hay alternativa más barata? Familia, adelanto de nómina, ajustar gastos.\n2. ¿La entidad está autorizada? Consulta los registros del Banco de España.\n3. ¿Cuánto debo devolver en total y cuándo?\n\nSi te piden dinero por adelantado «para gestionar» el préstamo, es una estafa típica (módulo 5)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un microcrédito te cobra 60 € por prestarte 300 € durante 30 días. ¿Qué es lo más importante que debes ver?",
-          "opciones": [
-            "Que 60 € es poco dinero",
-            "Que se aprueba en 10 minutos",
-            "Que es un 20 % en un solo mes y, anualizado, la TAE es altísima (unos 820 %)",
-            "Que no te piden nómina"
-          ],
-          "correcta": 2,
-          "explicacion": "Un coste pequeño en euros puede ser enorme en proporción si el plazo es muy corto. La TAE lo muestra: un 20 % mensual equivale a multiplicar el capital por más de 9 en un año."
-        }
+        {"tipo": "texto", "md": "## Una tabla vale más que un anuncio\nPara comparar dos ofertas, fija el mismo **importe** y **plazo** y rellena para cada una: cuota, número de cuotas, comisiones, vinculaciones, **total a pagar** y TAE.\n\nVas a practicar con dos ofertas inventadas."},
+        {"tipo": "quiz", "pregunta": "¿Qué hace comparables dos ofertas?", "opciones": ["Que sean de la misma entidad", "Que tengan el mismo logo", "Que tengan el mismo importe y plazo", "Que sean muy rápidas"], "correcta": 2, "explicacion": "Con el mismo importe y plazo, las diferencias son de coste."},
+        {"tipo": "vf", "afirmacion": "Para comparar ofertas basta con mirar la cuota mensual.", "correcta": false, "explicacion": "Falta el total: comisiones, seguros y plazo cuentan."},
+        {"tipo": "huecos", "frase": "Para comparar, suma comisiones y gastos al total ___.", "opciones": ["ahorrado", "a pagar", "de ingresos"], "correcta": 1, "explicacion": "El total a pagar es lo que decide."},
+        {"tipo": "texto", "md": "## Las dos ofertas\nPréstamo de **5.000 €** a **36 meses**.\n→ **X**: cuota 160 €, sin comisión. Total: 160 x 36 = **5.760 €**.\n→ **Y**: cuota 150 €, comisión de apertura de 200 € y seguro obligatorio de 300 €. Total: 5.400 + 200 + 300 = **5.900 €**.\nY tiene la cuota menor, pero cuesta 140 € más."},
+        {"tipo": "parejas", "enunciado": "Une cada dato con su resultado.", "pares": [["Oferta X (160 € x 36)", "5.760 € en total"], ["Oferta Y (150 € x 36 + 200 € + 300 €)", "5.900 € en total"], ["Diferencia entre ambas", "140 €"], ["Cuota más baja", "No implica menor coste"]], "explicacion": "El total ordena las ofertas; la cuota, no."},
+        {"tipo": "quiz", "pregunta": "X: 36 cuotas de 160 €. Y: 36 cuotas de 150 € más 200 € de comisión y 300 € de seguro. ¿Cuál cuesta menos?", "opciones": ["La X: 5.760 € frente a 5.900 €", "La Y por tener la cuota menor", "Cuestan igual", "No se pueden comparar"], "correcta": 0, "explicacion": "X: 5.760 €. Y: 5.900 €. Gana X por 140 €."},
+        {"tipo": "numero", "pregunta": "¿Cuál es el total a pagar de la oferta Y?", "respuesta": 5900, "tolerancia": 0, "unidad": "€", "explicacion": "150 x 36 = 5.400; más 200 y 300: 5.900 €."},
+        {"tipo": "texto", "md": "## Más criterios\n→ **Plazo**: más corto, cuota mayor y menos intereses.\n→ **Reembolso anticipado**: si puedes amortizar y con qué compensación (lección 17).\n→ **Vinculaciones**: qué te obligan a contratar y si es opcional.\n→ **Claridad**: la información previa debe coincidir con el contrato.\nY una comparación más: ¿esperar y ahorrar sería más barato?"},
+        {"tipo": "quiz", "pregunta": "¿Qué ocurre normalmente al alargar el plazo de un préstamo?", "opciones": ["Baja el coste total", "No cambia nada", "Bajan los intereses", "Baja la cuota, pero suben los intereses totales"], "correcta": 3, "explicacion": "Más meses, cuota menor, más intereses acumulados."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo hacer tu tabla de comparación.", "pasos": ["Anota el importe y el plazo comunes", "Rellena cuota, comisiones y vinculaciones de cada oferta", "Calcula el total a pagar y mira la TAE", "Elige y guarda la información previa"], "explicacion": "Base común, datos, cálculo y decisión."},
+        {"tipo": "vf", "afirmacion": "Si dos ofertas tienen la misma cuota pero distinta duración, cuestan lo mismo.", "correcta": false, "explicacion": "La duración multiplica la cuota: el total cambia."},
+        {"tipo": "texto", "md": "## Fuentes\nEl Portal del Cliente Bancario del Banco de España ofrece guías y un simulador de TAE para comparar préstamos (consulta del 09-12-2026). Las ofertas de este módulo son inventadas y no corresponden a ninguna entidad. Si eres menor de 18 años, es práctica de cálculo para cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Si un seguro es obligatorio para obtener el préstamo, hay que sumarlo al coste ___.", "opciones": ["opcional", "mensual", "total"], "correcta": 2, "explicacion": "Un gasto obligatorio encarece el préstamo."},
+        {"tipo": "quiz", "pregunta": "Una oferta tiene cuota baja a 36 meses y otra, cuota algo mayor a 24 meses. ¿Qué miras?", "opciones": ["Solo la cuota", "El total a pagar y la TAE", "El color del contrato", "El número de oficinas"], "correcta": 1, "explicacion": "Total y TAE dicen cuál cuesta menos."},
+        {"tipo": "numero", "pregunta": "Total de Y (5.900 €) menos total de X (5.760 €). ¿Cuántos euros más cuesta Y?", "respuesta": 140, "tolerancia": 0, "unidad": "€", "explicacion": "5.900 − 5.760 = 140 €."},
+        {"tipo": "vf", "afirmacion": "Un seguro exigido para conceder el préstamo debe tenerse en cuenta en el coste.", "correcta": true, "explicacion": "Si es condición para el préstamo, forma parte de lo que pagas."}
       ]
     },
     {
       "id": "m08-l17",
-      "titulo": "El descubierto y las tarjetas de tienda",
-      "minutos": 2,
+      "titulo": "Amortizar antes: cuándo compensa",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos formas de endeudarte sin darte cuenta\n### El descubierto\nPasa cuando gastas **más de lo que tienes** en la cuenta y el banco te lo permite. Suele costar mucho: intereses altos y comisiones por reclamar el saldo negativo.\n\n→ Un descubierto puntual es un aviso, no una herramienta.\n→ Repón el saldo lo antes posible y mira por qué pasó.\n→ Si pasa varios meses seguidos, tu presupuesto (módulo 2) necesita ajustes.\n\n### Las tarjetas de tienda\nAl pagar en una tienda te ofrecen «tarjeta con descuento» o «paga en cómodas cuotas». Mira siempre:\n\n→ ¿Es una tarjeta de crédito o un préstamo disfrazado?\n→ ¿Qué TAE tiene si fracciono?\n→ ¿Qué gano a cambio? Un descuento del 5 % no compensa una financiación al 25 %.\n\n### Regla útil\nSi para llegar al final de mes necesitas el descubierto o el aplazado **más de una vez**, no es un problema de voluntad. Es un problema de **presupuesto o de ingresos**, y se arregla ahí."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Entras en descubierto un mes por un gasto imprevisto. ¿Qué haces?",
-          "opciones": [
-            "Lo dejas, total son pocos días",
-            "Pides otro préstamo para taparlo",
-            "Repones el saldo cuanto antes y revisas por qué pasó, porque es una deuda cara",
-            "Cierras la cuenta"
-          ],
-          "correcta": 2,
-          "explicacion": "El descubierto suele ser una de las formas más caras de financiarte. Repón el saldo pronto y busca la causa para que no se repita."
-        }
+        {"tipo": "texto", "md": "## Pagar antes de tiempo\nLa Ley 16/2011 (art. 30) te permite liquidar total o parcialmente un crédito en cualquier momento, con **reducción de los intereses** de la parte que ya no debes. La entidad puede cobrar una **compensación** solo durante el periodo de **tipo fijo**: hasta el **1 %** del capital amortizado si quedan **más de 12 meses**, y hasta el **0,5 %** si quedan **12 meses o menos**. Nunca puede superar los intereses que habrías pagado.\nFuente: BOE-A-2011-10970, consulta del 09-12-2026."},
+        {"tipo": "quiz", "pregunta": "Quedan más de 12 meses y amortizas 5.000 € de un préstamo a tipo fijo. ¿Cuál es la compensación máxima?", "opciones": ["50 €", "5 €", "25 €", "500 €"], "correcta": 0, "explicacion": "El 1 % de 5.000 € son 50 €."},
+        {"tipo": "vf", "afirmacion": "La compensación por amortizar antes solo puede cobrarse durante el periodo de tipo fijo.", "correcta": true, "explicacion": "Así lo recoge el art. 30 de la Ley 16/2011."},
+        {"tipo": "huecos", "frase": "Si quedan más de 12 meses, la compensación máxima es un ___ del capital que amortizas.", "opciones": ["10 %", "5 %", "1 %"], "correcta": 2, "explicacion": "El 1 % si quedan más de 12 meses y el 0,5 % si quedan 12 o menos."},
+        {"tipo": "texto", "md": "## Un ejemplo\nEl préstamo de la lección 4 (3.000 €, TIN 8 %, 12 cuotas de 260,96 €). Tras pagar 6 cuotas debes unos **1.529,93 €**.\nSi liquidas ahora, te ahorras las 6 cuotas que quedan (6 x 260,96 = 1.565,76 €) menos lo que pagas hoy: **35,83 €** de intereses. La compensación máxima sería el 0,5 % de 1.529,93 €: **7,65 €**. Ahorro neto aproximado: **28,18 €**. Cálculo propio, redondeado."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su resultado.", "pares": [["Compensación del 1 %", "Quedan más de 12 meses"], ["Compensación del 0,5 %", "Quedan 12 meses o menos"], ["Sin compensación", "Fuera del periodo de tipo fijo"], ["Intereses ahorrados", "Los de la parte que ya no debes"]], "explicacion": "El tiempo que queda y el tipo fijo deciden la compensación máxima."},
+        {"tipo": "quiz", "pregunta": "Quedan 6 meses de un préstamo a tipo fijo y amortizas todo (saldo 1.530 €). ¿Cuál es la compensación máxima aproximada?", "opciones": ["15,30 €", "1,53 €", "7,65 €", "76,50 €"], "correcta": 2, "explicacion": "Quedan 12 meses o menos: 0,5 % de 1.530 € = 7,65 €."},
+        {"tipo": "numero", "pregunta": "Saldo de 1.530 €, quedan 12 meses o menos. ¿Cuántos euros es el 0,5 % de compensación máxima?", "respuesta": 7.65, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.530 x 0,005 = 7,65 €."},
+        {"tipo": "texto", "md": "## Reducir plazo o cuota\nSi amortizas una parte, el contrato puede dejarte **reducir la cuota** (más aire cada mes) o **reducir el plazo** (menos meses y menos intereses). Reducir el plazo ahorra más intereses.\n\nAntes de amortizar, comprueba que no vacías tu **fondo de emergencia** (módulo 4). Una deuda cara se paga antes; con un colchón vacío, cualquier imprevisto te devuelve a la deuda."},
+        {"tipo": "quiz", "pregunta": "Amortizas una parte y quieres ahorrar el máximo de intereses. ¿Qué eliges normalmente?", "opciones": ["Reducir la cuota manteniendo el plazo", "Reducir el plazo manteniendo la cuota", "Ninguna: no cambia nada", "Alargar el plazo"], "correcta": 1, "explicacion": "Menos meses con deuda significa menos intereses."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decidir si amortizar.", "pasos": ["Mantén primero tu fondo de emergencia", "Averigua tu TAE, si el tipo es fijo y la compensación", "Calcula intereses ahorrados menos compensación", "Decide cuánto amortizas y si reduces plazo o cuota"], "explicacion": "Colchón, condiciones, cálculo y decisión."},
+        {"tipo": "vf", "afirmacion": "Amortizar antes siempre sale gratis.", "correcta": false, "explicacion": "Puede haber compensación en préstamos de tipo fijo."},
+        {"tipo": "texto", "md": "## La ley que viene\nEl art. 30 está vigente a 09-12-2026. El RDL 44/2026 (BOE de 25-11-2026) sustituirá a la Ley 16/2011, con entrada en vigor por fases desde el 25-01-2027; compruébalo en el BOE antes de firmar y mira ahí los porcentajes y supuestos. Si eres menor de 18 años, esto es teoría."},
+        {"tipo": "huecos", "frase": "Al amortizar antes, tienes derecho a una reducción de los ___ de la parte que ya no debes.", "opciones": ["intereses", "impuestos", "plazos"], "correcta": 0, "explicacion": "Los intereses se calculan sobre lo que debes."},
+        {"tipo": "quiz", "pregunta": "Repaso: según la Ley 16/2011, ¿cuándo se puede cobrar la compensación por reembolso anticipado?", "opciones": ["Siempre", "Nunca", "Solo en préstamos de más de 75.000 €", "Solo durante el periodo de tipo fijo"], "correcta": 3, "explicacion": "Solo en el periodo de tipo fijo y con un máximo del 1 % o el 0,5 %."},
+        {"tipo": "numero", "pregunta": "Amortizas 5.000 € con más de 12 meses por delante. ¿Cuántos euros es la compensación máxima del 1 %?", "respuesta": 50, "tolerancia": 0, "unidad": "€", "explicacion": "5.000 x 0,01 = 50 €."},
+        {"tipo": "vf", "afirmacion": "La compensación puede superar los intereses que te quedaban por pagar.", "correcta": false, "explicacion": "La ley la limita a los intereses del periodo que queda."}
       ]
     },
     {
       "id": "m08-l18",
-      "titulo": "El scoring: por qué te prestan o no",
-      "minutos": 2,
+      "titulo": "Refinanciar y unificar deudas",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cada entidad te puntúa a su manera\nCuando pides un crédito, la entidad calcula una **puntuación de riesgo** (scoring): ¿cuánto de probable es que me lo devuelvas?\n\nEn España no hay una única «nota de crédito» pública como en otros países. **Cada entidad usa su propio modelo**.\n\n### Qué suelen mirar\n→ Tus **ingresos** y su estabilidad (tipo de contrato, antigüedad).\n→ Tu **endeudamiento** actual (ratio y CIRBE).\n→ Tu **historial de pagos**.\n→ Si apareces en **ficheros de morosos**.\n\n### Qué te ayuda\n→ Pagar siempre a tiempo.\n→ Tener ingresos regulares.\n→ Llevar un colchón y pocas cuotas.\n\n### Qué no ayuda\n→ Pedir varias financiaciones seguidas.\n→ Tener deudas pequeñas sin pagar «porque son poco dinero».\n→ Caer en descubierto con frecuencia.\n\nLas puntuaciones son internas, así que si te deniegan un crédito, tienes derecho a preguntar el motivo y a revisar tus datos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué ayuda más a conseguir un crédito en condiciones razonables?",
-          "opciones": [
-            "Historial de pagos puntual e ingresos estables, con poco endeudamiento previo",
-            "Pedir muchos créditos pequeños para demostrar que pagas",
-            "Tener varias tarjetas con saldo aplazado",
-            "No tener ningún ingreso fijo"
-          ],
-          "correcta": 0,
-          "explicacion": "Las entidades premian la estabilidad y el cumplimiento. Pedir muchos créditos seguidos o acumular saldo aplazado suele empeorar tu perfil."
-        }
+        {"tipo": "texto", "md": "## Dos palabras\n**Refinanciar** es renegociar una deuda con la misma entidad (nuevo plazo o nueva cuota). **Unificar** es pedir un préstamo nuevo para pagar varias deudas y quedarte con una sola cuota.\n\nEl atractivo: una cuota, más baja. La trampa: la cuota baja suele ser porque el plazo es **más largo**, y pagas más intereses."},
+        {"tipo": "quiz", "pregunta": "¿Qué es unificar deudas?", "opciones": ["Perdonar la deuda más pequeña", "Cambiar la nómina de banco", "Pagar varias deudas con un único préstamo nuevo", "Dejar de pagar una de ellas"], "correcta": 2, "explicacion": "Se sustituyen varias deudas por una sola."},
+        {"tipo": "vf", "afirmacion": "Unificar deudas siempre reduce el coste total.", "correcta": false, "explicacion": "Puede bajar la cuota y subir el coste total si alargas el plazo."},
+        {"tipo": "huecos", "frase": "Al ___ una deuda, renegocias plazo o cuota con la entidad.", "opciones": ["refinanciar", "avalar", "desistir"], "correcta": 0, "explicacion": "Refinanciar es renegociar las condiciones de una deuda."},
+        {"tipo": "texto", "md": "## Los números\nEjemplo inventado: **4.000 €** con interés del **9 %** anual (0,75 % al mes).\n→ A **24 meses**: cuota **182,74 €**, total **4.385,76 €**.\n→ A **48 meses**: cuota **99,54 €**, total **4.777,92 €**.\nLa cuota baja unos 83 €, pero pagas unos **392 €** más. Cálculo propio con la fórmula de cuota constante."},
+        {"tipo": "parejas", "enunciado": "Une cada idea con su significado.", "pares": [["Refinanciar", "Renegociar plazo o cuota"], ["Unificar", "Un préstamo para pagar varios"], ["24 meses (ejemplo)", "Cuota de 182,74 €"], ["48 meses (ejemplo)", "Cuota de 99,54 €"]], "explicacion": "El mismo importe y tipo, con dos plazos distintos."},
+        {"tipo": "quiz", "pregunta": "4.000 € al 9 %: cuota de 182,74 € a 24 meses o de 99,54 € a 48 meses. ¿Qué plan cuesta más en total?", "opciones": ["El de 24 meses", "Cuestan lo mismo", "No se puede saber", "El de 48 meses"], "correcta": 3, "explicacion": "4.777,92 € frente a 4.385,76 €: más meses, más intereses."},
+        {"tipo": "numero", "pregunta": "Total a 48 meses (4.777,92 €) menos total a 24 meses (4.385,76 €). ¿Cuántos euros más pagas con el plan largo?", "respuesta": 392, "tolerancia": 2, "unidad": "€", "explicacion": "4.777,92 − 4.385,76 = 392,16 €."},
+        {"tipo": "texto", "md": "## Cuándo sí y cuándo no\n**Tiene sentido** si bajas el tipo, juntas cuotas con una TAE mejor o evitas un impago con un plan realista.\n**No tiene sentido** si solo alargas el plazo sin necesidad, si te animan a pedir dinero extra, si piden tu vivienda como garantía (arriesgas tu casa) o si las comisiones se comen el ahorro.\nRegla: compara el total que pagarías con lo que ya debes frente al total del plan nuevo."},
+        {"tipo": "quiz", "pregunta": "¿Qué comparas antes de unificar deudas?", "opciones": ["Solo la cuota nueva", "El total que pagarías con las deudas actuales frente al total del préstamo nuevo", "El nombre del préstamo", "El número de deudas"], "correcta": 1, "explicacion": "El total decide. La cuota sola engaña."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo evaluar unificar deudas.", "pasos": ["Haz la lista de tus deudas con saldo, tipo y cuota", "Suma lo que pagarías si las mantuvieras", "Pide la oferta de unificación con su TAE y total", "Compara totales y elige solo si pagas menos o el plan es imprescindible"], "explicacion": "Lista, referencia, oferta y comparación."},
+        {"tipo": "vf", "afirmacion": "Una cuota más baja al unificar puede esconder un coste total mayor.", "correcta": true, "explicacion": "Si el plazo es más largo, los intereses totales suben."},
+        {"tipo": "texto", "md": "## Aviso\nEjemplos inventados: no se recomienda ninguna entidad ni producto. Criterios de comparación: Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). Si dudas, pide orientación profesional. Si eres menor de 18 años, esto es teoría para cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Alargar el plazo reduce la cuota pero aumenta el ___ total.", "opciones": ["ahorro", "plazo", "coste"], "correcta": 2, "explicacion": "Más meses, más intereses acumulados."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué es refinanciar?", "opciones": ["Renegociar plazo o cuota de una deuda", "Pedir una tarjeta", "Avalar a otra persona", "Desistir de un contrato"], "correcta": 0, "explicacion": "Se cambian las condiciones de la deuda, normalmente con la misma entidad."},
+        {"tipo": "numero", "pregunta": "Tres cuotas de 90 €, 120 € y 50 € al mes. ¿Cuántos euros pagas al mes entre las tres?", "respuesta": 260, "tolerancia": 0, "unidad": "€", "explicacion": "90 + 120 + 50 = 260 €."},
+        {"tipo": "vf", "afirmacion": "Antes de unificar, compara el total que pagarías por tus deudas actuales con el del préstamo nuevo.", "correcta": true, "explicacion": "Es la única comparación honesta."}
       ]
     },
     {
       "id": "m08-l19",
-      "titulo": "La CIRBE: el registro del Banco de España",
-      "minutos": 2,
+      "titulo": "Bola de nieve o avalancha",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que el sistema financiero sabe de tus deudas\nLa **CIRBE** (Central de Información de Riesgos del Banco de España) recoge los créditos que las entidades financieras **declaran** de cada persona: préstamos, tarjetas, hipotecas, avales.\n\n### Qué es y qué no es\n→ **Sí**: un registro oficial del Banco de España que las entidades consultan para valorar tu riesgo.\n→ **No**: un fichero de morosos. Aparecer en la CIRBE no significa que debas dinero impagado. Significa que tienes crédito.\n\n### El umbral\nLas entidades declaran a la CIRBE los riesgos desde 3.000 € y reciben información agregada desde 1.000 € (Circular 1/2021 del Banco de España). Está previsto bajar el umbral de declaración; consulta el Banco de España.\n\n### Para qué te sirve pedir tu informe\n→ Ver tus deudas tal como las ven los bancos.\n→ Detectar **errores** o créditos que no reconoces (suplantación de identidad).\n→ Llegar con los datos a una conversación sobre un préstamo o una hipoteca.\n\nPedirlo es **gratis**. Se hace por la sede electrónica del Banco de España (con Cl@ve o certificado) y también por otras vías oficiales."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué es la CIRBE?",
-          "opciones": [
-            "Un fichero de morosos privado",
-            "Un registro del Banco de España con los riesgos de crédito que declaran las entidades; no es un fichero de morosos",
-            "Una lista pública de empresas autorizadas",
-            "Una nota de crédito única para todas las entidades"
-          ],
-          "correcta": 1,
-          "explicacion": "La CIRBE recoge los créditos que declaran las entidades. Sirve para ver tu endeudamiento y no implica que tengas deudas impagadas."
-        }
+        {"tipo": "texto", "md": "## Dos métodos para varias deudas\nEn los dos pagas el **mínimo** de todas y concentras el **extra** en una.\n→ **Bola de nieve**: primero la de **menor saldo**. Liquidas pronto y ganas motivación.\n→ **Avalancha**: primero la de **mayor tipo de interés**. Pagas menos intereses en total."},
+        {"tipo": "quiz", "pregunta": "¿Qué deuda ataca primero el método avalancha?", "opciones": ["La de menor saldo", "La de mayor tipo de interés", "La más antigua", "La de menor cuota"], "correcta": 1, "explicacion": "La avalancha prioriza el tipo de interés más alto."},
+        {"tipo": "vf", "afirmacion": "En el método bola de nieve, atacas primero la deuda de menor saldo.", "correcta": true, "explicacion": "Es su regla: pequeñas victorias primero."},
+        {"tipo": "huecos", "frase": "En la avalancha se paga primero la deuda con mayor tipo de ___.", "opciones": ["plazo", "interés", "saldo"], "correcta": 1, "explicacion": "El tipo de interés es el criterio."},
+        {"tipo": "texto", "md": "## Un ejemplo\nEjemplo inventado: A: **300 €** al 0 %. B: **800 €** al 24 % (2 % al mes). C: **5.000 €** al 6 % (0,5 % al mes). Interés mensual aproximado: A, 0 €; B, **16 €**; C, **25 €**.\nCon **100 €** extra al mes: la bola de nieve ataca A (se liquida en 3 meses); la avalancha ataca B, la más cara por euro debido, aunque C pague más euros de interés."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Bola de nieve", "Menor saldo primero"], ["Avalancha", "Mayor tipo de interés primero"], ["Pago mínimo", "Lo que pagas en las demás deudas"], ["Pago extra", "Lo que concentras en la elegida"]], "explicacion": "Los dos métodos comparten el mismo esquema y cambian el orden."},
+        {"tipo": "quiz", "pregunta": "Deudas: 300 € al 0 %, 800 € al 24 % y 5.000 € al 6 %. ¿Cuál ataca primero la avalancha?", "opciones": ["La de 300 € al 0 %", "La de 5.000 € al 6 %", "Ninguna", "La de 800 € al 24 %"], "correcta": 3, "explicacion": "Es la de mayor tipo de interés."},
+        {"tipo": "numero", "pregunta": "Deuda de 800 € con un interés del 2 % mensual. ¿Cuántos euros de interés genera al mes?", "respuesta": 16, "tolerancia": 0, "unidad": "€", "explicacion": "800 x 0,02 = 16 €."},
+        {"tipo": "texto", "md": "## Cuál elegir\nLas matemáticas favorecen a la avalancha (menos intereses). La bola de nieve funciona mejor si necesitas ver avances para no abandonar. **La mejor es la que sigues.**\n\nEn los dos: no te endeudes más, mantén un colchón mínimo y, cuando liquides una deuda, **suma su cuota** a la siguiente. Fíjate en el **tipo**, no en los euros de interés: C paga más euros, pero B es más cara por cada euro debido."},
+        {"tipo": "quiz", "pregunta": "La deuda C genera 25 € de interés al mes y la B, 16 €. ¿Cuál es más cara por cada euro debido?", "opciones": ["La B: 2 % mensual frente a 0,5 %", "La C porque paga más euros", "Cuestan igual", "No se puede saber"], "correcta": 0, "explicacion": "B: 16 ÷ 800 = 2 %. C: 25 ÷ 5.000 = 0,5 %."},
+        {"tipo": "ordenar", "enunciado": "Ordena el método de pagar varias deudas.", "pasos": ["Lista tus deudas con saldo, tipo y cuota", "Paga el mínimo en todas", "Concentra el extra en la elegida", "Al liquidarla, suma su cuota a la siguiente"], "explicacion": "Es una cascada: cada deuda liquidada alimenta la siguiente."},
+        {"tipo": "vf", "afirmacion": "La avalancha suele ahorrar más intereses que la bola de nieve.", "correcta": true, "explicacion": "Al priorizar el tipo más alto, se acumulan menos intereses."},
+        {"tipo": "texto", "md": "## Aviso\nMétodo con ejemplo inventado, sin recomendar ningún producto. Si una de tus deudas es una tarjeta revolving, por su tipo suele ser candidata a atacar primero. Si eres menor de 18 años, esto es teoría para cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Cuando liquidas una deuda, su ___ pasa a la siguiente.", "opciones": ["cuota", "comisión", "plazo"], "correcta": 0, "explicacion": "Ese dinero ya está liberado en tu presupuesto."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿cuál es el criterio de la avalancha?", "opciones": ["El saldo", "La antigüedad", "El tipo de interés", "El nombre del acreedor"], "correcta": 2, "explicacion": "Mayor tipo, primero."},
+        {"tipo": "numero", "pregunta": "Pagas 100 € extra al mes sobre una deuda de 300 € al 0 %. ¿En cuántos meses la liquidas con ese extra?", "respuesta": 3, "tolerancia": 0, "unidad": "meses", "explicacion": "300 ÷ 100 = 3 meses."},
+        {"tipo": "vf", "afirmacion": "En la avalancha, el importe en euros del interés mensual decide el orden.", "correcta": false, "explicacion": "Decide el tipo de interés, no los euros."}
       ]
     },
     {
       "id": "m08-l20",
-      "titulo": "Ficheros de morosos: ASNEF y compañía",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Si no puedes pagar: primeros pasos",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué son y quién los lleva\nLos **ficheros de solvencia** (ASNEF-Equifax, BADEXCUG y otros) son sistemas **privados** donde las entidades comunican las deudas **impagadas**. Son distintos de la CIRBE, que es pública y no habla de impagos.\n\n### Las reglas (LO 3/2018 de protección de datos, art. 20)\n→ La deuda debe ser **cierta, vencida y exigible**.\n→ Antes de incluirte te deben hacer un **requerimiento previo de pago** avisando de que pueden comunicarla.\n→ Hay un **importe mínimo** y un **plazo máximo** de permanencia en el fichero. Consulta ambos en la web de la AEPD, porque pueden cambiar.\n\n### Tus derechos\n→ **Acceder** a tus datos, **rectificarlos** y **suprimirlos** si no cumplen los requisitos.\n→ Si **no reconoces** la deuda o es discutida, reclama por escrito y pide que no se incluya o se dé de baja.\n\n### Si estás en uno\n1. Averigua de quién es la deuda y de cuánto.\n2. Si es tuya, plantea un pago o un acuerdo.\n3. Una vez pagada, **pide la baja**. No se borra sola al instante.\n\nSi alguien te promete «limpiar tu nombre» a cambio de dinero por adelantado, desconfía."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué debe pasar antes de que te incluyan en un fichero de morosos?",
-          "opciones": [
-            "Nada, la entidad puede hacerlo sin avisar",
-            "Que hayan pasado al menos 10 años",
-            "Que firmes una autorización nueva",
-            "Que te hagan un requerimiento previo de pago avisando de que pueden comunicar la deuda"
-          ],
-          "correcta": 3,
-          "explicacion": "La ley exige que la deuda sea cierta, vencida y exigible, y que se te haya requerido el pago avisándote de la posible inclusión."
-        }
+        {"tipo": "texto", "md": "## Primero, no esconderte\nIgnorar una deuda no la hace desaparecer: la agranda. Pasos:\n→ No ignores cartas ni llamadas.\n→ Haz la **lista** de todas tus deudas.\n→ Protege lo **básico** (vivienda, suministros, comida, transporte).\n→ **Habla con la entidad antes del impago.**\n→ Pide ayuda gratuita: OMIC, servicios sociales, asociaciones de consumidores.\n→ No pidas otra deuda cara para pagar esta."},
+        {"tipo": "quiz", "pregunta": "¿Qué es lo primero ante una deuda que no puedes pagar?", "opciones": ["Ignorarla", "Hacer una lista de todas tus deudas y ver lo que debes", "Pedir un microcrédito", "Cambiar de teléfono"], "correcta": 1, "explicacion": "Saber cuánto debes, a quién y con qué cuota es el primer paso."},
+        {"tipo": "vf", "afirmacion": "Ignorar una deuda hace que desaparezca.", "correcta": false, "explicacion": "La deuda sigue y puede crecer con intereses y gastos."},
+        {"tipo": "huecos", "frase": "Antes del impago, conviene ___ con la entidad.", "opciones": ["discutir", "esconderse", "hablar"], "correcta": 2, "explicacion": "Hablar a tiempo da más opciones: renegociar plazo, cuota o carencia."},
+        {"tipo": "texto", "md": "## Tu lista\nAnota para cada deuda: **saldo**, **tipo de interés o TAE**, **cuota** y **fecha de pago**. Con eso puedes calcular tu ratio de endeudamiento (lección 2) y elegir un método (lección 19).\n\nRevisa cuáles tienen más **consecuencias** (con garantía de vivienda o con avalistas) y cuáles son más **caras** (revolving, préstamos rápidos). Con esa foto, decide con ayuda."},
+        {"tipo": "parejas", "enunciado": "Une cada paso con su finalidad.", "pares": [["Lista de deudas", "Saldo, tipo, cuota y fecha"], ["Hablar con la entidad", "Antes del impago"], ["OMIC o servicios sociales", "Orientación gratuita"], ["Pedir otra deuda cara", "Suele agravar el problema"]], "explicacion": "Orden, diálogo y ayuda antes que más deuda."},
+        {"tipo": "quiz", "pregunta": "Si prevés que no llegarás a pagar una cuota, ¿cuándo conviene hablar con tu entidad?", "opciones": ["Antes de dejar de pagar", "Cuando te llegue una demanda", "Nunca", "Un año después"], "correcta": 0, "explicacion": "Cuanto antes, más opciones."},
+        {"tipo": "numero", "pregunta": "Ingresos netos de 1.400 €, gastos básicos de 900 € y cuotas de deuda de 650 €. ¿Cuántos euros te faltan cada mes?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "900 + 650 = 1.550 €. 1.550 − 1.400 = 150 €."},
+        {"tipo": "texto", "md": "## Opciones a explorar\n→ **Refinanciar** el plazo o la cuota (lección 18), sabiendo que paga más intereses.\n→ **Recortar** gastos y buscar ingresos extra.\n→ Pedir **ayuda familiar** con un acuerdo claro (lección 22).\n→ Si no hay salida, **orientación profesional** para valorar vías legales (lección 21).\nDesconfía de quien promete «borrar tus deudas» a cambio de pagos por adelantado."},
+        {"tipo": "quiz", "pregunta": "¿De qué debes desconfiar si estás agobiado por deudas?", "opciones": ["De la OMIC", "De tu entidad siempre", "De tu presupuesto", "De quien promete borrar tus deudas a cambio de pagos por adelantado"], "correcta": 3, "explicacion": "Las promesas milagro suelen ser otra forma de perder dinero."},
+        {"tipo": "ordenar", "enunciado": "Ordena los primeros pasos si no puedes pagar.", "pasos": ["Haz la lista de deudas", "Protege lo básico en tu presupuesto", "Habla con las entidades antes del impago", "Pide ayuda gratuita si no hay solución"], "explicacion": "Foto completa, lo básico, diálogo y ayuda."},
+        {"tipo": "vf", "afirmacion": "Pedir un préstamo rápido para pagar la cuota suele solucionar el problema.", "correcta": false, "explicacion": "Suele añadir una deuda más cara."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nInformación sobre productos y reclamaciones: Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). Esto no es asesoramiento jurídico. Si eres menor de 18 años y te preocupa una deuda de tu familia, habla con un adulto de confianza: no es cosa que tengas que resolver tú."},
+        {"tipo": "huecos", "frase": "Si no hay solución, busca orientación ___ antes de decidir.", "opciones": ["comercial", "profesional", "automática"], "correcta": 1, "explicacion": "Un profesional o un servicio de orientación puede valorar tu caso."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué incluye tu lista de deudas?", "opciones": ["Solo los nombres", "Solo las cuotas", "Saldo, tipo de interés, cuota y fecha de pago", "Solo los intereses"], "correcta": 2, "explicacion": "Con esos cuatro datos puedes calcular y decidir."},
+        {"tipo": "numero", "pregunta": "Cuotas de 120 €, 80 € y 45 € al mes. ¿Cuántos euros suman?", "respuesta": 245, "tolerancia": 0, "unidad": "€", "explicacion": "120 + 80 + 45 = 245 €."},
+        {"tipo": "vf", "afirmacion": "Hablar con tu entidad antes del impago te da más opciones que esperar.", "correcta": true, "explicacion": "Cuanto antes se plantea, más margen hay."},
+        {"tipo": "reto", "enunciado": "Tu mapa de deudas.", "accion": "Crea una hoja con las columnas: deuda, saldo, tipo de interés o TAE, cuota mensual y fecha de pago. Rellénala con 4 deudas ficticias (una tarjeta, un préstamo, un aplazado y un favor a un amigo). Suma las cuotas, calcula tu ratio de endeudamiento con ingresos netos ficticios de 1.400 € y marca cuál atacarías primero con la avalancha. Si ya tienes deudas reales y eres mayor de edad, hazlo solo en tu ordenador, sin compartir datos."}
       ]
     },
     {
       "id": "m08-l21",
-      "titulo": "Reto: pide tu informe CIRBE",
-      "minutos": 3,
-      "tipo": "reto",
-      "xp": 60,
+      "titulo": "Segunda Oportunidad: nociones",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Mira tus deudas como las ve el banco\nEl informe de la CIRBE es gratuito y te enseña tu endeudamiento declarado por las entidades.\n\n### Pasos\n1. Entra **tú mismo** en la web oficial del Banco de España (bde.es → Cliente bancario → CIRBE). No uses enlaces que te lleguen por mensaje.\n2. Elige la solicitud de informe e identifícate con **Cl@ve** o certificado digital.\n3. Revisa el informe: ¿cuántas operaciones aparecen? ¿Con qué entidad? ¿Cuál es el importe?\n4. Compara con tu mapa de deudas (lección 29). Si hay algo que no reconoces, reclama.\n\n### Muy importante\n→ El trámite es gratuito. Si una web te cobra por él, no es el Banco de España.\n→ No compartas el informe por redes ni lo subas a nubes abiertas.\n\n### Si tienes 16 o 17 años\nCon lo normal a tu edad, no tendrás nada que ver. Hazlo cuando cumplas 18 o míralo con tu tutor para entender cómo se pide."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Dónde pides tu informe CIRBE?",
-          "opciones": [
-            "En la sede electrónica del Banco de España, de forma gratuita",
-            "En una web de gestoría que cobra una comisión",
-            "En un enlace que te llega por SMS",
-            "En la tienda donde compraste a plazos"
-          ],
-          "correcta": 0,
-          "explicacion": "El informe se pide gratis en el Banco de España. Un SMS con un enlace o una web que cobra son señales de estafa."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Solicita tu informe CIRBE y anota el resultado.",
-          "accion": "Pide tu informe en la sede electrónica del Banco de España. Apunta cuántas operaciones y qué importe total aparecen (si no hay ninguna, apunta 0) y guarda el informe en una carpeta privada."
-        }
+        {"tipo": "texto", "md": "## Qué es\nLa **Segunda Oportunidad** es un mecanismo legal para que una **persona física** insolvente y **de buena fe** pueda quedar liberada de parte de las deudas que no puede pagar. Se llama **exoneración del pasivo insatisfecho** y está en el texto refundido de la Ley Concursal (arts. 486 y siguientes), reformado por la Ley 16/2022.\n\nNo es un borrón automático: es un **procedimiento judicial** con requisitos."},
+        {"tipo": "quiz", "pregunta": "¿Qué permite la Ley de Segunda Oportunidad?", "opciones": ["A una persona física de buena fe, tras un procedimiento, quedar liberada de parte de sus deudas", "Dejar de pagar sin consecuencias", "Cancelar deudas con solo pedirlo", "Cambiar de banco sin coste"], "correcta": 0, "explicacion": "Es un mecanismo con requisitos y control judicial."},
+        {"tipo": "vf", "afirmacion": "Es un procedimiento con requisitos, no un borrón automático.", "correcta": true, "explicacion": "Hay que cumplir requisitos y se tramita ante un juzgado."},
+        {"tipo": "huecos", "frase": "La ley exige que el deudor sea una persona física de buena ___.", "opciones": ["suerte", "fe", "edad"], "correcta": 1, "explicacion": "La buena fe es un requisito central."},
+        {"tipo": "texto", "md": "## Lo que no cubre\nNo todo se exonera. La ley pone límites: algunas deudas (por ejemplo, parte de las deudas con Hacienda y la Seguridad Social) no se perdonan del todo. Además, la exoneración del deudor **no libera a fiadores y avalistas**. Antes hay una fase extrajudicial de negociación, y la exoneración la concede un juez.\nFuentes: texto refundido de la Ley Concursal (BOE-A-2020-4859) y Memoria de la Central de Información de Riesgos 2023 del Banco de España, recuadro 3.3 (consulta del 09-12-2026). Se explican solo nociones: los requisitos y límites exactos hay que verlos con un profesional."},
+        {"tipo": "parejas", "enunciado": "Une cada idea con su significado.", "pares": [["Persona física de buena fe", "Puede solicitarla"], ["Parte de las deudas con Hacienda y la Seguridad Social", "No se perdonan del todo"], ["Avalista o fiador", "No queda liberado"], ["Procedimiento", "Judicial y con requisitos"]], "explicacion": "Son las cuatro ideas que debes retener."},
+        {"tipo": "quiz", "pregunta": "Un deudor obtiene la exoneración. ¿Qué ocurre con quien avaló su préstamo?", "opciones": ["Queda liberado", "Se anula su aval", "Pasa a ser deudor principal", "No queda liberado por esa exoneración"], "correcta": 3, "explicacion": "La exoneración del deudor no libera a fiadores ni avalistas."},
+        {"tipo": "numero", "pregunta": "Tienes tres deudas: 2.000 €, 3.500 € y 4.500 €. ¿Cuántos euros suman?", "respuesta": 10000, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 + 3.500 + 4.500 = 10.000 €."},
+        {"tipo": "texto", "md": "## Qué hacer\nNo es una vía para arreglar cuentas sin esfuerzo. Antes, intenta negociar (lección 20). Si no hay salida, un **abogado** o un servicio de orientación valora si cumples los requisitos. Reúne tu lista de deudas, tus ingresos y tu patrimonio.\n\nDesconfía de quien **garantice** borrar tus deudas a cambio de pagos por adelantado."},
+        {"tipo": "quiz", "pregunta": "Un despacho te garantiza borrar todas tus deudas si pagas por adelantado. ¿Qué haces?", "opciones": ["Pagas enseguida", "Desconfías y pides orientación independiente", "Das tus claves bancarias", "Firmas sin leer"], "correcta": 1, "explicacion": "Nadie puede garantizar un resultado judicial."},
+        {"tipo": "ordenar", "enunciado": "Ordena el camino ante una deuda que no puedes pagar.", "pasos": ["Haz la lista de deudas e ingresos", "Intenta renegociar con tus acreedores", "Si no hay salida, pide orientación profesional", "Valora con ella si cumples los requisitos de la exoneración"], "explicacion": "Primero lo que dependa de ti; luego, profesionales."},
+        {"tipo": "vf", "afirmacion": "La Segunda Oportunidad libera también a los avalistas.", "correcta": false, "explicacion": "Según la ley, no los libera."},
+        {"tipo": "texto", "md": "## Fuentes y aviso\nReal Decreto Legislativo 1/2020 (texto refundido de la Ley Concursal) y Ley 16/2022, de reforma (BOE-A-2022-14580), consultados el 09-12-2026. Esto es educación, no asesoramiento jurídico. Si eres menor de 18 años, esto es teoría para entender cómo funciona el sistema."},
+        {"tipo": "huecos", "frase": "La exoneración se tramita por vía ___.", "opciones": ["administrativa", "judicial", "bancaria"], "correcta": 1, "explicacion": "Se tramita ante un juzgado, con requisitos."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué debes hacer antes de plantearte esta vía?", "opciones": ["Dejar de pagar sin avisar", "Ignorar las cartas", "Reunir tu lista de deudas, intentar renegociar y pedir orientación", "Pedir otro préstamo"], "correcta": 2, "explicacion": "Primero ordenar y negociar; después, orientación."},
+        {"tipo": "numero", "pregunta": "Debes 12.000 €, de los cuales 5.000 € son deudas públicas que no se perdonan del todo. ¿Cuántos euros son de otras deudas?", "respuesta": 7000, "tolerancia": 0, "unidad": "€", "explicacion": "12.000 − 5.000 = 7.000 €."},
+        {"tipo": "vf", "afirmacion": "Conviene pedir orientación profesional antes de iniciar este camino.", "correcta": true, "explicacion": "Los requisitos y límites son técnicos."}
       ]
     },
     {
       "id": "m08-l22",
-      "titulo": "Deuda antes de los 18",
-      "minutos": 2,
+      "titulo": "Deudas con familia y amigos",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué puedes y qué no puedes hacer\nLa mayoría de edad son los 18 años (Constitución, art. 12). Antes de eso, **un menor no contrata un préstamo, un crédito ni una tarjeta de crédito a su nombre**.\n\n### Lo que sí te toca\n→ **Entender** cómo funciona: es lo que estás haciendo.\n→ **Ahorrar** y construir tu fondo de emergencia (módulo 4).\n→ **Cuidar el dinero de la familia**: si usas la tarjeta de tus padres, es su deuda y su dinero.\n\n### Lo que no debes hacer\n→ Usar el DNI o los datos de otra persona para pedir algo.\n→ Entrar en «pagar en 3 veces» con la tarjeta de un familiar sin hablarlo.\n→ Prestar tu nombre a un amigo.\n\n### Cuando cumplas 18\nEmpieza con poco: pago a final de mes con tarjeta, ahorro automático, y pide tu primer crédito solo si tiene sentido (lección 2). Los 18 abren muchas puertas, y también esta."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 17 años. ¿Puedes contratar un préstamo personal a tu nombre?",
-          "opciones": [
-            "Sí, si cobras una nómina",
-            "Sí, si es una cantidad pequeña",
-            "Sí, con permiso verbal de tus padres",
-            "No: se necesita ser mayor de edad (18 años), y no se deben usar datos de otra persona"
-          ],
-          "correcta": 3,
-          "explicacion": "La mayoría de edad se alcanza a los 18 años. Usar los datos de un familiar para contratar algo no es una solución."
-        }
+        {"tipo": "texto", "md": "## Dinero y relaciones\nPrestar o pedir dinero a familia y amigos es muy común y muy delicado. La regla que más malentendidos evita: **ponlo por escrito**. Importe, fecha final, cuota y si hay intereses. No hace falta un contrato largo: basta algo claro que ambos conservéis."},
+        {"tipo": "quiz", "pregunta": "¿Qué evita más malentendidos en un préstamo entre amigos?", "opciones": ["Hablarlo solo de palabra", "Dejar la fecha abierta", "Prestar de más", "Ponerlo por escrito: importe, fechas y cuotas"], "correcta": 3, "explicacion": "Lo escrito aclara lo acordado y evita recuerdos distintos."},
+        {"tipo": "vf", "afirmacion": "Un préstamo entre amigos no necesita fechas porque hay confianza.", "correcta": false, "explicacion": "La confianza no sustituye a un calendario claro."},
+        {"tipo": "huecos", "frase": "Pon por escrito importe, fechas y ___ de devolución.", "opciones": ["colores", "cuotas", "amigos"], "correcta": 1, "explicacion": "Importe, fechas y cuotas dejan claro qué se acordó."},
+        {"tipo": "texto", "md": "## Si pides\nPide solo lo necesario, ofrece un plan realista, cumple las fechas aunque sea con una cuota pequeña y avisa pronto si no llegas.\n## Si prestas\nPresta solo lo que podrías permitirte perder y decide desde el principio si es un préstamo o un regalo."},
+        {"tipo": "parejas", "enunciado": "Une cada elemento con su significado.", "pares": [["Importe", "Cuánto se presta"], ["Fecha de devolución", "Cuándo termina"], ["Cuota", "Cuánto se devuelve cada vez"], ["Aviso temprano", "Si no puedes cumplir"]], "explicacion": "Cuatro datos que dan claridad."},
+        {"tipo": "quiz", "pregunta": "Si prestas dinero a un amigo, ¿cuánto es sensato prestar?", "opciones": ["Todos tus ahorros", "Solo lo que podrías permitirte perder", "Lo que te pida, sea cuanto sea", "Más de lo que pide"], "correcta": 1, "explicacion": "Si no vuelve, no debería ponerte en un apuro."},
+        {"tipo": "numero", "pregunta": "Te prestan 600 € y devuelves 50 € al mes. ¿Cuántos meses tardas en devolverlo?", "respuesta": 12, "tolerancia": 0, "unidad": "meses", "explicacion": "600 ÷ 50 = 12 meses."},
+        {"tipo": "texto", "md": "## El error típico: callar\nSi no puedes pagar, desaparecer daña más la relación que avisar. Habla pronto y propón un calendario nuevo realista. Si la cantidad es importante, consulta a un profesional antes de acordar nada.\n\nAvalar a un familiar o amigo (lección 14) es otro nivel: respondes con tu patrimonio."},
+        {"tipo": "quiz", "pregunta": "No puedes pagar la cuota pactada con un amigo. ¿Qué es mejor?", "opciones": ["Desaparecer", "Pagar menos sin decirlo", "Avisar pronto y proponer un calendario nuevo realista", "Pedirle más dinero"], "correcta": 2, "explicacion": "Avisar y proponer cuida la relación y el acuerdo."},
+        {"tipo": "ordenar", "enunciado": "Ordena un acuerdo entre amigos.", "pasos": ["Acordad importe y fecha final", "Decidid la cuota y si hay intereses", "Dejadlo por escrito y que firmen ambos", "Cumplid las fechas y avisad si hay cambios"], "explicacion": "Primero lo esencial, luego el papel y después el cumplimiento."},
+        {"tipo": "vf", "afirmacion": "Un préstamo entre amigos nunca genera problemas si hay confianza.", "correcta": false, "explicacion": "Los malentendidos aparecen igual: por eso conviene dejarlo claro."},
+        {"tipo": "texto", "md": "## Aviso\nEjemplos inventados, sin recomendación de ningún producto. Si eres menor de 18 años, si eres menor, no pidas dinero prestado y habla antes con un adulto de confianza. Esto es teoría: pedir dinero prestado en serio, cuando cumplas 18 y con criterio."},
+        {"tipo": "huecos", "frase": "Presta solo lo que podrías permitirte ___.", "opciones": ["ganar", "comprar", "perder"], "correcta": 2, "explicacion": "Si no vuelve, no debería ponerte en un apuro."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué es mejor si no puedes pagar una cuota a un amigo?", "opciones": ["Avisar a tiempo", "Esperar a que no lo note", "Ocultarlo", "Prometer mucho"], "correcta": 0, "explicacion": "Avisar a tiempo es lo que más cuida la relación."},
+        {"tipo": "numero", "pregunta": "Prestas 900 € y te devuelven 75 € al mes. ¿Cuántos meses tardas en recuperarlos?", "respuesta": 12, "tolerancia": 0, "unidad": "meses", "explicacion": "900 ÷ 75 = 12 meses."},
+        {"tipo": "vf", "afirmacion": "Si te preocupa no pagar a tiempo, avisar pronto cuida la relación.", "correcta": true, "explicacion": "Callar suele empeorarlo."}
       ]
     },
     {
       "id": "m08-l23",
-      "titulo": "Avalar a otros: cuándo es mala idea",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
+      "titulo": "Caso: la tarjeta que se disparó",
+      "minutos": 11,
+      "tipo": "caso",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Firmar por otro\nAvalar o ser **fiador** es comprometerte a pagar la deuda de otra persona **si esa persona no paga**.\n\n### Qué implica de verdad\nEl Código Civil dice que quien debe responde con **todos sus bienes presentes y futuros** (art. 1911). El fiador asume esa responsabilidad por otro (art. 1822).\n\n→ Si el deudor deja de pagar, el banco puede ir a por ti.\n→ Aparecerás en la CIRBE y puedes acabar en un fichero de morosos.\n→ A menudo se pide un aval a familiares: es una conversación seria.\n\n### Antes de avalar\n1. ¿Podría pagar yo toda la deuda si hiciera falta?\n2. ¿Confío en su capacidad de pago, no solo en la persona?\n3. ¿Qué sucede si cambia su trabajo o su situación?\n4. ¿Tengo alternativas (ahorro, plazo más largo, menos importe)?\n\nSi alguien te pide que avales, **es válido decir que no** sin romper la relación. Puedes ofrecer otras ayudas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un amigo te pide que avales un préstamo de 3.000 €. ¿Qué implica?",
-          "opciones": [
-            "Nada, solo es una firma de cortesía",
-            "Que el banco te pagará una comisión",
-            "Que si él deja de pagar, el banco puede reclamarte la deuda a ti",
-            "Que solo respondes con la mitad"
-          ],
-          "correcta": 2,
-          "explicacion": "El fiador responde de la deuda con todos sus bienes si el deudor no paga. Es un compromiso grande."
-        }
+        {"tipo": "texto", "md": "## El caso\nMarta tiene 24 años y trabaja a media jornada. Usó una tarjeta revolving para un móvil, ropa y salidas: **1.200 €** de saldo. Eligió una cuota de **40 €** «para no notarlo». El interés es del **2 % mensual**. Dos meses después, sigue usando la tarjeta.\n\nEs un caso inventado. Tú decides qué haría una persona con criterio."},
+        {"tipo": "quiz", "pregunta": "Marta paga 40 € al mes y sigue usando la tarjeta. ¿Qué pasa con la deuda?", "opciones": ["Baja rápido", "Desaparece al año", "Se congela", "Casi no baja: los intereses se comen buena parte de la cuota"], "correcta": 3, "explicacion": "El primer mes, 24 € de los 40 € son interés. Si además gasta más, la deuda apenas baja."},
+        {"tipo": "vf", "afirmacion": "Si Marta sigue gastando con la tarjeta, la deuda baja todavía más despacio.", "correcta": true, "explicacion": "Cada compra nueva suma deuda mientras la cuota apenas la reduce."},
+        {"tipo": "huecos", "frase": "En el caso de Marta, el interés es del 2 % mensual y el saldo es de ___ €.", "opciones": ["400", "2.000", "1.200"], "correcta": 2, "explicacion": "1.200 € de saldo."},
+        {"tipo": "texto", "md": "## Los números\nPrimer mes: interés de **24 €**; solo **16 €** reducen el saldo.\n→ Con cuota de **40 €**: **47 meses** y unos **651 €** de intereses.\n→ Con cuota de **100 €**: **14 meses** y unos **186 €** de intereses.\nCálculo propio con interés compuesto mensual (lección 7), redondeado."},
+        {"tipo": "parejas", "enunciado": "Une cada dato con su resultado.", "pares": [["Cuota de 40 €", "47 meses y unos 651 € de intereses"], ["Cuota de 100 €", "14 meses y unos 186 €"], ["Interés del primer mes", "24 €"], ["Capital amortizado el primer mes", "16 €"]], "explicacion": "La cuota decide el coste total."},
+        {"tipo": "quiz", "pregunta": "Marta sube la cuota de 40 € a 100 €. ¿Cuántos intereses se ahorra aproximadamente?", "opciones": ["186 €", "24 €", "465 €", "651 €"], "correcta": 2, "explicacion": "651 − 186 = 465 €."},
+        {"tipo": "numero", "pregunta": "Con cuota de 40 € Marta paga unos 1.851 € en total y con cuota de 100 € unos 1.386 €. ¿Cuántos euros menos paga con la cuota alta?", "respuesta": 465, "tolerancia": 2, "unidad": "€", "explicacion": "1.851 − 1.386 = 465 €."},
+        {"tipo": "texto", "md": "## Las decisiones\n1. **Dejar de usar** la tarjeta.\n2. Pedir saldo, TIN y TAE actuales.\n3. **Subir la cuota** a lo que quepa sin tocar lo básico.\n4. Si la TAE le parece abusiva, consultar a una OMIC o un abogado (lección 11).\n5. **Cancelar** el crédito al liquidar.\nPresupuesto de Marta (inventado): ingresos netos 1.000 €, gastos básicos 700 €: margen de 300 €."},
+        {"tipo": "quiz", "pregunta": "Marta tiene 300 € de margen al mes. ¿Qué plan es más sensato?", "opciones": ["Subir la cuota a 100 € y destinar algo al colchón", "Dejar la cuota en 40 € y gastar el resto", "Pedir otro crédito para pagar", "Dejar de pagar un mes"], "correcta": 0, "explicacion": "Pagar más cuota reduce intereses y guardar algo protege ante imprevistos."},
+        {"tipo": "ordenar", "enunciado": "Ordena lo que hace Marta para salir.", "pasos": ["Deja de usar la tarjeta", "Consulta saldo, TAE y cuota actual", "Sube la cuota a lo que cabe en su presupuesto", "Cancela el crédito al liquidar"], "explicacion": "Frenar, mirar, atacar y cerrar."},
+        {"tipo": "vf", "afirmacion": "Subir la cuota reduce el tiempo y los intereses totales.", "correcta": true, "explicacion": "Un saldo que baja antes genera menos interés."},
+        {"tipo": "texto", "md": "## Lo aprendido\nEl error de Marta no fue gastar: fue elegir una cuota baja «para no notarlo» y seguir usando la tarjeta. Una cuota baja en un revolving es una deuda larga.\n\nEjemplo inventado, sin entidad ni producto concreto. Información sobre el revolving: Portal del Cliente Bancario del Banco de España (consulta del 09-12-2026). Si eres menor de 18 años, esto es teoría: una tarjeta así, nunca por prisa."},
+        {"tipo": "huecos", "frase": "Marta debería ___ de usar la tarjeta mientras liquida la deuda.", "opciones": ["dejar", "seguir", "empezar"], "correcta": 0, "explicacion": "Usarla mientras paga mantiene la deuda."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué hace tan cara la cuota baja de un revolving?", "opciones": ["El importe del cajero", "Que los intereses se acumulan durante muchos meses", "El color de la tarjeta", "La fecha de cargo"], "correcta": 1, "explicacion": "Más meses con deuda, más intereses."},
+        {"tipo": "numero", "pregunta": "Marta tiene 1.000 € de ingresos netos y 700 € de gasto básico. ¿Cuántos euros de margen tiene al mes?", "respuesta": 300, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 − 700 = 300 €."},
+        {"tipo": "vf", "afirmacion": "Para Marta, lo mejor es seguir con la cuota baja para no notarla.", "correcta": false, "explicacion": "La cuota baja alarga la deuda y multiplica los intereses."}
       ]
     },
     {
       "id": "m08-l24",
-      "titulo": "Si no llegas: primeros pasos",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Pasa más de lo que se dice\nEndeudarse más de la cuenta le puede pasar a cualquiera: un imprevisto, un contrato que se acaba, un mes torcido. No es un fallo moral. Hay un orden para salir.\n\n### Tu orden de actuación\n1. **Mira todo**: lista de deudas con saldo, tipo (TAE), cuota y vencimiento. No escondas la cabeza.\n2. **Protege lo vital**: vivienda, suministros, comida, transporte al trabajo.\n3. **Habla con la entidad antes del impago**: pide refinanciar, un plazo más largo o una carencia. Ojo: alargar baja la cuota pero sube el coste total.\n4. **No cubras una deuda con otra** sin calcular el coste total.\n5. **Desconfía de las soluciones milagro** que cobran por adelantado.\n6. **Busca ayuda**: OMIC de tu ayuntamiento, asociaciones de consumidores y servicios sociales.\n\n### Último recurso\nExiste la **exoneración del pasivo insatisfecho** (texto refundido de la Ley Concursal, RDL 1/2020) para personas que no pueden pagar. Es un proceso legal que se hace con abogado: no es el primer paso.\n\nNo te sientas solo: pedir ayuda pronto es lo que mejor funciona."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Te das cuenta de que no llegas a pagar tus deudas. ¿Cuál es el primer paso?",
-          "opciones": [
-            "Pedir otro crédito para cubrir las cuotas",
-            "Hacer una lista completa de deudas con saldo, TAE, cuota y fecha de vencimiento",
-            "Dejar de abrir las cartas del banco",
-            "Pagar a quien te lo pida primero"
-          ],
-          "correcta": 1,
-          "explicacion": "Sin la lista completa no puedes priorizar ni negociar. Pedir otro crédito sin calcular suele agrandar el problema."
-        }
-      ]
-    },
-    {
-      "id": "m08-l25",
-      "titulo": "Método bola de nieve",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Empezar por la más pequeña\nEl método **bola de nieve** ordena tus deudas de **menor a mayor saldo**, sin mirar el tipo.\n\n### Cómo se hace\n1. Lista todas las deudas por saldo, de menor a mayor.\n2. Paga el **mínimo** en todas.\n3. Todo el dinero extra va a la **más pequeña**.\n4. Cuando la cierras, su cuota **pasa a la siguiente**. La bola crece.\n\n### Ejemplo (ficticio)\n→ Aplazado de unas gafas: 150 € al 0 %.\n→ Préstamo: 300 € al 6 %.\n→ Tarjeta: 600 € al 24 %.\n\nCon bola de nieve, el extra va primero a las gafas. En pocos meses cierras una deuda, y esa cuota ya libre se suma a la siguiente.\n\n### Ventajas e inconvenientes\n→ **Ventaja**: victorias rápidas que motivan.\n→ **Inconveniente**: puede que pagues más intereses en total, porque la deuda cara espera.\n\nSi te motiva ver deudas cerradas, este método te puede ayudar a no abandonar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En el método bola de nieve, ¿a qué deuda va primero el dinero extra?",
-          "opciones": [
-            "A la que tiene el tipo de interés más alto",
-            "A la que tiene el saldo más pequeño",
-            "A la más antigua",
-            "A la que tiene más cuota"
-          ],
-          "correcta": 1,
-          "explicacion": "La bola de nieve ordena por saldo, de menor a mayor, para cerrar deudas rápido y ganar impulso."
-        }
-      ]
-    },
-    {
-      "id": "m08-l26",
-      "titulo": "Método avalancha",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Atacar la más cara\nEl método **avalancha** ordena las deudas por **tipo de interés (TAE)**, de mayor a menor.\n\n### Cómo se hace\n1. Lista las deudas por TAE, de la más alta a la más baja.\n2. Paga el **mínimo** en todas.\n3. Todo el extra va a la de **TAE más alta**.\n4. Al cerrarla, pasas a la siguiente.\n\n### Con el mismo ejemplo\n→ Tarjeta 600 € al 24 %: intereses del mes = 600 × 24 % ÷ 12 = **12 €**.\n→ Préstamo 300 € al 6 %: 300 × 6 % ÷ 12 = **1,50 €**.\n→ Gafas 150 € al 0 %: **0 €**.\n\nLa tarjeta es la que más te cuesta cada mes. Atacarla primero reduce antes tus intereses.\n\n### Cuál elegir\n→ **Avalancha**: normalmente **paga menos intereses en total**.\n→ **Bola de nieve**: te motiva con victorias rápidas.\n→ Puedes mezclarlas: una pequeña para ganar impulso y luego la más cara.\n\nLo que no funciona con ninguna: **seguir endeudándote** a la vez que pagas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál de los dos métodos suele ahorrar más intereses?",
-          "opciones": [
-            "Avalancha, porque ataca primero la TAE más alta",
-            "Bola de nieve, porque cierra deudas pequeñas",
-            "Ninguno, son iguales",
-            "El que empieza por la deuda más antigua"
-          ],
-          "correcta": 0,
-          "explicacion": "Atacar primero la TAE más alta reduce el coste mensual más rápido. La bola de nieve compensa con motivación."
-        }
-      ]
-    },
-    {
-      "id": "m08-l27",
-      "titulo": "Práctica: ordena cuatro deudas",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 50,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuatro deudas (ficticias)\n→ **A. Tarjeta de tienda**: saldo 800 €, 24 %, mínimo 30 €.\n→ **B. Préstamo personal**: saldo 2.000 €, 9 %, mínimo 60 €.\n→ **C. Móvil aplazado**: saldo 300 €, 0 %, mínimo 25 €.\n→ **D. Tarjeta del banco**: saldo 500 €, 18 %, mínimo 20 €.\n\nPresupuesto para deudas: **200 € al mes**. Los mínimos suman 135 € (30 + 60 + 25 + 20), así que sobran **65 €** extra.\n\n### Tu trabajo\n1. Ordena con **bola de nieve**.\n2. Ordena con **avalancha**.\n3. Calcula los intereses del primer mes de cada deuda.\n\n### Solución\n→ **Bola de nieve** (por saldo): C (300) → D (500) → A (800) → B (2.000).\n→ **Avalancha** (por tipo): A (24 %) → D (18 %) → B (9 %) → C (0 %).\n→ Intereses del primer mes: A 800 × 2 % = **16 €**; D 500 × 1,5 % = **7,50 €**; B 2.000 × 0,75 % = **15 €**; C **0 €**. Total ≈ **38,50 €**.\n\nFíjate: la deuda más grande (B) genera casi tantos intereses como la tarjeta de tienda. Con avalancha atacas primero A, que tiene el tipo más alto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con los 65 € extra, ¿a qué deuda van primero con el método avalancha?",
-          "opciones": [
-            "B, el préstamo personal",
-            "C, el móvil aplazado",
-            "D, la tarjeta del banco",
-            "A, la tarjeta de tienda al 24 %"
-          ],
-          "correcta": 3,
-          "explicacion": "La avalancha empieza por el tipo más alto: la tarjeta de tienda al 24 %."
-        }
-      ]
-    },
-    {
-      "id": "m08-l28",
-      "titulo": "Reclamar y evitar estafas de deuda",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 30,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Si algo no cuadra\n### Cómo reclamar\n1. **Primero a la entidad**: escribe al servicio de atención al cliente o defensor del cliente, y guarda la respuesta.\n2. Si no te responden o no te convence, puedes acudir al **Banco de España** (servicio de reclamaciones) en asuntos de banca.\n3. Para compras a plazos en comercios, la **OMIC** de tu ayuntamiento o las asociaciones de consumidores te orientan.\n\nGuarda **siempre** contratos, mensajes y justificantes.\n\n### Estafas típicas cuando hay deudas\n→ **Préstamos «sin papeles»** que te piden un pago previo «por gestión» o «seguro».\n→ **Falsas reunificaciones** que prometen reducir la deuda a cambio de dinero.\n→ **Llamadas de «recobro»** con amenazas o urgencia.\n→ **Webs que se hacen pasar por el Banco de España** o por tu banco.\n\n### Reglas de oro\n→ **Nadie serio cobra por adelantado** para concederte un préstamo.\n→ Comprueba si la entidad está en los **registros del Banco de España**.\n→ No des claves, códigos ni datos por teléfono, SMS o correo (módulo 5)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Una web te ofrece un préstamo «sin papeles», pero te pide 80 € por adelantado para «gestión». ¿Qué haces?",
-          "opciones": [
-            "Pagas los 80 €, que son poco",
-            "Pagas la mitad y esperas",
-            "Desconfías: pedir dinero por adelantado es una señal clásica de estafa; no pagas y compruebas la entidad en el Banco de España",
-            "Das tus datos bancarios para que lo ingresen"
-          ],
-          "correcta": 2,
-          "explicacion": "Cobrar por adelantado un préstamo que no existe es una estafa muy repetida. Comprueba siempre si la entidad está autorizada."
-        }
-      ]
-    },
-    {
-      "id": "m08-l29",
-      "titulo": "Reto: tu mapa de deudas",
-      "minutos": 3,
-      "tipo": "reto",
-      "xp": 90,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Pon tus deudas en una hoja\nUn mapa de deudas es una tabla con todo lo que debes. Verlo en papel quita miedo y da control.\n\n### Las columnas\n→ **Acreedor** (a quién).\n→ **Saldo** pendiente.\n→ **TAE o tipo** de interés.\n→ **Cuota** mensual.\n→ **Vencimiento** (cuándo termina).\n→ **¿Buena o mala?** (lección 2).\n\n### Los cálculos\n1. Suma las cuotas y calcula tu **ratio de endeudamiento** (lección 3).\n2. Elige tu método: **bola de nieve**, **avalancha** o mezcla.\n3. Calcula cuánto extra al mes puedes dedicar sin tocar tu colchón.\n4. Estima la **fecha libre de deudas**.\n\n### Si no tienes deudas\nHaz el ejercicio con las cuatro deudas ficticias de la lección 27, o con un caso de la familia **solo si te lo cuentan ellos** y sin datos personales. Y repasa qué evitarás.\n\n### Si tienes 16 o 17 años\nNo hace falta tener deudas para hacerlo: practica con las deudas ficticias."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En tu mapa de deudas, ¿qué columna usas para ordenar con el método avalancha?",
-          "opciones": [
-            "La TAE o tipo de interés",
-            "El saldo pendiente",
-            "La fecha de vencimiento",
-            "El nombre del banco"
-          ],
-          "correcta": 0,
-          "explicacion": "La avalancha ordena por TAE, de mayor a menor. La bola de nieve ordena por saldo."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Monta tu mapa de deudas y elige tu método.",
-          "accion": "Haz una tabla con todas tus deudas (o las ficticias de la lección 27), calcula tu ratio de endeudamiento, elige método y anota una fecha estimada para quedar libre de deudas."
-        }
-      ]
-    },
-    {
-      "id": "m08-l30",
-      "titulo": "Caso: Lucía y sus tres deudas",
-      "minutos": 2,
+      "titulo": "Caso: el móvil a plazos",
+      "minutos": 11,
       "tipo": "caso",
-      "xp": 60,
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lucía, 24 años (personaje ficticio)\nLucía cobra **1.350 € netos al mes**. Tiene tres deudas:\n\n→ **Tarjeta revolving**: 900 € de saldo, TAE ≈ 25 %, cuota 45 €.\n→ **Préstamo del coche** de segunda mano: 3.000 € de saldo, cuota 90 €.\n→ **Gafas a plazos**: 200 € al 0 %, cuota 25 €.\n\n### Los números\n→ Cuotas: 45 + 90 + 25 = **160 €**.\n→ Ratio: 160 ÷ 1.350 = **11,9 %**.\n→ Puede dedicar **80 €** extra al mes sin tocar su colchón.\n\n### Tu plan\n1. ¿Qué deuda es más cara según la TAE?\n2. ¿Qué método elegirías, bola de nieve o avalancha, y por qué?\n3. ¿Qué haría Lucía con la tarjeta para no volver a caer?\n\n### Propuesta\nLucía paga los mínimos de las tres y dirige los 80 € a la **revolving**, que es la más cara, y **deja de usar** esa tarjeta. Revisa también si su contrato podría ser usurario (lección 12), consultando con una OMIC. Cuando cierre la tarjeta, su cuota liberada pasa a las gafas y al préstamo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál es el mejor primer movimiento de Lucía?",
-          "opciones": [
-            "Pagar solo la deuda más pequeña, las gafas",
-            "Pedir otro préstamo para saldar las tres",
-            "Pagar mínimos en todas, dirigir el extra a la revolving (la más cara) y dejar de usar esa tarjeta",
-            "Ignorar la tarjeta porque la cuota es baja"
-          ],
-          "correcta": 2,
-          "explicacion": "La revolving tiene la TAE más alta y es la que más intereses genera. Atacarla y dejar de usarla frena el coste y evita que la deuda vuelva a subir."
-        }
-      ]
-    },
-    {
-      "id": "m08-l31",
-      "titulo": "Repaso: deuda y crédito",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 50,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo esencial en una página\n→ **Coste total** = lo que devuelves − lo que recibes.\n→ **TAE** > TIN para comparar: incluye comisiones.\n→ **Interés compuesto**: sin pagar, la deuda crece sobre sí misma.\n→ **Préstamo personal**: 14 días para desistir (art. 28) y límites a la compensación por pagar antes (art. 30, Ley 16/2011).\n→ **Revolving**: cuota baja = deuda larga. El Supremo compara la TAE con la media de las revolving del Banco de España (2015, 2020, 2022).\n→ **Compra ahora, paga después**: cuenta todos los plazos pendientes.\n→ **Microcréditos**: mira la TAE, no el coste «por mes».\n→ **CIRBE** (Banco de España) ≠ **fichero de morosos** (privado).\n→ **Salir de deudas**: lista completa, mínimos en todas, extra a una: bola de nieve (saldo) o avalancha (TAE).\n\n### Lo que te llevas\nLa deuda no es buena ni mala por sí sola: depende de qué financia, cuánto cuesta y si te deja espacio para vivir."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué dato usas para comparar dos préstamos del mismo plazo, además del coste total en euros?",
-          "opciones": [
-            "El TIN solo",
-            "La TAE",
-            "El color del anuncio",
-            "El nombre del producto"
-          ],
-          "correcta": 1,
-          "explicacion": "La TAE incluye comisiones y permite comparar ofertas de forma homogénea."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué método de salida de deudas suele pagar menos intereses en total?",
-          "opciones": [
-            "Pagar solo mínimos",
-            "Cambiar de banco cada mes",
-            "Avalancha: extra a la deuda con mayor TAE",
-            "Pedir un préstamo nuevo cada vez"
-          ],
-          "correcta": 2,
-          "explicacion": "La avalancha reduce antes el coste mensual de los intereses al atacar el tipo más alto."
-        }
+        {"tipo": "texto", "md": "## El caso\nÁlex quiere un móvil de **720 €**. Le ofrecen pagarlo al contado o en **24 cuotas de 33 €**. Dicen que es «muy cómodo». Álex tiene ingresos netos de 1.320 € al mes y un colchón de tres meses de gastos.\n\nEs un caso inventado."},
+        {"tipo": "quiz", "pregunta": "Álex ve un móvil de 720 € en 24 cuotas de 33 €. ¿Cuánto cuesta financiarlo?", "opciones": ["33 €", "792 €", "72 €", "720 €"], "correcta": 2, "explicacion": "33 x 24 = 792 €. Menos 720 € de precio: 72 € de coste."},
+        {"tipo": "vf", "afirmacion": "Pagar 24 cuotas de 33 € cuesta lo mismo que pagar 720 € al contado.", "correcta": false, "explicacion": "Son 792 € frente a 720 €: 72 € más."},
+        {"tipo": "huecos", "frase": "Financiar el móvil cuesta 72 € más que pagarlo al ___.", "opciones": ["contado", "plazo", "mes"], "correcta": 0, "explicacion": "Al contado pagas solo el precio."},
+        {"tipo": "texto", "md": "## Los números\n24 x 33 € = **792 €**. Coste de financiar: **72 €**, un **10 %** del precio. Convertido en TAE, es de aproximadamente un **9,7 %** (cálculo propio con la fórmula de cuota constante).\n\nOjo: un «0 %» anunciado puede venir con un precio más alto o con comisiones. Compara siempre el precio al contado con el total a plazos. Si el crédito está vinculado a la compra, desistir de la compra te libera del crédito (Ley 16/2011, art. 29)."},
+        {"tipo": "parejas", "enunciado": "Une cada dato con su resultado.", "pares": [["24 cuotas de 33 €", "792 € en total"], ["Coste de financiar", "72 €"], ["Precio al contado", "720 €"], ["TAE aproximada", "Un 9,7 %"]], "explicacion": "El total a plazos menos el precio al contado es el coste."},
+        {"tipo": "quiz", "pregunta": "Total a plazos de 792 € por un móvil de 720 €. ¿Qué porcentaje del precio es el coste?", "opciones": ["10 %", "7,2 %", "20 %", "72 %"], "correcta": 0, "explicacion": "72 ÷ 720 = 0,10: un 10 %."},
+        {"tipo": "numero", "pregunta": "Si Álex ahorra 120 € al mes durante 6 meses, ¿cuántos euros tiene para comprar el móvil?", "respuesta": 720, "tolerancia": 0, "unidad": "€", "explicacion": "120 x 6 = 720 €."},
+        {"tipo": "texto", "md": "## Alternativas y decisión\n→ **Ahorrar** 120 € al mes durante 6 meses y comprarlo al contado.\n→ Buscar un modelo reacondicionado o más barato.\n→ Si financia, comprobar que la cuota cabe y que mantiene su colchón del módulo 4.\nLa cuota de 33 € es un 2,5 % de sus ingresos netos: pequeña, pero suma a las demás cuotas."},
+        {"tipo": "quiz", "pregunta": "¿Qué comprobarías antes de financiar el móvil?", "opciones": ["Solo la cuota", "Solo el color", "Nada", "El total a plazos frente al contado y que la cuota quepa"], "correcta": 3, "explicacion": "El total y la capacidad de pago son lo que cuenta."},
+        {"tipo": "ordenar", "enunciado": "Ordena la decisión de Álex.", "pasos": ["Compara precio al contado y total a plazos", "Calcula el coste de financiar", "Comprueba que la cuota cabe y que mantiene su colchón", "Decide: comprar ahora, ahorrar o buscar otra opción"], "explicacion": "Comparar, calcular, comprobar y decidir."},
+        {"tipo": "vf", "afirmacion": "Ahorrar 120 € al mes durante 6 meses permite pagar el móvil al contado, sin coste de financiación.", "correcta": true, "explicacion": "120 x 6 = 720 €."},
+        {"tipo": "texto", "md": "## Lo aprendido y aviso\nUna cuota pequeña puede esconder un coste y suma a tus otras cuotas. Preguntar «¿cuánto pago en total y qué me queda al mes?» lo cambia todo.\n\nEjemplo inventado, sin producto ni entidad. Ley 16/2011, art. 29 (BOE-A-2011-10970, consulta del 09-12-2026); el RDL 44/2026 la sustituirá por fases desde el 25-01-2027, así que compruébalo en el BOE antes de firmar. Si eres menor de 18 años, no puedes contratar financiación: esto es teoría; pedirla, cuando cumplas 18."},
+        {"tipo": "huecos", "frase": "Si el crédito está vinculado a la compra y desistes de esta, quedas libre del ___.", "opciones": ["móvil", "seguro", "crédito"], "correcta": 2, "explicacion": "Así lo recoge el art. 29 de la Ley 16/2011."},
+        {"tipo": "quiz", "pregunta": "Repaso: ¿qué debes sumar a tus cuotas actuales al aplazar una compra?", "opciones": ["Nada", "La nueva cuota", "El precio del móvil", "Tu colchón"], "correcta": 1, "explicacion": "La nueva cuota se suma a las demás."},
+        {"tipo": "numero", "pregunta": "Cuota de 33 € con ingresos netos de 1.320 €. ¿Qué % de los ingresos supone?", "respuesta": 2.5, "tolerancia": 0.1, "unidad": "%", "explicacion": "33 ÷ 1.320 = 0,025: un 2,5 %."},
+        {"tipo": "vf", "afirmacion": "Una cuota pequeña también cuenta en tu ratio de endeudamiento.", "correcta": true, "explicacion": "Toda cuota de deuda suma a la ratio."}
       ]
     }
   ]

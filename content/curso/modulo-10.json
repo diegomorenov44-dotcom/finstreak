@@ -3,847 +3,684 @@
   "n": 10,
   "titulo": "Inflación e interés compuesto",
   "nivel": "intermedio",
-  "horas": 1.13,
+  "horas": 3.9,
   "objetivos": [
-    "Explicar qué es la inflación y cómo calcula el INE el IPC (cesta, ponderaciones, tasa anual)",
-    "Leer el último dato oficial de inflación y distinguir tasa de diciembre, media anual y subyacente",
-    "Calcular cuánto poder adquisitivo pierde una cantidad guardada sin interés durante 1, 5 o 10 años",
-    "Distinguir tipo nominal y tipo real y calcular el tipo real aproximado y el exacto",
-    "Calcular a mano interés simple y compuesto y comprobar el resultado con la calculadora",
+    "Explicar qué es la inflación y cómo calcula el INE el IPC (cesta, pesos, tasa anual) y leer un dato oficial con su fecha",
+    "Calcular el poder adquisitivo de una cantidad, el salario real y tu inflación personal",
+    "Distinguir las causas habituales de la inflación y el objetivo del BCE",
+    "Calcular a mano interés simple y compuesto, aplicar la fórmula y comprobar el resultado con la calculadora",
     "Usar la regla del 72, saber cuándo se queda corta y compararla con el cálculo exacto",
-    "Demostrar con números el efecto del tiempo, de una comisión del 1 % y de aportar poco cada año",
-    "Calcular cómo crece una deuda sin pagar y decidir por qué conviene cancelar deuda cara antes de otras metas",
-    "Construir tu propia simulación con tres escenarios (prudente, medio, optimista) sin tratarla como promesa"
+    "Calcular el efecto del tiempo y de las aportaciones periódicas, con tipos siempre hipotéticos",
+    "Distinguir rentabilidad nominal y real, y TIN y TAE, con el cálculo aproximado y el exacto",
+    "Calcular cómo el compuesto trabaja en tu contra en deudas, comisiones e impuestos",
+    "Construir tres escenarios (prudente, medio y optimista) sin tratarlos como promesa; si tienes menos de 18 años, trabajar todo el módulo en papel y con la calculadora y dejar cualquier contratación para cuando cumplas 18"
   ],
   "lecciones": [
     {
       "id": "m10-l01",
-      "titulo": "100 € de hoy no son 100 € de mañana",
-      "minutos": 2,
+      "titulo": "Qué es la inflación",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 22,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Mismo billete, menos cosas\nImagina un menú que hoy cuesta **12 €**. Si los precios suben un 2,7 % cada año, dentro de 10 años costará unos **15,66 €**. Tus 12 € siguen siendo 12 €, pero ya no te llegan.\n\nEso es lo que hace la **inflación**: no te quita el dinero, te quita lo que puedes **comprar** con él.\n\n### Dos cuentas distintas\n→ **Cuánto dinero tienes** (la cifra del banco).\n→ **Cuánto puedes comprar** con él (el poder adquisitivo).\n\nEn este módulo aprendes a mirar la segunda. Y a usar la otra cara de la moneda: el **interés compuesto**, que bien usado trabaja a tu favor… y mal usado, en tu contra (como viste en el módulo 8).\n\n### Si tienes 16 o 17 años\nNo necesitas ninguna cuenta ni producto para este módulo. Solo calculadora y curiosidad. Lo que aprendes aquí lo aplicarás cuando cumplas 18 o con un tutor."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Si los precios suben y tus 100 € no cambian, ¿qué ocurre?",
-          "opciones": [
-            "Ganas poder adquisitivo",
-            "Nada: 100 € son siempre 100 €",
-            "Compras menos cosas con los mismos 100 €",
-            "Tus 100 € pasan a ser 90 € en el banco"
-          ],
-          "correcta": 2,
-          "explicacion": "La cifra no cambia, pero los precios suben, así que con esos 100 € compras menos. Eso es perder poder adquisitivo."
-        }
+        {"tipo": "texto", "md": "## Mismo billete, menos cosas\nUn menú cuesta hoy **12 €**. Si los precios suben un 2 % en un año, el año que viene cuesta **12,24 €**. Tus 12 € siguen siendo 12 €, pero ya no te llegan.\n\nEso es la **inflación**: una subida **general y sostenida** de los precios. No es que suba un producto, es que, de media, la vida cuesta más."},
+        {"tipo": "vf", "afirmacion": "Si sube el precio de un solo producto, ya hay inflación.", "correcta": false, "explicacion": "La inflación es una subida general y sostenida de los precios, no la de un producto suelto."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la inflación?", "opciones": ["La subida del precio de la gasolina", "Una comisión que cobra el banco cada año", "Una subida general y sostenida de los precios", "La bajada del sueldo de los trabajadores"], "correcta": 2, "explicacion": "Es una subida generalizada y continuada: de media, todo cuesta más."},
+        {"tipo": "huecos", "frase": "Con inflación, con los mismos euros compras ___ cosas que antes.", "opciones": ["más", "las mismas", "menos"], "correcta": 2, "explicacion": "Los precios suben y tus euros no, así que alcanzan para menos."},
+        {"tipo": "texto", "md": "## Tres palabras que se confunden\n→ **Inflación**: los precios suben.\n→ **Desinflación**: los precios siguen subiendo, pero **más despacio** (del 3 % al 2 %).\n→ **Deflación**: los precios **bajan** de forma generalizada.\n\nCuando el titular dice «la inflación baja», normalmente es desinflación: las cosas **no** se abaratan, suben a menor ritmo."},
+        {"tipo": "parejas", "enunciado": "Une cada palabra con su significado.", "pares": [["Inflación", "Los precios suben"], ["Desinflación", "Los precios suben más despacio"], ["Deflación", "Los precios bajan de forma generalizada"]], "explicacion": "La clave es la dirección y el ritmo: suben, suben más lento o bajan."},
+        {"tipo": "quiz", "pregunta": "La inflación pasa del 3 % al 2 %. ¿Qué ha ocurrido?", "opciones": ["Los precios siguen subiendo, pero más despacio", "Los precios han bajado un 1 %", "Los precios han vuelto a los de hace un año", "Tus ahorros ganan un 1 % más"], "correcta": 0, "explicacion": "Un 2 % sigue siendo subida de precios, solo que más lenta. Que bajen los precios sería deflación."},
+        {"tipo": "vf", "afirmacion": "«La inflación baja» significa que las cosas se abaratan.", "correcta": false, "explicacion": "Significa que los precios suben a menor ritmo. Abaratarse en general sería deflación."},
+        {"tipo": "texto", "md": "## Un dato oficial, con fecha\nEl INE publicó el **27 de noviembre de 2026** el indicador adelantado del IPC de noviembre: tasa anual del **4,1 %**, frente al **4,9 %** de octubre. La **subyacente** (sin energía ni alimentos no elaborados) fue del **2,6 %**.\n\nEs un dato **adelantado**: el definitivo puede cambiar unas décimas. Mira siempre el último en ine.es. Aquí es un ejemplo con fecha.\n\nFuente: INE, indicador adelantado del IPC de noviembre de 2026 (27-11-2026)."},
+        {"tipo": "quiz", "pregunta": "El INE dice que la tasa anual de noviembre de 2026 fue del 4,1 % (dato adelantado). ¿Qué significa?", "opciones": ["Que todos los productos subieron un 4,1 %", "Que tu sueldo debe subir un 4,1 % por ley", "Que la cesta media cuesta un 4,1 % más que en noviembre de 2025", "Que los precios bajaron un 4,1 %"], "correcta": 2, "explicacion": "La tasa anual compara con el mismo mes del año anterior. Es una media: cada producto y cada persona pueden ver una subida distinta."},
+        {"tipo": "vf", "afirmacion": "El 4,1 % del indicador adelantado de noviembre de 2026 es un dato definitivo y no cambia.", "correcta": false, "explicacion": "Es un dato adelantado. El INE publica después el definitivo, que puede variar unas décimas."},
+        {"tipo": "numero", "pregunta": "Con una inflación del 2 %, un menú de 12 € pasa a costar dentro de un año... (en €)", "respuesta": 12.24, "tolerancia": 0.01, "unidad": "€", "explicacion": "12 x 1,02 = 12,24 €."},
+        {"tipo": "texto", "md": "## Por qué te importa\nTu sueldo, tu alquiler y tus ahorros están en euros. Si los precios suben más rápido que tu sueldo o que lo que rinde tu dinero, vas hacia atrás aunque ningún mes lo notes.\n\nNo necesitas ninguna cuenta ni producto para este módulo: solo una calculadora. Si tienes 16 o 17 años, es un módulo para aprender y simular; lo que contrates, cuando cumplas 18."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se nota la inflación.", "pasos": ["Los precios suben de forma general y sostenida", "Con los mismos euros compras menos cosas", "Tu poder adquisitivo baja", "Necesitas más euros para comprar lo mismo"], "explicacion": "Primero suben los precios, después baja lo que compras y al final necesitas más euros."},
+        {"tipo": "numero", "pregunta": "Ese mismo menú de 12 € sube un 5 %. ¿Cuánto cuesta ahora? (en €)", "respuesta": 12.6, "tolerancia": 0.01, "unidad": "€", "explicacion": "12 x 1,05 = 12,60 €."},
+        {"tipo": "huecos", "frase": "El IPC lo calcula el ___.", "opciones": ["Banco Central Europeo", "INE", "Ministerio de Trabajo"], "correcta": 1, "explicacion": "El Instituto Nacional de Estadística publica el IPC cada mes."},
+        {"tipo": "vf", "afirmacion": "Una deflación es una bajada generalizada de los precios.", "correcta": true, "explicacion": "Es lo contrario de la inflación. No es lo mismo que los precios suban más despacio."}
       ]
     },
     {
       "id": "m10-l02",
-      "titulo": "Qué es la inflación",
-      "minutos": 2,
+      "titulo": "Cómo se mide: la cesta de la compra",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una subida general y sostenida de precios\nNo es que suba un producto. Es que, **de media y de forma continuada**, la vida cuesta más.\n\n### Tres palabras que se confunden\n→ **Inflación**: los precios suben.\n→ **Desinflación**: los precios siguen subiendo, pero **más despacio** (del 3 % al 2 %).\n→ **Deflación**: los precios **bajan** de forma generalizada.\n\n### Ojo con el titular\n«La inflación baja» **no** significa que las cosas se abaraten. Significa que suben a menor ritmo.\n\n### Por qué importa a un joven\nTu primer sueldo, tu alquiler y tus ahorros están en euros. Si los precios suben más rápido que tu sueldo o que lo que rinde tu dinero, vas hacia atrás aunque no lo notes un mes concreto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "La inflación pasa del 3 % al 2 %. ¿Qué ha ocurrido?",
-          "opciones": [
-            "Los precios siguen subiendo, pero más despacio",
-            "Los precios han bajado un 1 %",
-            "Los precios han vuelto a los de hace un año",
-            "Tus ahorros ganan un 1 % más"
-          ],
-          "correcta": 0,
-          "explicacion": "Una inflación del 2 % sigue siendo subida de precios; solo es más lenta que la del 3 %. Que bajen los precios sería deflación."
-        }
+        {"tipo": "texto", "md": "## Una cesta y unos pesos\nEl **IPC** (Índice de Precios de Consumo) lo calcula el INE así:\n1. Define una **cesta** de bienes y servicios que compran los hogares: alimentos, vivienda, transporte, ocio, ropa…\n2. Da a cada grupo un **peso** según lo que gastan las familias en él.\n3. Cada mes recoge los precios.\n4. Compara el índice con el del **mismo mes del año anterior**."},
+        {"tipo": "quiz", "pregunta": "¿Quién calcula el IPC en España?", "opciones": ["El Banco de España", "La CNMV", "Hacienda", "El INE"], "correcta": 3, "explicacion": "El Instituto Nacional de Estadística. El Banco de España y el BCE usan sus datos, pero no los calculan."},
+        {"tipo": "vf", "afirmacion": "En el IPC todos los grupos de gasto pesan lo mismo.", "correcta": false, "explicacion": "Cada grupo pesa según lo que gastan los hogares en él. Lo que más gastas, más influye."},
+        {"tipo": "huecos", "frase": "El IPC es el Índice de Precios de ___.", "opciones": ["Producción", "Ahorro", "Consumo"], "correcta": 2, "explicacion": "IPC = Índice de Precios de Consumo."},
+        {"tipo": "texto", "md": "## Un IPC de juguete\nCesta **ficticia** con tres grupos:\n→ Vivienda: peso 30 %, sube 4 %.\n→ Alimentos: peso 20 %, sube 5 %.\n→ Resto: peso 50 %, sube 1 %.\n\nSubida total aproximada: 0,3 x 4 + 0,2 x 5 + 0,5 x 1 = 1,2 + 1,0 + 0,5 = **2,7 %**. Lo que cuenta es el porcentaje **por su peso**."},
+        {"tipo": "numero", "pregunta": "En la cesta ficticia, ¿cuántos puntos aporta la vivienda a la subida total? (peso 30 %, sube 4 %)", "respuesta": 1.2, "tolerancia": 0.01, "unidad": "puntos", "explicacion": "0,30 x 4 = 1,2 puntos."},
+        {"tipo": "numero", "pregunta": "¿Cuánto sube la cesta ficticia en total? (en %)", "respuesta": 2.7, "tolerancia": 0.05, "unidad": "%", "explicacion": "1,2 + 1,0 + 0,5 = 2,7 %."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se calcula el IPC.", "pasos": ["Se define la cesta de bienes y servicios", "Se asigna un peso a cada grupo", "Se recogen los precios cada mes", "Se compara con el mismo mes del año anterior"], "explicacion": "Cesta, pesos, precios y comparación anual."},
+        {"tipo": "texto", "md": "## Anual, mensual, media y subyacente\n→ **Tasa anual**: índice de un mes frente al del mismo mes un año antes. Ejemplo: de 100 a 104 puntos es un **4 %**.\n→ **Tasa mensual**: frente al mes anterior.\n→ **Media anual**: resume el año completo. La de 2025 fue del **2,7 %** (INE).\n→ **Subyacente**: la inflación sin energía ni alimentos no elaborados, que son los más cambiantes."},
+        {"tipo": "numero", "pregunta": "Un índice pasa de 250 a 255 puntos en un año. ¿Qué tasa anual es? (en %)", "respuesta": 2, "tolerancia": 0, "unidad": "%", "explicacion": "5 entre 250 = 0,02, es decir, un 2 %."},
+        {"tipo": "parejas", "enunciado": "Une cada tasa con lo que mide.", "pares": [["Tasa anual", "Compara con el mismo mes del año anterior"], ["Tasa mensual", "Compara con el mes anterior"], ["Media anual", "Resume la inflación de un año completo"], ["Subyacente", "Inflación sin energía ni alimentos no elaborados"]], "explicacion": "Cada una responde a una pregunta distinta. No se pueden mezclar."},
+        {"tipo": "quiz", "pregunta": "En noviembre de 2026 la tasa general adelantada fue del 4,1 % y la subyacente del 2,6 % (INE, 27-11-2026). ¿Qué sugiere la diferencia?", "opciones": ["Que el INE se ha equivocado", "Que la subyacente no es inflación", "Que no hay inflación", "Que la energía o los alimentos no elaborados tiran de la tasa general"], "correcta": 3, "explicacion": "La subyacente deja fuera esos componentes. Si es menor que la general, ellos están subiendo más que el resto."},
+        {"tipo": "vf", "afirmacion": "La media anual de 2025 (2,7 %) y la tasa adelantada de noviembre de 2026 (4,1 %) miden lo mismo.", "correcta": false, "explicacion": "Una resume todo un año y la otra es la tasa de un mes concreto frente a un año antes."},
+        {"tipo": "vf", "afirmacion": "La tasa anual del IPC compara el índice de un mes con el del mismo mes del año anterior.", "correcta": true, "explicacion": "Por eso se llama anual aunque se publique cada mes."},
+        {"tipo": "texto", "md": "## Qué hacer con el dato\nEl IPC sirve para **comparar** y para **actualizar** cantidades (hay contratos que se ajustan con un índice de precios). Pero es una media: tu cesta puede ser distinta (lección 4).\n\nAntes de citar un dato, mira su **fecha** y si es **adelantado** o definitivo."},
+        {"tipo": "vf", "afirmacion": "Una tasa mensual del -0,6 % significa que los precios bajaron ese mes respecto al mes anterior.", "correcta": true, "explicacion": "En noviembre de 2026 la tasa mensual adelantada fue del -0,6 %. Aun así, la anual puede seguir siendo positiva."}
       ]
     },
     {
       "id": "m10-l03",
-      "titulo": "El IPC: cómo lo mide el INE",
-      "minutos": 2,
+      "titulo": "Poder adquisitivo y dinero real",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La regla con la que se mide\nEl **IPC** (Índice de Precios de Consumo) lo calcula el **INE**, el Instituto Nacional de Estadística. Funciona así:\n\n1. Se define una **cesta** de bienes y servicios que compran los hogares: alimentos, vivienda, transporte, ocio, ropa, comunicaciones…\n2. Cada grupo tiene un **peso** según lo que gastan las familias en él (si el gasto en vivienda pesa más, su precio influye más).\n3. Cada mes se recogen los precios de esos productos.\n4. Se compara el índice del mes con el del **mismo mes del año anterior**. Eso es la **tasa de variación anual**.\n\n### Otras cifras que verás\n→ **Tasa mensual**: cambio respecto al mes anterior.\n→ **Media anual**: promedio de las tasas de los 12 meses de un año.\n→ **Subyacente**: la inflación sin los productos más cambiantes (energía y alimentos frescos).\n\nFuente: INE, notas de prensa del IPC (ine.es)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué compara la tasa de variación anual del IPC?",
-          "opciones": [
-            "El precio de hoy con el de ayer",
-            "Tu gasto con tu sueldo",
-            "Los precios de España con los de Europa",
-            "El índice de un mes con el del mismo mes un año antes"
-          ],
-          "correcta": 3,
-          "explicacion": "La tasa anual compara el índice de un mes con el del mismo mes del año anterior. Por eso se llama «anual» aunque se publique cada mes."
-        }
+        {"tipo": "texto", "md": "## Lo que de verdad compras\n**Poder adquisitivo = dinero ÷ índice de precios.** Si los precios se multiplican por 1,25, tus euros valen 1 ÷ 1,25 = **0,8** de lo que valían.\n\n→ **Dinero nominal**: la cifra que ves.\n→ **Dinero real**: lo que esa cifra compra, medido en euros de hoy."},
+        {"tipo": "quiz", "pregunta": "¿Cómo se calcula el poder adquisitivo?", "opciones": ["Dinero x índice de precios", "Dinero - índice de precios", "Dinero ÷ índice de precios", "Índice de precios ÷ 100"], "correcta": 2, "explicacion": "Si los precios suben, divides por un número mayor que 1 y tu dinero compra menos."},
+        {"tipo": "vf", "afirmacion": "Si los precios suben y tu dinero no, tu poder adquisitivo baja.", "correcta": true, "explicacion": "Con los mismos euros compras menos."},
+        {"tipo": "numero", "pregunta": "Los precios se multiplican por 1,25. ¿A cuántos euros de hoy equivalen 1.000 € de dentro de unos años? (en €)", "respuesta": 800, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 ÷ 1,25 = 800 €."},
+        {"tipo": "texto", "md": "## Con inflación constante (supuesto)\nSupón un **2 %** cada año durante 10 años: los precios se multiplican por 1,02¹⁰ = **1,219**. Tus 1.000 € guardados sin interés compran lo que hoy compran **820 €**.\n\nCon un **4 %**: 1,04¹⁰ = **1,480** y 1.000 € compran lo que hoy compran **676 €**.\n\nLa inflación real cambia cada año. Un tipo fijo solo sirve para calcular: no es una predicción."},
+        {"tipo": "numero", "pregunta": "Inflación constante del 2 % durante 10 años (precios x 1,219). ¿Cuánto compran 1.000 € guardados sin interés, en euros de hoy?", "respuesta": 820, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 ÷ 1,219 = 820 € aproximadamente."},
+        {"tipo": "numero", "pregunta": "Con una inflación constante del 4 % durante 10 años (precios x 1,480), ¿cuánto compran 1.000 € guardados sin interés, en euros de hoy?", "respuesta": 676, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 ÷ 1,480 = 676 € aproximadamente."},
+        {"tipo": "huecos", "frase": "El dinero ___ es la cifra que ves; el dinero real es lo que esa cifra compra.", "opciones": ["real", "oculto", "nominal"], "correcta": 2, "explicacion": "Nominal es la cifra del extracto. Real es la cifra ajustada a los precios."},
+        {"tipo": "texto", "md": "## Comparar cantidades de épocas distintas\nPara comparar dinero de dos años distintos, **divide por lo que han subido los precios**.\n\nEjemplo ficticio: hace 5 años cobrabas **1.200 €** y ahora **1.300 €**, pero los precios han subido un **10 %**. En euros de entonces, tus 1.300 € valen 1.300 ÷ 1,10 = **1.181,82 €**. Cobras más euros, pero compras menos."},
+        {"tipo": "numero", "pregunta": "Cobras ahora 1.300 € y los precios han subido un 10 % desde hace 5 años. ¿Cuánto equivalen en euros de entonces? (redondea a euros)", "respuesta": 1182, "tolerancia": 1, "unidad": "€", "explicacion": "1.300 ÷ 1,10 = 1.181,82 €, unos 1.182 €. Menos que los 1.200 € de antes."},
+        {"tipo": "texto", "md": "## Un truco mental\nSi los precios suben un X %, **divide** entre 1 + X/100; no restes el X %.\n\nCon una subida del 10 %: restar el 10 % de 1.000 daría 900, pero lo correcto es 1.000 ÷ 1,10 = **909,09 €**. La diferencia crece cuanto mayor es la subida."},
+        {"tipo": "quiz", "pregunta": "Tus ahorros pasan de 1.000 € a 1.100 € mientras los precios suben un 10 %. ¿Qué ha pasado con tu poder adquisitivo?", "opciones": ["Ha subido un 10 %", "Ha bajado un 10 %", "Se ha duplicado", "Se mantiene: 1.100 ÷ 1,10 = 1.000"], "correcta": 3, "explicacion": "Tienes más euros, pero cada euro compra menos. Resultado: compras lo mismo que antes."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su definición.", "pares": [["Dinero nominal", "La cifra que aparece en tu cuenta"], ["Dinero real", "Lo que esa cifra compra en euros de hoy"], ["Poder adquisitivo", "Lo que puedes comprar con tu dinero"]], "explicacion": "La cifra no cambia; lo que compra, sí."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos para calcular lo que vale hoy una cantidad futura.", "pasos": ["Eliges la inflación que supones cada año", "Calculas cuánto suben los precios en total", "Divides la cantidad entre esa subida", "Interpretas el resultado en euros de hoy"], "explicacion": "Suposición, subida total, división e interpretación."},
+        {"tipo": "vf", "afirmacion": "Con una inflación del 0 %, el poder adquisitivo se mantiene.", "correcta": true, "explicacion": "Si los precios no suben, los mismos euros compran lo mismo."},
+        {"tipo": "vf", "afirmacion": "El dinero solo pierde poder adquisitivo cuando lo gastas.", "correcta": false, "explicacion": "Lo pierde aunque no lo toques: los precios suben y tu saldo no se mueve."}
       ]
     },
     {
       "id": "m10-l04",
-      "titulo": "El dato oficial: qué dijo el INE de 2025",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 24,
+      "titulo": "Tu inflación personal",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Leer un dato sin liarte\nSegún la nota de prensa del INE del **15 de enero de 2026**, la tasa anual del IPC de **diciembre de 2025** fue del **2,9 %**, una décima por debajo de la de noviembre. La **subyacente** quedó en el **2,6 %**.\n\nLa **media anual de 2025** (el último año completo) fue del **2,7 %** (media anual de 2025, serie base 2021, INE).\n\n### Cómo interpretarlo\n→ 2,9 % en diciembre: la cesta costaba un 2,9 % más que en diciembre de 2024.\n→ 2,7 % de media: el ritmo medio de subida durante todo 2025.\n\n### Dos avisos\n→ El INE cambió la base del índice: el IPC de diciembre de 2025 es el último con base 2021; desde enero de 2026 se calcula con base 2025.\n→ Los datos de cada mes se actualizan. **Consulta el último en ine.es** antes de citarlo. Aquí lo usamos como ejemplo con fecha.\n\nFuente: INE, nota de prensa IPC diciembre 2025 (15-01-2026)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "El INE dice que el IPC de diciembre de 2025 subió un 2,9 % anual. ¿Qué significa?",
-          "opciones": [
-            "Que todos los productos subieron exactamente un 2,9 %",
-            "Que la cesta media costaba un 2,9 % más que en diciembre de 2024",
-            "Que tus gastos personales subieron un 2,9 %",
-            "Que tu sueldo debía subir un 2,9 % por ley"
-          ],
-          "correcta": 1,
-          "explicacion": "Es una media de la cesta del INE frente al mismo mes del año anterior. Cada producto, y cada persona, puede tener una subida distinta."
-        }
+        {"tipo": "texto", "md": "## Tú no eres un hogar medio\nEl IPC mide la cesta de un hogar **medio**. Tu cesta es la tuya:\n→ Si vives de alquiler, la vivienda pesa más en tu mes.\n→ Si vas en transporte público, la gasolina te afecta menos.\n→ Si estudias, pesan la matrícula, los apuntes y el ocio.\n\nEl IPC es una **referencia**, no un veredicto."},
+        {"tipo": "quiz", "pregunta": "¿Por qué tu inflación personal puede ser distinta del IPC?", "opciones": ["Porque tu cesta de gasto no coincide con la del hogar medio", "Porque el INE se equivoca siempre", "Porque el IPC solo mide la comida", "Porque el IPC no incluye ningún gasto de vivienda"], "correcta": 0, "explicacion": "El IPC usa los pesos de un hogar medio. Si gastas más en unos grupos que en otros, tu subida real será distinta."},
+        {"tipo": "vf", "afirmacion": "Si tu inflación personal es mayor que el IPC, es porque lo estás haciendo mal.", "correcta": false, "explicacion": "Depende de en qué gastas. Es información para decidir mejor, no una culpa."},
+        {"tipo": "texto", "md": "## La fórmula de la subida\n**Subida % = (precio ahora − precio antes) ÷ precio antes x 100.**\n\n→ Suscripción de 9 € a 10 €: 1 ÷ 9 = **11,1 %**.\n→ Abono de transporte de 20 € a 21 €: **5 %**.\n→ Habitación de 400 € a 424 €: **6 %**.\n\nSe divide siempre entre el precio de **partida**."},
+        {"tipo": "numero", "pregunta": "Una suscripción pasa de 9 € a 10 €. ¿Qué subida es? (en %, un decimal)", "respuesta": 11.1, "tolerancia": 0.1, "unidad": "%", "explicacion": "1 ÷ 9 = 0,111, es decir, un 11,1 %."},
+        {"tipo": "numero", "pregunta": "Una habitación pasa de 400 € a 424 € al mes. ¿Qué subida es? (en %)", "respuesta": 6, "tolerancia": 0, "unidad": "%", "explicacion": "24 ÷ 400 = 0,06 = 6 %."},
+        {"tipo": "numero", "pregunta": "Un gasto baja de 50 € a 45 €. ¿Qué variación es? (en %, con signo)", "respuesta": -10, "tolerancia": 0, "unidad": "%", "explicacion": "-5 ÷ 50 = -0,10, es decir, -10 %."},
+        {"tipo": "huecos", "frase": "La subida porcentual se calcula dividiendo entre el precio ___.", "opciones": ["de partida", "final", "medio de la cesta"], "correcta": 0, "explicacion": "Es la subida respecto a lo que pagabas antes."},
+        {"tipo": "texto", "md": "## Ponderar tus gastos\nCaso ficticio: Ana gasta **1.000 € al mes**.\n→ Alquiler: 500 € (50 %), sube 6 %.\n→ Comida: 300 € (30 %), sube 3 %.\n→ Ocio: 200 € (20 %), sube 0 %.\n\nSu inflación personal: 0,5 x 6 + 0,3 x 3 + 0,2 x 0 = 3 + 0,9 + 0 = **3,9 %**."},
+        {"tipo": "numero", "pregunta": "¿Cuál es la inflación personal de Ana? (en %)", "respuesta": 3.9, "tolerancia": 0.05, "unidad": "%", "explicacion": "3 + 0,9 + 0 = 3,9 %."},
+        {"tipo": "quiz", "pregunta": "En el caso de Ana, ¿qué gasto empuja más su inflación personal?", "opciones": ["El ocio, porque no sube", "La comida, porque pesa menos", "Todos por igual", "El alquiler: pesa el 50 % y sube un 6 %"], "correcta": 3, "explicacion": "Aporta 3 de los 3,9 puntos. Lo que pesa mucho y sube mucho es lo que más cuenta."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su idea.", "pares": [["IPC", "Cesta de un hogar medio"], ["Inflación personal", "La subida de tu propia cesta"], ["Peso de un gasto", "Parte que supone del total que gastas"]], "explicacion": "Para pasar del IPC a lo tuyo cambias la cesta y los pesos."},
+        {"tipo": "texto", "md": "## Qué hacer con el resultado\nSi alguna subida tuya supera al IPC, ahí está tu punto débil: puedes comparar proveedores, renegociar o ajustar tu presupuesto. Si alguna baja, apúntala también.\n\nSin drama y sin culpas: es información para decidir."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos para calcular tu inflación personal.", "pasos": ["Eliges tus gastos más grandes", "Buscas el precio de hace un año y el de ahora", "Calculas el % de subida de cada uno", "Los ponderas por lo que pesa cada uno en tu mes"], "explicacion": "Primero los datos, luego cada subida y al final la media ponderada."},
+        {"tipo": "vf", "afirmacion": "Para calcular tu inflación personal ponderas cada subida por lo que pesa ese gasto en tu mes.", "correcta": true, "explicacion": "Un gasto que pesa mucho mueve más tu inflación personal que uno pequeño."},
+        {"tipo": "reto", "enunciado": "Calcula tu inflación personal con 3 gastos reales.", "accion": "Anota tus 3 gastos más grandes con su precio de hace un año y el de ahora, calcula el % de subida de cada uno y pondéralos por lo que pesan en tu mes. Compara tu resultado con el 4,1 % del indicador adelantado de noviembre de 2026 (INE). Usa solo tus datos o los de alguien que te lo permita, sin datos bancarios. Si tienes menos de 18 años, usa tu paga y tus gastos de hoy."},
+        {"tipo": "vf", "afirmacion": "Tu inflación personal puede ser mayor que la oficial y menor a la vez en distintos años.", "correcta": true, "explicacion": "Depende de qué sube cada año y de en qué gastas. Por eso se recalcula."}
       ]
     },
     {
       "id": "m10-l05",
-      "titulo": "El IPC no es tu inflación",
-      "minutos": 2,
+      "titulo": "Causas de la inflación",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 16,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La cesta media no es tu cesta\nEl IPC es el gasto de un hogar **medio**. Tú no eres medio.\n\n→ Si vives de alquiler, la vivienda pesa más en tu mes que en la media.\n→ Si vas en transporte público, el precio de la gasolina te afecta menos.\n→ Si eres universitario, pesan la matrícula, los apuntes y el ocio.\n\n### Qué hacer\nUsa el IPC como **referencia**, no como veredicto. Para saber lo tuyo, mira tus 3 gastos más grandes y cuánto han subido en un año (la práctica siguiente).\n\n### Sin drama\nQue tu inflación personal sea mayor o menor que la oficial no es culpa tuya. Es información para decidir mejor."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué tu inflación personal puede ser distinta del IPC?",
-          "opciones": [
-            "Porque el INE se equivoca siempre",
-            "Porque tu cesta de gasto no coincide con la cesta media",
-            "Porque el IPC solo mide la comida",
-            "Porque el IPC no incluye el alquiler"
-          ],
-          "correcta": 1,
-          "explicacion": "El IPC usa pesos de un hogar medio. Si tú gastas más en unos grupos que en otros, tu subida de precios real será distinta."
-        }
+        {"tipo": "texto", "md": "## Varias causas a la vez\nNo hay una sola causa. Las más habituales:\n→ **Demanda**: se quiere comprar más de lo que se produce.\n→ **Costes**: producir y transportar cuesta más (energía, materias primas).\n→ **Expectativas**: si todos esperan subidas, suben precios y salarios por adelantado.\n\nSuelen mezclarse. Esto es educación: no explica un caso concreto."},
+        {"tipo": "quiz", "pregunta": "Sube el coste de la energía y a las empresas les cuesta más producir. ¿Qué tipo de causa es?", "opciones": ["Expectativas", "Demanda", "Costes", "Deflación"], "correcta": 2, "explicacion": "Es una inflación de costes: producir cuesta más y parte de ese coste se traslada al precio."},
+        {"tipo": "vf", "afirmacion": "La inflación siempre se debe a una única causa.", "correcta": false, "explicacion": "Suelen influir varias a la vez: demanda, costes y expectativas."},
+        {"tipo": "parejas", "enunciado": "Une cada causa con su descripción.", "pares": [["Demanda", "Se quiere comprar más de lo que se produce"], ["Costes", "Producir y transportar cuesta más"], ["Expectativas", "Todos esperan subidas y se adelantan"]], "explicacion": "Tres engranajes distintos que pueden activarse a la vez."},
+        {"tipo": "texto", "md": "## Del coste al precio\nEjemplo ficticio: una panadería. La harina supone el **30 %** de sus costes y sube un **10 %**. Su coste total sube 0,30 x 10 = **3 %**. Si traslada todo, el pan sube un 3 %.\n\nEn una cesta de muchos productos, esas subidas se suman en el IPC."},
+        {"tipo": "numero", "pregunta": "La harina es el 30 % de los costes y sube un 10 %. ¿Cuánto suben los costes totales? (en %)", "respuesta": 3, "tolerancia": 0, "unidad": "%", "explicacion": "0,30 x 10 = 3 %."},
+        {"tipo": "numero", "pregunta": "La energía es el 20 % de los costes y sube un 10 %. ¿Cuánto suben los costes totales? (en %)", "respuesta": 2, "tolerancia": 0, "unidad": "%", "explicacion": "0,20 x 10 = 2 %."},
+        {"tipo": "ordenar", "enunciado": "Ordena una inflación de costes.", "pasos": ["Sube el precio de la energía", "Producir y transportar cuesta más", "Las empresas suben sus precios", "La inflación general sube"], "explicacion": "Del coste inicial al precio final y a la tasa general."},
+        {"tipo": "texto", "md": "## Quién vigila el 2 %\nEl **Banco Central Europeo (BCE)** fija los tipos de interés del euro y persigue una inflación del **2 % a medio plazo**. En su revisión de estrategia (30 de junio de 2025) confirmó que el objetivo es **simétrico**: estar por encima o por debajo del 2 % es igual de indeseable.\n\nFuente: BCE, declaración de estrategia de política monetaria (30-06-2025).\n\nEl **INE mide** la inflación y el **BCE persigue** un objetivo. No son lo mismo."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el objetivo de inflación del BCE a medio plazo?", "opciones": ["0 %", "5 %", "10 %", "2 %"], "correcta": 3, "explicacion": "El BCE confirmó en 2025 un objetivo simétrico del 2 % a medio plazo (BCE, 30-06-2025)."},
+        {"tipo": "vf", "afirmacion": "Para el BCE es igual de indeseable una inflación muy por debajo del 2 % que muy por encima.", "correcta": true, "explicacion": "Por eso se llama simétrico: desviarse en cualquier dirección es un problema."},
+        {"tipo": "huecos", "frase": "El INE ___ la inflación; el BCE persigue un objetivo del 2 %.", "opciones": ["fija", "prohíbe", "mide"], "correcta": 2, "explicacion": "El INE calcula el IPC. El BCE decide sus tipos con la vista en el objetivo."},
+        {"tipo": "vf", "afirmacion": "El BCE calcula el IPC de España cada mes.", "correcta": false, "explicacion": "Lo calcula el INE. El BCE solo usa esos datos junto con otros."},
+        {"tipo": "numero", "pregunta": "Con una inflación constante del 2 %, ¿en cuántos años se duplican los precios según la regla del 72?", "respuesta": 36, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 2 = 36 años."},
+        {"tipo": "texto", "md": "## Un poco de inflación es lo normal\nUn **2 %** al año se considera un nivel sano para la economía. Con ese ritmo, los precios se duplicarían en unos 36 años (lo verás con la regla del 72). El problema no es que exista, sino que sea alta, inestable o que supere lo que ganas."},
+        {"tipo": "quiz", "pregunta": "Si el BCE sube los tipos de interés, ¿qué intenta hacer?", "opciones": ["Enfriar la demanda y frenar la subida de precios", "Subir los precios a propósito", "Aumentar la inflación", "Bajar el IPC cambiando la cesta"], "correcta": 0, "explicacion": "Tipos más altos encarecen el crédito y moderan la demanda. Es una herramienta, no una garantía."}
       ]
     },
     {
       "id": "m10-l06",
-      "titulo": "Poder adquisitivo: lo que de verdad compras",
-      "minutos": 2,
+      "titulo": "Inflación y salarios",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La cuenta del poder adquisitivo\n**Poder adquisitivo = dinero ÷ índice de precios.** Si los precios se multiplican por 1,305, tu dinero vale 1 ÷ 1,305 = 0,766 de lo que valía.\n\n### Ejemplo con una inflación constante del 2,7 % (supuesto de cálculo)\n→ A 10 años: precios × 1,027¹⁰ = **× 1,305**.\n→ 1.000 € guardados sin interés compran lo que hoy compran **unos 766 €**.\n→ Has perdido unos **234 €** de poder adquisitivo sin gastar nada.\n\n### Por qué es traicionero\nNo ves el 234 € en ninguna cuenta. Se nota en que, dentro de unos años, «todo cuesta más». Esta pérdida es silenciosa.\n\nLa inflación real no es constante cada año; usamos un 2,7 % fijo para poder calcular. No es una predicción."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con una inflación constante del 2,7 % durante 10 años, 1.000 € guardados sin interés compran aproximadamente...",
-          "opciones": [
-            "Lo mismo que hoy",
-            "Lo que hoy compran unos 900 €",
-            "Lo que hoy compran unos 850 €",
-            "Lo que hoy compran unos 766 €"
-          ],
-          "correcta": 3,
-          "explicacion": "Los precios se multiplican por 1,305 (1,027 elevado a 10), así que 1.000 € compran lo que hoy compran 1.000 ÷ 1,305 ≈ 766 €."
-        }
+        {"tipo": "texto", "md": "## Tu sueldo también tiene versión real\nSi tu sueldo sube menos que los precios, cobras más euros pero compras menos.\n\nEjemplo ficticio: cobras **1.500 €** y te suben un **2 %**: 1.530 €. Si los precios han subido un **4 %**, tu sueldo real es 1.530 ÷ 1,04 = **1.471,15 €**. Has perdido poder adquisitivo."},
+        {"tipo": "numero", "pregunta": "Cobras 1.500 € y te suben un 2 %. ¿Cuánto cobras ahora? (en €)", "respuesta": 1530, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 x 1,02 = 1.530 €."},
+        {"tipo": "numero", "pregunta": "Esos 1.530 € con precios un 4 % más altos, ¿cuántos euros de antes valen? (redondea a euros)", "respuesta": 1471, "tolerancia": 1, "unidad": "€", "explicacion": "1.530 ÷ 1,04 = 1.471,15 €."},
+        {"tipo": "quiz", "pregunta": "Tu sueldo sube un 2 % y los precios un 4 %. ¿Qué ocurre con tu poder adquisitivo?", "opciones": ["Sube un 2 %", "Baja, aproximadamente un 2 %", "Se mantiene", "Sube un 6 %"], "correcta": 1, "explicacion": "2 - 4 = -2 % aproximado. Exacto: 1,02 ÷ 1,04 - 1 = -1,9 %."},
+        {"tipo": "texto", "md": "## ¿Cuánto debería subir?\nPara **mantener** tu poder adquisitivo, tu sueldo tiene que subir al menos lo que suben los precios.\n\n→ Cobras 1.500 € y los precios suben un 4 %: necesitas 1.500 x 1,04 = **1.560 €** solo para quedarte igual.\n→ Cobras 1.200 € y suben un 3 %: 1.200 x 1,03 = **1.236 €**."},
+        {"tipo": "numero", "pregunta": "Cobras 1.500 € y los precios suben un 4 %. ¿Cuánto necesitas cobrar para mantener tu poder adquisitivo? (en €)", "respuesta": 1560, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 x 1,04 = 1.560 €."},
+        {"tipo": "numero", "pregunta": "Tu sueldo sube un 2 % y los precios un 4 %. ¿Cuál es el cambio real aproximado? (en %, con signo)", "respuesta": -2, "tolerancia": 0, "unidad": "%", "explicacion": "Aproximado: 2 - 4 = -2 %."},
+        {"tipo": "numero", "pregunta": "¿Y el cambio real exacto, 1,02 ÷ 1,04 - 1? (en %, dos decimales)", "respuesta": -1.92, "tolerancia": 0.05, "unidad": "%", "explicacion": "1,02 ÷ 1,04 = 0,98077, es decir, -1,92 %."},
+        {"tipo": "vf", "afirmacion": "Si tu sueldo sube, siempre ganas poder adquisitivo.", "correcta": false, "explicacion": "Solo si sube más que los precios. Si sube menos, compras menos."},
+        {"tipo": "huecos", "frase": "Si tu sueldo sube igual que los precios, tu poder adquisitivo se ___.", "opciones": ["duplica", "mantiene", "hunde"], "correcta": 1, "explicacion": "Subir lo mismo que los precios te deja en el mismo sitio."},
+        {"tipo": "texto", "md": "## Qué puedes hacer\n→ Compara tu sueldo de dos años **en euros de hoy**, no solo en euros.\n→ Mira si tu convenio o contrato incluye una **revisión salarial** y cómo se calcula.\n→ Al negociar, usa datos: el IPC del INE y lo que pagan puestos parecidos.\n\nNo es un consejo para tu caso. Es una forma de leer tu nómina con la inflación puesta."},
+        {"tipo": "texto", "md": "## Los años sin revisión\nUn sueldo de 1.200 € que no se revisa en 3 años, con una inflación constante del 3 % (supuesto): los precios se multiplican por 1,03³ = 1,0927. En euros de hoy, ese sueldo vale 1.200 ÷ 1,0927 = **1.098 €**."},
+        {"tipo": "numero", "pregunta": "Un sueldo de 1.200 € sin revisar durante 3 años, con precios x 1,0927. ¿Cuánto vale en euros de hoy? (redondea a euros)", "respuesta": 1098, "tolerancia": 1, "unidad": "€", "explicacion": "1.200 ÷ 1,0927 = 1.098,2 €."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Sueldo nominal", "Los euros que cobras"], ["Sueldo real", "Lo que compras con esos euros"], ["Revisión salarial", "Ajuste del sueldo según una regla pactada"]], "explicacion": "Lo que importa para vivir es el sueldo real."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo compruebas si tu sueldo ha ganado poder adquisitivo.", "pasos": ["Anotas tu sueldo de antes y el de ahora", "Anotas cuánto han subido los precios en ese periodo", "Divides el sueldo actual entre la subida de precios", "Comparas con el sueldo de antes"], "explicacion": "Pasas todo a euros del mismo momento y comparas."},
+        {"tipo": "quiz", "pregunta": "Cobras lo mismo durante un año y los precios suben un 2 %. Tu sueldo real vale aproximadamente...", "opciones": ["Lo mismo que antes", "Un 2 % más", "Un 2 % menos (unos 980 € de cada 1.000 €)", "El doble"], "correcta": 2, "explicacion": "1.000 ÷ 1,02 = 980,39 €. Mismo sueldo, menos poder adquisitivo."}
       ]
     },
     {
       "id": "m10-l07",
-      "titulo": "Práctica: calcula tu inflación personal",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Por qué el dinero parado pierde valor",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu cesta, tus números\nFórmula de la subida: **(precio ahora − precio hace un año) ÷ precio hace un año × 100**.\n\nEjemplo: una suscripción pasa de 9 € a 10 €. Subida = (10 − 9) ÷ 9 = **11,1 %**.\n\n### Pasos\n1. Elige tus 3 gastos más grandes (alquiler o aportación en casa, transporte, comida, móvil…).\n2. Busca el precio de hace un año (extracto, factura, recibo, tu memoria).\n3. Calcula el % de subida de cada uno.\n4. Compáralo con el 2,9 % del IPC de diciembre de 2025 (INE).\n\n### Qué mirar\n¿Alguno sube mucho más que el IPC? Ahí está tu punto débil. ¿Alguno baja? Apúntalo también.\n\nSi aún no tienes gastos propios, usa los de tu casa o los de un amigo con su permiso, sin cifras privadas ni datos bancarios."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Pagabas 9 € al mes y ahora pagas 10 €. ¿Qué subida es?",
-          "opciones": [
-            "11,1 %",
-            "10 %",
-            "9 %",
-            "1 %"
-          ],
-          "correcta": 0,
-          "explicacion": "La subida se calcula sobre el precio de partida: 1 ÷ 9 = 0,111, es decir, un 11,1 %."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula tu inflación personal con 3 gastos reales.",
-          "accion": "Anota 3 gastos con su precio de hace un año y el de ahora, calcula el % de subida de cada uno y compáralo con el 2,9 % de diciembre de 2025."
-        }
+        {"tipo": "texto", "md": "## Parado no es lo mismo que a salvo\nSi tu dinero no rinde y los precios suben, pierde poder adquisitivo aunque el saldo no se mueva.\n\nEjemplo con una inflación del **4 %** (supuesto): 1.000 € al 0 %.\n→ En 1 año: 1.000 ÷ 1,04 = **961,54 €** de hoy.\n→ En 5 años: 1,04⁵ = 1,2167, así que compran lo que hoy compran **822 €**."},
+        {"tipo": "quiz", "pregunta": "¿Por qué pierde valor un dinero parado con inflación positiva?", "opciones": ["Porque el banco se queda una parte cada año", "Porque los euros se desgastan con el tiempo", "Porque Hacienda cobra por tenerlo", "Porque los precios suben y el saldo no"], "correcta": 3, "explicacion": "El saldo es el mismo, pero los precios suben: compras menos. No hay que gastarlo para perder poder adquisitivo."},
+        {"tipo": "vf", "afirmacion": "Un dinero parado pierde poder adquisitivo aunque no lo gastes, mientras los precios suban.", "correcta": true, "explicacion": "El saldo no cambia, pero cada año compra un poco menos."},
+        {"tipo": "numero", "pregunta": "1.000 € al 0 % con una inflación del 4 %. ¿Cuánto valen dentro de 1 año, en euros de hoy? (redondea a euros)", "respuesta": 962, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 ÷ 1,04 = 961,54 €, unos 962 €."},
+        {"tipo": "numero", "pregunta": "Los mismos 1.000 € al 0 % con inflación del 4 % durante 5 años (precios x 1,2167). ¿Cuánto valen en euros de hoy?", "respuesta": 822, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 ÷ 1,2167 = 821,9 €, unos 822 €."},
+        {"tipo": "texto", "md": "## El fondo de emergencia es otro caso\nTu **colchón** (módulo 4) no busca ganar: busca estar **disponible y sin riesgo** cuando haya un imprevisto.\n\nEjemplo ficticio: 3.000 € con una inflación del 2 %: 3.000 ÷ 1,02 = 2.941,18 €. Pierdes unos **59 €** de poder adquisitivo en un año. Es el precio de tener el colchón a mano."},
+        {"tipo": "numero", "pregunta": "Un colchón de 3.000 € pierde, con una inflación del 2 %, ¿cuántos euros de poder adquisitivo en un año? (redondea a euros)", "respuesta": 59, "tolerancia": 1, "unidad": "€", "explicacion": "3.000 - 2.941,18 = 58,82 €, unos 59 €."},
+        {"tipo": "huecos", "frase": "El colchón de emergencia prioriza la ___ y la seguridad antes que la rentabilidad.", "opciones": ["rentabilidad", "fiscalidad", "liquidez"], "correcta": 2, "explicacion": "Debe poder usarse rápido y sin perder capital. Eso tiene un coste frente a la inflación."},
+        {"tipo": "quiz", "pregunta": "¿Por qué tiene sentido que el fondo de emergencia esté en algo accesible aunque pierda algo frente a la inflación?", "opciones": ["Porque lo necesitas disponible y sin riesgo si hay un imprevisto", "Porque el banco garantiza que compre siempre lo mismo", "Porque la inflación no afecta a los ahorros pequeños", "Porque así no pagas impuestos"], "correcta": 0, "explicacion": "La pérdida frente a la inflación es el precio de la liquidez y la seguridad."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Liquidez", "Lo fácil que es disponer del dinero"], ["Seguridad", "Que no se pierda el capital"], ["Rentabilidad", "Lo que ganas por tenerlo"]], "explicacion": "Rara vez se consiguen las tres a la vez; hay que elegir según el plazo."},
+        {"tipo": "texto", "md": "## Cuentas que pagan algo\nHay cuentas que pagan un tipo pequeño. Su **TAE cambia** y puede quedar por debajo de la inflación. Ejemplo ficticio: una cuenta al **2 %** con una inflación del **4 %**: 1,02 ÷ 1,04 - 1 = **-1,92 %** real.\n\nSi miras una oferta, comprueba la TAE vigente en la web de la entidad y apunta la fecha."},
+        {"tipo": "numero", "pregunta": "Una cuenta al 2 % con inflación del 4 %. ¿Rentabilidad real exacta? (en %, dos decimales)", "respuesta": -1.92, "tolerancia": 0.05, "unidad": "%", "explicacion": "1,02 ÷ 1,04 = 0,9808, es decir, -1,92 %."},
+        {"tipo": "vf", "afirmacion": "Una cuenta que paga un 2 % gana poder adquisitivo si la inflación es del 4 %.", "correcta": false, "explicacion": "Ganas euros, pero los precios suben más: el tipo real es negativo."},
+        {"tipo": "texto", "md": "## Cuánto tarda en perder la mitad\nCon la regla del 72, una inflación constante del **2 %** duplica los precios en 36 años, y del **4 %** en 18. En esos mismos años, un dinero parado **pierde la mitad** de su poder adquisitivo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decides dónde tener un dinero según su plazo.", "pasos": ["Preguntas cuándo lo vas a necesitar", "Si es pronto, priorizas liquidez y seguridad", "Si es dentro de muchos años, estudias otras opciones con más riesgo", "Compruebas costes y condiciones antes de decidir"], "explicacion": "El plazo manda: cuanto antes lo necesites, más peso tiene la seguridad."},
+        {"tipo": "quiz", "pregunta": "Necesitas un dinero dentro de 6 meses. ¿Qué pesa más en la decisión?", "opciones": ["Que rinda el máximo posible", "Que esté invertido en lo último que has oído", "Que no pague nada de impuestos jamás", "Que se pueda disponer de él y no se pierda capital"], "correcta": 3, "explicacion": "A plazo corto, una pérdida de capital no tiene tiempo de recuperarse. La seguridad pesa más."}
       ]
     },
     {
       "id": "m10-l08",
-      "titulo": "Tipo nominal y tipo real",
-      "minutos": 2,
+      "titulo": "Interés simple e interés compuesto",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que te dicen frente a lo que ganas\n→ **Tipo nominal**: lo que te anuncia un producto (un 2 % de interés).\n→ **Tipo real**: lo que ganas **después de descontar la inflación**.\n\n### Dos formas de calcularlo\n**Aproximada:** real ≈ nominal − inflación.\n**Exacta:** real = (1 + nominal) ÷ (1 + inflación) − 1.\n\nEjemplo: te pagan un 2 % y la inflación es del 3 %.\n→ Aproximado: 2 − 3 = **−1 %**.\n→ Exacto: 1,02 ÷ 1,03 − 1 = **−0,97 %**.\n\nCon tipos bajos, la aproximación vale. Con tipos altos, se separa del exacto.\n\n### La idea clave\nUn tipo **positivo** puede ser **negativo en términos reales**. Mira siempre los dos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un depósito paga el 2 % y la inflación es del 3 %. El tipo real es aproximadamente...",
-          "opciones": [
-            "+5 %",
-            "+1 %",
-            "−1 %",
-            "0 %"
-          ],
-          "correcta": 2,
-          "explicacion": "Tipo real ≈ 2 − 3 = −1 %. Ganas dinero en euros, pero pierdes poder adquisitivo."
-        }
+        {"tipo": "texto", "md": "## Interés simple\nSolo cobras intereses sobre el **capital inicial**. Los intereses no se suman para generar más.\n\n**Total = capital x (1 + tipo x años)**\n\nEjemplo: 1.000 € al 5 % simple. Cada año ganas 50 €. A 10 años: 1.000 + 500 = **1.500 €**."},
+        {"tipo": "numero", "pregunta": "1.000 € al 5 % de interés simple durante 4 años. ¿Cuánto tienes en total? (en €)", "respuesta": 1200, "tolerancia": 0, "unidad": "€", "explicacion": "50 € al año x 4 = 200 €. Total 1.200 €."},
+        {"tipo": "numero", "pregunta": "2.000 € al 3 % de interés simple durante 5 años. ¿Cuánto tienes en total? (en €)", "respuesta": 2300, "tolerancia": 0, "unidad": "€", "explicacion": "60 € al año x 5 = 300 €. Total 2.300 €."},
+        {"tipo": "vf", "afirmacion": "En el interés simple, los intereses se calculan siempre sobre el capital inicial.", "correcta": true, "explicacion": "Los intereses no se suman al capital. Eso solo ocurre en el interés compuesto."},
+        {"tipo": "texto", "md": "## Interés compuesto: intereses sobre intereses\nLos intereses se **suman al capital** y el año siguiente generan más.\n\n**Total = capital x (1 + tipo)^años**\n\n1.000 € al 5 %:\n→ Año 1: 1.050 €.\n→ Año 2: 1.102,50 €.\n→ Año 3: 1.157,63 €.\n→ Año 10: **1.628,89 €** (frente a 1.500 € simples).\n\nEs un cálculo con tipo fijo. No garantiza resultados futuros."},
+        {"tipo": "numero", "pregunta": "1.000 € al 5 % compuesto. ¿Cuánto tienes tras 2 años? (en €)", "respuesta": 1102.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.000 x 1,05 x 1,05 = 1.102,50 €. Los 2,50 € extra son los intereses sobre los 50 € del primer año."},
+        {"tipo": "numero", "pregunta": "1.000 € al 10 % compuesto durante 2 años. ¿Cuánto tienes? (en €)", "respuesta": 1210, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 x 1,1 x 1,1 = 1.210 €. Con interés simple serían 1.200 €."},
+        {"tipo": "huecos", "frase": "En el interés ___ ganas intereses sobre los intereses ya acumulados.", "opciones": ["simple", "fijo", "compuesto"], "correcta": 2, "explicacion": "Esa es la bola de nieve del interés compuesto."},
+        {"tipo": "quiz", "pregunta": "1.000 € al 5 % durante 10 años: ¿qué da más, el simple o el compuesto?", "opciones": ["El compuesto: 1.628,89 € frente a 1.500 €", "El simple: 1.628,89 € frente a 1.500 €", "Dan lo mismo", "Depende solo de la entidad"], "correcta": 0, "explicacion": "El compuesto suma los intereses al capital. Por eso gana al simple, y más cuanto más años pasan."},
+        {"tipo": "texto", "md": "## Se separan con los años\n1.000 € al 5 %:\n\n| Años | Simple | Compuesto | Diferencia |\n|---|---|---|---|\n| 10 | 1.500 € | 1.628,89 € | 128,89 € |\n| 20 | 2.000 € | 2.653,30 € | 653,30 € |\n| 30 | 2.500 € | 4.321,94 € | 1.821,94 € |\n\nAl principio casi no se nota. Al final es enorme."},
+        {"tipo": "numero", "pregunta": "A 20 años, 1.000 € al 5 %: ¿cuánto más da el compuesto que el simple? (en €)", "respuesta": 653.3, "tolerancia": 0.05, "unidad": "€", "explicacion": "2.653,30 - 2.000 = 653,30 €."},
+        {"tipo": "parejas", "enunciado": "Une cada interés con su fórmula.", "pares": [["Simple", "Capital x (1 + tipo x años)"], ["Compuesto", "Capital x (1 + tipo) elevado a años"]], "explicacion": "En el simple se multiplica por los años. En el compuesto, el factor se eleva al número de años."},
+        {"tipo": "texto", "md": "## Dónde los verás\nEn el ahorro y en la deuda a largo plazo casi siempre manda el **compuesto**. El simple aparece en cálculos rápidos o en plazos cortos.\n\nPara comparar productos no basta con el tipo: se usa la **TAE** (lección 15)."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo crece un capital con interés compuesto.", "pasos": ["Ganas intereses del primer año", "Los sumas al capital", "El año siguiente calculas intereses sobre el capital mayor", "El capital crece cada vez más deprisa"], "explicacion": "Cada año parte de un capital más grande, por eso se acelera."},
+        {"tipo": "vf", "afirmacion": "Con un tipo del 0 %, el interés simple y el compuesto dan el mismo resultado.", "correcta": true, "explicacion": "Sin intereses no hay nada que sumar ni que multiplicar."},
+        {"tipo": "vf", "afirmacion": "La diferencia entre simple y compuesto crece con los años.", "correcta": true, "explicacion": "A 10 años son 128,89 €, a 20 son 653,30 € y a 30, 1.821,94 €."}
       ]
     },
     {
       "id": "m10-l09",
-      "titulo": "Cuenta corriente frente a inflación",
-      "minutos": 2,
+      "titulo": "La fórmula del compuesto",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El precio de tenerlo a mano\nUna cuenta corriente normal paga muy poco, a menudo casi nada. Con una inflación positiva, el dinero parado **pierde poder adquisitivo**.\n\n### Ejemplo de un año\n1.000 € al 0 % con una inflación del 3 % → dentro de un año compran lo que hoy compran **971 €** (1.000 ÷ 1,03).\n\n### Pero no todo el dinero es igual\n→ El **fondo de emergencia** (módulo 4) debe estar disponible y sin riesgo. Aceptas perder algo frente a la inflación a cambio de **liquidez y seguridad**: es lo que cuesta tener el colchón a mano.\n→ El dinero que **no vas a necesitar en muchos años** tiene otras opciones (módulo 11), con más riesgo.\n\n### Las cuentas remuneradas\nPagan algo más, pero su tipo cambia y puede quedar por debajo de la inflación. Mira siempre la **TAE vigente** en la web de la entidad y fecha el dato (módulo 3)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué tiene sentido tener el fondo de emergencia en una cuenta accesible aunque pierda algo frente a la inflación?",
-          "opciones": [
-            "Porque la inflación no afecta a los ahorros pequeños",
-            "Porque el banco garantiza que el dinero compre siempre lo mismo",
-            "Porque así ese dinero queda libre de impuestos para siempre",
-            "Porque lo pagas con liquidez y seguridad: lo necesitas disponible y sin riesgo cuando haya un imprevisto"
-          ],
-          "correcta": 3,
-          "explicacion": "El fondo de emergencia no busca ganar: busca estar ahí. La pérdida frente a la inflación es el precio de tener ese dinero a mano y sin riesgo."
-        }
+        {"tipo": "texto", "md": "## Cuatro piezas\n**VF = C x (1 + r)^n**\n→ **C**: capital inicial.\n→ **r**: tipo anual en decimal (un 5 % es **0,05**).\n→ **n**: número de años.\n→ **VF**: valor final.\n\nEjemplo: 1.000 € al 10 % durante 3 años: 1.000 x 1,1³ = **1.331 €**."},
+        {"tipo": "numero", "pregunta": "1.000 € al 10 % durante 3 años. ¿Valor final? (en €)", "respuesta": 1331, "tolerancia": 0, "unidad": "€", "explicacion": "1,1 x 1,1 x 1,1 = 1,331. Por 1.000 son 1.331 €."},
+        {"tipo": "numero", "pregunta": "500 € al 4 % durante 1 año. ¿Valor final? (en €)", "respuesta": 520, "tolerancia": 0, "unidad": "€", "explicacion": "500 x 1,04 = 520 €."},
+        {"tipo": "huecos", "frase": "En la fórmula VF = C x (1 + r)^n, la letra n son los ___.", "opciones": ["euros", "puntos porcentuales", "años"], "correcta": 2, "explicacion": "n es el número de periodos, aquí años."},
+        {"tipo": "texto", "md": "## Paso a paso\n2.000 € al 3 % durante 4 años.\n1. r = 0,03, así que 1 + r = 1,03.\n2. 1,03⁴ = 1,1255.\n3. 2.000 x 1,1255 = **2.251,02 €**.\n\nSi redondeas antes, pierdes céntimos. Redondea solo al final."},
+        {"tipo": "numero", "pregunta": "2.000 € al 3 % durante 4 años. ¿Valor final? (en €, con céntimos)", "respuesta": 2251.02, "tolerancia": 0.02, "unidad": "€", "explicacion": "2.000 x 1,03⁴ = 2.000 x 1,125509 = 2.251,02 €."},
+        {"tipo": "numero", "pregunta": "1.000 € al 2 % durante 10 años (1,02¹⁰ = 1,21899). ¿Valor final? (en €, con céntimos)", "respuesta": 1218.99, "tolerancia": 0.02, "unidad": "€", "explicacion": "1.000 x 1,21899 = 1.218,99 €."},
+        {"tipo": "quiz", "pregunta": "¿Cómo se escribe un tipo del 5 % en la fórmula?", "opciones": ["5", "50", "5,5", "0,05"], "correcta": 3, "explicacion": "Se pasa a decimal dividiendo entre 100. Usar 5 en vez de 0,05 da un resultado absurdo."},
+        {"tipo": "parejas", "enunciado": "Une cada letra con su significado.", "pares": [["C", "Capital inicial"], ["r", "Tipo anual en decimal"], ["n", "Número de años"], ["VF", "Valor final"]], "explicacion": "Cuatro datos y un resultado. Si te falta uno, no sale."},
+        {"tipo": "texto", "md": "## La fórmula al revés\nSi sabes cuánto quieres tener y no cuánto poner, **divide**:\n\n**C = VF ÷ (1 + r)^n**\n\nEjemplo: para tener 1.000 € dentro de 10 años al 5 %, hoy necesitarías 1.000 ÷ 1,6289 = **613,91 €**. Se llama **valor actual**."},
+        {"tipo": "numero", "pregunta": "Para tener 1.000 € dentro de 10 años al 5 % (1,05¹⁰ = 1,6289), ¿cuánto necesitas hoy? (en €, con céntimos)", "respuesta": 613.91, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 ÷ 1,6289 = 613,91 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos para aplicar la fórmula.", "pasos": ["Pasas el tipo a decimal", "Sumas 1 al tipo", "Elevas ese número a los años", "Multiplicas por el capital"], "explicacion": "Tipo, factor, potencia y capital. Redondeas solo al final."},
+        {"tipo": "vf", "afirmacion": "En la fórmula, un tipo del 5 % se escribe como 0,05.", "correcta": true, "explicacion": "Se divide entre 100 para pasar el porcentaje a decimal."},
+        {"tipo": "texto", "md": "## Errores típicos\n→ Escribir 5 en vez de 0,05.\n→ Mezclar años y meses sin ajustar el tipo.\n→ Redondear antes de terminar.\n→ Tratar el resultado como una promesa."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es un error habitual al aplicar la fórmula?", "opciones": ["Redondear solo al final", "Escribir el tipo como 0,05", "Contar los años", "Mezclar años y meses sin ajustar el tipo"], "correcta": 3, "explicacion": "Si usas meses, el tipo y el plazo tienen que ir también en meses. Si no, el resultado no vale."},
+        {"tipo": "vf", "afirmacion": "El resultado de la fórmula es una garantía de lo que tendrás.", "correcta": false, "explicacion": "Es un cálculo con un tipo supuesto. Los tipos reales cambian y nada se garantiza."}
       ]
     },
     {
       "id": "m10-l10",
-      "titulo": "Caso: los 3.000 € de Lucía",
-      "minutos": 3,
-      "tipo": "caso",
-      "xp": 60,
+      "titulo": "La regla del 72",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El caso\nLucía tiene 22 años y **3.000 €** en una cuenta que paga un **0,01 %** al año (cifra de ejemplo). Ya tiene su fondo de emergencia aparte. Estos 3.000 € son para «algún día».\n\n### Los números a 5 años (inflación constante del 2,7 %, supuesto)\n→ Intereses: 3.000 × 1,0001⁵ = unos **3.001,50 €** (1,50 € de intereses).\n→ Precios × 1,027⁵ = **× 1,1425**.\n→ Poder adquisitivo: 3.001,50 ÷ 1,1425 ≈ **2.627 €** de hoy.\n→ Pérdida: unos **373 €** sin tocar nada.\n\n### Lo que Lucía se pregunta\n1. ¿Cuándo voy a necesitar este dinero? Si es dentro de 6 meses, la pérdida es pequeña y la liquidez vale más.\n2. Si es dentro de 5 años o más, ¿hay alternativas con más tipo y más riesgo? Eso se estudia en el módulo 11, siempre con criterio propio y, si eres menor, con un tutor.\n3. ¿Hay deuda cara? Pagarla primero suele rendir más (lección sobre deudas, más adelante).\n\n### Lección\nLucía no hace nada mal. Lo que cambia es que ahora **sabe lo que le cuesta** no decidir. Este caso no recomienda ningún producto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Lucía tiene 3.000 € al 0,01 % y la inflación es del 2,7 % anual durante 5 años. Su dinero compra aproximadamente lo que hoy compran...",
-          "opciones": [
-            "3.000 €",
-            "Unos 2.627 €",
-            "Unos 2.100 €",
-            "Unos 3.400 €"
-          ],
-          "correcta": 1,
-          "explicacion": "Los precios se multiplican por 1,1425 en 5 años. Con 3.001,50 € de saldo, el poder adquisitivo es 3.001,50 ÷ 1,1425 ≈ 2.627 €."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Aplica el caso de Lucía a tu propio dinero parado.",
-          "accion": "Apunta cuánto dinero tienes sin uso concreto, cuándo lo necesitarías y cuánto poder adquisitivo perdería en 5 años con una inflación del 2,7 %: divide entre 1,1425."
-        }
+        {"tipo": "texto", "md": "## Cuánto tarda en duplicarse algo\n**Años para duplicar ≈ 72 ÷ tipo anual (en %).**\n\n→ Al 2 %: 72 ÷ 2 = **36 años**.\n→ Al 4 %: 72 ÷ 4 = **18 años**.\n→ Al 6 %: 72 ÷ 6 = **12 años**.\n→ Al 8 %: 72 ÷ 8 = **9 años**.\n\nSirve para tener un orden de magnitud **de cabeza**, sin calculadora."},
+        {"tipo": "numero", "pregunta": "Según la regla del 72, ¿cuántos años tarda en duplicarse un capital al 9 %?", "respuesta": 8, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 9 = 8 años."},
+        {"tipo": "numero", "pregunta": "Según la regla del 72, ¿cuántos años tarda en duplicarse un capital al 3 %?", "respuesta": 24, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 3 = 24 años."},
+        {"tipo": "huecos", "frase": "Años para duplicar ≈ ___ ÷ tipo anual en %.", "opciones": ["12", "100", "72"], "correcta": 2, "explicacion": "Por eso se llama regla del 72."},
+        {"tipo": "texto", "md": "## También sirve para los precios\nSi la inflación es constante, 72 ÷ inflación te dice en cuántos años se **duplican los precios**.\n\n→ Inflación del 2 %: 36 años.\n→ Inflación del 4 %: **18 años**.\n\nEs un supuesto de cálculo: la inflación real cambia cada año."},
+        {"tipo": "numero", "pregunta": "Con una inflación constante del 4 %, ¿en cuántos años se duplican los precios según la regla del 72?", "respuesta": 18, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 4 = 18 años."},
+        {"tipo": "vf", "afirmacion": "La regla del 72 solo sirve para calcular cuánto tarda en crecer un ahorro, no los precios.", "correcta": false, "explicacion": "Sirve para cualquier cosa que crezca a un ritmo constante: ahorro, precios o deudas."},
+        {"tipo": "texto", "md": "## Aproximada, no exacta\nEl tiempo exacto es **ln 2 ÷ ln(1 + tipo)**. Compara:\n\n| Tipo | Regla del 72 | Exacto |\n|---|---|---|\n| 1 % | 72 años | 69,7 años |\n| 2 % | 36 años | 35,0 años |\n| 6 % | 12 años | 11,9 años |\n| 8 % | 9 años | 9,0 años |\n| 12 % | 6 años | 6,1 años |\n| 24 % | 3 años | 3,2 años |\n\nEntre el 6 % y el 10 % es casi perfecta. En los extremos se separa más."},
+        {"tipo": "quiz", "pregunta": "¿Cuándo es más precisa la regla del 72?", "opciones": ["Con tipos muy bajos, como el 1 %", "Con tipos entre el 6 % y el 10 %", "Con tipos muy altos, como el 24 %", "Siempre es exacta"], "correcta": 1, "explicacion": "En tipos medios la diferencia con el cálculo exacto es mínima. En los extremos crece."},
+        {"tipo": "vf", "afirmacion": "Al 1 %, el cálculo exacto da algo menos de 72 años.", "correcta": true, "explicacion": "El exacto son 69,7 años. La regla se pasa un poco en tipos muy bajos."},
+        {"tipo": "parejas", "enunciado": "Une cada tipo con los años que da la regla del 72.", "pares": [["2 %", "36 años"], ["6 %", "12 años"], ["8 %", "9 años"], ["12 %", "6 años"]], "explicacion": "72 dividido entre el tipo."},
+        {"tipo": "numero", "pregunta": "Según la regla del 72, ¿cuántos años tarda en duplicarse un capital al 12 %?", "respuesta": 6, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 12 = 6 años (el exacto son 6,1)."},
+        {"tipo": "texto", "md": "## Compruébalo con la calculadora\n1.000 € al 6 % durante 12 años: **2.012,20 €**. Ha superado los 2.000 €, así que el tiempo exacto es algo menos de 12 años (11,9). La regla acierta.\n\nPrueba tú con otros tipos y mira si el resultado se acerca al doble."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "numero", "pregunta": "1.000 € al 6 % durante 12 años (1,06¹² = 2,0122). ¿Cuánto tienes? (en €, con céntimos)", "respuesta": 2012.2, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 2,0122 = 2.012,20 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos para usar la regla del 72.", "pasos": ["Eliges el tipo anual en %", "Divides 72 entre ese tipo", "Obtienes los años aproximados para duplicar", "Compruebas con la calculadora si necesitas precisión"], "explicacion": "Primero el tipo, luego la división y al final, si hace falta, el cálculo exacto."},
+        {"tipo": "quiz", "pregunta": "¿Para qué sirve de verdad la regla del 72?", "opciones": ["Para garantizar cuándo se duplica tu dinero", "Para saber los años exactos al céntimo", "Para tener un orden de magnitud de cabeza", "Para elegir un producto concreto"], "correcta": 2, "explicacion": "Es un atajo mental. Para decisiones usas la fórmula o la calculadora, y siempre con tipos hipotéticos."}
       ]
     },
     {
       "id": "m10-l11",
-      "titulo": "Interés simple",
-      "minutos": 2,
+      "titulo": "El tiempo como ventaja",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 16,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Intereses solo sobre lo que pusiste\nEn el **interés simple**, cada año cobras intereses **solo sobre el capital inicial**. Los intereses no se suman al capital para generar más.\n\n**Total = capital × (1 + tipo × años)**\n\nEjemplo: 1.000 € al 5 % simple.\n→ Cada año: 50 €.\n→ A 10 años: 1.000 + 500 = **1.500 €**.\n\n### Dónde se ve\nEn préstamos a corto plazo, algunos pagarés y cálculos rápidos. La mayoría de productos de ahorro y de deuda a largo plazo usan **interés compuesto**."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "1.000 € al 5 % de interés simple durante 4 años dan en total...",
-          "opciones": [
-            "1.200 €",
-            "1.215,51 €",
-            "1.050 €",
-            "1.250 €"
-          ],
-          "correcta": 0,
-          "explicacion": "Interés simple: 50 € al año × 4 = 200 €. Total 1.200 €. Los 1.215,51 € serían con interés compuesto."
-        }
+        {"tipo": "texto", "md": "## Más años, mucho más resultado\n1.000 € al 5 % compuesto (ejemplo de cálculo; no garantiza resultados futuros):\n→ 10 años: **1.629 €**.\n→ 20 años: **2.653 €**.\n→ 30 años: **4.322 €**.\n→ 40 años: **7.040 €**."},
+        {"tipo": "numero", "pregunta": "1.000 € al 5 % durante 20 años. ¿Cuánto tienes? (en €, redondea a euros)", "respuesta": 2653, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 x 1,05²⁰ = 2.653,30 €."},
+        {"tipo": "numero", "pregunta": "1.000 € al 5 % durante 30 años. ¿Cuánto tienes? (en €, redondea a euros)", "respuesta": 4322, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 x 1,05³⁰ = 4.321,94 €."},
+        {"tipo": "texto", "md": "## Los últimos años pesan más\n→ En los **primeros 20 años** ganas 2.653 - 1.000 = unos **1.653 €**.\n→ En los **10 siguientes** (de los 30 a los 40 años) ganas 7.040 - 4.322 = unos **2.718 €**.\n\nUna década final rinde más que veinte años iniciales. El tiempo no suma: **multiplica**."},
+        {"tipo": "quiz", "pregunta": "1.000 € al 5 % durante 40 años. ¿Cuándo se ganan más euros?", "opciones": ["En los primeros 10 años", "En los últimos 10 años", "Se gana lo mismo cada década", "En los primeros 5 años"], "correcta": 1, "explicacion": "Los intereses se acumulan sobre un capital cada vez mayor, así que la última década gana más."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros se ganan entre el año 30 y el 40? (7.040 € menos 4.322 €)", "respuesta": 2718, "tolerancia": 1, "unidad": "€", "explicacion": "7.039,99 - 4.321,94 = 2.718,05 €."},
+        {"tipo": "vf", "afirmacion": "En el interés compuesto, cada década gana más o menos los mismos euros.", "correcta": false, "explicacion": "Cada década gana más que la anterior porque parte de un capital mayor."},
+        {"tipo": "texto", "md": "## Ana y Bruno, mismo tipo\nAmbos ganan un 5 % anual (supuesto).\n→ **Ana** pone **1.000 €** a los 18 y lo deja 40 años: **7.040 €**.\n→ **Bruno** espera a los 38 y pone **2.000 €**, el doble, durante 20 años: 2.000 x 2,6533 = **5.307 €**.\n\nAna puso la mitad y acaba con más: tuvo 20 años de ventaja."},
+        {"tipo": "numero", "pregunta": "Bruno pone 2.000 € durante 20 años al 5 %. ¿Cuánto tiene? (en €, redondea a euros)", "respuesta": 5307, "tolerancia": 1, "unidad": "€", "explicacion": "2.000 x 2,6533 = 5.306,60 €."},
+        {"tipo": "quiz", "pregunta": "Ana pone 1.000 € durante 40 años y Bruno 2.000 € durante 20, ambos al 5 %. ¿Quién acaba con más?", "opciones": ["Bruno, porque pone el doble", "Empatan", "Ana, aunque ponga la mitad", "Depende de la entidad, no del plazo"], "correcta": 2, "explicacion": "Ana llega a unos 7.040 € y Bruno a unos 5.307 €. Veinte años extra pesan más que duplicar el capital."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros más tiene Ana que Bruno? (7.040 € menos 5.307 €)", "respuesta": 1733, "tolerancia": 2, "unidad": "€", "explicacion": "7.039,99 - 5.306,60 = 1.733,39 €."},
+        {"tipo": "huecos", "frase": "Lo que más ayuda al interés compuesto es empezar ___.", "opciones": ["pronto", "con mucho", "justo antes de necesitarlo"], "correcta": 0, "explicacion": "El tiempo pesa más que la cantidad inicial."},
+        {"tipo": "texto", "md": "## No es una carrera\nSi tienes 28 años y no has empezado, **no es tarde**: empezar hoy sigue siendo mejor que empezar mañana. Esta comparación sirve para decidir cuándo, no para sentirte mal.\n\nSi tienes 16 o 17 años, tu ventaja es el tiempo. No contrates nada todavía: aprende, simula y decide cuando cumplas 18."},
+        {"tipo": "parejas", "enunciado": "Une cada plazo con el resultado de 1.000 € al 5 %.", "pares": [["10 años", "1.629 €"], ["20 años", "2.653 €"], ["30 años", "4.322 €"], ["40 años", "7.040 €"]], "explicacion": "Cada diez años el resultado se multiplica por 1,63 aproximadamente."},
+        {"tipo": "ordenar", "enunciado": "Ordena por qué el tiempo pesa tanto.", "pasos": ["Los intereses se suman al capital", "El capital es mayor cada año", "Los intereses del año siguiente son más grandes", "La diferencia con el simple se acelera"], "explicacion": "Es una cadena: capital mayor, intereses mayores, capital aún mayor."},
+        {"tipo": "vf", "afirmacion": "Si empiezas a los 28 años, el interés compuesto ya no tiene sentido.", "correcta": false, "explicacion": "Sigue funcionando; solo tienes menos años. Empezar hoy sigue siendo mejor que mañana."}
       ]
     },
     {
       "id": "m10-l12",
-      "titulo": "Interés compuesto: intereses sobre intereses",
-      "minutos": 2,
+      "titulo": "Aportaciones periódicas",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La bola de nieve\nEn el **interés compuesto**, los intereses que ganas se **suman al capital** y el año siguiente generan más intereses.\n\n**Total = capital × (1 + tipo)^años**\n\nEjemplo con 1.000 € al 5 %:\n→ Año 1: 1.050 €.\n→ Año 2: 1.102,50 €.\n→ A 10 años: **1.628,89 €** (frente a 1.500 € con interés simple).\n→ A 20 años: **2.653,30 €** (frente a 2.000 € simple).\n\n### La clave\nAl principio apenas se nota. Con los años, la diferencia **se acelera**. Por eso importa más **cuánto tiempo** que cuánto dinero.\n\nEs un ejemplo de cálculo con un tipo fijo. No garantiza resultados futuros."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "1.000 € al 5 % compuesto durante 10 años dan aproximadamente...",
-          "opciones": [
-            "1.500 €",
-            "1.050 €",
-            "1.629 €",
-            "2.000 €"
-          ],
-          "correcta": 2,
-          "explicacion": "1.000 × 1,05 elevado a 10 = 1.628,89 €. Los 1.500 € serían con interés simple."
-        }
+        {"tipo": "texto", "md": "## Aportar poco también cuenta\nSupón que ahorras **1.200 € al año** (100 € al mes), con un 5 % anual hipotético y la aportación a final de cada año (simplificación):\n\n| Años | Aportado | Total |\n|---|---|---|\n| 10 | 12.000 € | 15.093 € |\n| 20 | 24.000 € | 39.679 € |\n| 30 | 36.000 € | 79.727 € |\n| 40 | 48.000 € | 144.960 € |\n\nEs un cálculo, no una promesa."},
+        {"tipo": "numero", "pregunta": "A 10 años, ¿cuántos euros del total (15.093 €) son intereses? (el aportado son 12.000 €)", "respuesta": 3093, "tolerancia": 2, "unidad": "€", "explicacion": "15.093 - 12.000 = 3.093 €."},
+        {"tipo": "numero", "pregunta": "A 20 años, ¿cuántos euros del total (39.679 €) son intereses? (el aportado son 24.000 €)", "respuesta": 15679, "tolerancia": 2, "unidad": "€", "explicacion": "39.679 - 24.000 = 15.679 €."},
+        {"tipo": "texto", "md": "## Para curiosos: la fórmula\nCon una aportación **A** al final de cada año:\n\n**VF = A x ((1 + r)^n - 1) ÷ r**\n\nEjemplo: A = 1.200, r = 0,05, n = 10: (1,05¹⁰ - 1) ÷ 0,05 = 12,5779. Por 1.200 son **15.093,47 €**.\n\nLa calculadora de la app capitaliza por meses, así que sus resultados pueden diferir un poco."},
+        {"tipo": "numero", "pregunta": "A 40 años, ¿cuántos euros del total (144.960 €) son intereses? (el aportado son 48.000 €)", "respuesta": 96960, "tolerancia": 2, "unidad": "€", "explicacion": "144.960 - 48.000 = 96.960 €."},
+        {"tipo": "quiz", "pregunta": "Con 1.200 € al año al 5 % durante 40 años, ¿qué parte del total son intereses?", "opciones": ["Aproximadamente un 10 %", "Aproximadamente un 25 %", "Ninguna: todo lo pones tú", "Unos dos tercios"], "correcta": 3, "explicacion": "96.960 € de 144.960 € es un 67 %: unos dos tercios."},
+        {"tipo": "vf", "afirmacion": "Cuantos más años aportas, mayor es la parte del total que viene de intereses.", "correcta": true, "explicacion": "A 10 años son el 20 %, a 30 el 55 % y a 40 el 67 % del total."},
+        {"tipo": "numero", "pregunta": "¿Qué % del total son intereses a 30 años? (43.727 € de intereses sobre 79.727 €, redondea a un entero)", "respuesta": 55, "tolerancia": 1, "unidad": "%", "explicacion": "43.727 ÷ 79.727 = 0,548, unos 55 %."},
+        {"tipo": "texto", "md": "## Si aportas la mitad\nEl resultado es proporcional a lo que aportas. Con **600 €** al año en vez de 1.200, mismo tipo y mismo plazo, sale la **mitad**: a 20 años, 39.679 ÷ 2 = unos **19.840 €**.\n\nNo se trata de grandes cantidades, sino de **constancia y años**."},
+        {"tipo": "numero", "pregunta": "Aportas 600 € al año al 5 % durante 20 años. Si con 1.200 € salen 39.679 €, ¿cuánto sale con 600 €? (en €, redondea a euros)", "respuesta": 19840, "tolerancia": 2, "unidad": "€", "explicacion": "Es la mitad: 39.679 ÷ 2 = 19.839,5 €."},
+        {"tipo": "vf", "afirmacion": "Con la mitad de aportación, el mismo tipo y el mismo plazo, el resultado es aproximadamente la mitad.", "correcta": true, "explicacion": "Con aportaciones fijas, el resultado es proporcional a lo que aportas."},
+        {"tipo": "huecos", "frase": "Si aportas poco, lo que más te ayuda es la ___.", "opciones": ["suerte", "prisa", "constancia"], "correcta": 2, "explicacion": "Constancia y años. No hace falta empezar con mucho."},
+        {"tipo": "texto", "md": "## Anual frente a mensual\nAquí aportamos una vez al año para poder calcular a mano. Si aportas cada mes, el dinero empieza a rendir antes y el resultado es algo mayor. Lo verás en la calculadora (lección 13)."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Aportado", "Lo que has puesto tú"], ["Intereses", "Lo que ha generado el dinero"], ["Total", "Aportado más intereses"], ["Constancia", "Aportar con regularidad durante años"]], "explicacion": "Total = lo aportado más los intereses."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calculas aportaciones periódicas con la fórmula.", "pasos": ["Eliges la aportación anual", "Pasas el tipo a decimal", "Calculas (1 + r) elevado a los años menos 1, entre r", "Multiplicas ese número por la aportación"], "explicacion": "Primero los datos, luego el factor y al final el producto."},
+        {"tipo": "quiz", "pregunta": "Si tienes poco que aportar, ¿qué te enseña este cálculo?", "opciones": ["Que no merece la pena", "Que debes aportar solo cuando tengas mucho", "Que constancia y años importan más que la cantidad de arranque", "Que el resultado está garantizado"], "correcta": 2, "explicacion": "Con aportaciones pequeñas y años, los intereses pasan a ser buena parte del total. Siempre con tipos hipotéticos."}
       ]
     },
     {
       "id": "m10-l13",
-      "titulo": "Práctica: simple frente a compuesto con la calculadora",
-      "minutos": 3,
+      "titulo": "Calculadora de interés compuesto",
+      "minutos": 9,
       "tipo": "practica",
-      "xp": 35,
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Comprueba con tus propias manos\nVamos a ver cómo se separan las dos curvas.\n\n### Datos de partida\n1.000 €, tipo del 5 %, a 10, 20 y 30 años.\n\n| Años | Simple | Compuesto |\n|---|---|---|\n| 10 | 1.500 € | 1.628,89 € |\n| 20 | 2.000 € | 2.653,30 € |\n| 30 | 2.500 € | 4.321,94 € |\n\n### Tu parte\nIntroduce esos datos en la calculadora y comprueba que te dan lo mismo. Fíjate en cómo la diferencia entre ambos **crece**: 129 € a 10 años, 653 € a 20 y **1.822 €** a 30.\n\nEste es el motor del módulo: sencillo al principio, grande al final."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "A 30 años, 1.000 € al 5 %: ¿cuánto más da el compuesto (4.321,94 €) que el simple (2.500 €)?",
-          "opciones": [
-            "Unos 100 € más",
-            "Unos 800 € más",
-            "Unos 1.822 € más",
-            "Lo mismo"
-          ],
-          "correcta": 2,
-          "explicacion": "4.321,94 − 2.500 = 1.821,94 €. Los intereses sobre intereses suponen casi la mitad del resultado final."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tu propia comparación de simple y compuesto.",
-          "accion": "En la calculadora pon 1.000 € al 5 % y apunta el resultado a 10, 20 y 30 años; calcula a mano el simple de cada plazo y anota la diferencia."
-        }
+        {"tipo": "texto", "md": "## Cómo usarla\nLa calculadora te pide cuatro datos: **capital inicial**, **aportación** periódica, **tipo anual** y **años**. Antes de calcular, comprueba que el tipo es anual y que el plazo está en años.\n\nHaz siempre dos cosas: **predice** el resultado antes de pulsar y **compara** después con tu cálculo a mano."},
+        {"tipo": "numero", "pregunta": "Predice a mano: 1.000 € al 3 % durante 10 años (1,03¹⁰ = 1,3439). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 1343.92, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,343916 = 1.343,92 €."},
+        {"tipo": "numero", "pregunta": "Predice a mano: 2.000 € al 5 % durante 10 años (1,05¹⁰ = 1,6289). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 3257.79, "tolerancia": 0.05, "unidad": "€", "explicacion": "2.000 x 1,628895 = 3.257,79 €."},
+        {"tipo": "texto", "md": "## Prueba guiada\nCapital **1.000 €**, tipo **5 %**, sin aportaciones. Comprueba en la calculadora:\n→ 10 años: **1.628,89 €**.\n→ 20 años: **2.653,30 €**.\n→ 30 años: **4.321,94 €**.\n\nSi te sale otra cosa, revisa que has puesto 5 y no 0,05 en el tipo, y que no hay aportaciones."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "numero", "pregunta": "En la calculadora, 1.000 € al 5 % durante 30 años. ¿Qué resultado debe salir? (en €, con céntimos)", "respuesta": 4321.94, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,05³⁰ = 4.321,94 €."},
+        {"tipo": "quiz", "pregunta": "Quieres saber qué pasa si aportas el doble cada mes, con el mismo tipo y plazo. ¿Qué cambias en la calculadora?", "opciones": ["Solo la aportación periódica", "El tipo, subiéndolo al doble", "Los años, doblándolos", "El capital inicial y el tipo a la vez"], "correcta": 0, "explicacion": "Cambias una sola variable cada vez, para ver su efecto aislado."},
+        {"tipo": "texto", "md": "## Con aportaciones mensuales\nAportar **100 € al mes** durante **20 años** con un tipo hipotético del **5 %** (capitalización mensual, aportación a final de mes) da unos **41.100 €**. Has aportado 24.000 € y el resto, unos **17.100 €**, son intereses.\n\nLa calculadora puede dar diferencias pequeñas según cómo capitalice. Es una simulación, no una previsión."},
+        {"tipo": "numero", "pregunta": "100 € al mes durante 20 años son ¿cuántos euros aportados? (en €)", "respuesta": 24000, "tolerancia": 0, "unidad": "€", "explicacion": "100 x 12 x 20 = 24.000 €."},
+        {"tipo": "numero", "pregunta": "Con unos 41.100 € finales y 24.000 € aportados, ¿cuántos euros son intereses? (aproximado)", "respuesta": 17100, "tolerancia": 100, "unidad": "€", "explicacion": "41.100 - 24.000 = 17.100 €."},
+        {"tipo": "vf", "afirmacion": "El resultado de la calculadora es una previsión de lo que tendrás.", "correcta": false, "explicacion": "Es una simulación con un tipo supuesto. El tipo real cambia y nada está garantizado."},
+        {"tipo": "huecos", "frase": "El tipo que pones en la calculadora es hipotético: sirve para ___ escenarios, no para prever.", "opciones": ["garantizar", "simular", "contratar"], "correcta": 1, "explicacion": "Se usa para ver rangos y entender el efecto de plazo, tipo y aportación."},
+        {"tipo": "parejas", "enunciado": "Une cada campo de la calculadora con lo que significa.", "pares": [["Capital inicial", "Lo que pones el primer día"], ["Aportación", "Lo que añades cada periodo"], ["Tipo anual", "Rentabilidad anual supuesta"], ["Años", "Duración de la simulación"]], "explicacion": "Cuatro datos que lo explican todo; cambia uno cada vez."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo usas la calculadora con cabeza.", "pasos": ["Predices el resultado a mano", "Introduces los datos", "Comparas el resultado con tu predicción", "Cambias una variable y vuelves a comparar"], "explicacion": "Predecir y comparar te enseña más que solo pulsar el botón."},
+        {"tipo": "texto", "md": "## Usarla bien\n→ Simula con **varios tipos** (uno prudente, otro medio y otro optimista) y mira el rango.\n→ Planifica con el escenario **prudente**.\n→ Si tienes 16 o 17 años, es una simulación: lo que contrates, cuando cumplas 18."},
+        {"tipo": "quiz", "pregunta": "Calculas a mano 1.000 € al 5 % durante 10 años y te salen 1.628,89 €. La calculadora da 1.647,01 €. ¿A qué se debe la diferencia?", "opciones": ["La calculadora está mal", "Tu fórmula es incorrecta", "A que capitaliza por meses, no por años", "A que la calculadora cobra comisión"], "correcta": 2, "explicacion": "Capitalizar por meses da algo más que hacerlo una vez al año. Compara siempre con los mismos supuestos."},
+        {"tipo": "vf", "afirmacion": "Simular con tres tipos distintos te da un rango en lugar de un solo número.", "correcta": true, "explicacion": "Un rango refleja mejor la incertidumbre que una cifra única."},
+        {"tipo": "quiz", "pregunta": "Para planificar un objetivo, ¿con qué escenario conviene calcular?", "opciones": ["Con el prudente, para no llevarte sorpresas", "Con el optimista, para llegar antes", "Con el que te dé el resultado que quieres", "Con el tipo que prometa un producto"], "correcta": 0, "explicacion": "Planificar con el prudente deja margen. Los otros dos sirven para ver el rango."},
+        {"tipo": "reto", "enunciado": "Haz tu primera simulación.", "accion": "Elige un capital y un plazo, calcula a mano el resultado al 3 % y comprueba en la calculadora. Después, cambia solo el plazo a la mitad y al doble, y anota los tres resultados en una nota."}
       ]
     },
     {
       "id": "m10-l14",
-      "titulo": "Capitalización, TIN y TAE",
-      "minutos": 2,
+      "titulo": "Rentabilidad nominal y real",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuántas veces al año se suman los intereses\nLa **capitalización** es cada cuánto se añaden los intereses al capital: mes, trimestre, año.\n\n→ **TIN** (tipo de interés nominal): el tipo «de cartel».\n→ **TAE** (tasa anual equivalente): lo que realmente ganas o pagas en un año **contando la capitalización** (y, en deudas, comisiones).\n\n### Ejemplo\nUn 6 % nominal con intereses abonados cada mes:\n→ Cada mes: 6 % ÷ 12 = 0,5 %.\n→ Tras 12 meses: 1,005¹² = 1,0617.\n→ **TAE ≈ 6,17 %**.\n\nCuanto más a menudo se capitaliza, algo más sube la TAE (diaria: 6,18 %).\n\n### Para qué\nPara comparar dos productos usa **siempre la TAE**, igual que viste en el módulo 3 (cuentas) y el 8 (créditos)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un 6 % nominal con intereses abonados cada mes equivale a una TAE de aproximadamente...",
-          "opciones": [
-            "6,17 %",
-            "6 %",
-            "5,5 %",
-            "7,2 %"
-          ],
-          "correcta": 0,
-          "explicacion": "Se capitaliza 0,5 % cada mes durante 12 meses: 1,005 elevado a 12 = 1,0617, es decir, una TAE de 6,17 %."
-        }
+        {"tipo": "texto", "md": "## Lo que anuncian frente a lo que ganas\n→ **Nominal**: la que anuncia el producto.\n→ **Real**: la que te queda **tras descontar la inflación**.\n\nDos formas de calcularla:\n→ **Aproximada**: real ≈ nominal - inflación.\n→ **Exacta**: real = (1 + nominal) ÷ (1 + inflación) - 1."},
+        {"tipo": "numero", "pregunta": "Rentabilidad nominal del 2 % e inflación del 3 %. ¿Rentabilidad real aproximada? (en %, con signo)", "respuesta": -1, "tolerancia": 0, "unidad": "%", "explicacion": "2 - 3 = -1 %."},
+        {"tipo": "numero", "pregunta": "Con esos mismos datos, ¿cuál es la rentabilidad real exacta? 1,02 ÷ 1,03 - 1 (en %, dos decimales)", "respuesta": -0.97, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,02 ÷ 1,03 = 0,9903, es decir, -0,97 %."},
+        {"tipo": "huecos", "frase": "Rentabilidad real ≈ nominal menos la ___.", "opciones": ["comisión", "inflación", "TAE"], "correcta": 1, "explicacion": "Se resta lo que han subido los precios."},
+        {"tipo": "texto", "md": "## Cuando se separan\nCon tipos bajos, la aproximación vale. Con tipos altos, se aleja de la exacta:\n\n| Nominal | Inflación | Aproximada | Exacta |\n|---|---|---|---|\n| 2 % | 3 % | -1 % | -0,97 % |\n| 5 % | 4 % | +1 % | +0,96 % |\n| 20 % | 15 % | +5 % | +4,35 % |"},
+        {"tipo": "numero", "pregunta": "Nominal del 5 % e inflación del 4 %. ¿Rentabilidad real exacta? (en %, dos decimales)", "respuesta": 0.96, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,05 ÷ 1,04 - 1 = 0,0096, es decir, +0,96 %."},
+        {"tipo": "numero", "pregunta": "Nominal del 20 % e inflación del 15 %. ¿Rentabilidad real exacta? (en %, dos decimales)", "respuesta": 4.35, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,20 ÷ 1,15 - 1 = 0,0435, es decir, +4,35 %."},
+        {"tipo": "quiz", "pregunta": "¿Cuándo se separa más la aproximación del cálculo exacto?", "opciones": ["Con tipos muy bajos", "Cuando la inflación es cero", "Con tipos altos", "Nunca se separan"], "correcta": 2, "explicacion": "Con tipos altos, el producto 1 + tipo pesa más y la resta simple se queda corta."},
+        {"tipo": "vf", "afirmacion": "Una rentabilidad nominal positiva puede ser negativa en términos reales.", "correcta": true, "explicacion": "Si la inflación es mayor que lo que rinde, ganas euros pero pierdes poder adquisitivo."},
+        {"tipo": "texto", "md": "## El efecto acumulado\n1.000 € al **2 %** durante 10 años: 1.218,99 € nominales. Con una inflación del **4 %**, los precios se multiplican por 1,480. En euros de hoy: 1.218,99 ÷ 1,480 = **824 €**.\n\nGanas 219 € en la cuenta y, aun así, compras menos que al principio. Ejemplo con tipos fijos, no una predicción."},
+        {"tipo": "numero", "pregunta": "1.000 € al 2 % durante 10 años dan 1.218,99 €. Con precios x 1,480, ¿cuánto valen en euros de hoy? (redondea a euros)", "respuesta": 824, "tolerancia": 2, "unidad": "€", "explicacion": "1.218,99 ÷ 1,480 = 823,5 €, es decir, unos 824 €. Menos de los 1.000 € iniciales."},
+        {"tipo": "quiz", "pregunta": "Un depósito ficticio paga un 2 % y la inflación es del 4 %. ¿Qué pasa con tu poder adquisitivo?", "opciones": ["Baja: la rentabilidad real es aproximadamente -2 %", "Sube un 2 %", "Sube un 6 %", "Se mantiene"], "correcta": 0, "explicacion": "2 - 4 = -2 %. Ganas euros, pero compras menos."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Rentabilidad nominal", "La que anuncia el producto"], ["Rentabilidad real", "La que queda tras descontar la inflación"], ["Aproximada", "Nominal menos inflación"], ["Exacta", "(1 + nominal) ÷ (1 + inflación) - 1"]], "explicacion": "La real es la que cuenta; la aproximada es el atajo y la exacta, el resultado preciso."},
+        {"tipo": "texto", "md": "## Dónde se conecta con el riesgo\nNo tomar riesgo de mercado también tiene un coste: perder poder adquisitivo. En el módulo 16 verás el riesgo de inflación junto con los demás. Aquí te quedas con el cálculo: **mira siempre la real**."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calculas la rentabilidad real exacta.", "pasos": ["Escribes la rentabilidad nominal en decimal", "Escribes la inflación en decimal", "Divides (1 + nominal) entre (1 + inflación)", "Restas 1 y pasas a porcentaje"], "explicacion": "Dos factores, una división y una resta."},
+        {"tipo": "vf", "afirmacion": "La rentabilidad real aproximada y la exacta siempre dan exactamente el mismo número.", "correcta": false, "explicacion": "Son parecidas con tipos bajos y se separan con tipos altos."}
       ]
     },
     {
       "id": "m10-l15",
-      "titulo": "La regla del 72",
-      "minutos": 2,
+      "titulo": "TAE y capitalización",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuánto tarda en duplicarse algo\n**Años para duplicar ≈ 72 ÷ tipo anual (en %).**\n\n→ Al 2 %: 72 ÷ 2 = **36 años**.\n→ Al 6 %: 72 ÷ 6 = **12 años**.\n→ Al 8 %: 72 ÷ 8 = **9 años**.\n\n### Sirve para dos cosas opuestas\n→ **A tu favor**: cuánto tardaría en duplicarse un ahorro con un tipo dado (supuesto).\n→ **En tu contra**: en cuánto se duplican los **precios**. Con una inflación del 2,7 %: 72 ÷ 2,7 ≈ **27 años**.\n\n### Para qué sirve de verdad\nPara tener un orden de magnitud **de cabeza**, sin calculadora. No es un cálculo exacto (siguiente práctica)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Según la regla del 72, ¿cuántos años tarda en duplicarse un capital al 4 % anual?",
-          "opciones": [
-            "12",
-            "18",
-            "24",
-            "36"
-          ],
-          "correcta": 1,
-          "explicacion": "72 ÷ 4 = 18 años."
-        }
+        {"tipo": "texto", "md": "## Cuántas veces se suman los intereses\nLa **capitalización** es cada cuánto se suman los intereses al capital: mes, trimestre, año.\n\n→ **TIN** (tipo de interés nominal): el tipo «de cartel».\n→ **TAE** (tasa anual equivalente): lo que ganas o pagas de verdad en un año, **contando la capitalización**.\n\nEn un préstamo, la TAE incluye además los costes del préstamo."},
+        {"tipo": "huecos", "frase": "Para comparar dos productos, hay que mirar la ___, no solo el TIN.", "opciones": ["TAE", "fecha", "comisión de apertura"], "correcta": 0, "explicacion": "La TAE homogeneiza la comparación al incluir la capitalización (y, en préstamos, los costes)."},
+        {"tipo": "texto", "md": "## Un 6 % capitalizado cada mes\n→ Cada mes: 6 % ÷ 12 = 0,5 %.\n→ Tras 12 meses: 1,005¹² = 1,0617.\n→ **TAE ≈ 6,17 %**.\n\nEl TIN era 6 %, pero ganas un 6,17 % al año porque los intereses de cada mes ya generan intereses."},
+        {"tipo": "numero", "pregunta": "TIN del 6 % con intereses abonados cada mes. ¿Cuál es la TAE? (1,005¹² = 1,0617; en %, dos decimales)", "respuesta": 6.17, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,005¹² - 1 = 0,0617, es decir, 6,17 %."},
+        {"tipo": "numero", "pregunta": "TIN del 6 % con intereses abonados cada trimestre (1,015⁴ = 1,06136). ¿Cuál es la TAE? (en %, dos decimales)", "respuesta": 6.14, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,015⁴ - 1 = 0,06136, es decir, 6,14 %."},
+        {"tipo": "numero", "pregunta": "TIN del 6 % con intereses abonados cada semestre (1,03² = 1,0609). ¿Cuál es la TAE? (en %, dos decimales)", "respuesta": 6.09, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,03² - 1 = 0,0609, es decir, 6,09 %."},
+        {"tipo": "vf", "afirmacion": "Cuanto más a menudo se capitalizan los intereses, algo mayor es la TAE para el mismo TIN.", "correcta": true, "explicacion": "Anual 6 %, semestral 6,09 %, trimestral 6,14 %, mensual 6,17 %, diaria 6,18 %."},
+        {"tipo": "texto", "md": "## Comparar dos ofertas ficticias\n→ **A**: TIN del 5 % con intereses abonados cada mes. TAE: 1,05116 - 1 = **5,12 %**.\n→ **B**: 5,10 % con intereses abonados una vez al año. TAE: **5,10 %**.\n\nB parece mayor por el TIN y A rinde algo más. Las diferencias son pequeñas; la TAE es la que ordena."},
+        {"tipo": "quiz", "pregunta": "Oferta A: TIN 5 % con abono mensual (TAE 5,12 %). Oferta B: 5,10 % con abono anual (TAE 5,10 %). ¿Cuál rinde algo más?", "opciones": ["La A, por su TAE", "La B, por tener mayor TIN", "Rinden exactamente lo mismo", "No se pueden comparar"], "correcta": 0, "explicacion": "La TAE es la que permite comparar: 5,12 % frente a 5,10 %."},
+        {"tipo": "numero", "pregunta": "TIN del 12 % con abono mensual: 1,01¹² = 1,12683. ¿Cuál es la TAE? (en %, dos decimales)", "respuesta": 12.68, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,01¹² - 1 = 0,12683, es decir, 12,68 %."},
+        {"tipo": "numero", "pregunta": "1.000 € al 6 % TIN con abono mensual durante 2 años (1,005²⁴ = 1,12716). ¿Cuánto tienes? (en €, con céntimos)", "respuesta": 1127.16, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,12716 = 1.127,16 €."},
+        {"tipo": "vf", "afirmacion": "El TIN y la TAE son siempre el mismo número.", "correcta": false, "explicacion": "Solo coinciden si los intereses se abonan una vez al año y no hay otros costes."},
+        {"tipo": "texto", "md": "## También en deudas\nEn deudas, la TAE es el coste real. Un TIN del 24 % con cuotas mensuales equivale a una TAE de 26,8 %, mucho más de lo que parece. Por eso en créditos (módulo 8) se compara siempre por TAE."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["TIN", "Tipo nominal, el de cartel"], ["TAE", "Coste o rentabilidad anual real"], ["Capitalización", "Cada cuánto se suman los intereses al capital"]], "explicacion": "La TAE mezcla el tipo y la capitalización en un solo número."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo pasas de TIN mensual a TAE.", "pasos": ["Divides el TIN entre 12", "Sumas 1 a ese tipo mensual", "Elevas el resultado a 12", "Restas 1 y pasas a porcentaje"], "explicacion": "Tipo mensual, factor, potencia y resta."},
+        {"tipo": "quiz", "pregunta": "Dos productos tienen el mismo TIN pero distinta capitalización. ¿Cuál rinde más?", "opciones": ["El que capitaliza menos veces", "El que capitaliza más a menudo", "Ninguno, rinden igual", "Depende del nombre del producto"], "correcta": 1, "explicacion": "Cuanto más a menudo se suman los intereses, antes generan más intereses."}
       ]
     },
     {
       "id": "m10-l16",
-      "titulo": "Práctica: la regla del 72 frente al cálculo exacto",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "El compuesto en tu contra: las deudas",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una aproximación con límites\nEl tiempo exacto para duplicar es **ln 2 ÷ ln(1 + tipo)**. Compara:\n\n| Tipo | Regla del 72 | Exacto |\n|---|---|---|\n| 1 % | 72 años | 69,7 años |\n| 2 % | 36 años | 35,0 años |\n| 6 % | 12 años | 11,9 años |\n| 8 % | 9 años | 9,0 años |\n| 12 % | 6 años | 6,1 años |\n| 24 % | 3 años | 3,2 años |\n\n### Qué ves\n→ Entre el **6 % y el 10 %** la regla es casi perfecta.\n→ Con tipos **muy bajos o muy altos** se separa algo más del cálculo exacto.\n\n### Compruébalo\nEn la calculadora, 1.000 € al 6 % durante 12 años: **2.012,20 €**. Ha pasado de 2.000 €, así que el exacto es algo menos de 12 años."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuándo es menos precisa la regla del 72?",
-          "opciones": [
-            "Cuando el tipo está entre el 6 % y el 10 %",
-            "Cuando el capital es grande",
-            "Cuando pasan más de 5 años",
-            "Con tipos muy bajos o muy altos, como el 1 % o el 24 %"
-          ],
-          "correcta": 3,
-          "explicacion": "La regla funciona mejor en tipos medios. En los extremos, el resultado exacto se separa más (1 %: 69,7 años en vez de 72)."
-        }
+        {"tipo": "texto", "md": "## La misma bola de nieve, cuesta abajo\nEl interés compuesto no distingue entre ahorro y deuda. Si **debes**, los intereses sin pagar se suman al capital y generan más.\n\nEjemplo ficticio: debes **1.000 €** al **2 % mensual** (TAE ≈ 26,8 %) y no pagas nada:\n→ Tras 12 meses: **1.268,24 €**.\n→ Tras 36 meses: **2.039,89 €**.\n\nCon interés simple serían 1.720 €. La diferencia es el efecto compuesto."},
+        {"tipo": "numero", "pregunta": "Debes 1.000 € al 2 % mensual compuesto y no pagas durante 12 meses (1,02¹² = 1,26824). ¿Cuánto debes? (en €, con céntimos)", "respuesta": 1268.24, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,26824 = 1.268,24 €."},
+        {"tipo": "numero", "pregunta": "¿Y tras 36 meses sin pagar (1,02³⁶ = 2,03989)? (en €, con céntimos)", "respuesta": 2039.89, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 2,03989 = 2.039,89 €."},
+        {"tipo": "quiz", "pregunta": "Debes 1.000 € al 2 % mensual compuesto y no pagas durante 3 años. Debes aproximadamente...", "opciones": ["1.720 €", "1.360 €", "3.000 €", "2.040 €"], "correcta": 3, "explicacion": "1.000 x 1,02³⁶ = 2.039,89 €. Los 1.720 € serían sin sumar los intereses al capital."},
+        {"tipo": "texto", "md": "## Tres deudas, tres TAE\nDeuda de **1.000 €** sin pagar durante **3 años**:\n\n| TAE | Deuda a 3 años |\n|---|---|\n| 6 % | 1.191,02 € |\n| 12 % | 1.404,93 € |\n| 26,82 % | 2.039,89 € |\n\nLa deuda al 26,8 % genera unos 1.040 € de intereses frente a 191 € al 6 %: **más de cinco veces más**."},
+        {"tipo": "numero", "pregunta": "1.000 € al 6 % de TAE durante 3 años dan 1.191,02 €. ¿Cuántos euros son intereses? (redondea a euros)", "respuesta": 191, "tolerancia": 1, "unidad": "€", "explicacion": "1.191,02 - 1.000 = 191,02 €."},
+        {"tipo": "numero", "pregunta": "1.000 € al 12 % de TAE durante 3 años (1,12³ = 1,40493). ¿Cuánto debes? (en €, con céntimos)", "respuesta": 1404.93, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,40493 = 1.404,93 €."},
+        {"tipo": "quiz", "pregunta": "Partiendo de 1.000 €, ¿qué deuda crece menos en 3 años sin pagar?", "opciones": ["La del 6 % de TAE", "La del 12 % de TAE", "La del 26,8 % de TAE", "Todas crecen igual"], "correcta": 0, "explicacion": "A menor TAE, menos intereses: 191 € al 6 % frente a 1.040 € al 26,8 %."},
+        {"tipo": "vf", "afirmacion": "Con interés simple, una deuda crece igual que con interés compuesto.", "correcta": false, "explicacion": "En el compuesto los intereses generan más intereses. En el simple, no."},
+        {"tipo": "texto", "md": "## Deuda cara: el ahorro seguro\nSi tienes una deuda al **20 % de TAE**, cancelarla equivale a «ganar» un 20 % **sin riesgo**: te ahorras esos intereses.\n\nEjemplo: 500 € al 20 % durante 1 año son **600 €**. A 2 años, 1.000 € se convierten en 1,2² = **1.440 €**.\n\nUn orden razonable (no es consejo personalizado): colchón mínimo (módulo 4), cancelar deuda cara (módulo 8) y después ahorro a largo plazo."},
+        {"tipo": "numero", "pregunta": "Debes 1.000 € al 20 % de TAE y no pagas nada durante 2 años. ¿Cuánto debes? (en €)", "respuesta": 1440, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 x 1,2 x 1,2 = 1.440 €."},
+        {"tipo": "numero", "pregunta": "Debes 500 € al 20 % de TAE y no pagas nada durante 1 año. ¿Cuánto debes? (en €)", "respuesta": 600, "tolerancia": 0, "unidad": "€", "explicacion": "500 x 1,20 = 600 €."},
+        {"tipo": "vf", "afirmacion": "Cancelar una deuda al 20 % de TAE equivale a un ahorro de intereses del 20 % sin riesgo de mercado.", "correcta": true, "explicacion": "Cada euro cancelado deja de generar intereses al 20 %. Es un ahorro seguro, a diferencia de un rendimiento incierto."},
+        {"tipo": "huecos", "frase": "Una deuda con TAE alta se hace grande rápido porque los intereses se ___ al capital.", "opciones": ["restan", "suman", "olvidan"], "correcta": 1, "explicacion": "Esa suma es el efecto compuesto."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su idea.", "pares": [["TAE alta", "La deuda crece muy rápido"], ["Pagar más del mínimo", "Reduce el capital y los intereses futuros"], ["Deuda cara", "Se cancela antes que otras metas"]], "explicacion": "Tres ideas que van juntas: coste alto, pago activo y prioridad."},
+        {"tipo": "ordenar", "enunciado": "Ordena un orden razonable (no es consejo personalizado).", "pasos": ["Colchón mínimo de emergencia", "Cancelar deuda cara", "Ahorro a largo plazo", "Revisar costes y rendimiento real"], "explicacion": "Primero seguridad, luego quitarte la deuda más cara y después construir."},
+        {"tipo": "texto", "md": "## Si tienes 16 o 17 años\nFirmar una deuda lo hace un adulto: tú solo aprendes el cálculo. Si algún día dudas de una oferta, simula antes de firmar y pide ayuda a una persona adulta de confianza o a una OMIC."}
       ]
     },
     {
       "id": "m10-l17",
-      "titulo": "El tiempo como multiplicador",
-      "minutos": 2,
+      "titulo": "Comisiones: el compuesto que te resta",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Más años, mucho más resultado\n1.000 € al 5 % compuesto (ejemplo de cálculo):\n\n→ 10 años: **1.629 €**.\n→ 20 años: **2.653 €**.\n→ 30 años: **4.322 €**.\n→ 40 años: **7.040 €**.\n\n### Lo sorprendente\n→ En los **primeros 20 años** ganas unos 1.653 €.\n→ En los **últimos 10 años** (de los 30 a los 40) ganas unos **2.718 €**.\n\nLos últimos 10 años rinden más que los primeros 20. El tiempo no suma: **multiplica**.\n\n### Qué te llevas\nEl mejor momento para empezar es pronto, aunque sea con poco. Y no hay prisa por un resultado: hay prisa por **empezar** el hábito.\n\nEs un ejemplo con un tipo constante. No garantiza resultados futuros."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "1.000 € al 5 % durante 40 años. ¿Cuándo se ganan más euros?",
-          "opciones": [
-            "En los primeros 10 años",
-            "En los últimos 10 años",
-            "Se gana lo mismo cada década",
-            "En los primeros 5 años"
-          ],
-          "correcta": 1,
-          "explicacion": "Como los intereses se acumulan sobre un capital cada vez mayor, los últimos 10 años (unos 2.718 €) ganan más que los primeros 20 juntos (unos 1.653 €)."
-        }
+        {"tipo": "texto", "md": "## Un punto menos cada año\nUna comisión del **1 % anual** parece poco. Mira lo que hace con 1.000 € durante 30 años (ejemplo hipotético):\n→ Al **5 %** sin comisión: **4.321,94 €**.\n→ Al **4 %** (5 % menos el 1 % de comisión): **3.243,40 €**.\n\nLa comisión se lleva **1.078,54 €**, aproximadamente **una cuarta parte** del resultado."},
+        {"tipo": "numero", "pregunta": "1.000 € al 4 % durante 30 años (1,04³⁰ = 3,24340). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 3243.4, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 3,24340 = 3.243,40 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros se lleva la comisión del 1 % en ese caso? (4.321,94 € menos 3.243,40 €)", "respuesta": 1078.54, "tolerancia": 0.05, "unidad": "€", "explicacion": "4.321,94 - 3.243,40 = 1.078,54 €."},
+        {"tipo": "numero", "pregunta": "¿Qué porcentaje del resultado sin comisión es esa pérdida? (1.078,54 ÷ 4.321,94, redondea a un entero)", "respuesta": 25, "tolerancia": 1, "unidad": "%", "explicacion": "1.078,54 ÷ 4.321,94 = 0,2496, es decir, un 25 %."},
+        {"tipo": "texto", "md": "## Por qué pesa tanto\nPorque no resta una vez: resta **cada año**, y lo que resta deja de generar intereses. Un 1 % anual sobre un resultado que crece, durante 30 años, se acumula."},
+        {"tipo": "quiz", "pregunta": "¿Por qué una comisión pequeña pesa tanto a largo plazo?", "opciones": ["Porque se cobra una sola vez al principio", "Porque solo afecta a las deudas", "Porque la cobra Hacienda", "Porque se resta cada año y lo restado deja de generar intereses"], "correcta": 3, "explicacion": "Se aplica año tras año y el dinero que quita ya no genera intereses futuros."},
+        {"tipo": "vf", "afirmacion": "Una comisión anual del 1 % puede ser muy relevante a largo plazo.", "correcta": true, "explicacion": "Durante 30 años se puede llevar una cuarta parte del resultado."},
+        {"tipo": "texto", "md": "## Con aportaciones\n1.200 € al año durante 30 años:\n→ Al **5 %**: **79.726,62 €**.\n→ Al **4 %** (tras una comisión del 1 %): **67.301,93 €**.\n\nLa comisión se lleva unos **12.425 €**, y tú has aportado 36.000 €."},
+        {"tipo": "numero", "pregunta": "Con aportaciones de 1.200 € al año durante 30 años, ¿cuántos euros se lleva la comisión? (79.726,62 € menos 67.301,93 €, redondea a euros)", "respuesta": 12425, "tolerancia": 5, "unidad": "€", "explicacion": "79.726,62 - 67.301,93 = 12.424,69 €."},
+        {"tipo": "texto", "md": "## Con un 2 % pasaría esto\nSi el coste fuera del **2 %**, el 5 % bruto quedaría en un 3 %: 1.000 € a 30 años serían **2.427,26 €**. La comisión se llevaría 1.894,68 €, casi un **44 %** del resultado.\n\nPor eso, antes de comparar productos, compara **costes anuales totales**. En el módulo 15 verás cómo se llaman en fondos y ETF."},
+        {"tipo": "numero", "pregunta": "1.000 € al 3 % durante 30 años (1,03³⁰ = 2,42726). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 2427.26, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 2,42726 = 2.427,26 €."},
+        {"tipo": "numero", "pregunta": "Un coste anual del 1 % sobre 20.000 €. ¿Cuántos euros son al año?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "20.000 x 0,01 = 200 €."},
+        {"tipo": "huecos", "frase": "Antes de comparar dos productos, compara sus costes anuales ___.", "opciones": ["parciales", "totales", "ocultos"], "correcta": 1, "explicacion": "Hay que sumar todos los costes que pagas cada año."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con su efecto (ejemplos sobre 1.000 € al 5 %).", "pares": [["A 30 años", "Se lleva unos 1.079 €"], ["Cada año", "Resta y deja de generar intereses"], ["Con un 2 % de coste", "Se lleva casi el 44 % del resultado"]], "explicacion": "El efecto crece con el plazo y con el coste."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas dos productos por coste.", "pasos": ["Buscas el coste anual total de cada uno", "Calculas el rendimiento restando ese coste", "Simulas el resultado a tu plazo", "Comparas los dos resultados"], "explicacion": "Costes, rendimiento neto, simulación y comparación. Siempre con tipos hipotéticos."},
+        {"tipo": "quiz", "pregunta": "¿Qué conviene comparar antes de elegir entre dos productos de ahorro o inversión?", "opciones": ["Solo el color del logotipo", "Solo la rentabilidad pasada", "Solo el consejo de un conocido", "Los costes anuales totales y las condiciones, con fecha"], "correcta": 3, "explicacion": "El coste es lo que sí puedes comparar. La rentabilidad futura nadie la conoce y la pasada no garantiza nada."},
+        {"tipo": "vf", "afirmacion": "Cuanto más plazo, mayor es el efecto de una comisión anual.", "correcta": true, "explicacion": "Se aplica año a año y se acumula."}
       ]
     },
     {
       "id": "m10-l18",
-      "titulo": "Empezar pronto o empezar con más",
-      "minutos": 2,
+      "titulo": "Impuestos y rentabilidad neta",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 30,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos personas, el mismo tipo\nAmbas ganan un 5 % anual (ejemplo de cálculo).\n\n→ **Ana** pone **1.000 €** a los 18 y lo deja 40 años: **7.040 €**.\n→ **Bruno** espera a los 38 y pone **2.000 €**, el doble, durante 20 años: **5.307 €**.\n\nAna puso la mitad y acaba con más. La diferencia no está en la cifra, está en los **20 años de ventaja**.\n\n### No es una carrera\nSi tienes 28 y no empezaste, **no es tarde**: empezar hoy sigue siendo mejor que empezar mañana. Esta comparación sirve para decidir *cuándo*, no para sentirte mal.\n\n### Si tienes 16 o 17 años\nTu ventaja es el tiempo. No necesitas contratar nada ya: aprende, ahorra en lo que tengas disponible y, al cumplir 18 o con tu tutor, decide con calma."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Ana pone 1.000 € durante 40 años y Bruno 2.000 € durante 20, ambos al 5 %. ¿Quién acaba con más?",
-          "opciones": [
-            "Bruno, porque pone el doble",
-            "Empatan",
-            "Ana, aunque ponga la mitad",
-            "Depende solo de la entidad"
-          ],
-          "correcta": 2,
-          "explicacion": "Ana llega a unos 7.040 € y Bruno a unos 5.307 €. Los 20 años extra pesan más que duplicar el capital."
-        }
+        {"tipo": "texto", "md": "## Tres filtros\n1. **Bruta**: la que anuncia el producto.\n2. **Neta**: después de comisiones e impuestos.\n3. **Real**: después de la inflación.\n\nLa pregunta correcta no es «cuánto me dan», sino «cuánto me queda **en poder adquisitivo** después de todo»."},
+        {"tipo": "parejas", "enunciado": "Une cada rentabilidad con lo que descuenta.", "pares": [["Bruta", "Nada: es la cifra anunciada"], ["Neta", "Comisiones e impuestos"], ["Real", "Además, la inflación"]], "explicacion": "Cada filtro quita un poco: costes, impuestos y subida de precios."},
+        {"tipo": "texto", "md": "## Los impuestos sobre el ahorro\nLos intereses y las ganancias del ahorro tributan en la **base del ahorro del IRPF**. El primer tramo es del **19 %** (9,5 % estatal + 9,5 % autonómico, en territorio común) para los primeros **6.000 €**. Navarra y el País Vasco tienen escala propia; los tramos siguientes son más altos.\n\nFuente: LIRPF arts. 66 y 76 (BOE, escala vigente desde el ejercicio 2025), consultada el 9 de diciembre de 2026. Los tramos cambian: compruébalos antes de calcular. El detalle fiscal se ve en el módulo 18."},
+        {"tipo": "numero", "pregunta": "Tienes una ganancia de 1.000 € que tributa al 19 %. ¿Cuántos euros de impuesto son?", "respuesta": 190, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 x 0,19 = 190 €."},
+        {"tipo": "numero", "pregunta": "¿Cuánto te queda de esa ganancia de 1.000 € tras el 19 % de impuesto? (en €)", "respuesta": 810, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 - 190 = 810 €."},
+        {"tipo": "numero", "pregunta": "Una ganancia de 2.000 € tributa al 19 %. ¿Cuántos euros de impuesto son?", "respuesta": 380, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 x 0,19 = 380 €."},
+        {"tipo": "texto", "md": "## Del bruto al real, paso a paso\nEjemplo ficticio con **10.000 €** y un rendimiento bruto del **5 %**:\n→ Ganancia: **500 €**.\n→ Impuesto al 19 %: **95 €**.\n→ Ganancia neta: **405 €**, es decir, un **4,05 %**.\n→ Con una inflación del 4 %: 1,0405 ÷ 1,04 - 1 = **0,05 %** real aproximadamente.\n\nUn 5 % bruto puede quedarse casi en cero en términos reales."},
+        {"tipo": "numero", "pregunta": "10.000 € con un rendimiento bruto del 5 %. ¿Cuántos euros de impuesto salen al 19 %?", "respuesta": 95, "tolerancia": 0, "unidad": "€", "explicacion": "Ganancia 500 €. 500 x 0,19 = 95 €."},
+        {"tipo": "numero", "pregunta": "¿Qué rentabilidad neta tiene ese 5 % bruto tras el 19 % de impuesto? (en %, dos decimales)", "respuesta": 4.05, "tolerancia": 0.01, "unidad": "%", "explicacion": "405 ÷ 10.000 = 0,0405, es decir, 4,05 %."},
+        {"tipo": "numero", "pregunta": "Con inflación del 4 %, ¿qué rentabilidad real tiene esa neta del 4,05 %? 1,0405 ÷ 1,04 - 1 (en %, dos decimales)", "respuesta": 0.05, "tolerancia": 0.03, "unidad": "%", "explicacion": "1,0405 ÷ 1,04 = 1,00048, es decir, +0,05 %."},
+        {"tipo": "quiz", "pregunta": "Un producto da un 5 % bruto, tributa al 19 % y la inflación es del 4 %. ¿Qué ocurre con tu poder adquisitivo?", "opciones": ["Sube un 5 %", "Apenas cambia: la rentabilidad real queda casi en cero", "Baja un 4 %", "Sube un 19 %"], "correcta": 1, "explicacion": "Tras el impuesto queda un 4,05 %, y tras la inflación del 4 %, un 0,05 %."},
+        {"tipo": "vf", "afirmacion": "Rentabilidad bruta y rentabilidad neta son lo mismo.", "correcta": false, "explicacion": "La neta descuenta comisiones e impuestos."},
+        {"tipo": "huecos", "frase": "Las cifras fiscales cambian con los años: conviene consultarlas en la ___ antes de calcular.", "opciones": ["AEAT", "televisión", "web de la entidad"], "correcta": 0, "explicacion": "La Agencia Tributaria publica las escalas vigentes."},
+        {"tipo": "texto", "md": "## Cuándo se paga\nEn muchos casos el impuesto se paga cuando se **realiza** la ganancia (al vender o al cobrar), no mientras crece. Cómo se aplica a fondos y ETF lo tienes en el módulo 15, y en el 18 el detalle del IRPF.\n\nSi tienes 16 o 17 años, esto es teoría hasta que cumplas 18."},
+        {"tipo": "ordenar", "enunciado": "Ordena del bruto al real.", "pasos": ["Rentabilidad bruta anunciada", "Descuentas comisiones", "Descuentas impuestos", "Descuentas la inflación"], "explicacion": "Bruta, neta de costes, neta de impuestos y, por fin, real."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es la pregunta más útil al valorar una rentabilidad?", "opciones": ["¿Cuánto anuncian?", "¿Cuántos amigos lo tienen?", "¿Cuánto me queda en poder adquisitivo tras costes, impuestos e inflación?", "¿Qué dijo ayer un titular?"], "correcta": 2, "explicacion": "Lo que cuenta es lo que te queda, no lo que anuncian."}
       ]
     },
     {
       "id": "m10-l19",
-      "titulo": "Aportar poco cada año",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
+      "titulo": "Escenarios y rangos (nada garantizado)",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## 100 € al mes ya cuentan\nSupón que ahorras **1.200 € al año** (100 € al mes), con un 5 % anual y aportaciones a final de cada año (simplificación):\n\n| Años | Aportado | Total |\n|---|---|---|\n| 10 | 12.000 € | 15.093 € |\n| 20 | 24.000 € | 39.679 € |\n| 30 | 36.000 € | 79.727 € |\n| 40 | 48.000 € | 144.960 € |\n\n### Qué ves\nA 40 años, de los 144.960 € unos **96.960 € son intereses**: aproximadamente **dos tercios**. Tú has puesto 48.000 €.\n\n### Para recordar\nNo se trata de grandes cantidades. Se trata de **constancia y años**. Y de que el ejemplo es un cálculo, no una promesa: el resultado real depende de lo que pase con el tipo, la inflación y los costes."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con 1.200 € al año al 5 % durante 40 años, ¿qué parte del total son intereses?",
-          "opciones": [
-            "Unos dos tercios",
-            "Aproximadamente un 10 %",
-            "Aproximadamente un 25 %",
-            "Ninguna: todo lo aportas tú"
-          ],
-          "correcta": 0,
-          "explicacion": "Total 144.960 € menos 48.000 € aportados = 96.960 € de intereses, que son unos dos tercios del total."
-        }
+        {"tipo": "texto", "md": "## Un rango, no un número\nNadie sabe qué tipo habrá. Por eso se simula con tres escenarios hipotéticos: **prudente** (2 %), **medio** (4 %) y **optimista** (6 %).\n\n1.000 € durante 20 años:\n→ Al 2 %: **1.485,95 €**.\n→ Al 4 %: **2.191,12 €**.\n→ Al 6 %: **3.207,14 €**."},
+        {"tipo": "numero", "pregunta": "1.000 € al 2 % durante 20 años (1,02²⁰ = 1,48595). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 1485.95, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 1,48595 = 1.485,95 €."},
+        {"tipo": "numero", "pregunta": "1.000 € al 4 % durante 20 años (1,04²⁰ = 2,19112). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 2191.12, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 x 2,19112 = 2.191,12 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros separan el escenario optimista (3.207,14 €) del prudente (1.485,95 €)?", "respuesta": 1721, "tolerancia": 1, "unidad": "€", "explicacion": "3.207,14 - 1.485,95 = 1.721,19 €. Cuatro puntos de tipo cambian mucho el resultado a largo plazo."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "texto", "md": "## Con aportaciones\n1.200 € al año durante 20 años (aportación a final de año):\n\n| Escenario | Total |\n|---|---|\n| Prudente (2 %) | 29.156,84 € |\n| Medio (4 %) | 35.733,69 € |\n| Optimista (6 %) | 44.142,71 € |\n\nHas aportado 24.000 € en los tres casos. Lo que cambia es lo que producen."},
+        {"tipo": "numero", "pregunta": "Aportando 1.200 € al año durante 20 años al 2 %: (1,02²⁰ - 1) ÷ 0,02 = 24,2974. ¿Cuánto sale? (en €, redondea a euros)", "respuesta": 29157, "tolerancia": 2, "unidad": "€", "explicacion": "1.200 x 24,2974 = 29.156,84 €."},
+        {"tipo": "numero", "pregunta": "¿Y al 6 %? (1,06²⁰ - 1) ÷ 0,06 = 36,7856. (en €, redondea a euros)", "respuesta": 44143, "tolerancia": 2, "unidad": "€", "explicacion": "1.200 x 36,7856 = 44.142,71 €."},
+        {"tipo": "quiz", "pregunta": "¿Con qué escenario conviene planificar un objetivo?", "opciones": ["Con el optimista, para llegar antes", "Con el que te dé el resultado que quieres", "Con el tipo que prometa un producto", "Con el prudente, y mirar los otros dos como rango"], "correcta": 3, "explicacion": "Planificar con el prudente deja margen. Si luego sale mejor, bien; si no, no te quedas corto."},
+        {"tipo": "texto", "md": "## En plazos cortos manda la aportación\nObjetivo: **2.000 €** en **3 años**, aportando al final de cada año.\n→ Con un 2 % hipotético: **653,51 €** al año.\n→ Con un 4 % hipotético: **640,70 €** al año.\n\nEl tipo cambia poco la aportación necesaria. En plazos cortos, lo que más pesa es **cuánto apartas**."},
+        {"tipo": "numero", "pregunta": "Para tener 2.000 € en 3 años al 2 %, aportando al final de cada año, ¿cuánto hay que aportar al año? Factor: (1,02³ - 1) ÷ 0,02 = 3,0604. (en €, con céntimos)", "respuesta": 653.51, "tolerancia": 0.05, "unidad": "€", "explicacion": "2.000 ÷ 3,0604 = 653,51 €."},
+        {"tipo": "vf", "afirmacion": "Si el resultado no te gusta, lo correcto es subir el tipo hasta que salga el número que quieres.", "correcta": false, "explicacion": "Eso es hacerse trampas. Si no llegas, cambia el plazo o la aportación, no el tipo."},
+        {"tipo": "huecos", "frase": "Si tu objetivo no sale con el escenario prudente, ajusta el plazo o la ___, no el tipo.", "opciones": ["aportación", "inflación", "fecha del banco"], "correcta": 0, "explicacion": "Lo que controlas es cuánto apartas y durante cuánto tiempo."},
+        {"tipo": "parejas", "enunciado": "Une cada escenario con el tipo hipotético que usamos.", "pares": [["Prudente", "2 %"], ["Medio", "4 %"], ["Optimista", "6 %"]], "explicacion": "Son tres supuestos, no tres predicciones."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo haces tus tres escenarios.", "pasos": ["Fijas un objetivo con fecha", "Eliges una aportación realista", "Simulas con 2 %, 4 % y 6 %", "Planificas con el prudente"], "explicacion": "Primero objetivo y aportación; después el rango; al final, la decisión con margen."},
+        {"tipo": "texto", "md": "## Sin trampas\nEl tipo es una **hipótesis**. No elijas el que te dé el resultado que buscas. Si tienes 16 o 17 años, usa metas de hoy (un móvil, un curso, un viaje); si algún producto entra en juego, será cuando cumplas 18.\n\nNo es un plan de inversión ni una recomendación: es un ejercicio de cálculo."},
+        {"tipo": "reto", "enunciado": "Haz tus tres escenarios.", "accion": "Con una cantidad que tú elijas y un plazo de 20 años, calcula en la calculadora los resultados al 2 %, al 4 % y al 6 % y anota la diferencia entre el mejor y el peor. Marca con un círculo el escenario con el que planificarías."},
+        {"tipo": "quiz", "pregunta": "Un objetivo corto (3 años) apenas cambia de aportación entre el 2 % y el 4 %. ¿Qué lección sacas?", "opciones": ["Que el tipo no importa nunca", "Que en plazos cortos pesa más cuánto apartas que el tipo", "Que el 4 % está garantizado", "Que hay que aportar menos"], "correcta": 1, "explicacion": "A plazo corto hay poco tiempo para que el compuesto trabaje: manda la aportación."}
       ]
     },
     {
       "id": "m10-l20",
-      "titulo": "Práctica: tres escenarios con la calculadora",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 45,
+      "titulo": "Empezar a los 18 o a los 28",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un mismo capital, tres tipos\nCapital: **1.000 €** durante **20 años**.\n\n| Tipo | Resultado |\n|---|---|\n| 3 % | 1.806,11 € |\n| 5 % | 2.653,30 € |\n| 7 % | 3.869,68 € |\n\n### Tu parte\n1. Introduce cada caso en la calculadora y comprueba los tres resultados.\n2. Calcula la diferencia entre el 7 % y el 3 %: **2.063,57 €**.\n3. Cambia los años a 10 y a 30 y observa cómo se separan.\n\n### Qué aprendes\nUn par de puntos de tipo cambian mucho el resultado **a largo plazo**. Por eso importan las comisiones (siguiente lección) y por eso debes simular con un **rango**, no con un único número."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "1.000 € durante 20 años. ¿Cuánto más da un 7 % que un 3 %?",
-          "opciones": [
-            "Unos 400 € más",
-            "Unos 1.000 € más",
-            "Unos 1.500 € más",
-            "Unos 2.060 € más"
-          ],
-          "correcta": 3,
-          "explicacion": "3.869,68 − 1.806,11 = 2.063,57 €. Cuatro puntos de diferencia anual se convierten en más del doble del capital inicial."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tus tres escenarios.",
-          "accion": "Con una cantidad que tú elijas y un plazo de 20 años, calcula con la calculadora los resultados al 3 %, al 5 % y al 7 % y anota la diferencia entre el mejor y el peor."
-        }
+        {"tipo": "texto", "md": "## Dos amigos, diez años de diferencia\nAmbos aportan **1.200 € al año** (a final de año) con un **5 %** hipotético, hasta los 58.\n→ **Claudia** empieza a los 18: 40 años, 48.000 € aportados, **144.960 €**.\n→ **Marcos** empieza a los 28: 30 años, 36.000 € aportados, **79.727 €**.\n\nEs un cálculo, no una promesa."},
+        {"tipo": "numero", "pregunta": "Claudia aporta 1.200 € al año durante 40 años al 5 %. ¿Cuánto tiene? (en €, redondea a euros)", "respuesta": 144960, "tolerancia": 2, "unidad": "€", "explicacion": "1.200 x 120,7998 = 144.959,73 €."},
+        {"tipo": "numero", "pregunta": "Marcos aporta 1.200 € al año durante 30 años al 5 %. ¿Cuánto tiene? (en €, redondea a euros)", "respuesta": 79727, "tolerancia": 2, "unidad": "€", "explicacion": "1.200 x 66,4388 = 79.726,62 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros más tiene Claudia que Marcos? (144.960 € menos 79.727 €)", "respuesta": 65233, "tolerancia": 3, "unidad": "€", "explicacion": "144.959,73 - 79.726,62 = 65.233,11 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros más ha aportado Claudia que Marcos? (48.000 € menos 36.000 €)", "respuesta": 12000, "tolerancia": 0, "unidad": "€", "explicacion": "10 años más x 1.200 € = 12.000 € extra, que generan 65.233 € de diferencia."},
+        {"tipo": "texto", "md": "## Cuánto debería aportar Marcos para igualar\nPara llegar a 144.960 € en 30 años al 5 %, Marcos tendría que aportar 144.960 ÷ 66,4388 = unos **2.182 € al año** (unos 182 € al mes), casi **el doble** que Claudia.\n\nEmpezar diez años antes es, en la práctica, aportar la mitad."},
+        {"tipo": "numero", "pregunta": "Marcos necesita aportar unos 2.182 € al año frente a 1.200 € de Claudia. ¿Cuántas veces más es? (un decimal)", "respuesta": 1.82, "tolerancia": 0.01, "unidad": "veces", "explicacion": "2.182 ÷ 1.200 = 1,82: casi el doble."},
+        {"tipo": "quiz", "pregunta": "¿Qué enseña la comparación de Claudia y Marcos?", "opciones": ["Que empezar tarde no tiene remedio", "Que solo funciona con mucho dinero", "Que diez años de ventaja pesan mucho, pero siempre es mejor empezar hoy que mañana", "Que el resultado está garantizado"], "correcta": 2, "explicacion": "El tiempo pesa mucho, y la mejor decisión sigue siendo empezar cuanto antes, sin sentirte mal por no haberlo hecho."},
+        {"tipo": "vf", "afirmacion": "Marcos, empezando a los 28, no puede llegar al resultado de Claudia aunque aporte más.", "correcta": false, "explicacion": "Sí puede, aportando más al año: unos 2.182 € frente a 1.200 €."},
+        {"tipo": "texto", "md": "## Si tienes 28 y no empezaste\nNo es tarde. El mensaje no es «ya perdiste», es «empezar hoy cuesta menos que hacerlo dentro de un año». Y si tienes menos de 28, tienes aún más tiempo de ventaja."},
+        {"tipo": "huecos", "frase": "Empezar diez años antes equivale, en el ejemplo, a aportar casi la ___ cada año.", "opciones": ["mitad", "misma cantidad", "tercera parte más"], "correcta": 0, "explicacion": "Marcos necesitaría casi el doble que Claudia para igualarla."},
+        {"tipo": "parejas", "enunciado": "Une cada persona con su caso.", "pares": [["Claudia", "Empieza a los 18, 40 años de aportaciones"], ["Marcos", "Empieza a los 28, 30 años de aportaciones"], ["Diferencia", "65.233 € a favor de quien empezó antes"]], "explicacion": "Mismo tipo, misma aportación anual; solo cambia el plazo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas dos edades de inicio.", "pasos": ["Fijas la aportación anual y el tipo hipotético", "Calculas el resultado de cada plazo", "Restas para ver la diferencia", "Calculas cuánto debería aportar el que empieza tarde"], "explicacion": "Datos, resultados, diferencia y aportación necesaria."},
+        {"tipo": "texto", "md": "## Menores de 18\nSi tienes 16 o 17 años, no contrates nada ahora. Usa la calculadora, ahorra de tu paga y decide con calma cuando cumplas 18. Lo que aprendes hoy es la ventaja."},
+        {"tipo": "quiz", "pregunta": "A los 16 o 17 años, ¿qué puedes hacer con lo que aprendes del interés compuesto?", "opciones": ["Simular, ahorrar de tu paga y decidir cuando cumplas 18", "Abrir un broker a tu nombre", "Pedir un préstamo para invertir", "Esperar sin aprender hasta los 30"], "correcta": 0, "explicacion": "Aprender y simular no necesita productos. Contratar, cuando cumplas 18."},
+        {"tipo": "vf", "afirmacion": "El ejemplo de Claudia y Marcos usa un 5 % hipotético que no está garantizado.", "correcta": true, "explicacion": "Es un supuesto de cálculo; el resultado real dependería de muchos factores."}
       ]
     },
     {
       "id": "m10-l21",
-      "titulo": "Comisiones: el 1 % que no se ve",
-      "minutos": 2,
+      "titulo": "Deflación e hiperinflación: ejemplos históricos",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 24,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un punto menos cada año\nUna comisión del **1 % anual** parece poco. Mira lo que hace con 1.000 € durante 30 años:\n\n→ Al **5 %** sin comisión: **4.322 €**.\n→ Al **4 %** (5 % menos 1 % de comisión): **3.243 €**.\n\nLa comisión se lleva unos **1.079 €**, aproximadamente **una cuarta parte** del resultado final.\n\n### Por qué pesa tanto\nPorque no resta una vez: resta **cada año**, y lo que resta ya no genera intereses.\n\n### Qué mirar\nEn productos de ahorro y de inversión busca siempre los **costes anuales totales** y compáralos. En el módulo 11 verás cómo se llama en fondos y ETF (el TER).\n\nEs un ejemplo de cálculo. No garantiza resultados futuros ni recomienda ningún producto."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "1.000 € a 30 años: 5 % bruto frente a 4 % tras una comisión del 1 %. La comisión se lleva aproximadamente...",
-          "opciones": [
-            "Una cuarta parte del resultado final (unos 1.079 €)",
-            "Un 1 % del resultado final",
-            "Unos 30 € en total",
-            "Nada, porque solo es un 1 %"
-          ],
-          "correcta": 0,
-          "explicacion": "4.321,94 € − 3.243,40 € = 1.078,54 €, cerca del 25 % del resultado. Cada año la comisión también quita los intereses futuros de ese dinero."
-        }
+        {"tipo": "texto", "md": "## Los dos extremos\n→ **Deflación**: los precios bajan de forma generalizada y sostenida.\n→ **Hiperinflación**: los precios suben a un ritmo descontrolado. Los economistas suelen llamarla así cuando la subida pasa del **50 % al mes** (convención de Philip Cagan, 1956).\n\nSon dos extremos del mismo problema: perder la referencia del valor del dinero."},
+        {"tipo": "vf", "afirmacion": "Una deflación es una subida de precios más lenta de lo habitual.", "correcta": false, "explicacion": "Eso es desinflación. La deflación es una bajada generalizada de los precios."},
+        {"tipo": "texto", "md": "## La deflación, por qué preocupa\nSi esperas que mañana todo sea más barato, **aplazas compras**. Si todos lo hacen, las empresas venden menos. Además, las **deudas pesan más**: cobras lo mismo, pero lo que debes equivale a más bienes.\n\nEjemplo ficticio: los precios bajan un 2 % en un año. Una deuda de 1.000 € equivale ahora, en poder adquisitivo de antes, a 1.000 ÷ 0,98 = **1.020,41 €**."},
+        {"tipo": "numero", "pregunta": "Los precios bajan un 5 % en un año. Un producto de 100 € pasa a costar... (en €)", "respuesta": 95, "tolerancia": 0, "unidad": "€", "explicacion": "100 x 0,95 = 95 €."},
+        {"tipo": "numero", "pregunta": "Con una deflación del 2 %, una deuda fija de 1.000 € equivale a ¿cuántos euros de antes? (1.000 ÷ 0,98, con céntimos)", "respuesta": 1020.41, "tolerancia": 0.05, "unidad": "€", "explicacion": "1.000 ÷ 0,98 = 1.020,41 €. La deuda pesa más sin que cambie su cifra."},
+        {"tipo": "quiz", "pregunta": "¿Por qué suele preocupar una deflación persistente?", "opciones": ["Porque aumenta el sueldo de todos", "Porque se aplazan compras, las empresas venden menos y las deudas pesan más", "Porque elimina los impuestos", "Porque todos los precios suben a la vez"], "correcta": 1, "explicacion": "Se frena el consumo y se encarece la deuda en términos reales."},
+        {"tipo": "texto", "md": "## Ejemplos históricos\n→ **Japón**: durante décadas, desde los años noventa, vivió precios casi planos o con ligeras bajadas, un caso muy estudiado de deflación persistente.\n→ **Alemania, 1923**: en la hiperinflación de Weimar, los precios llegaron a subir tan deprisa que se duplicaban en cuestión de días.\n\nSon relatos históricos generales, sin cifras exactas: sirven para entender los riesgos, no para predecir nada."},
+        {"tipo": "parejas", "enunciado": "Une cada caso con su fenómeno.", "pares": [["Precios casi planos durante décadas", "Deflación o inflación muy baja (Japón)"], ["Precios que se duplican en días", "Hiperinflación (Alemania, 1923)"], ["Precios que suben más despacio", "Desinflación"]], "explicacion": "Cada fenómeno tiene su propio ritmo y sus propios riesgos."},
+        {"tipo": "texto", "md": "## Qué pasa con una subida del 50 % al mes\nUn producto de 100 € sube un 50 % cada mes:\n→ Mes 1: 150 €.\n→ Mes 2: 225 €.\n→ Mes 3: 337,50 €.\n→ Tras 12 meses: 1,5¹² = **129,7** veces el precio inicial.\n\nA esa velocidad el dinero casi no sirve para guardar valor, ni de un día para otro."},
+        {"tipo": "numero", "pregunta": "Un precio de 100 € sube un 50 % al mes. ¿Cuánto cuesta tras 2 meses? (en €)", "respuesta": 225, "tolerancia": 0, "unidad": "€", "explicacion": "100 x 1,5 x 1,5 = 225 €."},
+        {"tipo": "numero", "pregunta": "¿Y tras 3 meses? (en €)", "respuesta": 337.5, "tolerancia": 0.1, "unidad": "€", "explicacion": "100 x 1,5³ = 337,50 €."},
+        {"tipo": "numero", "pregunta": "Con una subida del 50 % al mes, ¿por cuánto se multiplican los precios en un año? (1,5¹²; un decimal)", "respuesta": 129.7, "tolerancia": 0.2, "unidad": "veces", "explicacion": "1,5¹² = 129,7 veces."},
+        {"tipo": "vf", "afirmacion": "Con una inflación del 2 % anual hablamos de hiperinflación.", "correcta": false, "explicacion": "La hiperinflación se define por subidas de más del 50 % al mes. El 2 % anual es lo que el BCE considera normal."},
+        {"tipo": "huecos", "frase": "El BCE busca una inflación del 2 % porque tanto una muy alta como una cercana a la ___ resultan perjudiciales.", "opciones": ["deflación", "subyacente", "recesión"], "correcta": 0, "explicacion": "Su objetivo es simétrico: ni demasiado por encima ni demasiado por debajo (BCE, 30-06-2025)."},
+        {"tipo": "ordenar", "enunciado": "Ordena la espiral de una deflación.", "pasos": ["Los precios bajan", "La gente aplaza compras esperando más rebajas", "Las empresas venden menos y recortan", "La economía se frena y los precios bajan aún más"], "explicacion": "Es una espiral: la expectativa de bajadas alimenta más bajadas."},
+        {"tipo": "quiz", "pregunta": "En deflación, tu dinero guardado en efectivo...", "opciones": ["Compra cada vez menos", "Compra cada vez más, pero el problema es otro: se frena la economía y las deudas pesan más", "Se duplica cada año", "No cambia nunca"], "correcta": 1, "explicacion": "Compra más, pero la deflación persistente tiene otros costes. Por eso no es «buena noticia» sin matices."}
       ]
     },
     {
       "id": "m10-l22",
-      "titulo": "Impuestos, inflación y ganancia real",
-      "minutos": 2,
+      "titulo": "Proteger el valor: criterios generales",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 20,
+      "xp": 34,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres filtros entre lo que te prometen y lo que te queda\n1. **Rentabilidad bruta**: la que anuncia el producto.\n2. **Después de comisiones e impuestos**: la neta.\n3. **Después de inflación**: la real.\n\n### Ejemplo (supuestos)\nUn 5 % bruto con inflación del 2,7 %:\n→ Real antes de impuestos: 1,05 ÷ 1,027 − 1 = **2,2 %** aproximadamente.\n\nSi además pagas impuestos y comisiones, el resultado real baja más.\n\n### Los impuestos\nLos intereses y las ganancias de ahorro tributan en el IRPF (módulos 7 y 11). Los tramos cambian con los años: consúltalos siempre en la AEAT antes de calcular.\n\n### La pregunta correcta\nNo «¿cuánto me dan?», sino «¿cuánto me queda **en poder adquisitivo** después de todo?»."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Un producto da un 5 % y la inflación es del 2,7 %. Antes de impuestos, la ganancia real es aproximadamente...",
-          "opciones": [
-            "7,7 %",
-            "5 %",
-            "2,7 %",
-            "2,2 %"
-          ],
-          "correcta": 3,
-          "explicacion": "1,05 ÷ 1,027 − 1 ≈ 2,2 %. Esa es la ganancia en poder adquisitivo, antes de impuestos y comisiones."
-        }
+        {"tipo": "texto", "md": "## Criterios, no productos\nNo hay un activo que gane siempre a la inflación. Lo que sí puedes hacer es usar **criterios** para decidir:\n→ **Plazo**: cuándo necesitas el dinero.\n→ **Liquidez**: lo rápido que puedes disponer de él.\n→ **Coste**: lo que pagas cada año.\n→ **Rentabilidad real**: lo que queda tras la inflación.\n→ **Diversificación**: no depender de una sola cosa.\n→ **Deuda cara**: cancelarla suele rendir más que casi cualquier ahorro."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estas afirmaciones es correcta?", "opciones": ["Existe un activo que siempre gana a la inflación", "Ninguna opción gana siempre a la inflación: se decide con criterios y con margen", "Basta con elegir lo que está de moda", "Si pierde frente a la inflación, es un error siempre"], "correcta": 1, "explicacion": "Nada garantiza ganarle siempre a la inflación. Cada opción tiene ventajas, costes y riesgos."},
+        {"tipo": "vf", "afirmacion": "El dinero que necesitarás dentro de pocos meses debe priorizar liquidez y seguridad.", "correcta": true, "explicacion": "A plazo corto no hay tiempo para recuperar una pérdida."},
+        {"tipo": "huecos", "frase": "El plazo en el que necesitas el dinero se llama también ___ temporal.", "opciones": ["rendimiento", "horizonte", "impuesto"], "correcta": 1, "explicacion": "El horizonte temporal condiciona cuánto riesgo puedes asumir."},
+        {"tipo": "texto", "md": "## Un ejemplo de colchón\nCaso ficticio: gastas **900 €** al mes y quieres un colchón de **3 meses**: 900 x 3 = **2.700 €**. Ese dinero va en algo disponible y sin riesgo de mercado. Pierde algo frente a la inflación, y es lo que cuesta la tranquilidad.\n\nLo demás se estudia por plazos. Cuanto más lejos, más margen para asumir riesgo, **cuando cumplas 18** y tras leer los módulos 11, 15 y 16."},
+        {"tipo": "numero", "pregunta": "Gastas 900 € al mes y quieres un colchón de 3 meses. ¿Cuánto es? (en €)", "respuesta": 2700, "tolerancia": 0, "unidad": "€", "explicacion": "900 x 3 = 2.700 €."},
+        {"tipo": "numero", "pregunta": "Un coste anual del 1,5 % sobre 10.000 €. ¿Cuántos euros son al año?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "10.000 x 0,015 = 150 €."},
+        {"tipo": "numero", "pregunta": "Algo rinde un 3 % y la inflación es del 4 %. ¿Rentabilidad real aproximada? (en %, con signo)", "respuesta": -1, "tolerancia": 0, "unidad": "%", "explicacion": "3 - 4 = -1 %."},
+        {"tipo": "parejas", "enunciado": "Une cada criterio con su significado.", "pares": [["Liquidez", "Poder disponer del dinero rápido"], ["Horizonte", "Cuándo vas a necesitar el dinero"], ["Coste", "Lo que pagas cada año"], ["Diversificación", "No depender de una sola cosa"]], "explicacion": "Cuatro preguntas que sirven para cualquier decisión."},
+        {"tipo": "texto", "md": "## Ningún activo es infalible\nAlgunas opciones han superado a la inflación en ciertos periodos y otras no; nada lo garantiza para el futuro. Por eso se mira el conjunto (módulo 16): qué parte protege, qué parte busca crecer y cuánto tiempo hay."},
+        {"tipo": "ordenar", "enunciado": "Ordena un orden razonable de prioridades (no es consejo personalizado).", "pasos": ["Un colchón mínimo de emergencia", "Cancelar deuda cara", "Ahorro a largo plazo con criterio", "Revisar costes y rentabilidad real cada año"], "explicacion": "Seguridad primero, después quitar lo que más cuesta, y por último construir."},
+        {"tipo": "numero", "pregunta": "Un producto da un 5 % bruto y cobra un 1,5 % de coste anual. ¿Qué rendimiento queda tras el coste, aproximadamente? (en %)", "respuesta": 3.5, "tolerancia": 0, "unidad": "%", "explicacion": "5 - 1,5 = 3,5 % aproximado."},
+        {"tipo": "texto", "md": "## Dónde informarte\nPara datos y normas, usa fuentes oficiales: **INE** (IPC), **Banco de España** y **BCE** (tipos y política monetaria), **AEAT** (impuestos) y **CNMV** (productos de inversión). Y recuerda: este curso es educación, no una recomendación personalizada."},
+        {"tipo": "quiz", "pregunta": "Tienes una deuda al 20 % de TAE y 500 € extra, con el colchón hecho. ¿A qué equivale cancelar parte de la deuda?", "opciones": ["A ganar un 0 %", "A ganar un 5 % con riesgo", "A ahorrarte un 20 % de intereses sin riesgo de mercado", "A depender de lo que haga la bolsa"], "correcta": 2, "explicacion": "Cada euro que cancelas deja de generar intereses al 20 %. Es un ahorro seguro, a diferencia de cualquier rendimiento incierto."},
+        {"tipo": "vf", "afirmacion": "Para datos de inflación, lo más fiable es usar un titular de redes sociales.", "correcta": false, "explicacion": "Usa el INE: publica el IPC con su metodología y fecha."},
+        {"tipo": "quiz", "pregunta": "Antes de contratar cualquier producto, ¿qué conviene hacer?", "opciones": ["Decidir rápido para no perder la oportunidad", "Comparar costes y condiciones con calma y por escrito", "Fiarse del que más promete", "Copiar lo que haga un conocido"], "correcta": 1, "explicacion": "La prisa y las promesas son señales de alarma (módulo 5). Compara con calma y entiende lo que firmas."}
       ]
     },
     {
       "id": "m10-l23",
-      "titulo": "El interés compuesto en contra: las deudas",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 24,
+      "titulo": "Caso: 100 € al mes durante 40 años",
+      "minutos": 9,
+      "tipo": "caso",
+      "xp": 44,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La misma bola de nieve, cuesta abajo\nEl interés compuesto no distingue entre ahorro y deuda. Si **debes**, los intereses sin pagar se suman al capital y generan más intereses.\n\n### Ejemplo\nDebes **1.000 €** al **2 % mensual** (TAE ≈ 26,8 %) y no pagas nada:\n→ Tras 12 meses: **1.268 €**.\n→ Tras 36 meses: **2.040 €**.\n\nCon interés simple serían 1.720 €. La diferencia es el efecto compuesto.\n\n### La conexión con el módulo 8\nAhí viste que una tarjeta revolving o un microcrédito tienen TAE muy altas. Ahora sabes **por qué** una deuda pequeña se hace grande: no es magia, es matemática.\n\n### Lo que puedes hacer\n→ Pagar siempre más que el mínimo.\n→ Cancelar la deuda cara pronto.\n→ Comparar por **TAE**, no por cuota."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Debes 1.000 € al 2 % mensual compuesto y no pagas nada durante 3 años. Debes aproximadamente...",
-          "opciones": [
-            "1.720 €",
-            "1.360 €",
-            "2.040 €",
-            "3.000 €"
-          ],
-          "correcta": 2,
-          "explicacion": "1.000 × 1,02 elevado a 36 = 2.039,89 €. Los 1.720 € serían si los intereses no se sumaran al capital."
-        }
+        {"tipo": "texto", "md": "## El caso\nSara, ficticia, decide **simular** qué pasaría si, a partir de los 18, apartara **100 € al mes** durante **40 años**. Para calcular a mano lo simplifica: 1.200 € al año, aportados a final de año.\n\nAportado en total: 100 x 12 x 40 = **48.000 €**. Es una simulación; no contrata nada."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros aporta Sara en total en los 40 años? (en €)", "respuesta": 48000, "tolerancia": 0, "unidad": "€", "explicacion": "100 x 12 x 40 = 48.000 €."},
+        {"tipo": "texto", "md": "## Tres escenarios\n→ **0 %**: 48.000 €.\n→ **3 %** hipotético: **90.481,51 €**.\n→ **5 %** hipotético: **144.959,73 €**.\n\nEn el escenario del 5 %, 96.960 € son intereses: unos dos tercios."},
+        {"tipo": "numero", "pregunta": "Con un 5 % hipotético el total es 144.960 €. ¿Cuántos euros son intereses? (en €, redondea a euros)", "respuesta": 96960, "tolerancia": 2, "unidad": "€", "explicacion": "144.960 - 48.000 = 96.960 €."},
+        {"tipo": "numero", "pregunta": "Con un 3 % hipotético: (1,03⁴⁰ - 1) ÷ 0,03 = 75,4013. ¿Cuánto sale con aportaciones de 1.200 € al año? (en €, redondea a euros)", "respuesta": 90482, "tolerancia": 3, "unidad": "€", "explicacion": "1.200 x 75,4013 = 90.481,51 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué enseña la diferencia entre el 3 % (90.482 €) y el 5 % (144.960 €) con el mismo esfuerzo?", "opciones": ["Que el 5 % está garantizado", "Que dos puntos de tipo cambian mucho el resultado a 40 años, y por eso se simula un rango", "Que solo importa el tipo", "Que el 3 % es un error"], "correcta": 1, "explicacion": "A largo plazo, pequeñas diferencias de tipo se amplifican. Por eso se trabaja con rangos y se planifica con el prudente."},
+        {"tipo": "texto", "md": "## Descontando la inflación\nSupón una inflación constante del **2 %** durante esos 40 años: los precios se multiplican por 1,02⁴⁰ = **2,208**. Los 144.960 € del escenario del 5 % equivalen a 144.960 ÷ 2,208 = unos **65.651 €** de hoy.\n\nSigue siendo más que los 48.000 € aportados, pero **mucho menos** de lo que dice la cifra nominal."},
+        {"tipo": "numero", "pregunta": "144.960 € con precios multiplicados por 2,208. ¿Cuántos euros de hoy equivalen? (redondea a euros)", "respuesta": 65651, "tolerancia": 20, "unidad": "€", "explicacion": "144.960 ÷ 2,208 = unos 65.650 €; el valor exacto, con más decimales, es 65.651 €."},
+        {"tipo": "vf", "afirmacion": "La cifra nominal de 144.960 € compra, dentro de 40 años, lo mismo que 144.960 € de hoy.", "correcta": false, "explicacion": "Con inflación, compra bastante menos: unos 65.651 € de hoy en este supuesto."},
+        {"tipo": "texto", "md": "## Y si hay una comisión del 1 %\nCon un 5 % bruto y una comisión del 1 % (queda un 4 %), 1.200 € al año durante 40 años dan **114.030,62 €**. La comisión se lleva **30.929,11 €**.\n\nNinguna de estas cifras es una promesa. Sirven para entender el efecto de tiempo, tipo, inflación y costes."},
+        {"tipo": "numero", "pregunta": "Con un 4 % durante 40 años: (1,04⁴⁰ - 1) ÷ 0,04 = 95,0255. ¿Cuánto sale con 1.200 € al año? (en €, redondea a euros)", "respuesta": 114031, "tolerancia": 3, "unidad": "€", "explicacion": "1.200 x 95,0255 = 114.030,62 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros se lleva la comisión del 1 %? (144.960 € menos 114.031 €)", "respuesta": 30929, "tolerancia": 5, "unidad": "€", "explicacion": "144.959,73 - 114.030,62 = 30.929,11 €."},
+        {"tipo": "numero", "pregunta": "En el escenario del 5 % (144.960 €), ¿qué % del total son intereses? (96.960 € entre 144.960 €, redondea a un entero)", "respuesta": 67, "tolerancia": 1, "unidad": "%", "explicacion": "96.960 ÷ 144.960 = 0,669, unos dos tercios."},
+        {"tipo": "vf", "afirmacion": "Con un 0 % de tipo, Sara solo recuperaría lo que ha aportado: 48.000 €.", "correcta": true, "explicacion": "Sin intereses no hay bola de nieve: el resultado es la suma de las aportaciones."},
+        {"tipo": "huecos", "frase": "Para planificar, lo prudente es calcular con el escenario ___ y mirar los demás como rango.", "opciones": ["prudente", "optimista", "más alto"], "correcta": 0, "explicacion": "Así te dejas margen frente a la incertidumbre."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto del caso con su efecto.", "pares": [["Tiempo (40 años)", "Los intereses suponen unos dos tercios en el 5 %"], ["Inflación del 2 %", "Los precios se multiplican por 2,2"], ["Comisión del 1 %", "Quita unos 31.000 € de 145.000 €"]], "explicacion": "Tiempo a favor, inflación y comisión en contra."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo analizas este caso.", "pasos": ["Calculas el total aportado", "Simulas varios tipos hipotéticos", "Descuentas la inflación para ver el valor real", "Compruebas el efecto de las comisiones"], "explicacion": "Aportación, escenarios, inflación y costes."},
+        {"tipo": "reto", "enunciado": "Rehaz el caso de Sara con tus números.", "accion": "Elige una aportación mensual que te parezca realista y un plazo, y simula con 0 %, 3 % y 5 % en la calculadora. Después divide el resultado entre 1,02 elevado a tus años para ver su valor real. Si tienes menos de 18 años, es una simulación: contratar, cuando cumplas 18."}
       ]
     },
     {
       "id": "m10-l24",
-      "titulo": "Práctica: cuánto crece una deuda sin pagar",
-      "minutos": 3,
-      "tipo": "practica",
-      "xp": 35,
+      "titulo": "Caso: la inflación en tu alquiler",
+      "minutos": 9,
+      "tipo": "caso",
+      "xp": 44,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres deudas, tres tipos\nDeuda inicial: **1.000 €**, sin pagar durante **3 años**.\n\n| TAE | Deuda a 3 años |\n|---|---|\n| 6 % | 1.191,02 € |\n| 12 % | 1.404,93 € |\n| 26,8 % | 2.039,89 € |\n\n### Tu parte\nComprueba los tres resultados en la calculadora. Después cambia a 5 años y observa cómo la del 26,8 % se dispara.\n\n### Qué concluyes\nLa TAE manda. Una deuda a 26,8 % cuesta **más de cinco veces más intereses** que una al 6 % (1.040 € frente a 191 €).\n\nSi alguna vez dudas de una oferta, simula antes de firmar. Y si eres menor de edad, recuerda que firmar una deuda lo hace un adulto: tú solo aprendes."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Partiendo de 1.000 €, ¿qué deuda crece menos en 3 años sin pagar?",
-          "opciones": [
-            "La del 26,8 % de TAE",
-            "La del 6 % de TAE",
-            "La del 12 % de TAE",
-            "Todas crecen igual"
-          ],
-          "correcta": 1,
-          "explicacion": "La TAE más baja genera menos intereses: 191 € de intereses al 6 % frente a 1.040 € al 26,8 %."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Simula una deuda que conozcas.",
-          "accion": "Elige una oferta real que hayas visto (tarjeta o compra a plazos), saca su TAE y calcula con la calculadora cuánto sería la deuda a 3 años si no la pagaras."
-        }
+        {"tipo": "texto", "md": "## El caso\nLeo, ficticio, paga **600 €** al mes de alquiler y cobra **1.400 €**. Su contrato incluye (supuesto) una actualización anual del **3 %**, y su sueldo sube un **2 %** al año.\n\nNo es un caso real ni explica las reglas de actualización de alquileres: eso se ve en el módulo 9 y en tu propio contrato."},
+        {"tipo": "numero", "pregunta": "Leo paga 600 € y el alquiler sube un 3 %. ¿Cuánto paga el segundo año? (en €)", "respuesta": 618, "tolerancia": 0, "unidad": "€", "explicacion": "600 x 1,03 = 618 €."},
+        {"tipo": "numero", "pregunta": "¿Cuánto paga el tercer año? (618 x 1,03, en €, con céntimos)", "respuesta": 636.54, "tolerancia": 0.01, "unidad": "€", "explicacion": "618 x 1,03 = 636,54 €."},
+        {"tipo": "texto", "md": "## El alquiler año a año\n→ Año 1: **600,00 €**.\n→ Año 2: **618,00 €**.\n→ Año 3: **636,54 €**.\n→ Año 4: **655,64 €**.\n→ Año 5: **675,31 €**.\n\nEn cinco años paga **75,31 €** más al mes, es decir, unos **904 €** más al año."},
+        {"tipo": "numero", "pregunta": "¿Cuánto paga el cuarto año? (636,54 x 1,03, en €, con céntimos)", "respuesta": 655.64, "tolerancia": 0.01, "unidad": "€", "explicacion": "636,54 x 1,03 = 655,64 €."},
+        {"tipo": "vf", "afirmacion": "La cláusula del 3 % del caso es real y se aplica a todos los alquileres.", "correcta": false, "explicacion": "Es un supuesto ficticio. Cada contrato y cada normativa vigente fijan su actualización; consúltalos."},
+        {"tipo": "numero", "pregunta": "En el año 5, el alquiler es 600 x 1,03⁴ = 675,31 €. ¿Cuántos euros más al año paga que en el año 1? (redondea a euros)", "respuesta": 904, "tolerancia": 2, "unidad": "€", "explicacion": "75,31 x 12 = 903,66 €, unos 904 €."},
+        {"tipo": "quiz", "pregunta": "¿Por qué el alquiler de Leo sube más deprisa que la inflación supuesta del 2 %?", "opciones": ["Porque el contrato dice un 3 %, mayor que la inflación del ejemplo", "Porque la inflación no importa", "Porque el casero cobra comisión", "Porque el IPC es siempre del 3 %"], "correcta": 0, "explicacion": "En el caso, la cláusula es un 3 % ficticio, por encima del 2 % de inflación supuesta."},
+        {"tipo": "texto", "md": "## Frente a su sueldo\nSu sueldo sube un 2 % al año: 1.400 x 1,02⁴ = **1.515,41 €** en el año 5.\n\n→ Año 1: 600 ÷ 1.400 = **42,9 %** del sueldo.\n→ Año 5: 675,31 ÷ 1.515,41 = **44,6 %**.\n\nEl alquiler crece **más deprisa que el sueldo**, y pesa más cada año."},
+        {"tipo": "numero", "pregunta": "¿Qué % de su sueldo supone el alquiler el año 1? (600 ÷ 1.400, un decimal)", "respuesta": 42.9, "tolerancia": 0.1, "unidad": "%", "explicacion": "600 ÷ 1.400 = 0,4286, es decir, 42,9 %."},
+        {"tipo": "numero", "pregunta": "¿Y el año 5? (675,31 ÷ 1.515,41, un decimal)", "respuesta": 44.6, "tolerancia": 0.1, "unidad": "%", "explicacion": "675,31 ÷ 1.515,41 = 0,4456, es decir, 44,6 %."},
+        {"tipo": "vf", "afirmacion": "Si el alquiler sube más deprisa que el sueldo, pesa una parte mayor de tus ingresos cada año.", "correcta": true, "explicacion": "Es lo que ocurre en el caso: pasa de un 42,9 % a un 44,6 %."},
+        {"tipo": "texto", "md": "## Qué puede hacer Leo\n→ Mirar el **contrato** y cómo se actualiza el alquiler.\n→ **Revisar el presupuesto** y recalcular su inflación personal (lección 4).\n→ Pedir información sobre ayudas y deducciones (módulo 9).\n→ Planificar con margen: si cobrara menos de lo esperado, ¿seguiría pagando el 44,6 %?\n\nSin culpas: es información para decidir."},
+        {"tipo": "huecos", "frase": "Cuando un gasto crece más deprisa que tu sueldo, su ___ sobre tus ingresos aumenta.", "opciones": ["peso", "tipo", "capital"], "correcta": 0, "explicacion": "Es la proporción que ocupa dentro de tus ingresos."},
+        {"tipo": "parejas", "enunciado": "Une cada dato del caso con su significado.", "pares": [["3 % anual", "Subida del alquiler (supuesto)"], ["2 % anual", "Subida del sueldo (supuesto)"], ["42,9 % → 44,6 %", "Peso del alquiler sobre el sueldo"], ["904 €", "Más que paga al año en el año 5"]], "explicacion": "Cuatro datos que cuentan la historia del caso."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo analizas el peso de un gasto en tu sueldo.", "pasos": ["Calculas el gasto de cada año", "Calculas tu sueldo de cada año", "Divides gasto entre sueldo", "Comparas el porcentaje entre años"], "explicacion": "Gasto, sueldo, cociente y comparación."},
+        {"tipo": "quiz", "pregunta": "¿Qué mide la inflación personal que calculaste en la lección 4?", "opciones": ["El IPC general sin cambios", "La subida de tu propia cesta de gastos, ponderada", "El tipo del BCE", "La subida del sueldo"], "correcta": 1, "explicacion": "Es la subida de tu cesta, ponderada por lo que pesa cada gasto en tu mes."},
+        {"tipo": "reto", "enunciado": "Haz el caso con tu gasto más grande.", "accion": "Elige tu gasto mensual más grande (o el de tu casa), supón una subida anual del 3 % y calcula cuánto sería dentro de 5 años y qué % de tu ingreso supondría si tus ingresos subieran un 2 %. Es solo un cálculo con supuestos."}
       ]
     },
     {
       "id": "m10-l25",
-      "titulo": "Duplicar una deuda: regla del 72 y revolving",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
+      "titulo": "Repaso: las fórmulas",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La regla del 72 también sirve para deber\n**Años para duplicarse la deuda ≈ 72 ÷ TAE.**\n\n→ TAE 18 %: 72 ÷ 18 = **4 años**.\n→ TAE 24 %: 72 ÷ 24 = **3 años**.\n→ TAE 6 %: **12 años**.\n\n### En una tarjeta revolving\nSi pagas **solo una cuota pequeña**, gran parte se va en intereses y el capital baja muy despacio. Si no pagas casi nada, la deuda puede **duplicarse en pocos años**.\n\n### Para recordar\nCuanto más alta la TAE, **menos tiempo** tienes. Por eso las deudas más caras se cancelan primero (módulo 8, estrategia avalancha).\n\nNo es un consejo para tu caso concreto: es una forma de que pienses antes de aceptar una cuota «cómoda»."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con la regla del 72, una deuda al 18 % de TAE sin pagar se duplica en aproximadamente...",
-          "opciones": [
-            "1 año",
-            "2 años",
-            "8 años",
-            "4 años"
-          ],
-          "correcta": 3,
-          "explicacion": "72 ÷ 18 = 4 años."
-        }
+        {"tipo": "texto", "md": "## Cómo usar este repaso\nHaz cada cálculo **a mano** antes de mirar la explicación, y usa la calculadora solo para comprobar. Es un repaso de fórmulas: si una se te resiste, vuelve a su lección."},
+        {"tipo": "texto", "md": "## Inflación y poder adquisitivo\n→ **Subida %** = (ahora - antes) ÷ antes x 100.\n→ **Poder adquisitivo** = dinero ÷ índice de precios.\n→ **Real aproximada** ≈ nominal - inflación.\n→ **Real exacta** = (1 + nominal) ÷ (1 + inflación) - 1.\n\nDatos oficiales con fecha: IPC adelantado de noviembre de 2026, 4,1 % (INE, 27-11-2026); media anual de 2025, 2,7 % (INE)."},
+        {"tipo": "numero", "pregunta": "Un precio pasa de 80 € a 84 €. ¿Qué subida es? (en %)", "respuesta": 5, "tolerancia": 0, "unidad": "%", "explicacion": "4 ÷ 80 = 0,05, es decir, 5 %."},
+        {"tipo": "numero", "pregunta": "Los precios se multiplican por 1,25. ¿Cuánto compran hoy 2.000 € de dentro de unos años, en euros de hoy?", "respuesta": 1600, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 ÷ 1,25 = 1.600 €."},
+        {"tipo": "numero", "pregunta": "Nominal del 6 % e inflación del 4 %. ¿Real aproximada? (en %)", "respuesta": 2, "tolerancia": 0, "unidad": "%", "explicacion": "6 - 4 = 2 %."},
+        {"tipo": "numero", "pregunta": "Nominal del 6 % e inflación del 4 %. ¿Real exacta? 1,06 ÷ 1,04 - 1 (en %, dos decimales)", "respuesta": 1.92, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,06 ÷ 1,04 = 1,01923, es decir, 1,92 %."},
+        {"tipo": "texto", "md": "## Interés, regla del 72 y TAE\n→ **Simple** = C x (1 + r x n).\n→ **Compuesto** = C x (1 + r)^n.\n→ **Aportaciones anuales** = A x ((1 + r)^n - 1) ÷ r.\n→ **Regla del 72**: años para duplicar ≈ 72 ÷ tipo en %.\n→ **TAE mensual** = (1 + TIN ÷ 12)¹² - 1."},
+        {"tipo": "numero", "pregunta": "3.000 € al 4 % de interés simple durante 5 años. ¿Total? (en €)", "respuesta": 3600, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x (1 + 0,04 x 5) = 3.600 €."},
+        {"tipo": "numero", "pregunta": "2.000 € al 5 % compuesto durante 2 años. ¿Total? (en €, con céntimos)", "respuesta": 2205, "tolerancia": 0.01, "unidad": "€", "explicacion": "2.000 x 1,05² = 2.205 €."},
+        {"tipo": "numero", "pregunta": "Según la regla del 72, ¿cuántos años tarda en duplicarse algo al 6 %?", "respuesta": 12, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 6 = 12 años."},
+        {"tipo": "numero", "pregunta": "TIN del 12 % con abono mensual. ¿TAE? (1,01¹² = 1,12683; en %, dos decimales)", "respuesta": 12.68, "tolerancia": 0.01, "unidad": "%", "explicacion": "1,01¹² - 1 = 0,12683, es decir, 12,68 %."},
+        {"tipo": "texto", "md": "## Deudas, comisiones e impuestos\n→ **Deuda sin pagar** = D x (1 + TAE)^años.\n→ **Comisión anual**: se resta cada año; un 1 % en 30 años puede llevarse una cuarta parte.\n→ **Impuesto**: el primer tramo del ahorro es el 19 % en territorio común (hasta 6.000 €; LIRPF arts. 66 y 76).\n→ **Siempre**: los tipos de los ejemplos son hipotéticos y no garantizan resultados futuros."},
+        {"tipo": "numero", "pregunta": "Debes 500 € al 20 % de TAE y no pagas nada durante 2 años. ¿Cuánto debes? (en €)", "respuesta": 720, "tolerancia": 0, "unidad": "€", "explicacion": "500 x 1,2 x 1,2 = 720 €."},
+        {"tipo": "parejas", "enunciado": "Une cada fórmula con su nombre.", "pares": [["72 ÷ tipo", "Regla del 72"], ["C x (1 + r)^n", "Interés compuesto"], ["C x (1 + r x n)", "Interés simple"], ["nominal - inflación", "Rentabilidad real aproximada"]], "explicacion": "Cada atajo tiene su lugar: la fórmula exacta cuando necesitas precisión."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo pasas de la rentabilidad bruta a la real.", "pasos": ["Rentabilidad bruta anunciada", "Descuentas comisiones", "Descuentas impuestos", "Descuentas la inflación"], "explicacion": "Bruta, neta y real."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estas fórmulas corresponde al interés compuesto?", "opciones": ["C x (1 + r x n)", "C x (1 + r)^n", "72 ÷ r", "C ÷ (1 + r)"], "correcta": 1, "explicacion": "El factor (1 + r) se eleva al número de años: los intereses se suman al capital."}
       ]
     },
     {
       "id": "m10-l26",
-      "titulo": "Pagar deuda cara te ahorra intereses sin riesgo",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 16,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La otra cara: el interés compuesto a tu favor\nSi tienes una deuda al **20 % TAE** y cancelas 500 €, te ahorras ese 20 % de intereses **sin riesgo**. Ninguna alternativa de ahorro común ofrece eso de forma segura.\n\n### Un orden razonable (no es consejo personalizado)\n1. Un **colchón mínimo** de emergencia (módulo 4).\n2. **Cancelar deuda cara** (módulo 8).\n3. Después, ahorro a largo plazo (módulo 11, para mayores de 18 o con tutor).\n\n### Por qué\nPorque una deuda cara trabaja **a tu contra** a un tipo que casi nada compensa.\n\n### Ojo\nCada situación es distinta. Si tienes dudas, una OMIC o un asesor financiero autorizado pueden ayudarte con tu caso."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes una deuda al 20 % de TAE y 500 € extra (con colchón hecho). ¿A qué equivale cancelar parte de esa deuda?",
-          "opciones": [
-            "A ganar un 0 %",
-            "A obtener un 20 % de ahorro en intereses, sin riesgo",
-            "A ganar un 5 % con riesgo",
-            "Depende solo de la bolsa"
-          ],
-          "correcta": 1,
-          "explicacion": "Cada euro que cancelas deja de generarte intereses al 20 %. Es un ahorro seguro, a diferencia de cualquier rendimiento incierto."
-        }
-      ]
-    },
-    {
-      "id": "m10-l27",
-      "titulo": "Si tienes 16 o 17 años",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 16,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Qué sí puedes hacer ya\n→ **Simular** con la calculadora cuantas veces quieras.\n→ **Ahorrar** parte de tu paga o de tus trabajos de verano en lo que tengas a mano.\n→ **Hablarlo en casa**: con un tutor puedes mirar opciones adecuadas a tu edad.\n\n### Un ejemplo\n20 € al mes (240 € al año) durante 40 años (de los 16 a los 56) al 5 % de ejemplo: unos **28.992 €**, con 9.600 € aportados.\n\n### Qué no hace falta ni conviene\n→ Abrir un broker a tu nombre (se exige tener 18 años en general).\n→ Pedir dinero prestado «para empezar».\n→ Comparar con cuentas de otros.\n\nCuando cumplas **18**, podrás decidir por ti, con lo aprendido, el módulo 11 y calma."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "A los 16-17 años, ¿qué puedes hacer con lo que aprendes del interés compuesto?",
-          "opciones": [
-            "Simular y ahorrar con ayuda de un tutor, y abrir producto propio a los 18",
-            "Abrir un broker a tu nombre",
-            "Pedir un préstamo para invertir",
-            "Nada hasta los 30"
-          ],
-          "correcta": 0,
-          "explicacion": "Lo importante a esta edad es aprender, simular y crear el hábito. Contratar productos a tu nombre llega a los 18, o con un tutor antes."
-        }
-      ]
-    },
-    {
-      "id": "m10-l28",
-      "titulo": "SÍ es / NO es: mitos del interés compuesto",
-      "minutos": 2,
-      "tipo": "leccion",
-      "xp": 20,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Desmontando mitos\n**SÍ es**\n→ Un efecto matemático real: intereses sobre intereses.\n→ Más potente cuanto **más tiempo** y **menos comisiones**.\n→ Útil con pequeñas cantidades si eres constante.\n\n**NO es**\n→ Una garantía: ninguna inversión tiene un 5 % fijo cada año.\n→ Una promesa de resultado: los ejemplos del módulo son **supuestos de cálculo**.\n→ Una excusa para no ahorrar: sin aportación, no hay bola de nieve.\n→ Algo que solo sirva con mucho dinero.\n\n### La actitud\nUsa el interés compuesto para **entender**, no para soñar con cifras. Simula un rango (prudente, medio y optimista) y decide con margen.\n\nLas rentabilidades pasadas se usan como ejemplo y no garantizan resultados futuros."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué afirmación es correcta sobre los ejemplos del módulo?",
-          "opciones": [
-            "El 5 % anual está garantizado en bolsa",
-            "Empezar tarde no cambia nada",
-            "El 5 % constante es un supuesto de cálculo, no un resultado asegurado",
-            "Solo funciona con grandes cantidades"
-          ],
-          "correcta": 2,
-          "explicacion": "Los tipos reales cambian cada año. Usamos un tipo fijo para poder calcular, pero nadie puede garantizar un resultado."
-        }
-      ]
-    },
-    {
-      "id": "m10-l29",
-      "titulo": "Caso: Nora y Dani, quién empieza antes",
-      "minutos": 3,
-      "tipo": "caso",
-      "xp": 60,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El caso\nDos amigos, mismo tipo del 5 % (supuesto) y aportaciones de **1.200 € al año** a final de año.\n\n→ **Nora** aporta de los 25 a los 35 (10 años, **12.000 €** en total) y después **deja de aportar**, sin tocar nada hasta los 65.\n→ **Dani** empieza a los 35 y aporta hasta los 65 (30 años, **36.000 €** en total).\n\n### Los números a los 65\n→ Nora: a los 35 tiene 15.093 €; esa cantidad crece 30 años más: **≈ 65.233 €**.\n→ Dani: **≈ 79.727 €**.\n\n### Qué leer aquí\n→ **Dani tiene más**, pero ha aportado **el triple**.\n→ Nora, con solo 12.000 € aportados, llega a más del **80 %** del resultado de Dani.\n→ Lo ideal sería lo de ambos: empezar pronto **y** seguir aportando.\n\n### Lo que NO dice el caso\nNo es un consejo de qué hacer ni una predicción. Impuestos, comisiones e inflación recortarían ambos resultados."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué ocurre con Nora y Dani a los 65?",
-          "opciones": [
-            "Nora tiene más porque empezó antes",
-            "Dani tiene más (unos 79.727 € frente a 65.233 €), pero aportó el triple",
-            "Empatan exactamente",
-            "Nora tiene el doble que Dani"
-          ],
-          "correcta": 1,
-          "explicacion": "Dani aportó 36.000 € y llega a unos 79.727 €. Nora aportó 12.000 € y llega a unos 65.233 €: casi tanto con un tercio del esfuerzo."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Rehaz el caso con tu propia edad.",
-          "accion": "Con la calculadora, calcula qué pasaría si empezaras ahora con 600 € al año y qué pasaría si empezaras dentro de 5 años; anota la diferencia."
-        }
-      ]
-    },
-    {
-      "id": "m10-l30",
-      "titulo": "Reto: tu simulación de tres escenarios",
-      "minutos": 3,
+      "titulo": "Repaso final: cuánto vale tu dinero",
+      "minutos": 9,
       "tipo": "reto",
-      "xp": 70,
+      "xp": 50,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu propia bola de nieve\nVas a construir una simulación **tuya**, de principio a fin.\n\n### Pasos\n1. **Objetivo**: algo concreto y con fecha (por ejemplo, 2.000 € dentro de 3 años para un viaje o un portátil).\n2. **Cifra realista**: cuánto puedes apartar al mes sin tocar tu colchón (usa tu presupuesto del módulo 2).\n3. **Tres tipos**: prudente (por ejemplo 2 %), medio (4 %) y optimista (6 %).\n4. **Calculadora**: simula los tres y anota los resultados.\n5. **Ajusta**: ¿llegas? Si no, cambia plazo o aportación, **no** el tipo.\n\n### Sin trampas\nNo elijas el tipo que te dé el resultado que quieres. Elige el prudente para decidir y los otros dos para ver el rango.\n\n### Si tienes 16 o 17 años\nHazlo con tus metas de hoy (un móvil, un curso, un viaje). Si algún producto entra en juego, lo habláis con un tutor.\n\nNo es un plan de inversión ni una recomendación. Es un ejercicio de cálculo."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué conviene simular con tres tipos distintos (prudente, medio y optimista)?",
-          "opciones": [
-            "Porque nadie sabe qué tipo habrá: así ves un rango, no una promesa",
-            "Para elegir el que más te guste",
-            "Porque la ley lo exige",
-            "Para que siempre salga el resultado más alto"
-          ],
-          "correcta": 0,
-          "explicacion": "El futuro es incierto. Un rango te ayuda a decidir con margen, y planear con el escenario prudente evita sorpresas."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Termina tu simulación de tres escenarios.",
-          "accion": "Escribe objetivo, plazo, aportación mensual y los tres resultados (2 %, 4 %, 6 %) en una nota, y marca con un círculo el escenario con el que planificarías."
-        }
-      ]
-    },
-    {
-      "id": "m10-l31",
-      "titulo": "Repaso del módulo",
-      "minutos": 2,
-      "tipo": "practica",
-      "xp": 45,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo esencial en una pantalla\n→ **Inflación**: subida general de precios. El **IPC** del INE la mide con una cesta y una tasa anual. Dato de ejemplo: **2,9 %** en diciembre de 2025 (INE, 15-01-2026).\n→ **Poder adquisitivo**: dinero ÷ índice de precios. Con un 2,7 % constante, 1.000 € bajan a unos 766 € de hoy en 10 años.\n→ **Tipo real** ≈ nominal − inflación (exacto: (1 + n) ÷ (1 + i) − 1).\n→ **Simple**: solo sobre el capital. **Compuesto**: intereses sobre intereses.\n→ **Regla del 72**: años para duplicar ≈ 72 ÷ tipo; precisa entre el 6 % y el 10 %.\n→ **Tiempo**: pesa más que la cantidad. Empezar pronto, aunque sea con poco.\n→ **Comisiones**: un 1 % anual puede llevarse una cuarta parte a 30 años.\n→ **Deudas**: el mismo efecto, en contra. TAE alta = deuda que se duplica rápido.\n→ **Siempre**: los ejemplos son supuestos de cálculo. No garantizan resultados futuros.\n\n### Siguiente paso\nTienes ya las herramientas para entender el módulo 11 (invertir), donde veremos riesgo, diversificación y costes."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Si la inflación es del 3 % y tu dinero rinde un 1 %, tu poder adquisitivo...",
-          "opciones": [
-            "Sube un 2 %",
-            "Se queda igual",
-            "Sube un 1 %",
-            "Baja (el tipo real es aproximadamente −2 %)"
-          ],
-          "correcta": 3,
-          "explicacion": "1,01 ÷ 1,03 − 1 ≈ −1,9 %. Ganas dinero en euros, pero compras menos que antes."
-        }
+        {"tipo": "texto", "md": "## Tu informe en una página\nVas a reunir todo el módulo en un informe **tuyo**:\n1. Tu **inflación personal** (lección 4).\n2. Cuánto poder adquisitivo perdería un dinero parado en 5 años.\n3. **Tres escenarios** (2 %, 4 % y 6 %) para un objetivo con fecha.\n4. El efecto de una **comisión del 1 %** en tu simulación."},
+        {"tipo": "texto", "md": "## Un caso integrador\nMarta, ficticia, tiene **2.000 €** a un 3 % durante 5 años, con una inflación del 2 %.\n→ Nominal: 2.000 x 1,03⁵ = **2.318,55 €**.\n→ Precios: 1,02⁵ = 1,1041.\n→ Real: 2.318,55 ÷ 1,1041 = **2.100 €** de hoy.\n\nGana unos 100 € reales. Con una inflación del 4 % perdería poder adquisitivo."},
+        {"tipo": "numero", "pregunta": "2.000 € al 3 % durante 5 años (1,03⁵ = 1,15927). ¿Cuánto salen? (en €, con céntimos)", "respuesta": 2318.55, "tolerancia": 0.05, "unidad": "€", "explicacion": "2.000 x 1,15927 = 2.318,55 €."},
+        {"tipo": "numero", "pregunta": "Esos 2.318,55 € con precios x 1,1041. ¿Cuántos euros de hoy valen? (redondea a euros)", "respuesta": 2100, "tolerancia": 2, "unidad": "€", "explicacion": "2.318,55 ÷ 1,1041 = 2.100 €."},
+        {"tipo": "quiz", "pregunta": "Marta tiene una rentabilidad nominal del 3 % y una inflación del 2 %. Su rentabilidad real es...", "opciones": ["Aproximadamente +1 %", "Aproximadamente -1 %", "Exactamente 0 %", "Aproximadamente +5 %"], "correcta": 0, "explicacion": "3 - 2 = +1 % aproximado (exacto: 0,98 %)."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "texto", "md": "## Antes de cerrar\nTodo lo de este módulo son **supuestos de cálculo**: tipos fijos, inflación constante y aportaciones simplificadas. Nada garantiza resultados futuros.\n\nSi tienes 16 o 17 años, lo has hecho todo en papel y con la calculadora: perfecto. Lo que contrates, cuando cumplas 18."},
+        {"tipo": "texto", "md": "## Qué te llevas\n→ La inflación es una media: tu cesta puede ser distinta.\n→ El tiempo y la constancia pesan más que la cantidad de arranque.\n→ Comisiones, impuestos e inflación restan; la deuda cara es el compuesto en contra.\n→ Siempre en rangos, con tipos hipotéticos y con margen."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 3: con una inflación del 4 % durante 10 años (precios x 1,480), ¿cuánto compran 1.000 € guardados sin interés, en euros de hoy?", "respuesta": 676, "tolerancia": 1, "unidad": "€", "explicacion": "1.000 ÷ 1,480 = 676 € aproximadamente."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 21: ¿qué es una deflación?", "opciones": ["Una subida de precios más lenta", "Una subida de precios descontrolada", "Una bajada generalizada y sostenida de los precios", "Una bajada de los tipos de interés"], "correcta": 2, "explicacion": "Es lo contrario de la inflación: bajan los precios en general."},
+        {"tipo": "vf", "afirmacion": "El BCE es quien calcula el IPC de España cada mes.", "correcta": false, "explicacion": "Lo calcula el INE. El BCE persigue un objetivo del 2 % a medio plazo."},
+        {"tipo": "numero", "pregunta": "Con la regla del 72, ¿en cuántos años se duplicarían los precios con una inflación constante del 3 %?", "respuesta": 24, "tolerancia": 0, "unidad": "años", "explicacion": "72 ÷ 3 = 24 años."},
+        {"tipo": "vf", "afirmacion": "Una rentabilidad bruta del 5 % siempre equivale a un 5 % real.", "correcta": false, "explicacion": "La real descuenta comisiones, impuestos e inflación."},
+        {"tipo": "huecos", "frase": "Un buen informe de tu dinero mira siempre la rentabilidad ___, no solo la anunciada.", "opciones": ["real", "bruta", "histórica"], "correcta": 0, "explicacion": "La real es la que cuenta para tu poder adquisitivo."},
+        {"tipo": "parejas", "enunciado": "Une cada idea clave del módulo con su resumen.", "pares": [["Inflación", "Los precios suben y tu dinero compra menos"], ["Compuesto", "Intereses sobre intereses; el tiempo pesa mucho"], ["Comisión", "Se resta cada año y se acumula"], ["Deuda cara", "El compuesto en tu contra"]], "explicacion": "Cuatro ideas para decidir con números."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos de tu informe.", "pasos": ["Calculas tu inflación personal", "Calculas el poder adquisitivo de tu dinero parado", "Simulas tres escenarios para un objetivo", "Descuentas comisiones y miras la rentabilidad real"], "explicacion": "De lo que te afecta hoy a lo que simulas para el futuro."},
+        {"tipo": "quiz", "pregunta": "Para dejar un informe útil, ¿cómo conviene tratar los tipos que uses?", "opciones": ["Como una promesa de lo que ocurrirá", "Como hipótesis, mostrando un rango de escenarios", "Como un dato oficial", "Como lo que diga la entidad"], "correcta": 1, "explicacion": "Un rango hipotético evita falsas certezas y deja margen."},
+        {"tipo": "vf", "afirmacion": "Con una inflación del 4 % constante, un 3 % nominal no gana poder adquisitivo.", "correcta": true, "explicacion": "3 - 4 = -1 % aproximado: pierdes poder adquisitivo."},
+        {"tipo": "reto", "enunciado": "Entrega tu informe en una página.", "accion": "Escribe tu inflación personal, el poder adquisitivo de un dinero parado a 5 años con una inflación del 3 %, tus tres resultados (2 %, 4 % y 6 %) para un objetivo con fecha y el efecto de una comisión del 1 %. Marca con un círculo el escenario con el que planificarías. Es un ejercicio de cálculo, no una recomendación. Si tienes menos de 18 años, es una simulación: contratar, cuando cumplas 18."}
       ]
     }
   ]
