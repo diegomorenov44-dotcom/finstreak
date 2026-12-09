@@ -71,7 +71,7 @@ export default async function ProfilePage() {
         ))}
       </div>
 
-      <NewsletterToggle userId={user.id} initial={profile?.newsletter_optin === true} />
+      <NewsletterToggle />
 
       {/* Historial */}
       <section>

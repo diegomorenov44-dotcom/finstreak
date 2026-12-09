@@ -135,7 +135,8 @@ export default function Home() {
       </section>
 
       <footer className="relative text-center py-8 text-gray-400 text-sm border-t border-white/5">
-        © 2025 FinStreak · Aprende. Reta. Crece.
+        © 2026 FinStreak · Aprende. Reta. Crece. ·{" "}
+        <a href="https://arquitecturafinanciera.substack.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Newsletter</a>
       </footer>
     </div>
   );
