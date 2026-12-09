@@ -69,8 +69,8 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
           <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-700">
             Reto de hábito
           </span>
-          <span className="flex items-center gap-1 text-xs font-semibold text-[#FF6D00]">
-            <Zap className="w-3.5 h-3.5 fill-[#FF6D00]" /> +{challenge.xp_reward} XP al completar
+          <span className="flex items-center gap-1 text-xs font-semibold text-accent">
+            <Zap className="w-3.5 h-3.5 fill-accent" /> +{challenge.xp_reward} XP al completar
           </span>
         </div>
         <h1 className="font-display font-bold text-2xl mb-2" style={{ color: "var(--text-main)" }}>
@@ -87,7 +87,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
           style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
           <div className="flex items-center justify-between mb-3">
             <div className="flex items-center gap-2">
-              <Target className="w-5 h-5 text-[#00C853]" />
+              <Target className="w-5 h-5 text-accent" />
               <span className="font-semibold" style={{ color: "var(--text-secondary)" }}>Tu progreso</span>
             </div>
             <span className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
@@ -95,7 +95,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
             </span>
           </div>
           <div className="w-full rounded-full h-4 overflow-hidden" style={{ backgroundColor: "var(--subtle-bg)" }}>
-            <div className="h-full bg-[#00C853] rounded-full transition-all duration-500"
+            <div className="h-full bg-accent-solid rounded-full transition-all duration-500"
               style={{ width: `${progressPercent}%` }} />
           </div>
           <p className="text-xs mt-2" style={{ color: "var(--text-faint)" }}>
@@ -107,7 +107,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
       {/* Completado */}
       {isComplete && (
         <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-6 flex items-center gap-4">
-          <CheckCircle className="w-10 h-10 text-[#00C853] shrink-0" />
+          <CheckCircle className="w-10 h-10 text-accent shrink-0" />
           <div>
             <p className="font-display font-bold text-green-800">¡Reto completado!</p>
             <p className="text-green-600 text-sm">Has ganado {challenge.xp_reward} XP. ¡Sigue así!</p>
@@ -119,7 +119,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
       <div className="rounded-2xl p-6 shadow-sm border mb-6"
         style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
         <div className="flex items-center gap-2 mb-4">
-          <TrendingUp className="w-5 h-5 text-[#00C853]" />
+          <TrendingUp className="w-5 h-5 text-accent" />
           <h2 className="font-display font-semibold" style={{ color: "var(--text-main)" }}>
             Cómo completar este reto
           </h2>
@@ -155,10 +155,10 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
           </div>
           <input type="text" value={notes} onChange={(e) => setNotes(e.target.value)}
             placeholder="Nota opcional (ej: ahorré con el café)"
-            className="w-full rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00C853] mb-4 border"
+            className="w-full rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent mb-4 border"
             style={{ backgroundColor: "var(--subtle-bg)", color: "var(--text-main)", borderColor: "var(--border-mid)" }} />
           <button onClick={handleLog} disabled={saving}
-            className="w-full bg-[#00C853] hover:bg-[#00a844] disabled:opacity-60 text-white font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2">
+            className="w-full bg-accent-solid hover:bg-accent-hover disabled:opacity-60 text-white font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2">
             {saved ? <><CheckCircle className="w-5 h-5" /> ¡Guardado!</> : saving ? "Guardando..." : "Registrar progreso"}
           </button>
         </div>
@@ -167,7 +167,7 @@ export default function HabitClient({ challenge, userId, logs, alreadyCompleted 
       {/* Acción única */}
       {isOneTime && !isComplete && (
         <button onClick={handleLog} disabled={saving}
-          className="w-full bg-[#00C853] hover:bg-[#00a844] disabled:opacity-60 text-white font-bold py-4 rounded-2xl transition-colors flex items-center justify-center gap-2 text-lg">
+          className="w-full bg-accent-solid hover:bg-accent-hover disabled:opacity-60 text-white font-bold py-4 rounded-2xl transition-colors flex items-center justify-center gap-2 text-lg">
           {saving ? "Guardando..." : <><CheckCircle className="w-6 h-6" /> ¡Lo he completado!</>}
         </button>
       )}

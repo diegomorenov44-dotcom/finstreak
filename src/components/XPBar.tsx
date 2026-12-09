@@ -20,7 +20,7 @@ export default function XPBar({ xp }: XPBarProps) {
     <div className="w-full">
       <div className="flex items-center justify-between mb-2">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-full bg-[#1A1A2E] flex items-center justify-center border border-white/10">
+          <div className="w-8 h-8 rounded-full bg-navy flex items-center justify-center border border-white/10">
             <span className="text-white text-xs font-bold">{level}</span>
           </div>
           <div>
@@ -32,14 +32,14 @@ export default function XPBar({ xp }: XPBarProps) {
             </span>
           </div>
         </div>
-        <div className="flex items-center gap-1 text-[#FF6D00] font-bold text-sm">
-          <Zap className="w-4 h-4 fill-[#FF6D00]" />
+        <div className="flex items-center gap-1 text-accent font-bold text-sm">
+          <Zap className="w-4 h-4 fill-accent" />
           {xp} XP
         </div>
       </div>
       <div className="w-full rounded-full h-3 overflow-hidden" style={{ backgroundColor: "var(--subtle-bg)" }}>
         <motion.div
-          className="h-full rounded-full bg-gradient-to-r from-[#00C853] to-[#69f0ae]"
+          className="h-full rounded-full bg-gradient-to-r from-accent to-[#69f0ae]"
           initial={{ width: 0 }}
           animate={{ width: `${progress}%` }}
           transition={{ duration: 1.2, ease: [0.25, 0.46, 0.45, 0.94], delay: 0.3 }}

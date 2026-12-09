@@ -66,14 +66,14 @@ export default async function DashboardPage() {
       </div>
 
       {/* Curso */}
-      <Link href="/ruta" className="block rounded-2xl p-5 mb-6 bg-[#00C853] text-white font-bold hover:bg-[#00a844] transition-colors">
+      <Link href="/ruta" className="block rounded-2xl p-5 mb-6 bg-accent-solid text-white font-bold hover:bg-accent-hover transition-colors">
         Continuar el curso «Finanzas para Empezar» →
       </Link>
 
       {/* Reto del día */}
       <section className="mb-8">
         <div className="flex items-center gap-2 mb-4">
-          <Flame className="w-5 h-5 text-[#FF6D00] fill-[#FF6D00]" />
+          <Flame className="w-5 h-5 text-accent fill-accent" />
           <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
             Reto del día
           </h2>
@@ -115,7 +115,7 @@ export default async function DashboardPage() {
       {recentChallenges && recentChallenges.length > 0 && (
         <section>
           <div className="flex items-center gap-2 mb-4">
-            <Trophy className="w-5 h-5 text-[#00C853]" />
+            <Trophy className="w-5 h-5 text-accent" />
             <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
               Retos anteriores
             </h2>

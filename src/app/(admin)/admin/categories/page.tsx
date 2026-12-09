@@ -5,13 +5,13 @@ import { createClient } from "@/lib/supabase/client";
 import { Category } from "@/types";
 import { Plus, Trash2, Loader2 } from "lucide-react";
 
-const inputClass = "w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#00C853] transition-colors";
+const inputClass = "w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:border-accent transition-colors";
 
 export default function CategoriesPage() {
   const [categories, setCategories] = useState<Category[]>([]);
   const [name, setName] = useState("");
   const [icon, setIcon] = useState("");
-  const [color, setColor] = useState("#00C853");
+  const [color, setColor] = useState("#c9a84c");
   const [saving, setSaving] = useState(false);
   const [loading, setLoading] = useState(true);
 
@@ -35,7 +35,7 @@ export default function CategoriesPage() {
       .select()
       .single();
     if (data) setCategories((prev) => [...prev, data]);
-    setName(""); setIcon(""); setColor("#00C853");
+    setName(""); setIcon(""); setColor("#c9a84c");
     setSaving(false);
   }
 
@@ -82,7 +82,7 @@ export default function CategoriesPage() {
         <button
           onClick={handleAdd}
           disabled={saving || !name}
-          className="flex items-center gap-2 bg-[#00C853] hover:bg-[#00a844] disabled:opacity-50 text-white font-semibold px-5 py-2.5 rounded-xl transition-colors text-sm"
+          className="flex items-center gap-2 bg-accent-solid hover:bg-accent-hover disabled:opacity-50 text-white font-semibold px-5 py-2.5 rounded-xl transition-colors text-sm"
         >
           {saving ? <Loader2 className="w-4 h-4 animate-spin" /> : <Plus className="w-4 h-4" />}
           {saving ? "Guardando..." : "Añadir categoría"}

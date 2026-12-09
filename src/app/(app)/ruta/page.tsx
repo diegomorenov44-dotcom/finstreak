@@ -33,7 +33,7 @@ export default async function RutaPage() {
         ~{curso.indice.horas_totales} h · {hechas.size} de {plana.length} lecciones
       </p>
       <div className="h-2.5 rounded-full overflow-hidden mb-8" style={{ backgroundColor: "var(--subtle-bg)" }}>
-        <div className="h-full bg-[#00C853]" style={{ width: `${pct}%` }} />
+        <div className="h-full bg-accent-solid" style={{ width: `${pct}%` }} />
       </div>
 
       <div className="space-y-8">
@@ -49,8 +49,8 @@ export default async function RutaPage() {
                 const Icono = ICONO[l.tipo] ?? BookOpen;
                 const fila = (
                   <div className={`flex items-center gap-3 rounded-2xl border px-4 py-3 ${e === "bloqueada" ? "opacity-50" : ""}`}
-                    style={{ backgroundColor: "var(--card-bg)", borderColor: e === "actual" ? "#00C853" : "var(--border-light)" }}>
-                    <span className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${e === "completada" ? "bg-[#00C853] text-white" : e === "actual" ? "bg-[#00C853]/15 text-[#00C853]" : ""}`}
+                    style={{ backgroundColor: "var(--card-bg)", borderColor: e === "actual" ? "var(--accent-text)" : "var(--border-light)" }}>
+                    <span className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${e === "completada" ? "bg-accent-solid text-white" : e === "actual" ? "bg-accent-solid/15 text-accent" : ""}`}
                       style={e === "bloqueada" ? { backgroundColor: "var(--subtle-bg)", color: "var(--text-muted)" } : undefined}>
                       {e === "completada" ? <Check className="w-5 h-5" /> : e === "actual" ? <Play className="w-4 h-4 fill-current" /> : <Lock className="w-4 h-4" />}
                     </span>
@@ -58,7 +58,7 @@ export default async function RutaPage() {
                       <p className="font-semibold truncate" style={{ color: "var(--text-main)" }}>{l.titulo}</p>
                       <p className="text-xs flex items-center gap-1" style={{ color: "var(--text-muted)" }}><Icono className="w-3 h-3" />{l.tipo} · {l.minutos} min</p>
                     </div>
-                    <span className="flex items-center gap-0.5 text-xs font-semibold text-[#FF6D00]"><Zap className="w-3 h-3 fill-[#FF6D00]" />{l.xp}</span>
+                    <span className="flex items-center gap-0.5 text-xs font-semibold text-accent"><Zap className="w-3 h-3 fill-accent" />{l.xp}</span>
                   </div>
                 );
                 return <li key={l.id}>{e === "bloqueada" ? <div aria-disabled="true">{fila}</div> : <Link href={`/ruta/${l.id}`}>{fila}</Link>}</li>;

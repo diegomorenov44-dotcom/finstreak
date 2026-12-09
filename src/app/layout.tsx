@@ -1,24 +1,29 @@
 import type { Metadata } from "next";
-import { Inter, Poppins } from "next/font/google";
+import { Inter, Playfair_Display, DM_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const poppins = Poppins({
+const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  variable: "--font-poppins",
+  weight: ["400", "700", "900"],
+  variable: "--font-playfair",
+});
+const dmMono = DM_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-dm-mono",
 });
 
 export const metadata: Metadata = {
-  title: "FinStreak — Aprende. Reta. Crece.",
+  title: "FinStreak, de Arquitectura Financiera",
   description:
-    "La app de educación financiera con retos diarios y rachas sociales. Aprende finanzas junto a tus amigos.",
+    "Aprende a manejar tu dinero jugando. Curso gratis de ~100 h de Arquitectura Financiera, con retos, rachas y amigos.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${inter.variable} ${poppins.variable} h-full`} suppressHydrationWarning>
+    <html lang="es" className={`${inter.variable} ${playfair.variable} ${dmMono.variable} h-full`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col antialiased">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
           {children}

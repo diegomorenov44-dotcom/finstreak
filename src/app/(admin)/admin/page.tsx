@@ -24,8 +24,8 @@ export default async function AdminDashboard() {
 
   const stats = [
     { label: "Usuarios registrados", value: totalUsers ?? 0, icon: Users, color: "text-blue-500", bg: "bg-blue-50" },
-    { label: "Retos creados", value: totalChallenges ?? 0, icon: BookOpen, color: "text-[#00C853]", bg: "bg-green-50" },
-    { label: "Retos completados", value: totalCompletions ?? 0, icon: CheckCircle, color: "text-[#FF6D00]", bg: "bg-orange-50" },
+    { label: "Retos creados", value: totalChallenges ?? 0, icon: BookOpen, color: "text-accent", bg: "bg-green-50" },
+    { label: "Retos completados", value: totalCompletions ?? 0, icon: CheckCircle, color: "text-accent", bg: "bg-orange-50" },
     { label: "Categorías", value: totalCategories ?? 0, icon: Tag, color: "text-purple-500", bg: "bg-purple-50" },
   ];
 
@@ -44,7 +44,7 @@ export default async function AdminDashboard() {
         </div>
         <Link
           href="/admin/challenges/new"
-          className="flex items-center gap-2 bg-[#00C853] hover:bg-[#00a844] text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
+          className="flex items-center gap-2 bg-accent-solid hover:bg-accent-hover text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
         >
           <Plus className="w-4 h-4" />
           Nuevo reto
@@ -68,7 +68,7 @@ export default async function AdminDashboard() {
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100">
         <div className="flex items-center justify-between p-5 border-b border-gray-100">
           <h2 className="font-display font-semibold text-gray-900">Últimos retos añadidos</h2>
-          <Link href="/admin/challenges" className="text-[#00C853] text-sm font-medium hover:underline">
+          <Link href="/admin/challenges" className="text-accent text-sm font-medium hover:underline">
             Ver todos
           </Link>
         </div>

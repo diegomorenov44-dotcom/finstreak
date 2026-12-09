@@ -16,7 +16,7 @@ export function Campo({
           id={id} type="number" inputMode="decimal" min={min} step={step}
           value={Number.isFinite(value) ? value : ""}
           onChange={(e) => onChange(e.target.value === "" ? NaN : Number(e.target.value))}
-          className="w-full rounded-xl px-3 py-2 border bg-transparent focus:outline-none focus:border-[#00C853]"
+          className="w-full rounded-xl px-3 py-2 border bg-transparent focus:outline-none focus:border-accent"
           style={{ borderColor: "var(--border-light)", color: "var(--text-main)" }}
         />
         {suffix && <span className="text-sm" style={{ color: "var(--text-muted)" }}>{suffix}</span>}
@@ -39,7 +39,7 @@ export function Resultado({ label, value, grande }: { label: string; value: stri
   return (
     <div className="flex items-baseline justify-between gap-3 rounded-xl px-3 py-2" style={{ backgroundColor: "var(--subtle-bg)" }}>
       <span className="text-sm" style={{ color: "var(--text-secondary)" }}>{label}</span>
-      <span className={`font-bold ${grande ? "text-xl text-[#00C853]" : ""}`} style={grande ? undefined : { color: "var(--text-main)" }}>{value}</span>
+      <span className={`font-bold ${grande ? "text-xl text-accent" : ""}`} style={grande ? undefined : { color: "var(--text-main)" }}>{value}</span>
     </div>
   );
 }

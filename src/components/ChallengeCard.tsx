@@ -71,11 +71,11 @@ export default function ChallengeCard({ challenge, completed = false, habitProgr
           )}
         </div>
         <div className="flex flex-col items-end gap-2 shrink-0">
-          <div className="flex items-center gap-1 text-[#FF6D00] font-bold text-sm">
-            <Zap className="w-4 h-4 fill-[#FF6D00]" />
+          <div className="flex items-center gap-1 text-accent font-bold text-sm">
+            <Zap className="w-4 h-4 fill-accent" />
             +{challenge.xp_reward} XP
           </div>
-          <ChevronRight className="w-5 h-5 text-gray-300 group-hover:text-[#00C853] transition-colors" />
+          <ChevronRight className="w-5 h-5 text-gray-300 group-hover:text-accent transition-colors" />
         </div>
       </div>
     </Link>

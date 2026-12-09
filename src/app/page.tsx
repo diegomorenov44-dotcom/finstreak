@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { TrendingUp, Users, Zap, Award } from "lucide-react";
 import FinanceBackground from "@/components/FinanceBackground";
@@ -15,15 +16,16 @@ function fadeUp(delay = 0) {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#080c14] text-white overflow-hidden">
+    <div className="min-h-screen bg-app-dark text-white overflow-hidden">
       {/* Header */}
       <header className="relative z-10 flex items-center justify-between px-6 py-4 max-w-5xl mx-auto">
         <motion.div className="flex items-center gap-2"
           initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
-          <div className="w-8 h-8 bg-[#00C853] rounded-lg flex items-center justify-center shadow-lg shadow-[#00C853]/40">
-            <Zap className="w-5 h-5 text-white fill-white" />
-          </div>
-          <span className="font-display font-bold text-xl">FinStreak</span>
+          <Image src="/logo-af.svg" alt="" width={36} height={36} className="rounded-lg" priority />
+          <span className="leading-tight">
+            <span className="block font-display font-bold text-xl">FinStreak</span>
+            <span className="block font-mono text-[10px] uppercase tracking-widest text-gold">de Arquitectura Financiera</span>
+          </span>
         </motion.div>
         <motion.div className="flex items-center gap-3"
           initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
@@ -31,7 +33,7 @@ export default function Home() {
             Iniciar sesión
           </Link>
           <Link href="/register"
-            className="text-sm bg-[#00C853] hover:bg-[#00a844] text-white font-semibold px-4 py-2 rounded-full transition-all hover:shadow-lg hover:shadow-[#00C853]/30">
+            className="text-sm bg-gold hover:bg-gold-hover text-ink font-semibold px-4 py-2 rounded-full transition-all hover:shadow-lg hover:shadow-gold/30">
             Empezar gratis
           </Link>
         </motion.div>
@@ -43,41 +45,39 @@ export default function Home() {
         <FinanceBackground />
 
         {/* Overlay gradiente para legibilidad */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#080c14]/40 via-transparent to-[#080c14]/80 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-app-dark/40 via-transparent to-app-dark/80 pointer-events-none" />
 
         {/* Contenido */}
         <div className="relative z-10 pt-16 pb-20">
           <motion.div
-            className="inline-flex items-center gap-2 bg-[#FF6D00]/15 text-[#FF6D00] text-sm font-semibold px-4 py-2 rounded-full mb-8 border border-[#FF6D00]/20"
+            className="inline-flex items-center gap-2 bg-gold/15 text-gold text-sm font-semibold px-4 py-2 rounded-full mb-8 border border-gold/20"
             {...fadeUp(0)}>
-            <Zap className="w-4 h-4 fill-[#FF6D00]" />
-            Reto financiero diario
+            <Zap className="w-4 h-4 fill-gold" />
+            Curso gratis · Arquitectura Financiera
           </motion.div>
 
           <motion.h1
             className="font-display font-extrabold text-5xl md:text-7xl leading-tight mb-6"
             {...fadeUp(0.1)}>
-            Aprende finanzas.
+            Aprende a manejar
             <br />
-            <span className="text-[#00C853] drop-shadow-[0_0_40px_rgba(0,200,83,0.5)]">
-              Reta a tus amigos.
+            <span className="text-gold drop-shadow-[0_0_40px_rgba(201,168,76,0.5)]">
+              tu dinero jugando.
             </span>
-            <br />
-            Crece cada día.
           </motion.h1>
 
           <motion.p
             className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10"
             {...fadeUp(0.2)}>
-            FinStreak combina la gamificación de Duolingo con la competencia social de Strava
-            para que aprender sobre dinero sea divertido y adictivo.
+            Curso gratis de ~100 h para jóvenes de 16 a 28 años: tu nómina, la renta, tu primera
+            hipoteca e invertir de forma sencilla. Con retos, rachas y amigos. Sin gurús ni humo.
           </motion.p>
 
           <motion.div className="flex flex-col sm:flex-row gap-4 justify-center" {...fadeUp(0.3)}>
             <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}>
               <Link href="/register"
-                className="inline-block bg-[#00C853] hover:bg-[#00a844] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-2xl shadow-[#00C853]/30 transition-colors">
-                Empieza tu racha hoy — gratis
+                className="inline-block bg-gold hover:bg-gold-hover text-ink font-bold text-lg px-8 py-4 rounded-2xl shadow-2xl shadow-gold/30 transition-colors">
+                Empieza el curso gratis
               </Link>
             </motion.div>
             <Link href="/login"
@@ -89,12 +89,12 @@ export default function Home() {
           {/* Stats */}
           <motion.div className="grid grid-cols-3 gap-6 max-w-lg mx-auto mt-20" {...fadeUp(0.4)}>
             {[
-              { value: "100+", label: "Retos financieros" },
+              { value: "~100 h", label: "De curso" },
               { value: "0€", label: "Para empezar" },
               { value: "5 min", label: "Al día" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
-                <div className="font-display font-bold text-3xl text-[#00C853]">{stat.value}</div>
+                <div className="font-display font-bold text-3xl text-gold">{stat.value}</div>
                 <div className="text-gray-400 text-sm mt-1">{stat.label}</div>
               </div>
             ))}
@@ -108,14 +108,14 @@ export default function Home() {
           <motion.h2 className="font-display font-bold text-3xl text-center mb-12"
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.5 }}>
-            ¿Por qué FinStreak?
+            ¿Por qué FinStreak, de Arquitectura Financiera?
           </motion.h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: <Zap className="w-6 h-6 text-[#FF6D00]" />, title: "Retos diarios", desc: "Un nuevo reto financiero cada día, de básico a avanzado." },
-              { icon: <TrendingUp className="w-6 h-6 text-[#00C853]" />, title: "Tu racha", desc: "Mantén tu racha activa y sube de nivel cada semana." },
-              { icon: <Users className="w-6 h-6 text-[#00C853]" />, title: "Compite con amigos", desc: "Rankings semanales con tus amigos y compañeros." },
-              { icon: <Award className="w-6 h-6 text-[#FF6D00]" />, title: "Gana XP", desc: "Acumula puntos y desbloquea logros y contenido premium." },
+              { icon: <Zap className="w-6 h-6 text-gold" />, title: "Retos diarios", desc: "Un nuevo reto financiero cada día, de básico a avanzado." },
+              { icon: <TrendingUp className="w-6 h-6 text-gold" />, title: "Tu racha", desc: "Mantén tu racha activa y sube de nivel cada semana." },
+              { icon: <Users className="w-6 h-6 text-gold" />, title: "Compite con amigos", desc: "Rankings semanales con tus amigos y compañeros." },
+              { icon: <Award className="w-6 h-6 text-gold" />, title: "Gana XP", desc: "Acumula puntos y desbloquea logros y contenido premium." },
             ].map((f, i) => (
               <motion.div key={f.title}
                 className="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-colors"

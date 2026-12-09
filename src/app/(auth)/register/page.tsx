@@ -83,7 +83,7 @@ export default function RegisterPage() {
               onChange={(e) => setFullName(e.target.value)}
               placeholder="Tu nombre o un apodo (lo verán tus amigos)"
               required
-              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#00C853] transition-colors"
+              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold transition-colors"
             />
           </div>
 
@@ -97,7 +97,7 @@ export default function RegisterPage() {
               onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/\s/g, ""))}
               placeholder="finstreak_user"
               required
-              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#00C853] transition-colors"
+              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold transition-colors"
             />
           </div>
 
@@ -111,7 +111,7 @@ export default function RegisterPage() {
               onChange={(e) => setEmail(e.target.value)}
               placeholder="tu@email.com"
               required
-              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#00C853] transition-colors"
+              className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold transition-colors"
             />
           </div>
 
@@ -126,7 +126,7 @@ export default function RegisterPage() {
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Mínimo 6 caracteres"
                 required
-                className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 pr-12 text-white placeholder-gray-500 focus:outline-none focus:border-[#00C853] transition-colors"
+                className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 pr-12 text-white placeholder-gray-500 focus:outline-none focus:border-gold transition-colors"
               />
               <button
                 type="button"
@@ -139,10 +139,10 @@ export default function RegisterPage() {
           </div>
 
           <label className="flex items-start gap-2 text-xs text-gray-400 cursor-pointer">
-            <input type="checkbox" checked={edadOk} onChange={(e) => setEdadOk(e.target.checked)} className="mt-0.5 w-4 h-4 accent-[#00C853]" />
+            <input type="checkbox" checked={edadOk} onChange={(e) => setEdadOk(e.target.checked)} className="mt-0.5 w-4 h-4 accent-accent" />
             <span>
               Tengo 14 años o más y acepto el uso de mis datos descrito en la{" "}
-              <Link href="/privacidad" target="_blank" className="text-[#00C853] underline">política de privacidad</Link>.
+              <Link href="/privacidad" target="_blank" className="text-gold underline">política de privacidad</Link>.
               No compartas datos sensibles.
             </span>
           </label>
@@ -156,7 +156,7 @@ export default function RegisterPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#00C853] hover:bg-[#00a844] disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2 mt-2"
+            className="w-full bg-gold hover:bg-gold-hover disabled:opacity-60 disabled:cursor-not-allowed text-ink font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2 mt-2"
           >
             {loading && <Loader2 className="w-4 h-4 animate-spin" />}
             {loading ? "Creando cuenta..." : "Crear cuenta gratis"}
@@ -166,7 +166,7 @@ export default function RegisterPage() {
 
       <p className="text-center text-gray-500 text-sm mt-6">
         ¿Ya tienes cuenta?{" "}
-        <Link href="/login" className="text-[#00C853] hover:underline font-medium">
+        <Link href="/login" className="text-gold hover:underline font-medium">
           Iniciar sesión
         </Link>
       </p>

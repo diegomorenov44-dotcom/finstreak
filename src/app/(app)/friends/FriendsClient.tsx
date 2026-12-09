@@ -78,7 +78,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
         <section className="mb-6">
           <h2 className="font-display font-semibold mb-3 flex items-center gap-2"
             style={{ color: "var(--text-secondary)" }}>
-            <span className="w-5 h-5 bg-[#FF6D00] rounded-full text-white text-xs flex items-center justify-center font-bold">
+            <span className="w-5 h-5 bg-accent rounded-full text-white text-xs flex items-center justify-center font-bold">
               {pending.length}
             </span>
             Solicitudes pendientes
@@ -88,7 +88,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
               <div key={sender.id} className="rounded-2xl px-4 py-3 border shadow-sm flex items-center justify-between"
                 style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-full bg-[#1A1A2E] flex items-center justify-center text-white font-bold text-sm">
+                  <div className="w-9 h-9 rounded-full bg-navy flex items-center justify-center text-white font-bold text-sm">
                     {sender.full_name?.charAt(0).toUpperCase() ?? "?"}
                   </div>
                   <div>
@@ -98,7 +98,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
                 </div>
                 <div className="flex items-center gap-2">
                   <button onClick={() => acceptRequest(sender.friendshipId, sender.id)}
-                    className="w-8 h-8 rounded-full bg-green-100 hover:bg-green-200 text-[#00C853] flex items-center justify-center transition-colors">
+                    className="w-8 h-8 rounded-full bg-green-100 hover:bg-green-200 text-accent flex items-center justify-center transition-colors">
                     <Check className="w-4 h-4" />
                   </button>
                   <button onClick={() => rejectRequest(sender.friendshipId)}
@@ -141,7 +141,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
               return (
                 <div key={entry.id}
                   className={`rounded-2xl px-4 py-4 border flex items-center gap-4 transition-all ${
-                    isMe ? "bg-[#0d1117] border-white/10 text-white"
+                    isMe ? "bg-navy-deep border-white/10 text-white"
                     : isTop3 ? `${medalBg[i]} border`
                     : ""
                   }`}
@@ -161,7 +161,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
                   </div>
 
                   <div className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm shrink-0 ${
-                    isMe ? "bg-[#00C853] text-white" : "bg-gray-200 text-gray-600"
+                    isMe ? "bg-accent-solid text-white" : "bg-gray-200 text-gray-600"
                   }`}>
                     {entry.full_name?.charAt(0).toUpperCase() ?? "?"}
                   </div>
@@ -178,15 +178,15 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
 
                   <div className="flex items-center gap-4 shrink-0">
                     <div className="text-center">
-                      <div className={`font-display font-bold text-lg ${isMe ? "text-[#00C853]" : ""}`}
+                      <div className={`font-display font-bold text-lg ${isMe ? "text-accent" : ""}`}
                         style={!isMe ? { color: "var(--text-main)" } : undefined}>
                         {entry.weekly_challenges}
                       </div>
                       <div className="text-xs" style={{ color: "var(--text-faint)" }}>retos</div>
                     </div>
                     <div className="text-center">
-                      <div className="flex items-center gap-1 font-bold text-sm text-[#FF6D00]">
-                        <Flame className="w-4 h-4 fill-[#FF6D00]" />{entry.streak}
+                      <div className="flex items-center gap-1 font-bold text-sm text-accent">
+                        <Flame className="w-4 h-4 fill-accent" />{entry.streak}
                       </div>
                       <div className="text-xs" style={{ color: "var(--text-faint)" }}>racha</div>
                     </div>
@@ -208,7 +208,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
       {/* Buscar amigos */}
       <section>
         <div className="flex items-center gap-2 mb-4">
-          <UserPlus className="w-5 h-5 text-[#00C853]" />
+          <UserPlus className="w-5 h-5 text-accent" />
           <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>
             Añadir amigos
           </h2>
@@ -218,14 +218,14 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
           <input type="text" value={search} onChange={(e) => setSearch(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && handleSearch()}
             placeholder="Buscar por nombre de usuario..."
-            className="flex-1 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00C853] transition-colors border"
+            className="flex-1 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent transition-colors border"
             style={{
               backgroundColor: "var(--card-bg)",
               borderColor: "var(--border-mid)",
               color: "var(--text-main)",
             }} />
           <button onClick={handleSearch} disabled={searching}
-            className="bg-[#00C853] hover:bg-[#00a844] text-white px-4 py-3 rounded-xl transition-colors">
+            className="bg-accent-solid hover:bg-accent-hover text-white px-4 py-3 rounded-xl transition-colors">
             <Search className="w-5 h-5" />
           </button>
         </div>
@@ -239,7 +239,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
                 <div key={result.id} className="rounded-2xl px-4 py-3 border shadow-sm flex items-center justify-between"
                   style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-full bg-[#1A1A2E] flex items-center justify-center text-white font-bold text-sm">
+                    <div className="w-9 h-9 rounded-full bg-navy flex items-center justify-center text-white font-bold text-sm">
                       {result.full_name?.charAt(0).toUpperCase() ?? "?"}
                     </div>
                     <div>
@@ -250,7 +250,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
                     </div>
                   </div>
                   {isFriend ? (
-                    <span className="text-xs text-[#00C853] font-semibold flex items-center gap-1">
+                    <span className="text-xs text-accent font-semibold flex items-center gap-1">
                       <Check className="w-3.5 h-3.5" /> Amigos
                     </span>
                   ) : isSent ? (
@@ -259,7 +259,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
                     </span>
                   ) : (
                     <button onClick={() => sendRequest(result.id)}
-                      className="flex items-center gap-1.5 text-xs bg-[#00C853] hover:bg-[#00a844] text-white font-semibold px-3 py-1.5 rounded-lg transition-colors">
+                      className="flex items-center gap-1.5 text-xs bg-accent-solid hover:bg-accent-hover text-white font-semibold px-3 py-1.5 rounded-lg transition-colors">
                       <UserPlus className="w-3.5 h-3.5" /> Añadir
                     </button>
                   )}

@@ -36,9 +36,9 @@ export default async function ProfilePage() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
       {/* Avatar y nombre */}
-      <div className="bg-[#0d1117] rounded-3xl p-6 text-white mb-6 border border-white/5">
+      <div className="bg-navy-deep rounded-3xl p-6 text-white mb-6 border border-white/5">
         <div className="flex items-center gap-4 mb-6">
-          <div className="w-16 h-16 rounded-full bg-[#00C853] flex items-center justify-center text-2xl font-bold shadow-lg shadow-[#00C853]/30">
+          <div className="w-16 h-16 rounded-full bg-accent-solid flex items-center justify-center text-2xl font-bold shadow-lg shadow-accent/30">
             {profile?.full_name?.charAt(0).toUpperCase() ?? "?"}
           </div>
           <div>
@@ -55,8 +55,8 @@ export default async function ProfilePage() {
       {/* Stats */}
       <div className="grid grid-cols-3 gap-4 mb-8">
         {[
-          { icon: <Trophy className="w-5 h-5 text-[#FF6D00]" />, value: level, label: "Nivel" },
-          { icon: <CheckCircle className="w-5 h-5 text-[#00C853]" />, value: totalCompleted, label: "Retos" },
+          { icon: <Trophy className="w-5 h-5 text-accent" />, value: level, label: "Nivel" },
+          { icon: <CheckCircle className="w-5 h-5 text-accent" />, value: totalCompleted, label: "Retos" },
           { icon: <Calendar className="w-5 h-5 text-blue-500" />, value: `${profile?.streak ?? 0}🔥`, label: "Racha" },
         ].map((stat) => (
           <div key={stat.label} className="rounded-2xl p-4 border shadow-sm text-center"
@@ -81,7 +81,7 @@ export default async function ProfilePage() {
               <div key={uc.id} className="rounded-2xl p-4 border shadow-sm flex items-center gap-3"
                 style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
                 <div className="w-9 h-9 rounded-xl bg-green-100 flex items-center justify-center shrink-0">
-                  <CheckCircle className="w-5 h-5 text-[#00C853]" />
+                  <CheckCircle className="w-5 h-5 text-accent" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="font-semibold text-sm truncate" style={{ color: "var(--text-main)" }}>
@@ -92,7 +92,7 @@ export default async function ProfilePage() {
                     {format(new Date(uc.completed_at), "d MMM yyyy", { locale: es })}
                   </p>
                 </div>
-                <div className="text-[#FF6D00] font-bold text-sm shrink-0">
+                <div className="text-accent font-bold text-sm shrink-0">
                   +{(uc.challenges as { xp_reward: number } | null)?.xp_reward ?? 0} XP
                 </div>
               </div>

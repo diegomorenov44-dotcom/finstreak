@@ -28,7 +28,7 @@ const emptyQuestion = (): QuestionDraft => ({
   correct_answer: "a", explanation: "",
 });
 
-const inputClass = "w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#00C853] transition-colors bg-white";
+const inputClass = "w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:border-accent transition-colors bg-white";
 const labelClass = "block text-sm font-medium text-gray-700 mb-1.5";
 
 export default function ChallengeForm({ categories, challenge, questions: initialQuestions }: Props) {
@@ -155,7 +155,7 @@ export default function ChallengeForm({ categories, challenge, questions: initia
               key={t}
               onClick={() => setType(t)}
               className={`flex-1 py-3 rounded-xl border-2 font-semibold text-sm transition-all ${
-                type === t ? "border-[#00C853] bg-green-50 text-[#00C853]" : "border-gray-200 text-gray-500 hover:border-gray-300"
+                type === t ? "border-accent bg-green-50 text-accent" : "border-gray-200 text-gray-500 hover:border-gray-300"
               }`}
             >
               {t === "quiz" ? "📚 Quiz educativo" : "🎯 Reto de hábito"}
@@ -256,7 +256,7 @@ export default function ChallengeForm({ categories, challenge, questions: initia
               Preguntas del quiz ({questions.length})
             </h2>
             <button onClick={addQuestion}
-              className="flex items-center gap-1.5 text-sm text-[#00C853] font-semibold hover:underline">
+              className="flex items-center gap-1.5 text-sm text-accent font-semibold hover:underline">
               <Plus className="w-4 h-4" /> Añadir pregunta
             </button>
           </div>
@@ -331,7 +331,7 @@ export default function ChallengeForm({ categories, challenge, questions: initia
         <button
           onClick={handleSave}
           disabled={saving}
-          className="flex items-center gap-2 bg-[#00C853] hover:bg-[#00a844] disabled:opacity-60 text-white font-bold px-6 py-3 rounded-xl transition-colors"
+          className="flex items-center gap-2 bg-accent-solid hover:bg-accent-hover disabled:opacity-60 text-white font-bold px-6 py-3 rounded-xl transition-colors"
         >
           {saving && <Loader2 className="w-4 h-4 animate-spin" />}
           {saving ? "Guardando..." : isEditing ? "Guardar cambios" : "Crear reto"}

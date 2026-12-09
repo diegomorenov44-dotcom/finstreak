@@ -117,8 +117,8 @@ export default function ChallengeClient({
               style={{ backgroundColor: "var(--subtle-bg)", color: "var(--text-secondary)" }}>
               {difficultyLabel[challenge.difficulty]}
             </span>
-            <span className="flex items-center gap-1 text-xs font-semibold text-[#FF6D00]">
-              <Zap className="w-3.5 h-3.5 fill-[#FF6D00]" /> +{challenge.xp_reward} XP
+            <span className="flex items-center gap-1 text-xs font-semibold text-accent">
+              <Zap className="w-3.5 h-3.5 fill-accent" /> +{challenge.xp_reward} XP
             </span>
           </div>
           <h1 className="font-display font-bold text-2xl mb-3" style={{ color: "var(--text-main)" }}>
@@ -135,7 +135,7 @@ export default function ChallengeClient({
 
         {totalQuestions > 0 ? (
           <motion.button onClick={() => setStep("quiz")}
-            className="w-full bg-[#00C853] hover:bg-[#00a844] text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-2 text-lg"
+            className="w-full bg-accent-solid hover:bg-accent-hover text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-2 text-lg"
             whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
             transition={{ type: "spring", stiffness: 400, damping: 20 }}>
             Empezar quiz ({totalQuestions} preguntas) <ArrowRight className="w-5 h-5" />
@@ -158,10 +158,10 @@ export default function ChallengeClient({
           <div className="flex items-center justify-between text-sm mb-2"
             style={{ color: "var(--text-muted)" }}>
             <span>Pregunta {currentQ + 1} de {totalQuestions}</span>
-            <span className="font-semibold text-[#00C853]">{answers.filter(Boolean).length} correctas</span>
+            <span className="font-semibold text-accent">{answers.filter(Boolean).length} correctas</span>
           </div>
           <div className="w-full rounded-full h-2 overflow-hidden" style={{ backgroundColor: "var(--subtle-bg)" }}>
-            <motion.div className="bg-[#00C853] h-2 rounded-full" initial={false}
+            <motion.div className="bg-accent-solid h-2 rounded-full" initial={false}
               animate={{ width: `${(currentQ / totalQuestions) * 100}%` }}
               transition={{ duration: 0.4, ease: "easeOut" }} />
           </div>
@@ -185,7 +185,7 @@ export default function ChallengeClient({
                   let border = "var(--border-mid)";
                   let color = "var(--text-secondary)";
                   if (selected) {
-                    if (isCorrect) { bg = "#f0fdf4"; border = "#00C853"; color = "#166534"; }
+                    if (isCorrect) { bg = "#f0fdf4"; border = "#16a34a"; color = "#166534"; }
                     else if (isSelected) { bg = "#fef2f2"; border = "#f87171"; color = "#991b1b"; }
                     else { bg = "var(--subtle-bg)"; border = "var(--border-light)"; color = "var(--text-faint)"; }
                   }
@@ -204,7 +204,7 @@ export default function ChallengeClient({
                         {key}
                       </span>
                       {label}
-                      {selected && isCorrect && <CheckCircle className="w-5 h-5 text-[#00C853] ml-auto shrink-0" />}
+                      {selected && isCorrect && <CheckCircle className="w-5 h-5 text-accent ml-auto shrink-0" />}
                       {isSelected && !isCorrect && <XCircle className="w-5 h-5 text-red-400 ml-auto shrink-0" />}
                     </motion.button>
                   );
@@ -228,7 +228,7 @@ export default function ChallengeClient({
         <AnimatePresence>
           {selected && (
             <motion.button onClick={handleNext} disabled={saving}
-              className="w-full bg-[#1A1A2E] hover:bg-[#2a2a4e] text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-2"
+              className="w-full bg-navy hover:bg-[#2a2a4e] text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-2"
               initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.2 }}
               whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
               {currentQ + 1 < totalQuestions ? "Siguiente pregunta" : saving ? "Guardando..." : "Ver resultado"}
@@ -248,10 +248,10 @@ export default function ChallengeClient({
         style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}
         initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}>
-        <motion.div className="w-24 h-24 rounded-full bg-gradient-to-br from-[#00C853]/20 to-[#00C853]/5 flex items-center justify-center mx-auto mb-6"
+        <motion.div className="w-24 h-24 rounded-full bg-gradient-to-br from-accent/20 to-accent/5 flex items-center justify-center mx-auto mb-6"
           initial={{ scale: 0, rotate: -20 }} animate={{ scale: 1, rotate: 0 }}
           transition={{ type: "spring", stiffness: 200, damping: 15, delay: 0.15 }}>
-          <Trophy className="w-12 h-12 text-[#00C853]" />
+          <Trophy className="w-12 h-12 text-accent" />
         </motion.div>
 
         <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
@@ -276,7 +276,7 @@ export default function ChallengeClient({
             </div>
             <div className="w-px" style={{ backgroundColor: "var(--border-mid)" }} />
             <div>
-              <div className="font-display font-extrabold text-4xl text-[#FF6D00]">
+              <div className="font-display font-extrabold text-4xl text-accent">
                 +{earnedXPDisplay} XP
               </div>
               <div className="text-sm mt-1" style={{ color: "var(--text-faint)" }}>Ganados</div>
@@ -285,7 +285,7 @@ export default function ChallengeClient({
         )}
 
         <motion.button onClick={() => router.push("/dashboard")}
-          className="w-full bg-[#00C853] hover:bg-[#00a844] text-white font-bold py-4 rounded-2xl"
+          className="w-full bg-accent-solid hover:bg-accent-hover text-white font-bold py-4 rounded-2xl"
           initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.3 }}
           whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>

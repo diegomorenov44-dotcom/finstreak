@@ -16,7 +16,7 @@ export default function NominaNeta() {
       <div className="flex gap-2">
         {([12, 14] as const).map((p) => (
           <button key={p} type="button" onClick={() => setPagas(p)}
-            className={`flex-1 rounded-xl py-2 text-sm font-semibold border ${pagas === p ? "bg-[#00C853] text-white border-[#00C853]" : ""}`}
+            className={`flex-1 rounded-xl py-2 text-sm font-semibold border ${pagas === p ? "bg-accent-solid text-white border-accent" : ""}`}
             style={pagas === p ? undefined : { borderColor: "var(--border-light)", color: "var(--text-secondary)" }}>
             {p} pagas
           </button>

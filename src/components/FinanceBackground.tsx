@@ -27,12 +27,12 @@ export default function FinanceBackground() {
       >
         <defs>
           <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#00C853" stopOpacity="0.3" />
-            <stop offset="100%" stopColor="#00C853" stopOpacity="0" />
+            <stop offset="0%" stopColor="#c9a84c" stopOpacity="0.3" />
+            <stop offset="100%" stopColor="#c9a84c" stopOpacity="0" />
           </linearGradient>
           <linearGradient id="chartFill2" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#00C853" stopOpacity="0.1" />
-            <stop offset="100%" stopColor="#00C853" stopOpacity="0" />
+            <stop offset="0%" stopColor="#c9a84c" stopOpacity="0.1" />
+            <stop offset="100%" stopColor="#c9a84c" stopOpacity="0" />
           </linearGradient>
         </defs>
 
@@ -55,7 +55,7 @@ export default function FinanceBackground() {
         <path
           d="M0,520 C120,500 240,470 360,440 S480,400 600,370 S720,340 840,310 S960,275 1080,250 S1200,220 1320,195 L1440,175"
           fill="none"
-          stroke="rgba(0,200,83,0.2)"
+          stroke="rgba(201,168,76,0.2)"
           strokeWidth="2"
         />
 
@@ -63,7 +63,7 @@ export default function FinanceBackground() {
         <motion.path
           d="M0,560 C80,540 160,510 240,490 S320,465 400,445 S480,415 560,395 S640,365 720,345 S800,315 880,295 S960,265 1040,245 S1120,215 1200,190 S1280,165 1360,148 L1440,135"
           fill="none"
-          stroke="rgba(0,200,83,0.85)"
+          stroke="rgba(201,168,76,0.85)"
           strokeWidth="3"
           strokeLinecap="round"
           initial={{ pathLength: 0, opacity: 0 }}
@@ -95,20 +95,20 @@ export default function FinanceBackground() {
             animate={{ opacity: 1, scaleY: 1 }}
             transition={{ duration: 0.4, delay: 0.8 + i * 0.3 }}>
             <line x1={x} y1={h} x2={x} y2={l}
-              stroke="rgba(0,200,83,0.7)" strokeWidth="1.5" />
+              stroke="rgba(201,168,76,0.7)" strokeWidth="1.5" />
             <rect x={x - 8} y={Math.min(o, c)} width="16"
               height={Math.max(Math.abs(o - c), 3)}
-              fill="rgba(0,200,83,0.65)" rx="2" />
+              fill="rgba(201,168,76,0.65)" rx="2" />
           </motion.g>
         ))}
 
         {/* Punto brillante al final de la línea */}
-        <motion.circle cx="1440" cy="135" r="6" fill="#00C853"
+        <motion.circle cx="1440" cy="135" r="6" fill="#c9a84c"
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: [0, 1.5, 1], opacity: [0, 1, 1] }}
           transition={{ duration: 0.5, delay: 3.8 }}
         />
-        <motion.circle cx="1440" cy="135" r="16" fill="rgba(0,200,83,0.2)"
+        <motion.circle cx="1440" cy="135" r="16" fill="rgba(201,168,76,0.2)"
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: [0, 1], opacity: [0, 1] }}
           transition={{ duration: 0.5, delay: 3.8 }}
@@ -121,7 +121,7 @@ export default function FinanceBackground() {
           { x: 1050, y: 225, label: "+XP 🎯", delay: 3 },
         ].map(({ x, y, label, delay }) => (
           <motion.text key={x} x={x} y={y}
-            fill="rgba(0,200,83,0.7)"
+            fill="rgba(201,168,76,0.7)"
             fontSize="14"
             fontFamily="monospace"
             fontWeight="bold"
@@ -137,13 +137,13 @@ export default function FinanceBackground() {
       {/* Glows de color */}
       <motion.div
         className="absolute top-[-100px] left-1/4 w-[700px] h-[500px] rounded-full pointer-events-none"
-        style={{ background: "radial-gradient(ellipse, rgba(0,200,83,0.12) 0%, transparent 70%)" }}
+        style={{ background: "radial-gradient(ellipse, rgba(201,168,76,0.12) 0%, transparent 70%)" }}
         animate={{ scale: [1, 1.1, 1], opacity: [0.8, 1, 0.8] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
         className="absolute bottom-0 right-1/4 w-[500px] h-[400px] rounded-full pointer-events-none"
-        style={{ background: "radial-gradient(ellipse, rgba(255,109,0,0.1) 0%, transparent 70%)" }}
+        style={{ background: "radial-gradient(ellipse, rgba(201,168,76,0.1) 0%, transparent 70%)" }}
         animate={{ scale: [1, 1.15, 1], opacity: [0.6, 1, 0.6] }}
         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 2 }}
       />

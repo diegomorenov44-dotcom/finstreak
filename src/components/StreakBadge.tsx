@@ -20,12 +20,12 @@ export default function StreakBadge({ streak, size = "md" }: StreakBadgeProps) {
   return (
     <motion.div
       className={`inline-flex items-center ${s.container} rounded-full ${
-        isActive ? "bg-[#FF6D00]/15 text-[#FF6D00]" : "bg-gray-100 text-gray-400"
+        isActive ? "bg-accent/15 text-accent" : "bg-gray-100 text-gray-400"
       }`}
       animate={isActive ? { scale: [1, 1.06, 1] } : {}}
       transition={{ duration: 0.8, repeat: Infinity, repeatDelay: 4, ease: "easeInOut" }}
     >
-      <Flame className={`${s.icon} ${isActive ? "fill-[#FF6D00]" : ""}`} />
+      <Flame className={`${s.icon} ${isActive ? "fill-accent" : ""}`} />
       <span className={s.text}>{streak}</span>
     </motion.div>
   );

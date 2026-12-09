@@ -19,9 +19,9 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   return (
     <div className="min-h-screen bg-gray-100 flex">
       {/* Sidebar */}
-      <aside className="w-60 bg-[#1A1A2E] min-h-screen fixed left-0 top-0 flex flex-col p-5">
+      <aside className="w-60 bg-navy min-h-screen fixed left-0 top-0 flex flex-col p-5">
         <Link href="/admin" className="flex items-center gap-2 mb-8">
-          <div className="w-7 h-7 bg-[#00C853] rounded-lg flex items-center justify-center">
+          <div className="w-7 h-7 bg-accent-solid rounded-lg flex items-center justify-center">
             <Zap className="w-4 h-4 text-white fill-white" />
           </div>
           <span className="font-display font-bold text-white text-lg">Admin</span>

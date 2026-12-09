@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 import { createClient } from "@/lib/supabase/client";
-import { LayoutDashboard, Map, Calculator, User, LogOut, Zap, Users, Sun, Moon } from "lucide-react";
+import { LayoutDashboard, Map, Calculator, User, LogOut, Users, Sun, Moon } from "lucide-react";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -38,12 +39,13 @@ export default function Navbar() {
   return (
     <>
       {/* Desktop sidebar */}
-      <aside className="hidden md:flex flex-col w-64 bg-[#0d1117] min-h-screen fixed left-0 top-0 p-6 border-r border-white/5">
+      <aside className="hidden md:flex flex-col w-64 bg-navy-deep min-h-screen fixed left-0 top-0 p-6 border-r border-white/5">
         <Link href="/dashboard" className="flex items-center gap-2 mb-10">
-          <div className="w-8 h-8 bg-[#00C853] rounded-lg flex items-center justify-center shadow-lg shadow-[#00C853]/30">
-            <Zap className="w-5 h-5 text-white fill-white" />
-          </div>
-          <span className="font-display font-bold text-xl text-white">FinStreak</span>
+          <Image src="/logo-af.svg" alt="" width={36} height={36} className="rounded-lg" priority />
+          <span className="leading-tight">
+            <span className="block font-display font-bold text-xl text-white">FinStreak</span>
+            <span className="block font-mono text-[10px] uppercase tracking-widest text-gold">de Arquitectura Financiera</span>
+          </span>
         </Link>
 
         <nav className="flex flex-col gap-1 flex-1">
@@ -53,7 +55,7 @@ export default function Navbar() {
               href={href}
               className={`flex items-center gap-3 px-4 py-3 rounded-xl font-medium transition-all ${
                 pathname === href || (href !== "/dashboard" && pathname.startsWith(href))
-                  ? "bg-[#00C853]/15 text-[#00C853] border border-[#00C853]/20"
+                  ? "bg-gold/15 text-gold border border-gold/20"
                   : "text-gray-400 hover:text-white hover:bg-white/5"
               }`}
             >
@@ -87,13 +89,13 @@ export default function Navbar() {
       </aside>
 
       {/* Mobile bottom bar */}
-      <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-[#0d1117] border-t border-white/10 flex items-center justify-around px-2 py-2 z-50">
+      <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-navy-deep border-t border-white/10 flex items-center justify-around px-2 py-2 z-50">
         {links.map(({ href, label, icon: Icon }) => (
           <Link
             key={href}
             href={href}
             className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-colors ${
-              pathname === href ? "text-[#00C853]" : "text-gray-500 hover:text-gray-300"
+              pathname === href ? "text-gold" : "text-gray-500 hover:text-gray-300"
             }`}
           >
             <Icon className="w-5 h-5" />

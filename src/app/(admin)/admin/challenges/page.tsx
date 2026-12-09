@@ -28,7 +28,7 @@ export default async function AdminChallengesPage() {
         </div>
         <Link
           href="/admin/challenges/new"
-          className="flex items-center gap-2 bg-[#00C853] hover:bg-[#00a844] text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
+          className="flex items-center gap-2 bg-accent-solid hover:bg-accent-hover text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
         >
           <Plus className="w-4 h-4" />
           Nuevo reto
@@ -57,7 +57,7 @@ export default async function AdminChallengesPage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-4 shrink-0 ml-4">
-                  <span className="text-[#FF6D00] text-xs font-bold flex items-center gap-1">
+                  <span className="text-accent text-xs font-bold flex items-center gap-1">
                     <Zap className="w-3 h-3" />{challenge.xp_reward} XP
                   </span>
                   <Link
@@ -95,7 +95,7 @@ export default async function AdminChallengesPage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-4 shrink-0 ml-4">
-                  <span className="text-[#FF6D00] text-xs font-bold flex items-center gap-1">
+                  <span className="text-accent text-xs font-bold flex items-center gap-1">
                     <Zap className="w-3 h-3" />{challenge.xp_reward} XP
                   </span>
                   <Link
