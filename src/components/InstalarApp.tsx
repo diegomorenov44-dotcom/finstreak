@@ -19,10 +19,16 @@ function esIos() {
   return /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);
 }
 
+/** Navegador interno de Instagram, Facebook, TikTok…: desde ahí no se puede instalar. */
+function esNavegadorInterno() {
+  return /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|BytedanceWebview|Line//i.test(navigator.userAgent);
+}
+
 /** Botón «Instalar app»: Chrome/Android con beforeinstallprompt; iPhone con un aviso. */
 export default function InstalarApp({ className = "" }: { className?: string }) {
   const [evento, setEvento] = useState<EventoInstalar | null>(null);
   const [ios, setIos] = useState(false);
+  const [interno, setInterno] = useState(false);
   const [oculto, setOculto] = useState(true); // oculto hasta comprobar en el cliente
 
   useEffect(() => {
@@ -40,6 +46,7 @@ export default function InstalarApp({ className = "" }: { className?: string }) 
     window.addEventListener("appinstalled", alInstalar);
     queueMicrotask(() => {
       setIos(esIos());
+      setInterno(esNavegadorInterno());
       setOculto(descartada || instalada);
     });
     return () => {
@@ -48,7 +55,7 @@ export default function InstalarApp({ className = "" }: { className?: string }) 
     };
   }, []);
 
-  if (oculto || (!evento && !ios)) return null;
+  if (oculto || (!evento && !ios && !interno)) return null;
 
   const descartar = () => {
     try {
@@ -71,7 +78,11 @@ export default function InstalarApp({ className = "" }: { className?: string }) 
       aria-label="Instalar app"
     >
       <Download className="w-5 h-5 text-gold shrink-0" />
-      {evento ? (
+      {interno ? (
+        <span className="flex-1">
+          Para instalar la app, ábrela en tu navegador: pulsa {ios ? "··· → «Abrir en el navegador externo»" : "⋮ → «Abrir en Chrome»"}.
+        </span>
+      ) : evento ? (
         <button onClick={instalar} className="font-semibold text-gold hover:underline text-left flex-1">
           Instalar app
         </button>
