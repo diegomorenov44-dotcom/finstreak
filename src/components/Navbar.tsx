@@ -44,7 +44,7 @@ export default function Navbar() {
           <Image src="/logo-af.svg" alt="" width={36} height={36} className="rounded-lg" priority />
           <span className="leading-tight">
             <span className="block font-display font-bold text-xl text-white">FinStreak</span>
-            <span className="block font-mono text-[10px] uppercase tracking-widest text-gold">de Arquitectura Financiera</span>
+            <span className="block font-mono text-[9px] uppercase tracking-wider text-gold whitespace-nowrap">de Arquitectura Financiera</span>
           </span>
         </Link>
 
@@ -95,7 +95,7 @@ export default function Navbar() {
             key={href}
             href={href}
             className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-colors ${
-              pathname === href ? "text-gold" : "text-gray-500 hover:text-gray-300"
+              pathname === href ? "text-gold" : "text-gray-400 hover:text-gray-300"
             }`}
           >
             <Icon className="w-5 h-5" />
@@ -105,7 +105,7 @@ export default function Navbar() {
         {mounted && (
           <button
             onClick={toggleTheme}
-            className="flex flex-col items-center gap-0.5 px-3 py-2 text-gray-500 transition-colors rounded-xl hover:text-yellow-400"
+            className="flex flex-col items-center gap-0.5 px-3 py-2 text-gray-400 transition-colors rounded-xl hover:text-yellow-400"
           >
             {isDark ? <Sun className="w-5 h-5 text-yellow-400" /> : <Moon className="w-5 h-5 text-blue-400" />}
             <span className="text-[10px] font-medium">Tema</span>
@@ -113,7 +113,7 @@ export default function Navbar() {
         )}
         <button
           onClick={handleLogout}
-          className="flex flex-col items-center gap-0.5 px-3 py-2 text-gray-500 hover:text-red-400 transition-colors rounded-xl"
+          className="flex flex-col items-center gap-0.5 px-3 py-2 text-gray-400 hover:text-red-400 transition-colors rounded-xl"
         >
           <LogOut className="w-5 h-5" />
           <span className="text-[10px] font-medium">Salir</span>

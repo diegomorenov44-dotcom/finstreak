@@ -20,7 +20,7 @@ export default function FinanceBackground() {
 
       {/* SVG con animaciones de gráfica financiera */}
       <svg
-        className="absolute inset-0 w-full h-full"
+        className="absolute inset-0 w-full h-full opacity-40"
         viewBox="0 0 1440 700"
         preserveAspectRatio="xMidYMid slice"
         aria-hidden="true"

@@ -164,7 +164,7 @@ export default function RegisterPage() {
         </form>
       </div>
 
-      <p className="text-center text-gray-500 text-sm mt-6">
+      <p className="text-center text-gray-400 text-sm mt-6">
         ¿Ya tienes cuenta?{" "}
         <Link href="/login" className="text-gold hover:underline font-medium">
           Iniciar sesión

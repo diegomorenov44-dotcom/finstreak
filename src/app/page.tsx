@@ -18,22 +18,22 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-app-dark text-white overflow-hidden">
       {/* Header */}
-      <header className="relative z-10 flex items-center justify-between px-6 py-4 max-w-5xl mx-auto">
+      <header className="relative z-10 flex items-center justify-between px-6 py-4 max-w-5xl mx-auto gap-2">
         <motion.div className="flex items-center gap-2"
           initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
           <Image src="/logo-af.svg" alt="" width={36} height={36} className="rounded-lg" priority />
           <span className="leading-tight">
             <span className="block font-display font-bold text-xl">FinStreak</span>
-            <span className="block font-mono text-[10px] uppercase tracking-widest text-gold">de Arquitectura Financiera</span>
+            <span className="hidden sm:block font-mono text-[9px] uppercase tracking-wider text-gold whitespace-nowrap">de Arquitectura Financiera</span>
           </span>
         </motion.div>
-        <motion.div className="flex items-center gap-3"
+        <motion.div className="flex items-center gap-2 sm:gap-3"
           initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
-          <Link href="/login" className="text-sm text-gray-300 hover:text-white transition-colors">
-            Iniciar sesión
+          <Link href="/login" className="text-sm whitespace-nowrap text-gray-300 hover:text-white transition-colors">
+            Entrar<span className="hidden sm:inline"> a mi cuenta</span>
           </Link>
           <Link href="/register"
-            className="text-sm bg-gold hover:bg-gold-hover text-ink font-semibold px-4 py-2 rounded-full transition-all hover:shadow-lg hover:shadow-gold/30">
+            className="text-sm whitespace-nowrap bg-gold hover:bg-gold-hover text-ink font-semibold px-3 sm:px-4 py-2 rounded-full transition-all hover:shadow-lg hover:shadow-gold/30">
             Empezar gratis
           </Link>
         </motion.div>
@@ -131,7 +131,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="relative text-center py-8 text-gray-500 text-sm border-t border-white/5">
+      <footer className="relative text-center py-8 text-gray-400 text-sm border-t border-white/5">
         © 2025 FinStreak · Aprende. Reta. Crece.
       </footer>
     </div>

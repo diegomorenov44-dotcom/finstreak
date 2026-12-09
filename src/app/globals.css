@@ -55,8 +55,8 @@
 /* ── Modo oscuro ── */
 html.dark {
   --accent-text: #c9a84c;        /* dorado sobre navy: 6,6:1 */
-  --accent-solid: #7a5f12;
-  --accent-solid-hover: #8a6c16;
+  --accent-solid: #c9a84c;       /* dorado de marca con texto tinta (8:1) */
+  --accent-solid-hover: #d8bb69;
   --primary: #c9a84c;
   --accent: #c9a84c;
 
@@ -70,6 +70,9 @@ html.dark {
   --border-light: rgba(244,239,230,0.07);
   --border-mid: rgba(244,239,230,0.14);
 }
+
+/* Botón dorado en oscuro: texto tinta aunque la clase lleve text-white */
+html.dark .bg-accent-solid, html.dark .bg-accent-solid * { color: #0a0a0f; }
 
 body {
   font-family: var(--font-inter), system-ui, sans-serif;

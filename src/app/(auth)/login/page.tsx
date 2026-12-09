@@ -97,7 +97,7 @@ export default function LoginPage() {
         </form>
       </div>
 
-      <p className="text-center text-gray-500 text-sm mt-6">
+      <p className="text-center text-gray-400 text-sm mt-6">
         ¿No tienes cuenta?{" "}
         <Link href="/register" className="text-gold hover:underline font-medium">
           Regístrate gratis

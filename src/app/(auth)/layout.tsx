@@ -9,7 +9,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         <Image src="/logo-af.svg" alt="" width={40} height={40} className="rounded-xl" priority />
         <span className="leading-tight">
           <span className="block font-display font-bold text-2xl text-white">FinStreak</span>
-          <span className="block font-mono text-[10px] uppercase tracking-widest text-gold">de Arquitectura Financiera</span>
+          <span className="block font-mono text-[9px] uppercase tracking-wider text-gold whitespace-nowrap">de Arquitectura Financiera</span>
         </span>
       </Link>
       {children}
