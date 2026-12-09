@@ -20,8 +20,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Un plan para tu dinero, no un castigo\nUn **presupuesto** es decidir, antes de que acabe el mes, adónde va cada euro que entra. Nada más.\n\n→ **No es** una lista de prohibiciones.\n→ **No es** apuntar cada céntimo para siempre.\n→ **Sí es** un plan sencillo que te dice si llegas a fin de mes y cuánto puedes apartar.\n\nLa idea de fondo viene del módulo 1: **ingreso − gasto = ahorro**. El presupuesto lo hace *antes*, no después.\n\n### Por qué la mayoría lo abandona\nPorque lo hacen demasiado complicado: 25 categorías, una hoja enorme, cero margen para imprevistos. Aquí buscamos lo contrario: pocas categorías, reglas claras y una revisión corta cada mes.\n\nUn buen presupuesto deja hueco para disfrutar. Si no lo deja, no dura." },
-        { "tipo": "quiz", "pregunta": "¿Cuál describe mejor un presupuesto útil?", "opciones": ["Una lista de cosas que no puedes comprar", "Un plan sencillo que decide adónde va el dinero antes de gastarlo", "Apuntar cada céntimo durante años", "Una hoja de cálculo con el mayor número posible de categorías"], "correcta": 1, "explicacion": "Un presupuesto es un plan hecho antes de gastar, simple y con hueco para disfrutar. Si es muy complejo o muy restrictivo, se abandona." }
+        {
+          "tipo": "texto",
+          "md": "## Un plan para tu dinero, no un castigo\nUn **presupuesto** es decidir, antes de que acabe el mes, adónde va cada euro que entra. Nada más.\n\n→ **No es** una lista de prohibiciones.\n→ **No es** apuntar cada céntimo para siempre.\n→ **Sí es** un plan sencillo que te dice si llegas a fin de mes y cuánto puedes apartar.\n\nLa idea de fondo viene del módulo 1: **ingreso − gasto = ahorro**. El presupuesto lo hace *antes*, no después.\n\n### Por qué la mayoría lo abandona\nPorque lo hacen demasiado complicado: 25 categorías, una hoja enorme, cero margen para imprevistos. Aquí buscamos lo contrario: pocas categorías, reglas claras y una revisión corta cada mes.\n\nUn buen presupuesto deja hueco para disfrutar. Si no lo deja, no dura."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál describe mejor un presupuesto útil?",
+          "opciones": [
+            "Apuntar cada céntimo durante años",
+            "Una hoja de cálculo con el mayor número posible de categorías",
+            "Un plan sencillo que decide adónde va el dinero antes de gastarlo",
+            "Una lista de cosas que no puedes comprar"
+          ],
+          "correcta": 2,
+          "explicacion": "Un presupuesto es un plan hecho antes de gastar, simple y con hueco para disfrutar. Si es muy complejo o muy restrictivo, se abandona."
+        }
       ]
     },
     {
@@ -31,8 +45,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Presupuesta con lo que llega, no con lo que suena bien\nTu **ingreso real** es lo que entra en tu cuenta después de descuentos: el **neto**.\n\nUn contrato que dice «1.300 € brutos» no son 1.300 € en tu cuenta. En el módulo 6 verás por qué. Para presupuestar usa siempre lo que ves ingresado.\n\n### Qué suma como ingreso\n→ Nómina o beca (lo que llega, no lo que pone el contrato).\n→ Trabajos sueltos, clases particulares, ayudas.\n→ Lo que te da tu familia de forma regular (si es puntual, no cuenta como fijo).\n\n### Una regla de prudencia\nSi tu ingreso cambia de un mes a otro, presupuesta con la cifra **más baja que suele repetirse**. Lo que llegue de más, a objetivos o ahorro. Así un mes flojo no te rompe el plan." },
-        { "tipo": "quiz", "pregunta": "Tu contrato dice 1.300 € brutos y en tu cuenta entran 1.130 €. ¿Con qué cifra haces el presupuesto?", "opciones": ["1.300 €, porque es lo que gano", "1.130 €, porque es lo que de verdad llega", "1.215 €, la media de las dos", "Con la que quede más bonita"], "correcta": 1, "explicacion": "El presupuesto se hace sobre el dinero que realmente puedes gastar y ahorrar: el neto que llega a tu cuenta." }
+        {
+          "tipo": "texto",
+          "md": "## Presupuesta con lo que llega, no con lo que suena bien\nTu **ingreso real** es lo que entra en tu cuenta después de descuentos: el **neto**.\n\nUn contrato que dice «1.300 € brutos» no son 1.300 € en tu cuenta. En el módulo 6 verás por qué. Para presupuestar usa siempre lo que ves ingresado.\n\n### Qué suma como ingreso\n→ Nómina o beca (lo que llega, no lo que pone el contrato).\n→ Trabajos sueltos, clases particulares, ayudas.\n→ Lo que te da tu familia de forma regular (si es puntual, no cuenta como fijo).\n\n### Una regla de prudencia\nSi tu ingreso cambia de un mes a otro, presupuesta con la cifra **más baja que suele repetirse**. Lo que llegue de más, a objetivos o ahorro. Así un mes flojo no te rompe el plan."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tu contrato dice 1.300 € brutos y en tu cuenta entran 1.130 €. ¿Con qué cifra haces el presupuesto?",
+          "opciones": [
+            "1.300 €, porque es lo que gano",
+            "1.215 €, la media de las dos",
+            "Con la que quede más bonita",
+            "1.130 €, porque es lo que de verdad llega"
+          ],
+          "correcta": 3,
+          "explicacion": "El presupuesto se hace sobre el dinero que realmente puedes gastar y ahorrar: el neto que llega a tu cuenta."
+        }
       ]
     },
     {
@@ -42,9 +70,27 @@
       "tipo": "practica",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Cinco minutos, una cifra\nAbre tu app del banco y mira los **últimos 3 meses**. Anota cuánto entró cada mes y de dónde (beca, trabajo, familia, otros).\n\nLuego decide tu **ingreso base**: el más bajo de los tres, o una media prudente si varían poco. Esa es tu cifra para el presupuesto." },
-        { "tipo": "reto", "enunciado": "Calcula tu ingreso mensual base con los datos de los últimos 3 meses.", "accion": "Apunta en tus notas: ingreso de cada mes, fuente y el ingreso base que usarás. Si aún no tienes ingresos propios, usa la paga o ayuda habitual que recibes." },
-        { "tipo": "quiz", "pregunta": "Ingresos de los últimos 3 meses: 700 €, 640 € y 710 €. ¿Qué base prudente usarías?", "opciones": ["710 €, el máximo", "640 €, el más bajo", "2.050 €, la suma", "1.000 €, un número redondo"], "correcta": 1, "explicacion": "La base prudente es la cifra que casi seguro llegará: aquí 640 €. Lo que entre por encima va a ahorro u objetivos." }
+        {
+          "tipo": "texto",
+          "md": "## Cinco minutos, una cifra\nAbre tu app del banco y mira los **últimos 3 meses**. Anota cuánto entró cada mes y de dónde (beca, trabajo, familia, otros).\n\nLuego decide tu **ingreso base**: el más bajo de los tres, o una media prudente si varían poco. Esa es tu cifra para el presupuesto."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Calcula tu ingreso mensual base con los datos de los últimos 3 meses.",
+          "accion": "Apunta en tus notas: ingreso de cada mes, fuente y el ingreso base que usarás. Si aún no tienes ingresos propios, usa la paga o ayuda habitual que recibes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingresos de los últimos 3 meses: 700 €, 640 € y 710 €. ¿Qué base prudente usarías?",
+          "opciones": [
+            "710 €, el máximo",
+            "2.050 €, la suma",
+            "640 €, el más bajo",
+            "1.000 €, un número redondo"
+          ],
+          "correcta": 2,
+          "explicacion": "La base prudente es la cifra que casi seguro llegará: aquí 640 €. Lo que entre por encima va a ahorro u objetivos."
+        }
       ]
     },
     {
@@ -54,8 +100,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Tres cajones son suficientes\nPara ordenar tus gastos no necesitas 20 categorías. Con tres tipos puedes empezar:\n\n→ **Fijos**: cada mes, mismo importe (alquiler, móvil, abono de transporte).\n→ **Variables**: cada mes, importe distinto (comida, ocio, ropa, transporte puntual).\n→ **Ocasionales**: pocas veces al año, pero llegan (matrícula, seguro, regalos, vacaciones).\n\n### Por qué importa\nLos **fijos** los controlas al decidir qué contratas. Los **variables** los controlas día a día. Los **ocasionales** son los que rompen presupuestos porque se olvidan: aparecen en octubre y no los habías contado.\n\nMás adelante los convertimos en una cuota mensual para que no te pillen por sorpresa." },
-        { "tipo": "quiz", "pregunta": "El seguro del móvil que pagas una vez al año, ¿qué tipo de gasto es?", "opciones": ["Fijo mensual", "Variable", "Ocasional", "Hormiga"], "correcta": 2, "explicacion": "Es ocasional: llega pocas veces al año. La clave es repartirlo entre 12 meses para tenerlo preparado cuando llegue." }
+        {
+          "tipo": "texto",
+          "md": "## Tres cajones son suficientes\nPara ordenar tus gastos no necesitas 20 categorías. Con tres tipos puedes empezar:\n\n→ **Fijos**: cada mes, mismo importe (alquiler, móvil, abono de transporte).\n→ **Variables**: cada mes, importe distinto (comida, ocio, ropa, transporte puntual).\n→ **Ocasionales**: pocas veces al año, pero llegan (matrícula, seguro, regalos, vacaciones).\n\n### Por qué importa\nLos **fijos** los controlas al decidir qué contratas. Los **variables** los controlas día a día. Los **ocasionales** son los que rompen presupuestos porque se olvidan: aparecen en octubre y no los habías contado.\n\nMás adelante los convertimos en una cuota mensual para que no te pillen por sorpresa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "El seguro del móvil que pagas una vez al año, ¿qué tipo de gasto es?",
+          "opciones": [
+            "Hormiga",
+            "Variable",
+            "Fijo mensual",
+            "Ocasional"
+          ],
+          "correcta": 3,
+          "explicacion": "Es ocasional: llega pocas veces al año. La clave es repartirlo entre 12 meses para tenerlo preparado cuando llegue."
+        }
       ]
     },
     {
@@ -65,9 +125,27 @@
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Usa lo que ya apuntaste\nEn el módulo 1 registraste 7 días de gastos. Ahora los conviertes en un mes.\n\n1. Pasa tus gastos a las 3 categorías: fijos, variables, ocasionales.\n2. Los **fijos** los sacas de tus recibos y tu banco, no de memoria.\n3. Los **variables**: multiplica tu semana por 4 y ajusta con lo que recuerdes.\n4. Los **ocasionales**: suma lo que prevés al año y divídelo entre 12.\n5. Resta del ingreso base: ¿te queda, te falta o llegas justo?\n\n**Ejemplo (cifras inventadas):** ingreso base 1.000 €; fijos 520 €; variables 310 €; ocasionales 60 € al mes. Total 890 €. Te quedan **110 €**." },
-        { "tipo": "reto", "enunciado": "Haz tu primer presupuesto borrador con tus datos reales.", "accion": "Escribe tres totales (fijos, variables, ocasionales), el total de gastos y la diferencia con tu ingreso base. Si te sale negativo, no lo arregles aún: solo anota por cuánto." },
-        { "tipo": "quiz", "pregunta": "Ingreso base 1.000 €, gastos fijos 520 €, variables 310 € y ocasionales 60 € al mes. ¿Cuánto queda?", "opciones": ["110 €", "170 €", "290 €", "480 €"], "correcta": 0, "explicacion": "520 + 310 + 60 = 890 €. 1.000 − 890 = 110 €." }
+        {
+          "tipo": "texto",
+          "md": "## Usa lo que ya apuntaste\nEn el módulo 1 registraste 7 días de gastos. Ahora los conviertes en un mes.\n\n1. Pasa tus gastos a las 3 categorías: fijos, variables, ocasionales.\n2. Los **fijos** los sacas de tus recibos y tu banco, no de memoria.\n3. Los **variables**: multiplica tu semana por 4 y ajusta con lo que recuerdes.\n4. Los **ocasionales**: suma lo que prevés al año y divídelo entre 12.\n5. Resta del ingreso base: ¿te queda, te falta o llegas justo?\n\n**Ejemplo (cifras inventadas):** ingreso base 1.000 €; fijos 520 €; variables 310 €; ocasionales 60 € al mes. Total 890 €. Te quedan **110 €**."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz tu primer presupuesto borrador con tus datos reales.",
+          "accion": "Escribe tres totales (fijos, variables, ocasionales), el total de gastos y la diferencia con tu ingreso base. Si te sale negativo, no lo arregles aún: solo anota por cuánto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingreso base 1.000 €, gastos fijos 520 €, variables 310 € y ocasionales 60 € al mes. ¿Cuánto queda?",
+          "opciones": [
+            "110 €",
+            "170 €",
+            "480 €",
+            "290 €"
+          ],
+          "correcta": 0,
+          "explicacion": "520 + 310 + 60 = 890 €. 1.000 − 890 = 110 €."
+        }
       ]
     },
     {
@@ -77,8 +155,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Un reparto de partida\nLa regla **50/30/20** divide tu ingreso **neto** en tres bolsas:\n\n→ **50 % necesidades**: lo que no puedes dejar de pagar sin consecuencias (alquiler, comida básica, transporte, facturas, el pago mínimo de una deuda).\n→ **30 % deseos**: ocio, ropa extra, suscripciones, salir a cenar.\n→ **20 % ahorro** y pago de deuda por encima del mínimo.\n\n### Cómo decidir en qué bolsa va algo\nPregúntate: *¿qué pasa si dejo de pagarlo este mes?* Si hay consecuencia seria (te cortan la luz, no llegas a clase), es necesidad. Si no, es deseo.\n\n**Ejemplo:** con 1.200 € netos → 600 € necesidades, 360 € deseos, 240 € ahorro.\n\nEs una **referencia**, no una ley. En las siguientes lecciones la ajustamos a tu situación." },
-        { "tipo": "quiz", "pregunta": "Con 1.400 € netos al mes, ¿cuánto sería el 20 % para ahorro?", "opciones": ["140 €", "200 €", "280 €", "420 €"], "correcta": 2, "explicacion": "1.400 x 0,20 = 280 €. El 50 % serían 700 € y el 30 %, 420 €." }
+        {
+          "tipo": "texto",
+          "md": "## Un reparto de partida\nLa regla **50/30/20** divide tu ingreso **neto** en tres bolsas:\n\n→ **50 % necesidades**: lo que no puedes dejar de pagar sin consecuencias (alquiler, comida básica, transporte, facturas, el pago mínimo de una deuda).\n→ **30 % deseos**: ocio, ropa extra, suscripciones, salir a cenar.\n→ **20 % ahorro** y pago de deuda por encima del mínimo.\n\n### Cómo decidir en qué bolsa va algo\nPregúntate: *¿qué pasa si dejo de pagarlo este mes?* Si hay consecuencia seria (te cortan la luz, no llegas a clase), es necesidad. Si no, es deseo.\n\n**Ejemplo:** con 1.200 € netos → 600 € necesidades, 360 € deseos, 240 € ahorro.\n\nEs una **referencia**, no una ley. En las siguientes lecciones la ajustamos a tu situación."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 1.400 € netos al mes, ¿cuánto sería el 20 % para ahorro?",
+          "opciones": [
+            "280 €",
+            "420 €",
+            "140 €",
+            "200 €"
+          ],
+          "correcta": 0,
+          "explicacion": "1.400 x 0,20 = 280 €. El 50 % serían 700 € y el 30 %, 420 €."
+        }
       ]
     },
     {
@@ -88,8 +180,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Tu 50 % es mucho más pequeño\nSi vives en casa de tu familia, probablemente no pagas alquiler ni facturas. Entonces el 50/30/20 clásico se queda corto en ahorro.\n\nUna versión razonable: **30 / 30 / 40**.\n\n→ **30 %** necesidades (lo que aportas en casa, transporte, móvil).\n→ **30 %** deseos.\n→ **40 %** ahorro y objetivos (fondo de emergencia, un curso, un portátil, la entrada para independizarte).\n\n**Ejemplo:** 800 € netos al mes → 240 € necesidades, 240 € deseos, **320 € ahorro**.\n\n### Aprovecha esta etapa\nEs el momento con más margen para ahorrar: el hábito que construyas ahora te acompañará cuando pagues tu propio alquiler.\n\nNo es una obligación ni un juicio sobre cómo gastas: es una opción cuando tu situación lo permite." },
-        { "tipo": "quiz", "pregunta": "Vives con tu familia e ingresas 800 € al mes. Con un reparto 30/30/40, ¿cuánto vas a ahorro?", "opciones": ["160 €", "240 €", "320 €", "400 €"], "correcta": 2, "explicacion": "800 x 0,40 = 320 €. Es una versión adaptada: cuando no pagas alquiler, puedes destinar más a ahorro." }
+        {
+          "tipo": "texto",
+          "md": "## Tu 50 % es mucho más pequeño\nSi vives en casa de tu familia, probablemente no pagas alquiler ni facturas. Entonces el 50/30/20 clásico se queda corto en ahorro.\n\nUna versión razonable: **30 / 30 / 40**.\n\n→ **30 %** necesidades (lo que aportas en casa, transporte, móvil).\n→ **30 %** deseos.\n→ **40 %** ahorro y objetivos (fondo de emergencia, un curso, un portátil, la entrada para independizarte).\n\n**Ejemplo:** 800 € netos al mes → 240 € necesidades, 240 € deseos, **320 € ahorro**.\n\n### Aprovecha esta etapa\nEs el momento con más margen para ahorrar: el hábito que construyas ahora te acompañará cuando pagues tu propio alquiler.\n\nNo es una obligación ni un juicio sobre cómo gastas: es una opción cuando tu situación lo permite."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Vives con tu familia e ingresas 800 € al mes. Con un reparto 30/30/40, ¿cuánto vas a ahorro?",
+          "opciones": [
+            "160 €",
+            "240 €",
+            "320 €",
+            "400 €"
+          ],
+          "correcta": 2,
+          "explicacion": "800 x 0,40 = 320 €. Es una versión adaptada: cuando no pagas alquiler, puedes destinar más a ahorro."
+        }
       ]
     },
     {
@@ -99,8 +205,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Cuando el alquiler se come la bolsa\nEn ciudades caras, solo el alquiler y los suministros pueden superar el 50 %.\n\n**Ejemplo:** ingreso 1.300 €; habitación y suministros 750 €; comida y transporte 250 €. Necesidades = 1.000 €, un **77 %**. Te quedan 300 €.\n\n### Qué hacer (en este orden)\n1. **Protege un ahorro mínimo**, aunque sea el 10 %. Mejor 130 € que 0 €.\n2. **Recorta deseos** antes que ahorro.\n3. **Revisa las necesidades**: ¿compartir piso, cambiar de tarifa, comprar a granel?\n4. A medio plazo, **sube el ingreso** (más horas, otro trabajo, un empleo mejor).\n\n### Un reparto realista para ese caso\n→ 77 % necesidades (1.000 €) → 13 % deseos (170 €) → 10 % ahorro (130 €).\n\nNo hay vergüenza en un presupuesto ajustado. Lo importante es tenerlo a la vista." },
-        { "tipo": "quiz", "pregunta": "Con 1.300 € de ingreso y 1.000 € de necesidades, ¿qué enfoque es más sensato?", "opciones": ["Dejar de ahorrar del todo hasta que mejore", "Proteger un ahorro mínimo, recortar deseos y revisar las necesidades", "Pedir un préstamo para mantener el 20 %", "Ignorar la regla y no hacer presupuesto"], "correcta": 1, "explicacion": "Se protege un ahorro pequeño (el hábito importa), se ajustan los deseos primero y se revisan las necesidades, sin entrar en deuda para cuadrar un porcentaje." }
+        {
+          "tipo": "texto",
+          "md": "## Cuando el alquiler se come la bolsa\nEn ciudades caras, solo el alquiler y los suministros pueden superar el 50 %.\n\n**Ejemplo:** ingreso 1.300 €; habitación y suministros 750 €; comida y transporte 250 €. Necesidades = 1.000 €, un **77 %**. Te quedan 300 €.\n\n### Qué hacer (en este orden)\n1. **Protege un ahorro mínimo**, aunque sea el 10 %. Mejor 130 € que 0 €.\n2. **Recorta deseos** antes que ahorro.\n3. **Revisa las necesidades**: ¿compartir piso, cambiar de tarifa, comprar a granel?\n4. A medio plazo, **sube el ingreso** (más horas, otro trabajo, un empleo mejor).\n\n### Un reparto realista para ese caso\n→ 77 % necesidades (1.000 €) → 13 % deseos (170 €) → 10 % ahorro (130 €).\n\nNo hay vergüenza en un presupuesto ajustado. Lo importante es tenerlo a la vista."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con 1.300 € de ingreso y 1.000 € de necesidades, ¿qué enfoque es más sensato?",
+          "opciones": [
+            "Proteger un ahorro mínimo, recortar deseos y revisar las necesidades",
+            "Ignorar la regla y no hacer presupuesto",
+            "Pedir un préstamo para mantener el 20 %",
+            "Dejar de ahorrar del todo hasta que mejore"
+          ],
+          "correcta": 0,
+          "explicacion": "Se protege un ahorro pequeño (el hábito importa), se ajustan los deseos primero y se revisan las necesidades, sin entrar en deuda para cuadrar un porcentaje."
+        }
       ]
     },
     {
@@ -110,10 +230,31 @@
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Pon tus números\nUsa la calculadora con **tu ingreso base**. Después compara con tu presupuesto borrador de la práctica anterior:\n\n→ ¿Qué porcentaje real son tus necesidades?\n→ ¿Y tus deseos?\n→ ¿Cuánto estás ahorrando hoy, aunque sea 0?\n\nSi tus porcentajes reales no se parecen al 50/30/20, no pasa nada: ese es **tu punto de partida**. El siguiente paso es decidir qué porcentaje quieres dentro de tres meses." },
-        { "tipo": "calculadora", "id": "50-30-20" },
-        { "tipo": "reto", "enunciado": "Escribe tu reparto actual y tu reparto objetivo a 3 meses.", "accion": "En tus notas: porcentaje actual de necesidades, deseos y ahorro, y porcentaje objetivo, con el importe en euros de cada bolsa." },
-        { "tipo": "quiz", "pregunta": "Tus necesidades son el 65 % y quieres mantener un 20 % de ahorro. ¿Qué queda para deseos?", "opciones": ["5 %", "10 %", "15 %", "30 %"], "correcta": 2, "explicacion": "100 − 65 − 20 = 15 %. Si es poco, la palanca está en las necesidades o en subir el ingreso." }
+        {
+          "tipo": "texto",
+          "md": "## Pon tus números\nUsa la calculadora con **tu ingreso base**. Después compara con tu presupuesto borrador de la práctica anterior:\n\n→ ¿Qué porcentaje real son tus necesidades?\n→ ¿Y tus deseos?\n→ ¿Cuánto estás ahorrando hoy, aunque sea 0?\n\nSi tus porcentajes reales no se parecen al 50/30/20, no pasa nada: ese es **tu punto de partida**. El siguiente paso es decidir qué porcentaje quieres dentro de tres meses."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "50-30-20"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Escribe tu reparto actual y tu reparto objetivo a 3 meses.",
+          "accion": "En tus notas: porcentaje actual de necesidades, deseos y ahorro, y porcentaje objetivo, con el importe en euros de cada bolsa."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tus necesidades son el 65 % y quieres mantener un 20 % de ahorro. ¿Qué queda para deseos?",
+          "opciones": [
+            "10 %",
+            "30 %",
+            "15 %",
+            "5 %"
+          ],
+          "correcta": 2,
+          "explicacion": "100 − 65 − 20 = 15 %. Si es poco, la palanca está en las necesidades o en subir el ingreso."
+        }
       ]
     },
     {
@@ -123,8 +264,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Que el dinero sepa adónde va\nEl método de **sobres** es antiguo: metes en cada sobre el dinero de una categoría y, cuando se vacía, se acabó. Hoy se hace con cuentas o subcuentas.\n\n### Un sistema sencillo\n→ **Cuenta del día a día**: lo que gastas (necesidades y deseos).\n→ **Cuenta de ahorro**: el 20 % (o tu porcentaje), el día que cobras.\n→ **Bolsa de gastos anuales**: tu cuota mensual para seguros, matrícula, regalos.\n\nMuchos bancos permiten crear **subcuentas** o «huchas» con nombre. Lo importante es que **no las veas mezcladas**.\n\n### Si tienes menos de 18\nUna cuenta a tu nombre necesita el visto bueno de tu madre, padre o tutor. Con ellos puedes usar sobres reales (efectivo) o una hucha dentro de la cuenta familiar. Cuando cumplas 18 podrás abrir la tuya.\n\nElegir banco y comparar cuentas lo veremos en el módulo 3." },
-        { "tipo": "quiz", "pregunta": "¿Cuál es la ventaja principal de separar el dinero en cuentas o sobres?", "opciones": ["Ganar más intereses siempre", "Ver de un vistazo cuánto puedes gastar y proteger el ahorro", "Evitar pagar impuestos", "Que el banco te regale dinero"], "correcta": 1, "explicacion": "Separar hace visible el dinero disponible y protege el ahorro de la tentación de gastarlo. No tiene que ver con impuestos ni con regalos." }
+        {
+          "tipo": "texto",
+          "md": "## Que el dinero sepa adónde va\nEl método de **sobres** es antiguo: metes en cada sobre el dinero de una categoría y, cuando se vacía, se acabó. Hoy se hace con cuentas o subcuentas.\n\n### Un sistema sencillo\n→ **Cuenta del día a día**: lo que gastas (necesidades y deseos).\n→ **Cuenta de ahorro**: el 20 % (o tu porcentaje), el día que cobras.\n→ **Bolsa de gastos anuales**: tu cuota mensual para seguros, matrícula, regalos.\n\nMuchos bancos permiten crear **subcuentas** o «huchas» con nombre. Lo importante es que **no las veas mezcladas**.\n\n### Si tienes menos de 18\nUna cuenta a tu nombre necesita el visto bueno de tu madre, padre o tutor. Con ellos puedes usar sobres reales (efectivo) o una hucha dentro de la cuenta familiar. Cuando cumplas 18 podrás abrir la tuya.\n\nElegir banco y comparar cuentas lo veremos en el módulo 3."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es la ventaja principal de separar el dinero en cuentas o sobres?",
+          "opciones": [
+            "Ganar más intereses siempre",
+            "Evitar pagar impuestos",
+            "Que el banco te regale dinero",
+            "Ver de un vistazo cuánto puedes gastar y proteger el ahorro"
+          ],
+          "correcta": 3,
+          "explicacion": "Separar hace visible el dinero disponible y protege el ahorro de la tentación de gastarlo. No tiene que ver con impuestos ni con regalos."
+        }
       ]
     },
     {
@@ -134,8 +289,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Pequeños cargos, gran factura\nLas suscripciones se contratan fácil y se olvidan más fácil aún.\n\n**Ejemplo (cifras inventadas):** 5 suscripciones de 10,99 + 9,99 + 5,99 + 12,99 + 8,99 = **48,95 € al mes**. Son **587,40 € al año**.\n\n### Cómo revisarlas sin drama\n→ Lista todos los cargos recurrentes de los últimos 3 meses.\n→ Pregúntate de cada uno: *¿lo usé el último mes?*, *¿lo echaría de menos?*\n→ Cancela o pausa lo que no uses. Si dudas, **pausa un mes** y mira si lo echas de menos.\n→ Si el servicio lo permite en sus condiciones, compártelo con quien convives.\n\nUn cargo que valoras (música, deporte, estudio) es dinero bien gastado. El problema es el que ya ni miras." },
-        { "tipo": "quiz", "pregunta": "Pagas 4 suscripciones que suman 40 € al mes. ¿Cuánto son al año?", "opciones": ["120 €", "400 €", "480 €", "560 €"], "correcta": 2, "explicacion": "40 x 12 = 480 €. Verlo en euros al año ayuda a decidir cuáles merecen la pena." }
+        {
+          "tipo": "texto",
+          "md": "## Pequeños cargos, gran factura\nLas suscripciones se contratan fácil y se olvidan más fácil aún.\n\n**Ejemplo (cifras inventadas):** 5 suscripciones de 10,99 + 9,99 + 5,99 + 12,99 + 8,99 = **48,95 € al mes**. Son **587,40 € al año**.\n\n### Cómo revisarlas sin drama\n→ Lista todos los cargos recurrentes de los últimos 3 meses.\n→ Pregúntate de cada uno: *¿lo usé el último mes?*, *¿lo echaría de menos?*\n→ Cancela o pausa lo que no uses. Si dudas, **pausa un mes** y mira si lo echas de menos.\n→ Si el servicio lo permite en sus condiciones, compártelo con quien convives.\n\nUn cargo que valoras (música, deporte, estudio) es dinero bien gastado. El problema es el que ya ni miras."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Pagas 4 suscripciones que suman 40 € al mes. ¿Cuánto son al año?",
+          "opciones": [
+            "120 €",
+            "400 €",
+            "560 €",
+            "480 €"
+          ],
+          "correcta": 3,
+          "explicacion": "40 x 12 = 480 €. Verlo en euros al año ayuda a decidir cuáles merecen la pena."
+        }
       ]
     },
     {
@@ -145,9 +314,27 @@
       "tipo": "reto",
       "xp": 50,
       "bloques": [
-        { "tipo": "texto", "md": "## Veinte minutos, dinero recuperado\nHoy haces la auditoría. Abre los extractos de los últimos 3 meses de tu cuenta y de tu tarjeta." },
-        { "tipo": "reto", "enunciado": "Haz una lista de todos los cargos recurrentes (mensuales y anuales) y decide qué hacer con cada uno.", "accion": "Para cada suscripción apunta importe mensual, si la usaste el último mes y tu decisión (mantener, pausar o cancelar). Cancela al menos una hoy o anota por qué las mantienes todas. Suma al final lo que ahorras al año." },
-        { "tipo": "quiz", "pregunta": "¿Qué haces con una suscripción que no recuerdas haber usado en 3 meses?", "opciones": ["La mantengo por si acaso", "La cancelo o la pauso: puedo volver a contratarla si la echo de menos", "Espero a que suba el precio", "La comparto con desconocidos"], "correcta": 1, "explicacion": "Cancelar o pausar es reversible: si la echas de menos, vuelves. Mantenerla por inercia cuesta dinero cada mes." }
+        {
+          "tipo": "texto",
+          "md": "## Veinte minutos, dinero recuperado\nHoy haces la auditoría. Abre los extractos de los últimos 3 meses de tu cuenta y de tu tarjeta."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Haz una lista de todos los cargos recurrentes (mensuales y anuales) y decide qué hacer con cada uno.",
+          "accion": "Para cada suscripción apunta importe mensual, si la usaste el último mes y tu decisión (mantener, pausar o cancelar). Cancela al menos una hoy o anota por qué las mantienes todas. Suma al final lo que ahorras al año."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué haces con una suscripción que no recuerdas haber usado en 3 meses?",
+          "opciones": [
+            "Espero a que suba el precio",
+            "La comparto con desconocidos",
+            "La cancelo o la pauso: puedo volver a contratarla si la echo de menos",
+            "La mantengo por si acaso"
+          ],
+          "correcta": 2,
+          "explicacion": "Cancelar o pausar es reversible: si la echas de menos, vuelves. Mantenerla por inercia cuesta dinero cada mes."
+        }
       ]
     },
     {
@@ -157,8 +344,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Cuando no todos los meses son iguales\nSi tu dinero llega a trompicones (beca en un pago, clases particulares, un verano de trabajo), el presupuesto mensual clásico se queda corto. La solución es ponerte un **sueldo propio**.\n\n### Cómo funciona\n1. Las entradas grandes van a una **cuenta puente** (o a tu cuenta de ahorro).\n2. Cada mes te transfieres a tu cuenta del día a día una **cantidad fija**.\n3. Si entra algo extra, sube al colchón o a un objetivo, no a gasto.\n\n**Ejemplo:** trabajas en verano y cobras 900 € de golpe, sin más ingresos en 3 meses. Te pagas un sueldo de **300 € al mes**.\n\n### La regla\nVive con lo mínimo seguro y trata lo extra como un regalo para tus objetivos." },
-        { "tipo": "quiz", "pregunta": "Cobras 900 € de un trabajo de verano y no tendrás más ingresos en 3 meses. ¿Cuánto es un sueldo propio mensual?", "opciones": ["900 € el primer mes", "450 € al mes", "300 € al mes", "100 € al mes"], "correcta": 2, "explicacion": "900 ÷ 3 = 300 €. Repartirlo en cuotas fijas evita gastar todo en el primer mes." }
+        {
+          "tipo": "texto",
+          "md": "## Cuando no todos los meses son iguales\nSi tu dinero llega a trompicones (beca en un pago, clases particulares, un verano de trabajo), el presupuesto mensual clásico se queda corto. La solución es ponerte un **sueldo propio**.\n\n### Cómo funciona\n1. Las entradas grandes van a una **cuenta puente** (o a tu cuenta de ahorro).\n2. Cada mes te transfieres a tu cuenta del día a día una **cantidad fija**.\n3. Si entra algo extra, sube al colchón o a un objetivo, no a gasto.\n\n**Ejemplo:** trabajas en verano y cobras 900 € de golpe, sin más ingresos en 3 meses. Te pagas un sueldo de **300 € al mes**.\n\n### La regla\nVive con lo mínimo seguro y trata lo extra como un regalo para tus objetivos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cobras 900 € de un trabajo de verano y no tendrás más ingresos en 3 meses. ¿Cuánto es un sueldo propio mensual?",
+          "opciones": [
+            "450 € al mes",
+            "100 € al mes",
+            "900 € el primer mes",
+            "300 € al mes"
+          ],
+          "correcta": 3,
+          "explicacion": "900 ÷ 3 = 300 €. Repartirlo en cuotas fijas evita gastar todo en el primer mes."
+        }
       ]
     },
     {
@@ -168,9 +369,27 @@
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Tres escenarios, un plan\nImagina tres meses típicos (cifras de ejemplo):\n\n→ **Mes flojo**: 400 €.\n→ **Mes normal**: 550 €.\n→ **Mes bueno**: 750 €.\n\nTu **base** es 400 €: con eso cubres lo fijo. Lo que supera la base se reparte con una regla simple, por ejemplo **50 % ahorro / 30 % objetivo / 20 % disfrutar**.\n\nEn un mes bueno: 750 − 400 = 350 € extra → 175 € ahorro, 105 € objetivo, 70 € para ti." },
-        { "tipo": "reto", "enunciado": "Define tu base y tu regla para el extra.", "accion": "Escribe tu ingreso base, tus gastos fijos con ese ingreso y la regla de reparto de lo que pase de la base (porcentajes). Ponla donde la veas." },
-        { "tipo": "quiz", "pregunta": "Base 400 €, mes bueno 750 €. Con la regla del 50 % para ahorro, ¿cuánto de ese extra va a ahorro?", "opciones": ["70 €", "105 €", "175 €", "350 €"], "correcta": 2, "explicacion": "El extra es 750 − 400 = 350 €. El 50 % son 175 €." }
+        {
+          "tipo": "texto",
+          "md": "## Tres escenarios, un plan\nImagina tres meses típicos (cifras de ejemplo):\n\n→ **Mes flojo**: 400 €.\n→ **Mes normal**: 550 €.\n→ **Mes bueno**: 750 €.\n\nTu **base** es 400 €: con eso cubres lo fijo. Lo que supera la base se reparte con una regla simple, por ejemplo **50 % ahorro / 30 % objetivo / 20 % disfrutar**.\n\nEn un mes bueno: 750 − 400 = 350 € extra → 175 € ahorro, 105 € objetivo, 70 € para ti."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Define tu base y tu regla para el extra.",
+          "accion": "Escribe tu ingreso base, tus gastos fijos con ese ingreso y la regla de reparto de lo que pase de la base (porcentajes). Ponla donde la veas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Base 400 €, mes bueno 750 €. Con la regla del 50 % para ahorro, ¿cuánto de ese extra va a ahorro?",
+          "opciones": [
+            "175 €",
+            "350 €",
+            "70 €",
+            "105 €"
+          ],
+          "correcta": 0,
+          "explicacion": "El extra es 750 − 400 = 350 €. El 50 % son 175 €."
+        }
       ]
     },
     {
@@ -180,8 +399,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Convierte el golpe en cuota\nLos gastos ocasionales no avisan. La solución es **prorratearlos**: sumar lo que prevés al año y dividirlo entre 12.\n\n**Ejemplo:** matrícula 360 € + seguro 90 € + regalos 240 € + viaje 480 € = **1.170 € al año** → **97,50 € al mes**.\n\n### Cómo se hace\n1. Lista tus gastos del año que no sean mensuales (mira el calendario).\n2. Súmalos y divide entre 12.\n3. Transfiere esa cuota cada mes a una **subcuenta o hucha** propia.\n4. Cuando llegue el gasto, lo pagas de ahí sin tocar tu mes.\n\nEs el truco que convierte un susto de octubre en algo tranquilo." },
-        { "tipo": "quiz", "pregunta": "Prevés 1.200 € de gastos ocasionales al año. ¿Qué cuota mensual separas?", "opciones": ["50 €", "100 €", "120 €", "1.200 €"], "correcta": 1, "explicacion": "1.200 ÷ 12 = 100 € al mes. Así, cuando llegue cada gasto, ya tienes el dinero." }
+        {
+          "tipo": "texto",
+          "md": "## Convierte el golpe en cuota\nLos gastos ocasionales no avisan. La solución es **prorratearlos**: sumar lo que prevés al año y dividirlo entre 12.\n\n**Ejemplo:** matrícula 360 € + seguro 90 € + regalos 240 € + viaje 480 € = **1.170 € al año** → **97,50 € al mes**.\n\n### Cómo se hace\n1. Lista tus gastos del año que no sean mensuales (mira el calendario).\n2. Súmalos y divide entre 12.\n3. Transfiere esa cuota cada mes a una **subcuenta o hucha** propia.\n4. Cuando llegue el gasto, lo pagas de ahí sin tocar tu mes.\n\nEs el truco que convierte un susto de octubre en algo tranquilo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Prevés 1.200 € de gastos ocasionales al año. ¿Qué cuota mensual separas?",
+          "opciones": [
+            "1.200 €",
+            "50 €",
+            "120 €",
+            "100 €"
+          ],
+          "correcta": 3,
+          "explicacion": "1.200 ÷ 12 = 100 € al mes. Así, cuando llegue cada gasto, ya tienes el dinero."
+        }
       ]
     },
     {
@@ -191,8 +424,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La mejor herramienta es la que usas\nNo hay herramienta mágica. Hay tres tipos:\n\n→ **Papel o notas del móvil**: cero fricción, ideal para empezar.\n→ **Hoja de cálculo**: flexible, lo montas tú todo.\n→ **App de presupuesto o la de tu banco**: automatiza el registro, pero revisa cómo trata tus datos.\n\n### Criterios para elegir (sin recomendar ninguna)\n→ ¿La abrirás sin esfuerzo cada semana?\n→ ¿Cuánto cuesta? Muchas son gratis con límites o de pago.\n→ ¿Qué datos pide? **Nunca compartas las contraseñas del banco**; revisa qué permisos da y cómo se conecta.\n→ ¿Puedes exportar tus datos si cambias?\n\n### Consejo\nEmpieza con lo más simple durante 30 días. Cambiar de herramienta es fácil; cambiar de hábito, no." },
-        { "tipo": "quiz", "pregunta": "¿Cuál es el criterio más importante al elegir una herramienta de presupuesto?", "opciones": ["Que tenga el mayor número de gráficos", "Que de verdad la vayas a usar con regularidad", "Que sea la más cara", "Que te pida tus contraseñas"], "correcta": 1, "explicacion": "Una herramienta sencilla que usas gana a una compleja que abandonas. Y nunca compartas las contraseñas de tu banco." }
+        {
+          "tipo": "texto",
+          "md": "## La mejor herramienta es la que usas\nNo hay herramienta mágica. Hay tres tipos:\n\n→ **Papel o notas del móvil**: cero fricción, ideal para empezar.\n→ **Hoja de cálculo**: flexible, lo montas tú todo.\n→ **App de presupuesto o la de tu banco**: automatiza el registro, pero revisa cómo trata tus datos.\n\n### Criterios para elegir (sin recomendar ninguna)\n→ ¿La abrirás sin esfuerzo cada semana?\n→ ¿Cuánto cuesta? Muchas son gratis con límites o de pago.\n→ ¿Qué datos pide? **Nunca compartas las contraseñas del banco**; revisa qué permisos da y cómo se conecta.\n→ ¿Puedes exportar tus datos si cambias?\n\n### Consejo\nEmpieza con lo más simple durante 30 días. Cambiar de herramienta es fácil; cambiar de hábito, no."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál es el criterio más importante al elegir una herramienta de presupuesto?",
+          "opciones": [
+            "Que tenga el mayor número de gráficos",
+            "Que sea la más cara",
+            "Que de verdad la vayas a usar con regularidad",
+            "Que te pida tus contraseñas"
+          ],
+          "correcta": 2,
+          "explicacion": "Una herramienta sencilla que usas gana a una compleja que abandonas. Y nunca compartas las contraseñas de tu banco."
+        }
       ]
     },
     {
@@ -202,8 +449,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Convierte euros en tiempo\nUn truco potente: traduce el precio a **horas de tu vida**.\n\n**Tu valor por hora = ingreso neto del mes ÷ horas dedicadas a ganarlo.**\n\n**Ejemplo:** 1.200 € netos y 160 horas al mes → **7,50 € la hora**. Unas zapatillas de 90 € son **12 horas** de trabajo.\n\n### Cómo usarlo\n→ Antes de una compra grande, pregúntate: *¿me compensan estas horas?*\n→ No es para sentirte mal: algunas compras valen mucho más que esas horas.\n→ Sirve para decidir con consciencia, que es lo que buscamos desde el módulo 1.\n\nSi aún no trabajas, calcula con lo que ganas en clases, un empleo de verano o tu paga entre las horas que le dedicas." },
-        { "tipo": "quiz", "pregunta": "Ganas 8 € netos por hora. ¿Cuántas horas de trabajo cuesta algo de 64 €?", "opciones": ["4 horas", "6 horas", "8 horas", "12 horas"], "correcta": 2, "explicacion": "64 ÷ 8 = 8 horas. Pensar en horas ayuda a valorar si la compra compensa." }
+        {
+          "tipo": "texto",
+          "md": "## Convierte euros en tiempo\nUn truco potente: traduce el precio a **horas de tu vida**.\n\n**Tu valor por hora = ingreso neto del mes ÷ horas dedicadas a ganarlo.**\n\n**Ejemplo:** 1.200 € netos y 160 horas al mes → **7,50 € la hora**. Unas zapatillas de 90 € son **12 horas** de trabajo.\n\n### Cómo usarlo\n→ Antes de una compra grande, pregúntate: *¿me compensan estas horas?*\n→ No es para sentirte mal: algunas compras valen mucho más que esas horas.\n→ Sirve para decidir con consciencia, que es lo que buscamos desde el módulo 1.\n\nSi aún no trabajas, calcula con lo que ganas en clases, un empleo de verano o tu paga entre las horas que le dedicas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ganas 8 € netos por hora. ¿Cuántas horas de trabajo cuesta algo de 64 €?",
+          "opciones": [
+            "8 horas",
+            "12 horas",
+            "4 horas",
+            "6 horas"
+          ],
+          "correcta": 0,
+          "explicacion": "64 ÷ 8 = 8 horas. Pensar en horas ayuda a valorar si la compra compensa."
+        }
       ]
     },
     {
@@ -213,8 +474,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## El presupuesto vive en la revisión\nUn presupuesto sin revisar es un deseo. La revisión mensual te lleva **15 minutos** y tiene cuatro preguntas:\n\n1. **¿Cuánto entró y cuánto salió?**\n2. **¿Qué categoría se pasó?** (y por qué)\n3. **¿Qué me sorprendió?**\n4. **¿Qué ajusto el mes que viene?**\n\n### Hazlo fácil\n→ Fecha fija: el día 1 o el día después de cobrar.\n→ Mira primero lo bueno: lo que sí cumpliste.\n→ Cambia **una** cosa cada mes, no diez.\n\nSi un mes te pasas, no pasa nada: el objetivo es aprender, no sacar un 10." },
-        { "tipo": "quiz", "pregunta": "¿Cuántos cambios se recomienda hacer cada mes tras la revisión?", "opciones": ["Todos los que haga falta, sin límite", "Uno o muy pocos, para poder sostenerlos", "Ninguno", "Rehacer el presupuesto entero"], "correcta": 1, "explicacion": "Cambiar una cosa cada mes es sostenible. Cambiar diez a la vez suele acabar en abandono." }
+        {
+          "tipo": "texto",
+          "md": "## El presupuesto vive en la revisión\nUn presupuesto sin revisar es un deseo. La revisión mensual te lleva **15 minutos** y tiene cuatro preguntas:\n\n1. **¿Cuánto entró y cuánto salió?**\n2. **¿Qué categoría se pasó?** (y por qué)\n3. **¿Qué me sorprendió?**\n4. **¿Qué ajusto el mes que viene?**\n\n### Hazlo fácil\n→ Fecha fija: el día 1 o el día después de cobrar.\n→ Mira primero lo bueno: lo que sí cumpliste.\n→ Cambia **una** cosa cada mes, no diez.\n\nSi un mes te pasas, no pasa nada: el objetivo es aprender, no sacar un 10."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuántos cambios se recomienda hacer cada mes tras la revisión?",
+          "opciones": [
+            "Ninguno",
+            "Uno o muy pocos, para poder sostenerlos",
+            "Todos los que haga falta, sin límite",
+            "Rehacer el presupuesto entero"
+          ],
+          "correcta": 1,
+          "explicacion": "Cambiar una cosa cada mes es sostenible. Cambiar diez a la vez suele acabar en abandono."
+        }
       ]
     },
     {
@@ -224,8 +499,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Empieza antes de que te haga falta\nSi tienes 16 o 17 años, tu dinero seguramente viene de una **paga**, de regalos o de algún trabajo de verano. Sirve igual.\n\n### Un presupuesto de bolsillo\n→ **Gastos**: transporte, móvil, salidas, ropa.\n→ **Ahorro**: una parte fija el día que recibes el dinero.\n→ **Objetivo**: algo concreto (un viaje, un portátil, el carnet).\n\n**Ejemplo:** paga de 40 € al mes → 25 € para ti, 10 € al objetivo, 5 € a un sobre de imprevistos. Si un trabajo de verano te deja 600 €, reparte una parte al objetivo y otra al ahorro.\n\n### Qué no hace falta ahora\nNo necesitas broker ni productos financieros. Si guardas dinero en una cuenta, que sea con el visto bueno de tu madre, padre o tutor. **Cuando cumplas 18** tendrás más opciones, y para entonces ya tendrás el hábito." },
-        { "tipo": "quiz", "pregunta": "Con una paga de 40 € al mes, ¿qué es lo más útil que puedes hacer?", "opciones": ["Esperar a tener más dinero para empezar", "Repartirla ya entre gasto, ahorro y objetivo, aunque sean importes pequeños", "Pedir un broker para invertirla", "Gastarla toda el primer día"], "correcta": 1, "explicacion": "El hábito importa más que la cifra. Con importes pequeños ya practicas el reparto, y no hace falta ningún producto financiero." }
+        {
+          "tipo": "texto",
+          "md": "## Empieza antes de que te haga falta\nSi tienes 16 o 17 años, tu dinero seguramente viene de una **paga**, de regalos o de algún trabajo de verano. Sirve igual.\n\n### Un presupuesto de bolsillo\n→ **Gastos**: transporte, móvil, salidas, ropa.\n→ **Ahorro**: una parte fija el día que recibes el dinero.\n→ **Objetivo**: algo concreto (un viaje, un portátil, el carnet).\n\n**Ejemplo:** paga de 40 € al mes → 25 € para ti, 10 € al objetivo, 5 € a un sobre de imprevistos. Si un trabajo de verano te deja 600 €, reparte una parte al objetivo y otra al ahorro.\n\n### Qué no hace falta ahora\nNo necesitas broker ni productos financieros. Si guardas dinero en una cuenta, que sea con el visto bueno de tu madre, padre o tutor. **Cuando cumplas 18** tendrás más opciones, y para entonces ya tendrás el hábito."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con una paga de 40 € al mes, ¿qué es lo más útil que puedes hacer?",
+          "opciones": [
+            "Esperar a tener más dinero para empezar",
+            "Repartirla ya entre gasto, ahorro y objetivo, aunque sean importes pequeños",
+            "Gastarla toda el primer día",
+            "Pedir un broker para invertirla"
+          ],
+          "correcta": 1,
+          "explicacion": "El hábito importa más que la cifra. Con importes pequeños ya practicas el reparto, y no hace falta ningún producto financiero."
+        }
       ]
     },
     {
@@ -235,8 +524,22 @@
       "tipo": "caso",
       "xp": 55,
       "bloques": [
-        { "tipo": "texto", "md": "## Presupuesto con ingresos mezclados\n*Caso ilustrativo, personaje y cifras inventados.*\n\nIrene estudia en otra ciudad. Cada mes le llegan:\n\n→ **300 €** de ayuda familiar.\n→ **150 €** de la beca (1.500 € en un pago, repartidos en 10 meses).\n→ **250 €** de un trabajo de fines de semana.\n\n**Ingreso base: 700 € al mes.**\n\n### Sus gastos (primer intento)\nHabitación compartida 280 · abono de transporte 20 · comida 150 · móvil 12 · suscripciones 25 · ocio 120 · ropa y otros 40 = **647 €**. Le sobran 53 €, pero no ahorra: se le van.\n\n### Lo que ajusta\n→ Revisa suscripciones: de 25 € a 15 €.\n→ Ocio: de 120 € a 100 €, con un tope claro.\n→ Programa **70 €** de ahorro el día que le llega el dinero.\n\n**Nuevo total de gastos: 617 €. Sobran 83 €: ahorra 70 € y deja 13 € de margen.**\n\n### La lección\nNo hizo recortes heroicos: automatizó el ahorro y limpió dos fugas pequeñas." },
-        { "tipo": "quiz", "pregunta": "Ingreso de Irene: 700 €. Gastos tras sus ajustes: 617 €. ¿Cuánto le queda antes del ahorro programado?", "opciones": ["53 €", "70 €", "83 €", "100 €"], "correcta": 2, "explicacion": "700 − 617 = 83 €. De esos, 70 € van automáticamente a ahorro y 13 € quedan de margen." }
+        {
+          "tipo": "texto",
+          "md": "## Presupuesto con ingresos mezclados\n*Caso ilustrativo, personaje y cifras inventados.*\n\nIrene estudia en otra ciudad. Cada mes le llegan:\n\n→ **300 €** de ayuda familiar.\n→ **150 €** de la beca (1.500 € en un pago, repartidos en 10 meses).\n→ **250 €** de un trabajo de fines de semana.\n\n**Ingreso base: 700 € al mes.**\n\n### Sus gastos (primer intento)\nHabitación compartida 280 · abono de transporte 20 · comida 150 · móvil 12 · suscripciones 25 · ocio 120 · ropa y otros 40 = **647 €**. Le sobran 53 €, pero no ahorra: se le van.\n\n### Lo que ajusta\n→ Revisa suscripciones: de 25 € a 15 €.\n→ Ocio: de 120 € a 100 €, con un tope claro.\n→ Programa **70 €** de ahorro el día que le llega el dinero.\n\n**Nuevo total de gastos: 617 €. Sobran 83 €: ahorra 70 € y deja 13 € de margen.**\n\n### La lección\nNo hizo recortes heroicos: automatizó el ahorro y limpió dos fugas pequeñas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Ingreso de Irene: 700 €. Gastos tras sus ajustes: 617 €. ¿Cuánto le queda antes del ahorro programado?",
+          "opciones": [
+            "100 €",
+            "83 €",
+            "70 €",
+            "53 €"
+          ],
+          "correcta": 1,
+          "explicacion": "700 − 617 = 83 €. De esos, 70 € van automáticamente a ahorro y 13 € quedan de margen."
+        }
       ]
     },
     {
@@ -246,8 +549,22 @@
       "tipo": "caso",
       "xp": 55,
       "bloques": [
-        { "tipo": "texto", "md": "## Cuando por fin cobras\n*Caso ilustrativo, personaje y cifras inventados.*\n\nDani empieza su primer trabajo y cobra **1.400 € netos al mes**. Comparte piso.\n\n### Necesidades\nHabitación 450 · suministros 50 · comida 200 · transporte 60 · móvil 15 = **775 €**, un **55 %** del neto.\n\n### El reparto que se pone\n→ Necesidades: **775 €** (55 %).\n→ Deseos: **350 €** (25 %).\n→ Ahorro: **275 €** (casi un 20 %).\n\nTotal: 775 + 350 + 275 = 1.400 €.\n\n### Por qué es buen plan\n→ No fuerza el 50/30/20 exacto: lo **adapta** a su alquiler.\n→ Mantiene el ahorro cerca del 20 %.\n→ Programa los 275 € el día de cobro. Lo que queda ya es libre.\n\n**El primer sueldo es la oportunidad de fijar tu hábito antes de que suba el nivel de vida.** Cuando suba tu ingreso, sube también tu ahorro." },
-        { "tipo": "quiz", "pregunta": "Las necesidades de Dani son 775 € sobre 1.400 € netos. ¿Qué porcentaje aproximado es?", "opciones": ["35 %", "45 %", "55 %", "65 %"], "correcta": 2, "explicacion": "775 ÷ 1.400 = 0,553, es decir, un 55 % aproximado. Por eso adapta el reparto y baja los deseos al 25 %." }
+        {
+          "tipo": "texto",
+          "md": "## Cuando por fin cobras\n*Caso ilustrativo, personaje y cifras inventados.*\n\nDani empieza su primer trabajo y cobra **1.400 € netos al mes**. Comparte piso.\n\n### Necesidades\nHabitación 450 · suministros 50 · comida 200 · transporte 60 · móvil 15 = **775 €**, un **55 %** del neto.\n\n### El reparto que se pone\n→ Necesidades: **775 €** (55 %).\n→ Deseos: **350 €** (25 %).\n→ Ahorro: **275 €** (casi un 20 %).\n\nTotal: 775 + 350 + 275 = 1.400 €.\n\n### Por qué es buen plan\n→ No fuerza el 50/30/20 exacto: lo **adapta** a su alquiler.\n→ Mantiene el ahorro cerca del 20 %.\n→ Programa los 275 € el día de cobro. Lo que queda ya es libre.\n\n**El primer sueldo es la oportunidad de fijar tu hábito antes de que suba el nivel de vida.** Cuando suba tu ingreso, sube también tu ahorro."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Las necesidades de Dani son 775 € sobre 1.400 € netos. ¿Qué porcentaje aproximado es?",
+          "opciones": [
+            "65 %",
+            "45 %",
+            "55 %",
+            "35 %"
+          ],
+          "correcta": 2,
+          "explicacion": "775 ÷ 1.400 = 0,553, es decir, un 55 % aproximado. Por eso adapta el reparto y baja los deseos al 25 %."
+        }
       ]
     },
     {
@@ -257,9 +574,27 @@
       "tipo": "reto",
       "xp": 60,
       "bloques": [
-        { "tipo": "texto", "md": "## Hoy lo dejas montado\nCon lo que has practicado en el módulo, vas a crear tu presupuesto **real**. Elige una herramienta sencilla: papel, notas o una hoja." },
-        { "tipo": "reto", "enunciado": "Monta tu presupuesto mensual: ingreso base, tus tres bloques de gasto, el reparto de porcentajes y una transferencia automática de ahorro.", "accion": "Deja por escrito: ingreso base, total de fijos, variables y ocasionales (prorrateados), tu porcentaje objetivo de ahorro y la fecha en que programas la transferencia. Prográmala hoy, aunque sea pequeña." },
-        { "tipo": "quiz", "pregunta": "¿Qué elemento hace más probable que tu presupuesto funcione?", "opciones": ["Que sea muy detallado", "Que la transferencia de ahorro sea automática", "Que tenga muchas categorías", "Que lo revises solo si tienes tiempo"], "correcta": 1, "explicacion": "Automatizar el ahorro el día de cobro evita depender de la fuerza de voluntad. Lo demás puede ser sencillo." }
+        {
+          "tipo": "texto",
+          "md": "## Hoy lo dejas montado\nCon lo que has practicado en el módulo, vas a crear tu presupuesto **real**. Elige una herramienta sencilla: papel, notas o una hoja."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Monta tu presupuesto mensual: ingreso base, tus tres bloques de gasto, el reparto de porcentajes y una transferencia automática de ahorro.",
+          "accion": "Deja por escrito: ingreso base, total de fijos, variables y ocasionales (prorrateados), tu porcentaje objetivo de ahorro y la fecha en que programas la transferencia. Prográmala hoy, aunque sea pequeña."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué elemento hace más probable que tu presupuesto funcione?",
+          "opciones": [
+            "Que lo revises solo si tienes tiempo",
+            "Que sea muy detallado",
+            "Que la transferencia de ahorro sea automática",
+            "Que tenga muchas categorías"
+          ],
+          "correcta": 2,
+          "explicacion": "Automatizar el ahorro el día de cobro evita depender de la fuerza de voluntad. Lo demás puede ser sencillo."
+        }
       ]
     },
     {
@@ -269,9 +604,27 @@
       "tipo": "reto",
       "xp": 60,
       "bloques": [
-        { "tipo": "texto", "md": "## Un mes para comprobar que funciona\nNo necesitas perfección. Necesitas **seguir tu presupuesto un mes** y revisarlo.\n\nCada semana dedica 5 minutos a mirar cuánto llevas en cada bloque. Al día 30, haz tu **revisión de 15 minutos**." },
-        { "tipo": "reto", "enunciado": "Sigue tu presupuesto durante 30 días y haz tu primera revisión mensual.", "accion": "Cada domingo anota cuánto llevas gastado por bloque. Al final del mes responde por escrito a las 4 preguntas de la revisión (entró y salió, qué se pasó, qué sorprendió, qué ajustas) y cambia una cosa para el mes siguiente." },
-        { "tipo": "quiz", "pregunta": "Al acabar el mes te has pasado en ocio. ¿Qué haces?", "opciones": ["Abandono el presupuesto", "Ajusto el tope de ocio o recorto algo concreto y sigo", "Me castigo sin salir", "Oculto el gasto para no verlo"], "correcta": 1, "explicacion": "Un exceso es información, no un fracaso. Ajustas una cosa y sigues: el presupuesto sirve para aprender." }
+        {
+          "tipo": "texto",
+          "md": "## Un mes para comprobar que funciona\nNo necesitas perfección. Necesitas **seguir tu presupuesto un mes** y revisarlo.\n\nCada semana dedica 5 minutos a mirar cuánto llevas en cada bloque. Al día 30, haz tu **revisión de 15 minutos**."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Sigue tu presupuesto durante 30 días y haz tu primera revisión mensual.",
+          "accion": "Cada domingo anota cuánto llevas gastado por bloque. Al final del mes responde por escrito a las 4 preguntas de la revisión (entró y salió, qué se pasó, qué sorprendió, qué ajustas) y cambia una cosa para el mes siguiente."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Al acabar el mes te has pasado en ocio. ¿Qué haces?",
+          "opciones": [
+            "Oculto el gasto para no verlo",
+            "Me castigo sin salir",
+            "Ajusto el tope de ocio o recorto algo concreto y sigo",
+            "Abandono el presupuesto"
+          ],
+          "correcta": 2,
+          "explicacion": "Un exceso es información, no un fracaso. Ajustas una cosa y sigues: el presupuesto sirve para aprender."
+        }
       ]
     },
     {
@@ -281,9 +634,27 @@
       "tipo": "reto",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Lo que ya sabes\n→ Presupuesto = plan sencillo sobre tu ingreso **neto** y **real**.\n→ Gastos en tres cajones: fijos, variables y ocasionales (prorrateados).\n→ 50/30/20 es una referencia: se adapta (30/30/40 con familia, ajustes si el alquiler pesa).\n→ Sobres o cuentas separadas, suscripciones revisadas, sueldo propio si tu ingreso varía.\n→ Revisión mensual de 15 minutos con cuatro preguntas.\n\n## Lo que viene\nEn el módulo 3 verás cuentas y bancos: dónde tener el dinero de cada sobre y cómo comparar." },
-        { "tipo": "reto", "enunciado": "Elige el compromiso que sostendrás este mes.", "accion": "Escribe una frase con fecha: qué porcentaje vas a ahorrar, qué día se transfiere y qué día harás tu revisión mensual. Mírala de nuevo en 30 días." },
-        { "tipo": "quiz", "pregunta": "¿Qué resume mejor el módulo?", "opciones": ["Hay que recortar todos los gastos", "Un presupuesto simple, adaptado a tu situación y revisado cada mes, funciona mejor que uno perfecto que abandonas", "El 50/30/20 es obligatorio", "Solo sirve a quien gana mucho"], "correcta": 1, "explicacion": "La simplicidad y la constancia pesan más que la perfección. La regla 50/30/20 es una guía que se adapta." }
+        {
+          "tipo": "texto",
+          "md": "## Lo que ya sabes\n→ Presupuesto = plan sencillo sobre tu ingreso **neto** y **real**.\n→ Gastos en tres cajones: fijos, variables y ocasionales (prorrateados).\n→ 50/30/20 es una referencia: se adapta (30/30/40 con familia, ajustes si el alquiler pesa).\n→ Sobres o cuentas separadas, suscripciones revisadas, sueldo propio si tu ingreso varía.\n→ Revisión mensual de 15 minutos con cuatro preguntas.\n\n## Lo que viene\nEn el módulo 3 verás cuentas y bancos: dónde tener el dinero de cada sobre y cómo comparar."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Elige el compromiso que sostendrás este mes.",
+          "accion": "Escribe una frase con fecha: qué porcentaje vas a ahorrar, qué día se transfiere y qué día harás tu revisión mensual. Mírala de nuevo en 30 días."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué resume mejor el módulo?",
+          "opciones": [
+            "Un presupuesto simple, adaptado a tu situación y revisado cada mes, funciona mejor que uno perfecto que abandonas",
+            "Hay que recortar todos los gastos",
+            "El 50/30/20 es obligatorio",
+            "Solo sirve a quien gana mucho"
+          ],
+          "correcta": 0,
+          "explicacion": "La simplicidad y la constancia pesan más que la perfección. La regla 50/30/20 es una guía que se adapta."
+        }
       ]
     }
   ]

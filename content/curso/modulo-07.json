@@ -21,8 +21,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## El impuesto que te toca a ti\nEl **IRPF** (Impuesto sobre la Renta de las Personas Físicas) es el impuesto que pagamos por lo que ganamos. Lo gestiona la **Agencia Tributaria (AEAT)**, o Hacienda.\n\n### Cómo funciona en dos tiempos\n→ **Durante el año**: tu empresa te retiene una parte de la nómina y la ingresa en Hacienda. Es un **pago a cuenta** (lo viste en el módulo 6).\n→ **Al terminar el año**: haces la **declaración de la renta**. Hacienda calcula cuánto debías pagar de verdad y lo compara con lo que ya se retuvo.\n\n### Dos resultados posibles\n→ Te retuvieron **de más**: **te devuelven** la diferencia.\n→ Te retuvieron **de menos**: **pagas** la diferencia.\n\n### Qué NO es\nNo es un castigo ni una trampa. Es el ajuste final entre lo que pagaste a cuenta y lo que te corresponde. Y hacerla bien puede devolverte dinero que ya era tuyo.\n\nEn este módulo seguimos un orden: **¿tengo que declarar? → cómo lo hago → qué dinero entra → qué resta → cómo acaba**." },
-        { "tipo": "quiz", "pregunta": "Durante el año te retienen IRPF en la nómina. ¿Qué es esa retención?", "opciones": ["Una multa por cobrar", "Un pago a cuenta del impuesto que se ajusta en la declaración", "Un ahorro que tu empresa guarda para ti", "Una cotización a la Seguridad Social"], "correcta": 1, "explicacion": "La retención es un adelanto del IRPF. En la declaración se compara con lo que realmente te corresponde y resulta una devolución o un pago." }
+        {
+          "tipo": "texto",
+          "md": "## El impuesto que te toca a ti\nEl **IRPF** (Impuesto sobre la Renta de las Personas Físicas) es el impuesto que pagamos por lo que ganamos. Lo gestiona la **Agencia Tributaria (AEAT)**, o Hacienda.\n\n### Cómo funciona en dos tiempos\n→ **Durante el año**: tu empresa te retiene una parte de la nómina y la ingresa en Hacienda. Es un **pago a cuenta** (lo viste en el módulo 6).\n→ **Al terminar el año**: haces la **declaración de la renta**. Hacienda calcula cuánto debías pagar de verdad y lo compara con lo que ya se retuvo.\n\n### Dos resultados posibles\n→ Te retuvieron **de más**: **te devuelven** la diferencia.\n→ Te retuvieron **de menos**: **pagas** la diferencia.\n\n### Qué NO es\nNo es un castigo ni una trampa. Es el ajuste final entre lo que pagaste a cuenta y lo que te corresponde. Y hacerla bien puede devolverte dinero que ya era tuyo.\n\nEn este módulo seguimos un orden: **¿tengo que declarar? → cómo lo hago → qué dinero entra → qué resta → cómo acaba**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Durante el año te retienen IRPF en la nómina. ¿Qué es esa retención?",
+          "opciones": [
+            "Una cotización a la Seguridad Social",
+            "Un pago a cuenta del impuesto que se ajusta en la declaración",
+            "Un ahorro que tu empresa guarda para ti",
+            "Una multa por cobrar"
+          ],
+          "correcta": 1,
+          "explicacion": "La retención es un adelanto del IRPF. En la declaración se compara con lo que realmente te corresponde y resulta una devolución o un pago."
+        }
       ]
     },
     {
@@ -32,8 +46,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Declaras el año pasado\nEl **ejercicio fiscal** del IRPF es el año natural: del 1 de enero al 31 de diciembre. Se declara **el año siguiente**, en una **campaña** de unos meses.\n\n**Ejemplo:** lo que ganaste en 2025 se declaró en la **campaña de Renta 2025**, que fue entre el **8 de abril y el 30 de junio de 2026**.\n\nFuente: Orden HAC/277/2026, art. 7 (BOE-A-2026-7041), y Agencia Tributaria, campaña Renta 2025. Consultado el 9-12-2026.\n\n### Por qué es importante la fecha de cada dato\nLos **límites, mínimos y fechas** cambian según el año. Todo lo que ves aquí son los de la **campaña de Renta 2025**. Para la renta de 2026 (que presentarás en 2027), comprueba en la AEAT si se han modificado.\n\n### Qué incluye un año\nTodos tus ingresos entre enero y diciembre: nóminas, prácticas, trabajos sueltos con retención, intereses de cuentas, ventas de inversiones, becas que no estén exentas… Cada uno tiene su sitio en la declaración." },
-        { "tipo": "quiz", "pregunta": "Tus ingresos de 2025, ¿cuándo se declararon?", "opciones": ["En diciembre de 2025", "En la campaña de Renta 2025, de abril a junio de 2026", "En 2028", "No hay que declararlos nunca"], "correcta": 1, "explicacion": "Se declara el año siguiente: la renta de 2025 se presentó entre el 8 de abril y el 30 de junio de 2026." }
+        {
+          "tipo": "texto",
+          "md": "## Declaras el año pasado\nEl **ejercicio fiscal** del IRPF es el año natural: del 1 de enero al 31 de diciembre. Se declara **el año siguiente**, en una **campaña** de unos meses.\n\n**Ejemplo:** lo que ganaste en 2025 se declaró en la **campaña de Renta 2025**, que fue entre el **8 de abril y el 30 de junio de 2026**.\n\nFuente: Orden HAC/277/2026, art. 7 (BOE-A-2026-7041), y Agencia Tributaria, campaña Renta 2025. Consultado el 9-12-2026.\n\n### Por qué es importante la fecha de cada dato\nLos **límites, mínimos y fechas** cambian según el año. Todo lo que ves aquí son los de la **campaña de Renta 2025**. Para la renta de 2026 (que presentarás en 2027), comprueba en la AEAT si se han modificado.\n\n### Qué incluye un año\nTodos tus ingresos entre enero y diciembre: nóminas, prácticas, trabajos sueltos con retención, intereses de cuentas, ventas de inversiones, becas que no estén exentas… Cada uno tiene su sitio en la declaración."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tus ingresos de 2025, ¿cuándo se declararon?",
+          "opciones": [
+            "No hay que declararlos nunca",
+            "En la campaña de Renta 2025, de abril a junio de 2026",
+            "En diciembre de 2025",
+            "En 2028"
+          ],
+          "correcta": 1,
+          "explicacion": "Se declara el año siguiente: la renta de 2025 se presentó entre el 8 de abril y el 30 de junio de 2026."
+        }
       ]
     },
     {
@@ -43,8 +71,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## El primer filtro: cuánto y de cuántos\nNo todo el mundo tiene que presentar la renta. Para quien solo tiene **rendimientos del trabajo** (nóminas, prácticas con retención), la regla de la campaña de Renta 2025 es:\n\n→ **22.000 € brutos al año** si proceden de **un solo pagador**: si los superas, **estás obligado a declarar**.\n\nFuente: Agencia Tributaria, folleto «Obligación de declarar Renta 2025» y artículo 96 de la Ley del IRPF. Consultado el 9-12-2026.\n\n### Qué cuenta\nCuentan los **ingresos íntegros** del trabajo (el bruto, no el neto), antes de restar gastos.\n\n### Ojo con estas cosas\n→ **Los límites cambian por año**. Mira siempre el de la campaña que toca.\n→ Hay **otros casos** de obligación (por ejemplo, ser autónomo) que veremos en la lección 5.\n→ **La edad no te exime**: si superas el límite, declaras, tengas 17 o 40 años." },
-        { "tipo": "quiz", "pregunta": "Tuviste un solo pagador y cobraste 23.500 € brutos en 2025. ¿Estabas obligado a declarar?", "opciones": ["No, porque es tu primer año", "Sí, porque superaste los 22.000 €", "Solo si tenías hijos", "Solo si tenías un piso"], "correcta": 1, "explicacion": "Con un solo pagador, el límite de la campaña de Renta 2025 es de 22.000 € brutos. Al superarlo, hay obligación de declarar." }
+        {
+          "tipo": "texto",
+          "md": "## El primer filtro: cuánto y de cuántos\nNo todo el mundo tiene que presentar la renta. Para quien solo tiene **rendimientos del trabajo** (nóminas, prácticas con retención), la regla de la campaña de Renta 2025 es:\n\n→ **22.000 € brutos al año** si proceden de **un solo pagador**: si los superas, **estás obligado a declarar**.\n\nFuente: Agencia Tributaria, folleto «Obligación de declarar Renta 2025» y artículo 96 de la Ley del IRPF. Consultado el 9-12-2026.\n\n### Qué cuenta\nCuentan los **ingresos íntegros** del trabajo (el bruto, no el neto), antes de restar gastos.\n\n### Ojo con estas cosas\n→ **Los límites cambian por año**. Mira siempre el de la campaña que toca.\n→ Hay **otros casos** de obligación (por ejemplo, ser autónomo) que veremos en la lección 5.\n→ **La edad no te exime**: si superas el límite, declaras, tengas 17 o 40 años."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tuviste un solo pagador y cobraste 23.500 € brutos en 2025. ¿Estabas obligado a declarar?",
+          "opciones": [
+            "Solo si tenías hijos",
+            "No, porque es tu primer año",
+            "Solo si tenías un piso",
+            "Sí, porque superaste los 22.000 €"
+          ],
+          "correcta": 3,
+          "explicacion": "Con un solo pagador, el límite de la campaña de Renta 2025 es de 22.000 € brutos. Al superarlo, hay obligación de declarar."
+        }
       ]
     },
     {
@@ -54,8 +96,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Una prácticas más un trabajo de verano\nLa situación típica de un joven: en el mismo año has tenido **dos o más pagadores** (dos empresas, o una empresa y una beca con retención).\n\nRegla de la campaña de Renta 2025:\n\n→ El límite baja a **15.876 € brutos** al año **si** lo que cobras del **segundo y siguientes pagadores** suma **más de 1.500 €** al año.\n→ Si esa suma **no supera 1.500 €**, el límite sigue en **22.000 €**.\n\nFuente: Agencia Tributaria, folleto «Obligación de declarar Renta 2025». Consultado el 9-12-2026.\n\nMatiz: solo para devengos del 1 al 22 de enero de 2025, el umbral del segundo pagador fue de 2.500 € (AEAT, manual Renta 2025).\n\n### Cómo se cuenta\nOrdena a tus pagadores de mayor a menor importe. El **primero** es el que más te pagó. El «segundo y siguientes» son el resto: **suma lo que sumen**.\n\n### Por qué existe esta regla\nCada empresa te retiene pensando que es tu único ingreso. Con dos, **las retenciones pueden quedarse cortas** y por eso la ley baja el límite." },
-        { "tipo": "quiz", "pregunta": "Dos pagadores: la empresa A te pagó 12.000 € y la B, 3.000 €. Total 15.000 €. ¿Qué límite se aplica y estás obligado?", "opciones": ["22.000 €; no obligado", "15.876 €; obligado, porque el segundo pagador supera 1.500 €", "15.876 €; no obligado, porque 15.000 € no llega a 15.876 €", "No hay límite con dos pagadores"], "correcta": 2, "explicacion": "El segundo pagador supera 1.500 €, así que el límite es 15.876 €. Con 15.000 € de total no llegas, y no estás obligado (aunque puedes declarar si te interesa)." }
+        {
+          "tipo": "texto",
+          "md": "## Una prácticas más un trabajo de verano\nLa situación típica de un joven: en el mismo año has tenido **dos o más pagadores** (dos empresas, o una empresa y una beca con retención).\n\nRegla de la campaña de Renta 2025:\n\n→ El límite baja a **15.876 € brutos** al año **si** lo que cobras del **segundo y siguientes pagadores** suma **más de 1.500 €** al año.\n→ Si esa suma **no supera 1.500 €**, el límite sigue en **22.000 €**.\n\nFuente: Agencia Tributaria, folleto «Obligación de declarar Renta 2025». Consultado el 9-12-2026.\n\nMatiz: solo para devengos del 1 al 22 de enero de 2025, el umbral del segundo pagador fue de 2.500 € (AEAT, manual Renta 2025).\n\n### Cómo se cuenta\nOrdena a tus pagadores de mayor a menor importe. El **primero** es el que más te pagó. El «segundo y siguientes» son el resto: **suma lo que sumen**.\n\n### Por qué existe esta regla\nCada empresa te retiene pensando que es tu único ingreso. Con dos, **las retenciones pueden quedarse cortas** y por eso la ley baja el límite."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Dos pagadores: la empresa A te pagó 12.000 € y la B, 3.000 €. Total 15.000 €. ¿Qué límite se aplica y estás obligado?",
+          "opciones": [
+            "No hay límite con dos pagadores",
+            "15.876 €; no obligado, porque 15.000 € no llega a 15.876 €",
+            "15.876 €; obligado, porque el segundo pagador supera 1.500 €",
+            "22.000 €; no obligado"
+          ],
+          "correcta": 1,
+          "explicacion": "El segundo pagador supera 1.500 €, así que el límite es 15.876 €. Con 15.000 € de total no llegas, y no estás obligado (aunque puedes declarar si te interesa)."
+        }
       ]
     },
     {
@@ -65,8 +121,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Obligado y «conviene» son cosas distintas\n### Otros casos de obligación\nAdemás de los límites del trabajo, existen otros supuestos: ser **autónomo** (la obligación es general), recibir ciertas **rentas del capital o ganancias patrimoniales**, o tener otros ingresos con límites propios. Capital y ganancias con retención: 1.600 € en conjunto. Rentas imputadas y ayudas sin retención: 1.000 €. Autónomos: siempre (AEAT, folleto Renta 2025). La lista completa está en el folleto de la AEAT.\n\n### Si NO estás obligado: ¿declaras o no?\nPuede interesarte, y mucho:\n\n→ Si te han hecho **retenciones**, al declarar puedes **recuperarlas** si tu impuesto real es menor.\n→ Si tienes **deducciones** (alquiler según tu comunidad, por ejemplo), solo se aplican **si declaras**.\n→ Es el modo de dejar **tus datos al día** en Hacienda.\n\n### Y si estoy obligado y no declaro\nHay **recargos y sanciones**. Si te das cuenta tarde, es mejor presentar cuanto antes que esperar.\n\n**Truco:** abre el borrador. Si sale a devolver, normalmente compensa presentarlo aunque no estés obligado." },
-        { "tipo": "quiz", "pregunta": "No estás obligado a declarar, pero te retuvieron IRPF durante el año. ¿Qué te conviene hacer?", "opciones": ["Nada, porque no es obligatorio", "Mirar el borrador: si sale a devolver, declarar para recuperar las retenciones de más", "Pedirle el dinero a tu empresa", "Esperar a que Hacienda te llame"], "correcta": 1, "explicacion": "Declarar es la vía para recuperar retenciones de más. Aunque no estés obligado, puede salir a tu favor." }
+        {
+          "tipo": "texto",
+          "md": "## Obligado y «conviene» son cosas distintas\n### Otros casos de obligación\nAdemás de los límites del trabajo, existen otros supuestos: ser **autónomo** (la obligación es general), recibir ciertas **rentas del capital o ganancias patrimoniales**, o tener otros ingresos con límites propios. Capital y ganancias con retención: 1.600 € en conjunto. Rentas imputadas y ayudas sin retención: 1.000 €. Autónomos: siempre (AEAT, folleto Renta 2025). La lista completa está en el folleto de la AEAT.\n\n### Si NO estás obligado: ¿declaras o no?\nPuede interesarte, y mucho:\n\n→ Si te han hecho **retenciones**, al declarar puedes **recuperarlas** si tu impuesto real es menor.\n→ Si tienes **deducciones** (alquiler según tu comunidad, por ejemplo), solo se aplican **si declaras**.\n→ Es el modo de dejar **tus datos al día** en Hacienda.\n\n### Y si estoy obligado y no declaro\nHay **recargos y sanciones**. Si te das cuenta tarde, es mejor presentar cuanto antes que esperar.\n\n**Truco:** abre el borrador. Si sale a devolver, normalmente compensa presentarlo aunque no estés obligado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "No estás obligado a declarar, pero te retuvieron IRPF durante el año. ¿Qué te conviene hacer?",
+          "opciones": [
+            "Pedirle el dinero a tu empresa",
+            "Esperar a que Hacienda te llame",
+            "Mirar el borrador: si sale a devolver, declarar para recuperar las retenciones de más",
+            "Nada, porque no es obligatorio"
+          ],
+          "correcta": 2,
+          "explicacion": "Declarar es la vía para recuperar retenciones de más. Aunque no estés obligado, puede salir a tu favor."
+        }
       ]
     },
     {
@@ -76,9 +146,27 @@
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Aplica los dos límites\n*Perfiles inventados, solo con rendimientos del trabajo y campaña de Renta 2025.*\n\n→ **A**: un pagador, 19.000 € brutos.\n→ **B**: un pagador, 23.000 € brutos.\n→ **C**: dos pagadores, total 16.500 €; el segundo le pagó 3.000 €.\n→ **D**: dos pagadores, total 15.000 €; el segundo le pagó 4.000 €.\n→ **E**: dos pagadores, total 20.000 €; el segundo le pagó 1.200 €.\n\n### Respuestas\n→ **A**: no obligado (menos de 22.000 €).\n→ **B**: obligado (más de 22.000 €).\n→ **C**: obligado (segundo pagador > 1.500 € y total > 15.876 €).\n→ **D**: no obligado (total < 15.876 €).\n→ **E**: no obligado (segundo pagador ≤ 1.500 €, el límite sigue en 22.000 €).\n\nRecuerda: «no obligado» no significa «no me conviene»." },
-        { "tipo": "reto", "enunciado": "Aplica los límites a tu propio año (o a uno de ejemplo).", "accion": "Anota tus ingresos brutos del último año natural y cuántos pagadores tuviste (nombres no hacen falta). Decide si estarías obligado con los límites de la campaña de Renta 2025 y escribe si crees que te convendría declarar igualmente. Si tienes menos de 18 años, hazlo con un caso de ejemplo." },
-        { "tipo": "quiz", "pregunta": "Perfil E: dos pagadores, total 20.000 €; el segundo le pagó 1.200 €. ¿Estaba obligado?", "opciones": ["Sí, porque tiene dos pagadores", "Sí, porque supera 15.876 €", "No, porque el segundo no supera 1.500 € y el límite sigue en 22.000 €", "No, porque el total es redondo"], "correcta": 2, "explicacion": "La rebaja a 15.876 € solo aplica si el segundo y siguientes pagadores suman más de 1.500 €. Aquí no, y 20.000 € no supera 22.000 €." }
+        {
+          "tipo": "texto",
+          "md": "## Aplica los dos límites\n*Perfiles inventados, solo con rendimientos del trabajo y campaña de Renta 2025.*\n\n→ **A**: un pagador, 19.000 € brutos.\n→ **B**: un pagador, 23.000 € brutos.\n→ **C**: dos pagadores, total 16.500 €; el segundo le pagó 3.000 €.\n→ **D**: dos pagadores, total 15.000 €; el segundo le pagó 4.000 €.\n→ **E**: dos pagadores, total 20.000 €; el segundo le pagó 1.200 €.\n\n### Respuestas\n→ **A**: no obligado (menos de 22.000 €).\n→ **B**: obligado (más de 22.000 €).\n→ **C**: obligado (segundo pagador > 1.500 € y total > 15.876 €).\n→ **D**: no obligado (total < 15.876 €).\n→ **E**: no obligado (segundo pagador ≤ 1.500 €, el límite sigue en 22.000 €).\n\nRecuerda: «no obligado» no significa «no me conviene»."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Aplica los límites a tu propio año (o a uno de ejemplo).",
+          "accion": "Anota tus ingresos brutos del último año natural y cuántos pagadores tuviste (nombres no hacen falta). Decide si estarías obligado con los límites de la campaña de Renta 2025 y escribe si crees que te convendría declarar igualmente. Si tienes menos de 18 años, hazlo con un caso de ejemplo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Perfil E: dos pagadores, total 20.000 €; el segundo le pagó 1.200 €. ¿Estaba obligado?",
+          "opciones": [
+            "No, porque el total es redondo",
+            "No, porque el segundo no supera 1.500 € y el límite sigue en 22.000 €",
+            "Sí, porque tiene dos pagadores",
+            "Sí, porque supera 15.876 €"
+          ],
+          "correcta": 1,
+          "explicacion": "La rebaja a 15.876 € solo aplica si el segundo y siguientes pagadores suman más de 1.500 €. Aquí no, y 20.000 € no supera 22.000 €."
+        }
       ]
     },
     {
@@ -88,8 +176,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La edad no importa; los ingresos, sí\nSi tienes 16 o 17 años y has trabajado en verano, la ley mira **cuánto has ganado**, no cuántos años tienes.\n\n### En la práctica\n→ Con un trabajo de verano normal es poco probable que superes los límites del módulo.\n→ Pero si te **retuvieron IRPF**, quizá te interese declarar para recuperarlo.\n→ Si tienes menos de 18 años, tus padres pueden incluirte en su declaración (te relacionan salvo que vivas de forma independiente con su consentimiento). Tienes casilla propia si tus rentas superan 8.000 €. Tu representante legal responde por ti (AEAT, manual Renta 2025). No gestiones tú solo claves ni datos fiscales.\n\n### Qué hacer ahora\n→ Guarda tus **nóminas** y el documento que recibas de la empresa (certificado de retenciones).\n→ Pregunta a tu familia cómo funciona. Aprender esto ahora es ventaja.\n→ **Cuando cumplas 18** podrás hacerlo con tu propio acceso a la Agencia Tributaria.\n\nNo necesitas ningún producto financiero para esto: solo papeles ordenados." },
-        { "tipo": "quiz", "pregunta": "Tienes 17 años y un trabajo de verano con retención. ¿Qué es lo más sensato?", "opciones": ["Dar tu Cl@ve a un amigo que sepa", "Guardar tus nóminas y hablarlo con tu madre, padre o tutor, que representa tu declaración", "Ignorar el tema para siempre", "Abrir un broker para compensar"], "correcta": 1, "explicacion": "Siendo menor, el trámite lo hace tu representante. Guarda los documentos y aprende cómo funciona. Las claves no se comparten." }
+        {
+          "tipo": "texto",
+          "md": "## La edad no importa; los ingresos, sí\nSi tienes 16 o 17 años y has trabajado en verano, la ley mira **cuánto has ganado**, no cuántos años tienes.\n\n### En la práctica\n→ Con un trabajo de verano normal es poco probable que superes los límites del módulo.\n→ Pero si te **retuvieron IRPF**, quizá te interese declarar para recuperarlo.\n→ Si tienes menos de 18 años, tus padres pueden incluirte en su declaración (te relacionan salvo que vivas de forma independiente con su consentimiento). Tienes casilla propia si tus rentas superan 8.000 €. Tu representante legal responde por ti (AEAT, manual Renta 2025). No gestiones tú solo claves ni datos fiscales.\n\n### Qué hacer ahora\n→ Guarda tus **nóminas** y el documento que recibas de la empresa (certificado de retenciones).\n→ Pregunta a tu familia cómo funciona. Aprender esto ahora es ventaja.\n→ **Cuando cumplas 18** podrás hacerlo con tu propio acceso a la Agencia Tributaria.\n\nNo necesitas ningún producto financiero para esto: solo papeles ordenados."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 17 años y un trabajo de verano con retención. ¿Qué es lo más sensato?",
+          "opciones": [
+            "Abrir un broker para compensar",
+            "Ignorar el tema para siempre",
+            "Dar tu Cl@ve a un amigo que sepa",
+            "Guardar tus nóminas y hablarlo con tu madre, padre o tutor, que representa tu declaración"
+          ],
+          "correcta": 3,
+          "explicacion": "Siendo menor, el trámite lo hace tu representante. Guarda los documentos y aprende cómo funciona. Las claves no se comparten."
+        }
       ]
     },
     {
@@ -99,8 +201,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Fechas para tener a mano\n**Campaña de Renta 2025 (presentada en 2026).** Fuente: Orden HAC/277/2026 (BOE) y Agencia Tributaria. Consultado el 9-12-2026.\n\n→ **8 de abril de 2026**: empieza la presentación y puedes obtener el **borrador**.\n→ **25 de junio de 2026**: último día para pedir la **domiciliación** del pago.\n→ **30 de junio de 2026**: último día del plazo (internet, teléfono y oficinas con cita).\n→ **Si fraccionas el pago**: 60 % al presentar y 40 % el **5 de noviembre de 2026**, con el segundo pago domiciliado (plazos en el manual de fraccionamiento de la AEAT).\n\n### La campaña siguiente\nPara la **Renta 2026** (que declararás en 2027), las fechas **se publican cada año en marzo** en una orden en el BOE. No las des por hechas: míralas en la web de la AEAT.\n\n### Antes de la campaña\nEn las semanas previas, la AEAT abre la consulta de **datos fiscales** y la obtención del **número de referencia**. Así puedes ir revisando antes.\n\n### Consejo\nNo esperes al último día: la web va saturada y si te falta un papel, no hay margen. **Mejor en abril o mayo.**" },
-        { "tipo": "quiz", "pregunta": "¿Cuándo se publican las fechas de la campaña de la renta de cada año?", "opciones": ["Son siempre las mismas", "Se publican cada año en marzo, en una orden del BOE", "Las decide tu banco", "Se anuncian por SMS"], "correcta": 1, "explicacion": "Las fechas se fijan por orden ministerial y se publican cada año en marzo. Compruébalas en la AEAT." }
+        {
+          "tipo": "texto",
+          "md": "## Fechas para tener a mano\n**Campaña de Renta 2025 (presentada en 2026).** Fuente: Orden HAC/277/2026 (BOE) y Agencia Tributaria. Consultado el 9-12-2026.\n\n→ **8 de abril de 2026**: empieza la presentación y puedes obtener el **borrador**.\n→ **25 de junio de 2026**: último día para pedir la **domiciliación** del pago.\n→ **30 de junio de 2026**: último día del plazo (internet, teléfono y oficinas con cita).\n→ **Si fraccionas el pago**: 60 % al presentar y 40 % el **5 de noviembre de 2026**, con el segundo pago domiciliado (plazos en el manual de fraccionamiento de la AEAT).\n\n### La campaña siguiente\nPara la **Renta 2026** (que declararás en 2027), las fechas **se publican cada año en marzo** en una orden en el BOE. No las des por hechas: míralas en la web de la AEAT.\n\n### Antes de la campaña\nEn las semanas previas, la AEAT abre la consulta de **datos fiscales** y la obtención del **número de referencia**. Así puedes ir revisando antes.\n\n### Consejo\nNo esperes al último día: la web va saturada y si te falta un papel, no hay margen. **Mejor en abril o mayo.**"
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuándo se publican las fechas de la campaña de la renta de cada año?",
+          "opciones": [
+            "Las decide tu banco",
+            "Se anuncian por SMS",
+            "Se publican cada año en marzo, en una orden del BOE",
+            "Son siempre las mismas"
+          ],
+          "correcta": 2,
+          "explicacion": "Las fechas se fijan por orden ministerial y se publican cada año en marzo. Compruébalas en la AEAT."
+        }
       ]
     },
     {
@@ -110,8 +226,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La puerta de la Agencia Tributaria\nPara ver tus datos y presentar necesitas **identificarte**. Las formas habituales:\n\n→ **Cl@ve**: sistema de identificación de las administraciones (con app o PIN).\n→ **Certificado electrónico** o DNI electrónico.\n→ **Número de referencia**: un código que pides con tus datos personales y lo usas para entrar en la campaña.\n\n### Dónde se hace\nEn la **sede electrónica oficial** de la Agencia Tributaria (sede.agenciatributaria.gob.es). Escríbela tú en el navegador o entra desde la web oficial: **no pinches enlaces de SMS o correos**.\n\n### Reglas de seguridad\n→ Tus claves son **personales**: nadie debe pedírtelas por teléfono, WhatsApp o email.\n→ **Hacienda no te manda un enlace por SMS para «cobrar tu devolución»**. Si te llega, es fraude (lo trabajas en la lección 27).\n→ Si usas gestor o un familiar te ayuda, **no compartas tu clave**: se puede autorizar a un tercero por vías oficiales.\n\nSi aún no tienes edad para tener acceso propio, te ayudará tu representante." },
-        { "tipo": "quiz", "pregunta": "Recibes un SMS con enlace: «Hacienda te devuelve 342 €. Introduce tus datos». ¿Qué haces?", "opciones": ["Entro rápido antes de que caduque", "No pincho el enlace y accedo, si hace falta, escribiendo yo la web oficial de la AEAT", "Respondo con mi DNI", "Lo reenvío a mis amigos"], "correcta": 1, "explicacion": "Es una técnica de phishing muy habitual. Entra siempre escribiendo la dirección oficial tú mismo y nunca des claves por un enlace recibido." }
+        {
+          "tipo": "texto",
+          "md": "## La puerta de la Agencia Tributaria\nPara ver tus datos y presentar necesitas **identificarte**. Las formas habituales:\n\n→ **Cl@ve**: sistema de identificación de las administraciones (con app o PIN).\n→ **Certificado electrónico** o DNI electrónico.\n→ **Número de referencia**: un código que pides con tus datos personales y lo usas para entrar en la campaña.\n\n### Dónde se hace\nEn la **sede electrónica oficial** de la Agencia Tributaria (sede.agenciatributaria.gob.es). Escríbela tú en el navegador o entra desde la web oficial: **no pinches enlaces de SMS o correos**.\n\n### Reglas de seguridad\n→ Tus claves son **personales**: nadie debe pedírtelas por teléfono, WhatsApp o email.\n→ **Hacienda no te manda un enlace por SMS para «cobrar tu devolución»**. Si te llega, es fraude (lo trabajas en la lección 27).\n→ Si usas gestor o un familiar te ayuda, **no compartas tu clave**: se puede autorizar a un tercero por vías oficiales.\n\nSi aún no tienes edad para tener acceso propio, te ayudará tu representante."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Recibes un SMS con enlace: «Hacienda te devuelve 342 €. Introduce tus datos». ¿Qué haces?",
+          "opciones": [
+            "Lo reenvío a mis amigos",
+            "No pincho el enlace y accedo, si hace falta, escribiendo yo la web oficial de la AEAT",
+            "Respondo con mi DNI",
+            "Entro rápido antes de que caduque"
+          ],
+          "correcta": 1,
+          "explicacion": "Es una técnica de phishing muy habitual. Entra siempre escribiendo la dirección oficial tú mismo y nunca des claves por un enlace recibido."
+        }
       ]
     },
     {
@@ -121,8 +251,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Hacienda ya tiene muchos datos tuyos\nTu empresa, tu banco y otras entidades **comunican a la AEAT** lo que te han pagado, lo que te han retenido, los intereses de tus cuentas…\n\n### Datos fiscales\nSon esa información tal como la tiene Hacienda. Puedes **consultarlos** antes de presentar.\n\n### Borrador\nCon esos datos, la AEAT puede preparar un **borrador** de tu declaración. Ya viene calculado, pero **tú eres el responsable de que sea correcto**.\n\n### Qué debes hacer con el borrador\n1. **Revisa los datos personales** y la situación familiar.\n2. **Compara con tus nóminas**: ingresos y retenciones deben coincidir.\n3. **Añade lo que falte**: deducciones, otros ingresos, el IBAN para la devolución.\n4. **Confirma** si todo está bien o **modifica** lo que haga falta.\n\n### Importante\nQue el borrador venga hecho **no significa que esté completo**. El borrador no sabe, por ejemplo, que pagas alquiler." },
-        { "tipo": "quiz", "pregunta": "¿Quién es responsable de que la declaración presentada sea correcta?", "opciones": ["Solo Hacienda, porque hace el borrador", "Tú, que debes revisar y completar el borrador antes de presentarlo", "Tu banco", "Tu empresa siempre"], "correcta": 1, "explicacion": "El borrador ayuda, pero lo presentas tú. Revisa ingresos, retenciones y añade lo que Hacienda no sabe, como el alquiler." }
+        {
+          "tipo": "texto",
+          "md": "## Hacienda ya tiene muchos datos tuyos\nTu empresa, tu banco y otras entidades **comunican a la AEAT** lo que te han pagado, lo que te han retenido, los intereses de tus cuentas…\n\n### Datos fiscales\nSon esa información tal como la tiene Hacienda. Puedes **consultarlos** antes de presentar.\n\n### Borrador\nCon esos datos, la AEAT puede preparar un **borrador** de tu declaración. Ya viene calculado, pero **tú eres el responsable de que sea correcto**.\n\n### Qué debes hacer con el borrador\n1. **Revisa los datos personales** y la situación familiar.\n2. **Compara con tus nóminas**: ingresos y retenciones deben coincidir.\n3. **Añade lo que falte**: deducciones, otros ingresos, el IBAN para la devolución.\n4. **Confirma** si todo está bien o **modifica** lo que haga falta.\n\n### Importante\nQue el borrador venga hecho **no significa que esté completo**. El borrador no sabe, por ejemplo, que pagas alquiler."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Quién es responsable de que la declaración presentada sea correcta?",
+          "opciones": [
+            "Tú, que debes revisar y completar el borrador antes de presentarlo",
+            "Solo Hacienda, porque hace el borrador",
+            "Tu banco",
+            "Tu empresa siempre"
+          ],
+          "correcta": 0,
+          "explicacion": "El borrador ayuda, pero lo presentas tú. Revisa ingresos, retenciones y añade lo que Hacienda no sabe, como el alquiler."
+        }
       ]
     },
     {
@@ -132,8 +276,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La herramienta oficial\n**Renta WEB** es el programa de la Agencia Tributaria para hacer y presentar la declaración en el navegador. Es gratis. Funciona como un asistente por pasos.\n\n### El recorrido típico\n1. **Entrar** con tu sistema de identificación.\n2. **Datos personales** y situación familiar.\n3. **Rendimientos del trabajo**: ingresos, cotizaciones, retenciones.\n4. **Otros ingresos**: intereses, ventas de inversiones si las hay.\n5. **Mínimos y deducciones**: alquiler, otras de tu comunidad.\n6. **Resultado**: te dice si sale **a pagar o a devolver**.\n7. **Presentar**: con IBAN para la devolución o para el pago.\n\n### Consejos\n→ Haz una **primera pasada** sin presentar y guarda el borrador.\n→ Revisa el **resumen** antes de enviar.\n→ Descarga el **justificante** de presentación y guárdalo.\n→ Nunca uses un programa o web que no sea la sede oficial.\n\nLa herramienta no sustituye a entender lo que hay detrás: por eso el resto del módulo." },
-        { "tipo": "quiz", "pregunta": "Tras presentar la declaración, ¿qué guardas?", "opciones": ["Nada, ya está", "El justificante de presentación y los documentos que usaste", "Solo la contraseña", "Una captura de tu Cl@ve"], "correcta": 1, "explicacion": "El justificante prueba que presentaste y cuándo. Guarda también nóminas y certificados, por si hubiese que aclarar algo." }
+        {
+          "tipo": "texto",
+          "md": "## La herramienta oficial\n**Renta WEB** es el programa de la Agencia Tributaria para hacer y presentar la declaración en el navegador. Es gratis. Funciona como un asistente por pasos.\n\n### El recorrido típico\n1. **Entrar** con tu sistema de identificación.\n2. **Datos personales** y situación familiar.\n3. **Rendimientos del trabajo**: ingresos, cotizaciones, retenciones.\n4. **Otros ingresos**: intereses, ventas de inversiones si las hay.\n5. **Mínimos y deducciones**: alquiler, otras de tu comunidad.\n6. **Resultado**: te dice si sale **a pagar o a devolver**.\n7. **Presentar**: con IBAN para la devolución o para el pago.\n\n### Consejos\n→ Haz una **primera pasada** sin presentar y guarda el borrador.\n→ Revisa el **resumen** antes de enviar.\n→ Descarga el **justificante** de presentación y guárdalo.\n→ Nunca uses un programa o web que no sea la sede oficial.\n\nLa herramienta no sustituye a entender lo que hay detrás: por eso el resto del módulo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tras presentar la declaración, ¿qué guardas?",
+          "opciones": [
+            "El justificante de presentación y los documentos que usaste",
+            "Solo la contraseña",
+            "Nada, ya está",
+            "Una captura de tu Cl@ve"
+          ],
+          "correcta": 0,
+          "explicacion": "El justificante prueba que presentaste y cuándo. Guarda también nóminas y certificados, por si hubiese que aclarar algo."
+        }
       ]
     },
     {
@@ -143,9 +301,27 @@
       "tipo": "practica",
       "xp": 50,
       "bloques": [
-        { "tipo": "texto", "md": "## Ensayo general, sin datos reales\nAntes de usarla en serio, prepara el recorrido en papel con un personaje ficticio.\n\n*Personaje y cifras inventados.*\n\n**Nora, 23 años**, un pagador. Datos de su nómina anual:\n→ Ingresos brutos: **14.000 €**.\n→ Cotización a la Seguridad Social: **889 €**.\n→ Retenciones de IRPF: **820 €**.\n→ Paga **alquiler de una habitación** (en su comunidad hay deducción; en las lecciones 21 a 23 verás cómo se busca).\n\n### Pasos del ensayo\n1. **¿Está obligada?** 14.000 € < 22.000 € con un pagador: no.\n2. **¿Le conviene declarar?** Tiene retenciones y alquiler: probablemente sí.\n3. **Datos que necesita tener a mano**: certificado de retenciones, nómina, contrato de alquiler, IBAN.\n4. **Qué revisar en el borrador**: ingresos, retenciones, que aparezca su alquiler.\n5. **Qué guarda al final**: el justificante.\n\nPuedes usar esta plantilla de cinco pasos para tu propio caso." },
-        { "tipo": "reto", "enunciado": "Escribe tu lista de documentos para la renta.", "accion": "Haz una lista de lo que necesitarías reunir: nóminas o certificado de retenciones, IBAN, contrato de alquiler si pagas, justificantes de otros ingresos. Marca los que ya tienes y los que debes pedir. No incluyas números de DNI ni cuentas en tus notas." },
-        { "tipo": "quiz", "pregunta": "Nora tiene 14.000 € brutos con un solo pagador. ¿Qué es lo correcto?", "opciones": ["Está obligada a declarar", "No está obligada, pero puede interesarle declarar por sus retenciones y su alquiler", "No puede declarar", "Debe esperar a cumplir 25"], "correcta": 1, "explicacion": "14.000 € no supera 22.000 €, así que no está obligada. Pero declarar puede devolverle retenciones y permitirle aplicar la deducción de alquiler de su comunidad." }
+        {
+          "tipo": "texto",
+          "md": "## Ensayo general, sin datos reales\nAntes de usarla en serio, prepara el recorrido en papel con un personaje ficticio.\n\n*Personaje y cifras inventados.*\n\n**Nora, 23 años**, un pagador. Datos de su nómina anual:\n→ Ingresos brutos: **14.000 €**.\n→ Cotización a la Seguridad Social: **889 €**.\n→ Retenciones de IRPF: **820 €**.\n→ Paga **alquiler de una habitación** (en su comunidad hay deducción; en las lecciones 21 a 23 verás cómo se busca).\n\n### Pasos del ensayo\n1. **¿Está obligada?** 14.000 € < 22.000 € con un pagador: no.\n2. **¿Le conviene declarar?** Tiene retenciones y alquiler: probablemente sí.\n3. **Datos que necesita tener a mano**: certificado de retenciones, nómina, contrato de alquiler, IBAN.\n4. **Qué revisar en el borrador**: ingresos, retenciones, que aparezca su alquiler.\n5. **Qué guarda al final**: el justificante.\n\nPuedes usar esta plantilla de cinco pasos para tu propio caso."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Escribe tu lista de documentos para la renta.",
+          "accion": "Haz una lista de lo que necesitarías reunir: nóminas o certificado de retenciones, IBAN, contrato de alquiler si pagas, justificantes de otros ingresos. Marca los que ya tienes y los que debes pedir. No incluyas números de DNI ni cuentas en tus notas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Nora tiene 14.000 € brutos con un solo pagador. ¿Qué es lo correcto?",
+          "opciones": [
+            "No está obligada, pero puede interesarle declarar por sus retenciones y su alquiler",
+            "Debe esperar a cumplir 25",
+            "Está obligada a declarar",
+            "No puede declarar"
+          ],
+          "correcta": 0,
+          "explicacion": "14.000 € no supera 22.000 €, así que no está obligada. Pero declarar puede devolverle retenciones y permitirle aplicar la deducción de alquiler de su comunidad."
+        }
       ]
     },
     {
@@ -155,8 +331,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Qué parte de tu sueldo paga impuestos\nNo tributas por el 100 % de tu bruto. La ley deja restar algunos gastos. El cálculo sencillo:\n\n**Ingresos íntegros − cotizaciones a la Seguridad Social − otros gastos deducibles = rendimiento neto del trabajo**\n\n### Piezas\n→ **Ingresos íntegros**: tu bruto anual (lo que pone tu certificado de retenciones).\n→ **Cotizaciones a la Seguridad Social**: lo que tú aportas.\n→ **Otros gastos**: una cantidad general que se resta, que veremos en la siguiente lección.\n\n### Ejemplo (cifras inventadas)\nBruto 16.000 €; cotizaciones 1.016 €; otros gastos 2.000 €.\n16.000 − 1.016 − 2.000 = **12.984 €** de rendimiento neto.\n\nSobre esa cifra se sigue calculando el impuesto. Para simplificar, dejamos fuera las reducciones adicionales. En la Renta WEB se calculan solas." },
-        { "tipo": "quiz", "pregunta": "Bruto 18.000 €, cotizaciones 1.143 € y otros gastos 2.000 €. ¿Rendimiento neto del trabajo?", "opciones": ["14.857 €", "16.857 €", "15.000 €", "18.000 €"], "correcta": 0, "explicacion": "18.000 − 1.143 − 2.000 = 14.857 €. Es la cifra que sigue en el cálculo del impuesto." }
+        {
+          "tipo": "texto",
+          "md": "## Qué parte de tu sueldo paga impuestos\nNo tributas por el 100 % de tu bruto. La ley deja restar algunos gastos. El cálculo sencillo:\n\n**Ingresos íntegros − cotizaciones a la Seguridad Social − otros gastos deducibles = rendimiento neto del trabajo**\n\n### Piezas\n→ **Ingresos íntegros**: tu bruto anual (lo que pone tu certificado de retenciones).\n→ **Cotizaciones a la Seguridad Social**: lo que tú aportas.\n→ **Otros gastos**: una cantidad general que se resta, que veremos en la siguiente lección.\n\n### Ejemplo (cifras inventadas)\nBruto 16.000 €; cotizaciones 1.016 €; otros gastos 2.000 €.\n16.000 − 1.016 − 2.000 = **12.984 €** de rendimiento neto.\n\nSobre esa cifra se sigue calculando el impuesto. Para simplificar, dejamos fuera las reducciones adicionales. En la Renta WEB se calculan solas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Bruto 18.000 €, cotizaciones 1.143 € y otros gastos 2.000 €. ¿Rendimiento neto del trabajo?",
+          "opciones": [
+            "16.857 €",
+            "15.000 €",
+            "14.857 €",
+            "18.000 €"
+          ],
+          "correcta": 2,
+          "explicacion": "18.000 − 1.143 − 2.000 = 14.857 €. Es la cifra que sigue en el cálculo del impuesto."
+        }
       ]
     },
     {
@@ -166,8 +356,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Lo que la ley te deja restar\nDel bruto se restan, según el artículo 19 de la Ley del IRPF:\n\n→ **Cotizaciones a la Seguridad Social** (y a mutualidades obligatorias).\n→ **Cuotas sindicales** y colegios profesionales, si pagas (en colegios, si la colegiación es obligatoria).\n→ **Otros gastos**: con carácter general, **2.000 € al año**.\n→ **Movilidad geográfica**: otros **2.000 €** si estabas inscrito como desempleado y cambiaste de residencia por aceptar un trabajo (art. 19.2 LIRPF).\n\nFuente: Agencia Tributaria, Manual práctico de Renta 2025 (gastos deducibles del artículo 19). Consultado el 9-12-2026.\n\n### Ojo\n→ El resultado **no puede ser negativo**.\n→ Si tus rendimientos netos son bajos, se aplica la reducción del art. 20 LIRPF: 7.302 € si el neto es de 14.852 € o menos, y va bajando hasta 0 en 19.747,50 €. Requisito: que tus otras rentas no exentas no superen 6.500 €. Renta WEB la calcula sola.\n→ No son «descuentos» que te regalan: son partidas que bajan la base sobre la que se calcula tu impuesto.\n\nCuando veas cifras de otro año, comprueba la fecha: pueden haber cambiado." },
-        { "tipo": "quiz", "pregunta": "¿Cuál de estas partidas se resta con carácter general al calcular el rendimiento neto del trabajo (según el Manual de Renta 2025)?", "opciones": ["Los gastos de ocio", "Las cotizaciones a la Seguridad Social y 2.000 € de otros gastos", "El alquiler de tu casa", "Los impuestos del año anterior"], "correcta": 1, "explicacion": "Se restan las cotizaciones y una cantidad general de 2.000 € de otros gastos. El alquiler se trata aparte, en las deducciones." }
+        {
+          "tipo": "texto",
+          "md": "## Lo que la ley te deja restar\nDel bruto se restan, según el artículo 19 de la Ley del IRPF:\n\n→ **Cotizaciones a la Seguridad Social** (y a mutualidades obligatorias).\n→ **Cuotas sindicales** y colegios profesionales, si pagas (en colegios, si la colegiación es obligatoria).\n→ **Otros gastos**: con carácter general, **2.000 € al año**.\n→ **Movilidad geográfica**: otros **2.000 €** si estabas inscrito como desempleado y cambiaste de residencia por aceptar un trabajo (art. 19.2 LIRPF).\n\nFuente: Agencia Tributaria, Manual práctico de Renta 2025 (gastos deducibles del artículo 19). Consultado el 9-12-2026.\n\n### Ojo\n→ El resultado **no puede ser negativo**.\n→ Si tus rendimientos netos son bajos, se aplica la reducción del art. 20 LIRPF: 7.302 € si el neto es de 14.852 € o menos, y va bajando hasta 0 en 19.747,50 €. Requisito: que tus otras rentas no exentas no superen 6.500 €. Renta WEB la calcula sola.\n→ No son «descuentos» que te regalan: son partidas que bajan la base sobre la que se calcula tu impuesto.\n\nCuando veas cifras de otro año, comprueba la fecha: pueden haber cambiado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estas partidas se resta con carácter general al calcular el rendimiento neto del trabajo (según el Manual de Renta 2025)?",
+          "opciones": [
+            "Los gastos de ocio",
+            "El alquiler de tu casa",
+            "Las cotizaciones a la Seguridad Social y 2.000 € de otros gastos",
+            "Los impuestos del año anterior"
+          ],
+          "correcta": 2,
+          "explicacion": "Se restan las cotizaciones y una cantidad general de 2.000 € de otros gastos. El alquiler se trata aparte, en las deducciones."
+        }
       ]
     },
     {
@@ -177,10 +381,31 @@
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Conecta el módulo 6 con la renta\nEn el módulo 6 viste cuánto te retienen. Ahora vas a ver cuánto suma en el año.\n\nUsa la calculadora con un bruto anual de ejemplo y anota **el porcentaje de retención** y el **neto**.\n\n### Qué calculas\n→ **Retención anual** = retención mensual x meses cobrados.\n→ Sirve para comparar con la **cuota** que saldrá en la declaración.\n\n**Ejemplo (cifras inventadas):** retención de 150 € al mes durante 12 meses = **1.800 €** ya pagados a Hacienda a cuenta.\n\nSi en la declaración tu impuesto real es de 1.500 €, te **devuelven 300 €**. Si fuera 2.100 €, **pagarías 300 €**." },
-        { "tipo": "calculadora", "id": "nomina-neta" },
-        { "tipo": "reto", "enunciado": "Calcula tus retenciones anuales con la calculadora o con tu nómina.", "accion": "Anota el bruto anual, el porcentaje de retención y el total retenido en el año (retención mensual x meses). Si no tienes nómina, usa un ejemplo inventado y guárdalo en tus notas." },
-        { "tipo": "quiz", "pregunta": "Te retienen 120 € al mes durante 10 meses. ¿Cuánto has pagado a cuenta?", "opciones": ["1.000 €", "1.200 €", "1.440 €", "120 €"], "correcta": 1, "explicacion": "120 x 10 = 1.200 € de retenciones. Esa es la cifra que se compara con la cuota de la declaración." }
+        {
+          "tipo": "texto",
+          "md": "## Conecta el módulo 6 con la renta\nEn el módulo 6 viste cuánto te retienen. Ahora vas a ver cuánto suma en el año.\n\nUsa la calculadora con un bruto anual de ejemplo y anota **el porcentaje de retención** y el **neto**.\n\n### Qué calculas\n→ **Retención anual** = retención mensual x meses cobrados.\n→ Sirve para comparar con la **cuota** que saldrá en la declaración.\n\n**Ejemplo (cifras inventadas):** retención de 150 € al mes durante 12 meses = **1.800 €** ya pagados a Hacienda a cuenta.\n\nSi en la declaración tu impuesto real es de 1.500 €, te **devuelven 300 €**. Si fuera 2.100 €, **pagarías 300 €**."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "nomina-neta"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Calcula tus retenciones anuales con la calculadora o con tu nómina.",
+          "accion": "Anota el bruto anual, el porcentaje de retención y el total retenido en el año (retención mensual x meses). Si no tienes nómina, usa un ejemplo inventado y guárdalo en tus notas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te retienen 120 € al mes durante 10 meses. ¿Cuánto has pagado a cuenta?",
+          "opciones": [
+            "1.200 €",
+            "120 €",
+            "1.000 €",
+            "1.440 €"
+          ],
+          "correcta": 0,
+          "explicacion": "120 x 10 = 1.200 € de retenciones. Esa es la cifra que se compara con la cuota de la declaración."
+        }
       ]
     },
     {
@@ -190,8 +415,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La retención es una estimación\nTu empresa calcula la retención **al empezar el año** (o el contrato) con una estimación de tu sueldo y tu situación. Después, lo que ocurre de verdad puede ser distinto.\n\n### Por qué puede salir a devolver\n→ Cobraste menos de lo previsto.\n→ Tienes **deducciones** que la empresa no conocía (alquiler, por ejemplo).\n→ Tu situación familiar cambió.\n\n### Por qué puede salir a pagar\n→ Tuviste **dos pagadores**: cada uno te retuvo como si fuera el único.\n→ Cobraste más de lo previsto (pluses, horas extra).\n→ Hubo **otros ingresos** sin retención.\n\n### Dónde lo ves\nTu **certificado de retenciones** (que da tu empresa) y los **datos fiscales** de la AEAT. Coincidirán, o deben hacerlo.\n\n**Idea clave:** que salga a pagar **no es una multa**. Es dinero que ya debías; sencillamente no se te había retenido todo." },
-        { "tipo": "quiz", "pregunta": "Retenciones del año: 1.800 €. Impuesto real calculado: 1.500 €. ¿Qué ocurre?", "opciones": ["Pagas 300 €", "Te devuelven 300 €", "No pasa nada", "Pagas 1.500 €"], "correcta": 1, "explicacion": "Te retuvieron 300 € de más. Esa diferencia es la que te devuelven." }
+        {
+          "tipo": "texto",
+          "md": "## La retención es una estimación\nTu empresa calcula la retención **al empezar el año** (o el contrato) con una estimación de tu sueldo y tu situación. Después, lo que ocurre de verdad puede ser distinto.\n\n### Por qué puede salir a devolver\n→ Cobraste menos de lo previsto.\n→ Tienes **deducciones** que la empresa no conocía (alquiler, por ejemplo).\n→ Tu situación familiar cambió.\n\n### Por qué puede salir a pagar\n→ Tuviste **dos pagadores**: cada uno te retuvo como si fuera el único.\n→ Cobraste más de lo previsto (pluses, horas extra).\n→ Hubo **otros ingresos** sin retención.\n\n### Dónde lo ves\nTu **certificado de retenciones** (que da tu empresa) y los **datos fiscales** de la AEAT. Coincidirán, o deben hacerlo.\n\n**Idea clave:** que salga a pagar **no es una multa**. Es dinero que ya debías; sencillamente no se te había retenido todo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Retenciones del año: 1.800 €. Impuesto real calculado: 1.500 €. ¿Qué ocurre?",
+          "opciones": [
+            "No pasa nada",
+            "Te devuelven 300 €",
+            "Pagas 1.500 €",
+            "Pagas 300 €"
+          ],
+          "correcta": 1,
+          "explicacion": "Te retuvieron 300 € de más. Esa diferencia es la que te devuelven."
+        }
       ]
     },
     {
@@ -201,8 +440,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La parte de tus ingresos que se considera necesaria para vivir\nLa ley reconoce que una parte de lo que ganas es para cubrir necesidades básicas. Es el **mínimo personal y familiar**.\n\n### Mínimo del contribuyente\n→ Con carácter general, **5.550 € al año**, tanto en declaración individual como conjunta.\n\nFuente: Agencia Tributaria, Manual práctico de Renta 2025 (mínimo del contribuyente). Consultado el 9-12-2026.\n\n### Qué hace\nNo es un dinero que te den. Hace que **esa parte de tu renta se trate con un impuesto menor**, de modo que tu cuota final baje.\n\n### Otros mínimos\nHay mínimos por **hijos**, **ascendientes a cargo** y **discapacidad**. Quien tiene personas a cargo debe revisarlos.\n\n### Ojo con la comunidad\nAlgunas **comunidades autónomas** fijan su propio mínimo y su cuantía es distinta. La Renta WEB lo aplica según tu comunidad.\n\n**No confundas** los 5.550 € con los límites para declarar (22.000 € y 15.876 €): son cosas distintas." },
-        { "tipo": "quiz", "pregunta": "El mínimo del contribuyente de 5.550 € es…", "opciones": ["Un dinero que Hacienda te ingresa", "El límite a partir del cual debes declarar", "Una parte de tu renta que se considera necesaria y reduce tu impuesto", "Lo mínimo que puedes cobrar"], "correcta": 2, "explicacion": "Es una cantidad reconocida para necesidades básicas, que reduce lo que acabas pagando. No es el límite para declarar." }
+        {
+          "tipo": "texto",
+          "md": "## La parte de tus ingresos que se considera necesaria para vivir\nLa ley reconoce que una parte de lo que ganas es para cubrir necesidades básicas. Es el **mínimo personal y familiar**.\n\n### Mínimo del contribuyente\n→ Con carácter general, **5.550 € al año**, tanto en declaración individual como conjunta.\n\nFuente: Agencia Tributaria, Manual práctico de Renta 2025 (mínimo del contribuyente). Consultado el 9-12-2026.\n\n### Qué hace\nNo es un dinero que te den. Hace que **esa parte de tu renta se trate con un impuesto menor**, de modo que tu cuota final baje.\n\n### Otros mínimos\nHay mínimos por **hijos**, **ascendientes a cargo** y **discapacidad**. Quien tiene personas a cargo debe revisarlos.\n\n### Ojo con la comunidad\nAlgunas **comunidades autónomas** fijan su propio mínimo y su cuantía es distinta. La Renta WEB lo aplica según tu comunidad.\n\n**No confundas** los 5.550 € con los límites para declarar (22.000 € y 15.876 €): son cosas distintas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "El mínimo del contribuyente de 5.550 € es…",
+          "opciones": [
+            "Lo mínimo que puedes cobrar",
+            "Una parte de tu renta que se considera necesaria y reduce tu impuesto",
+            "Un dinero que Hacienda te ingresa",
+            "El límite a partir del cual debes declarar"
+          ],
+          "correcta": 1,
+          "explicacion": "Es una cantidad reconocida para necesidades básicas, que reduce lo que acabas pagando. No es el límite para declarar."
+        }
       ]
     },
     {
@@ -212,8 +465,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Un mapa de seis pasos\nSin entrar en cifras de tramos, el recorrido de tu declaración es:\n\n1. **Ingresos** del año (trabajo, intereses…).\n2. **Restas** gastos deducibles y reducciones → **base**.\n3. A esa base se le **aplica la escala** del impuesto (por tramos, que fija la ley cada año).\n4. **Mínimo personal y familiar**: rebaja la cuota resultante.\n5. **Deducciones**: bajan la cuota directamente (alquiler, otras).\n6. **Restas lo que ya pagaste** (retenciones) → **resultado**.\n\n### Resultado final\n→ Positivo: **a ingresar**.\n→ Negativo: **a devolver**.\n→ Cero: ni lo uno ni lo otro.\n\n### Ejemplo (cifras inventadas)\nCuota tras mínimos y deducciones: **900 €**. Retenciones: **650 €**.\n900 − 650 = **250 € a pagar**.\n\nLos tramos y porcentajes de cada año los tienes en el manual de la AEAT: aquí no los fijamos porque cambian. La Renta WEB hace este cálculo por ti." },
-        { "tipo": "quiz", "pregunta": "Cuota final de 900 € y retenciones de 650 €. ¿Cuál es el resultado?", "opciones": ["250 € a devolver", "250 € a pagar", "1.550 € a pagar", "650 € a devolver"], "correcta": 1, "explicacion": "900 − 650 = 250 €. Como la cuota supera lo retenido, pagas la diferencia." }
+        {
+          "tipo": "texto",
+          "md": "## Un mapa de seis pasos\nSin entrar en cifras de tramos, el recorrido de tu declaración es:\n\n1. **Ingresos** del año (trabajo, intereses…).\n2. **Restas** gastos deducibles y reducciones → **base**.\n3. A esa base se le **aplica la escala** del impuesto (por tramos, que fija la ley cada año).\n4. **Mínimo personal y familiar**: rebaja la cuota resultante.\n5. **Deducciones**: bajan la cuota directamente (alquiler, otras).\n6. **Restas lo que ya pagaste** (retenciones) → **resultado**.\n\n### Resultado final\n→ Positivo: **a ingresar**.\n→ Negativo: **a devolver**.\n→ Cero: ni lo uno ni lo otro.\n\n### Ejemplo (cifras inventadas)\nCuota tras mínimos y deducciones: **900 €**. Retenciones: **650 €**.\n900 − 650 = **250 € a pagar**.\n\nLos tramos y porcentajes de cada año los tienes en el manual de la AEAT: aquí no los fijamos porque cambian. La Renta WEB hace este cálculo por ti."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cuota final de 900 € y retenciones de 650 €. ¿Cuál es el resultado?",
+          "opciones": [
+            "250 € a pagar",
+            "1.550 € a pagar",
+            "250 € a devolver",
+            "650 € a devolver"
+          ],
+          "correcta": 0,
+          "explicacion": "900 − 650 = 250 €. Como la cuota supera lo retenido, pagas la diferencia."
+        }
       ]
     },
     {
@@ -223,8 +490,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Dos situaciones distintas\n### Prácticas con contrato o remuneradas\nSi la empresa te da de alta y te paga con nómina, son **rendimientos del trabajo**. La empresa es un **pagador** más: cuenta para los límites de la lección 4.\n\n### Becas\nNo todas las becas son iguales. Las becas públicas para cursar estudios reglados están exentas (art. 7.j LIRPF), igual que las de entidades sin ánimo de lucro y fundaciones bancarias para estudios reglados, en los términos del reglamento. Las demás pueden tributar: revisa la convocatoria.\n\n### Cómo averiguarlo\n→ Mira la **convocatoria** de tu beca y el **certificado** que te dan.\n→ Revisa si aparece en tus **datos fiscales**.\n→ Si dudas, consulta el manual de la AEAT o pregunta a tu universidad.\n\n### Guarda siempre\nEl **convenio de prácticas**, las nóminas y los certificados. Si dos pagadores te dieron un certificado de retenciones, junta los dos.\n\nNo hagas suposiciones: en cuestión de becas, lee la fuente." },
-        { "tipo": "quiz", "pregunta": "Haces prácticas remuneradas con nómina. ¿Cómo cuentan?", "opciones": ["No cuentan nunca", "Como rendimientos del trabajo, y la empresa es un pagador", "Como una ganancia de inversión", "Como un regalo"], "correcta": 1, "explicacion": "Si te pagan con nómina, son rendimientos del trabajo. Y esa empresa cuenta como pagador para los límites." }
+        {
+          "tipo": "texto",
+          "md": "## Dos situaciones distintas\n### Prácticas con contrato o remuneradas\nSi la empresa te da de alta y te paga con nómina, son **rendimientos del trabajo**. La empresa es un **pagador** más: cuenta para los límites de la lección 4.\n\n### Becas\nNo todas las becas son iguales. Las becas públicas para cursar estudios reglados están exentas (art. 7.j LIRPF), igual que las de entidades sin ánimo de lucro y fundaciones bancarias para estudios reglados, en los términos del reglamento. Las demás pueden tributar: revisa la convocatoria.\n\n### Cómo averiguarlo\n→ Mira la **convocatoria** de tu beca y el **certificado** que te dan.\n→ Revisa si aparece en tus **datos fiscales**.\n→ Si dudas, consulta el manual de la AEAT o pregunta a tu universidad.\n\n### Guarda siempre\nEl **convenio de prácticas**, las nóminas y los certificados. Si dos pagadores te dieron un certificado de retenciones, junta los dos.\n\nNo hagas suposiciones: en cuestión de becas, lee la fuente."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Haces prácticas remuneradas con nómina. ¿Cómo cuentan?",
+          "opciones": [
+            "Como un regalo",
+            "Como una ganancia de inversión",
+            "Como rendimientos del trabajo, y la empresa es un pagador",
+            "No cuentan nunca"
+          ],
+          "correcta": 2,
+          "explicacion": "Si te pagan con nómina, son rendimientos del trabajo. Y esa empresa cuenta como pagador para los límites."
+        }
       ]
     },
     {
@@ -234,8 +515,22 @@
       "tipo": "caso",
       "xp": 55,
       "bloques": [
-        { "tipo": "texto", "md": "## Dos pagadores sin darte cuenta\n*Caso ilustrativo, personaje y cifras inventados. Límites de la campaña de Renta 2025.*\n\nDani termina la carrera. En el mismo año:\n\n→ De enero a junio hace **prácticas remuneradas** en la empresa A: **7.200 € brutos**.\n→ De julio a diciembre trabaja en la empresa B: **9.000 € brutos**.\n\nTotal: **16.200 €**.\n\n### Pasos\n1. **Pagadores**: B pagó más (9.000 €); A es el segundo: **7.200 €**.\n2. ¿El segundo supera 1.500 €? **Sí**. Entonces el límite baja a **15.876 €**.\n3. ¿16.200 € supera 15.876 €? **Sí**. **Está obligado a declarar.**\n\n### Detalle importante\nCada empresa retuvo como si fuera su único pagador. Es posible que **le salga a pagar**. Lo sabe porque lo ha entendido: no es un error, es la consecuencia de tener dos.\n\n### Qué hace\n→ Guarda **los dos certificados** de retenciones.\n→ Pide el borrador y compara con ambos.\n→ Revisa si tiene deducciones.\n→ Presenta con tiempo; si le sale a pagar, mira domiciliación o fraccionamiento.\n\nSi su total hubiera sido **15.000 €**, no estaría obligado, pero podría **declarar igualmente**." },
-        { "tipo": "quiz", "pregunta": "Dani cobró 7.200 € de A y 9.000 € de B (total 16.200 €). ¿Está obligado a declarar con los límites de la campaña de Renta 2025?", "opciones": ["No, porque cada pagador por separado es menor que 22.000 €", "Sí, porque el segundo pagador supera 1.500 € y el total supera 15.876 €", "No, porque es joven", "Solo si tiene alquiler"], "correcta": 1, "explicacion": "El segundo pagador cobra 7.200 €, más de 1.500 €, así que el límite es 15.876 €, y 16.200 € lo supera." }
+        {
+          "tipo": "texto",
+          "md": "## Dos pagadores sin darte cuenta\n*Caso ilustrativo, personaje y cifras inventados. Límites de la campaña de Renta 2025.*\n\nDani termina la carrera. En el mismo año:\n\n→ De enero a junio hace **prácticas remuneradas** en la empresa A: **7.200 € brutos**.\n→ De julio a diciembre trabaja en la empresa B: **9.000 € brutos**.\n\nTotal: **16.200 €**.\n\n### Pasos\n1. **Pagadores**: B pagó más (9.000 €); A es el segundo: **7.200 €**.\n2. ¿El segundo supera 1.500 €? **Sí**. Entonces el límite baja a **15.876 €**.\n3. ¿16.200 € supera 15.876 €? **Sí**. **Está obligado a declarar.**\n\n### Detalle importante\nCada empresa retuvo como si fuera su único pagador. Es posible que **le salga a pagar**. Lo sabe porque lo ha entendido: no es un error, es la consecuencia de tener dos.\n\n### Qué hace\n→ Guarda **los dos certificados** de retenciones.\n→ Pide el borrador y compara con ambos.\n→ Revisa si tiene deducciones.\n→ Presenta con tiempo; si le sale a pagar, mira domiciliación o fraccionamiento.\n\nSi su total hubiera sido **15.000 €**, no estaría obligado, pero podría **declarar igualmente**."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Dani cobró 7.200 € de A y 9.000 € de B (total 16.200 €). ¿Está obligado a declarar con los límites de la campaña de Renta 2025?",
+          "opciones": [
+            "Sí, porque el segundo pagador supera 1.500 € y el total supera 15.876 €",
+            "No, porque es joven",
+            "No, porque cada pagador por separado es menor que 22.000 €",
+            "Solo si tiene alquiler"
+          ],
+          "correcta": 0,
+          "explicacion": "El segundo pagador cobra 7.200 €, más de 1.500 €, así que el límite es 15.876 €, y 16.200 € lo supera."
+        }
       ]
     },
     {
@@ -245,8 +540,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Qué baja tu cuota\nUna **deducción** es una cantidad que se resta **directamente de la cuota** del impuesto. Por eso vale más que una simple reducción de ingresos.\n\n### Quién las establece\n→ **El Estado**: deducciones generales (pocas afectan a un joven con su primer sueldo).\n→ **Cada comunidad autónoma**: **sus propias deducciones**. Aquí está lo más relevante para jóvenes.\n\n### Tipos que verás en las comunidades\nSegún la comunidad, puede haberlas por **alquiler de vivienda habitual**, **estudios**, **nacimiento o adopción**, **donativos**, **vivienda en zonas rurales**, entre otras.\n\n### Reglas comunes\n→ Cada una tiene **requisitos propios** (edad, nivel de renta, justificantes).\n→ **Solo se aplican si declaras**.\n→ Un gasto no es una deducción por sí mismo: **no pagas menos por gastar más**.\n\n### Dónde mirar\nEn el **Manual práctico de Renta** de la AEAT, hay una sección de deducciones autonómicas por comunidad. Es la fuente oficial y se actualiza cada campaña.\n\nNo fijamos aquí cifras autonómicas: cambian de comunidad y de año." },
-        { "tipo": "quiz", "pregunta": "¿Dónde encuentras las deducciones de tu comunidad autónoma?", "opciones": ["En un vídeo cualquiera", "En el Manual práctico de Renta de la AEAT, sección de deducciones autonómicas", "En el banco", "No existen"], "correcta": 1, "explicacion": "La AEAT publica un manual con las deducciones autonómicas por comunidad y por año. Es la fuente fiable." }
+        {
+          "tipo": "texto",
+          "md": "## Qué baja tu cuota\nUna **deducción** es una cantidad que se resta **directamente de la cuota** del impuesto. Por eso vale más que una simple reducción de ingresos.\n\n### Quién las establece\n→ **El Estado**: deducciones generales (pocas afectan a un joven con su primer sueldo).\n→ **Cada comunidad autónoma**: **sus propias deducciones**. Aquí está lo más relevante para jóvenes.\n\n### Tipos que verás en las comunidades\nSegún la comunidad, puede haberlas por **alquiler de vivienda habitual**, **estudios**, **nacimiento o adopción**, **donativos**, **vivienda en zonas rurales**, entre otras.\n\n### Reglas comunes\n→ Cada una tiene **requisitos propios** (edad, nivel de renta, justificantes).\n→ **Solo se aplican si declaras**.\n→ Un gasto no es una deducción por sí mismo: **no pagas menos por gastar más**.\n\n### Dónde mirar\nEn el **Manual práctico de Renta** de la AEAT, hay una sección de deducciones autonómicas por comunidad. Es la fuente oficial y se actualiza cada campaña.\n\nNo fijamos aquí cifras autonómicas: cambian de comunidad y de año."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Dónde encuentras las deducciones de tu comunidad autónoma?",
+          "opciones": [
+            "En un vídeo cualquiera",
+            "En el banco",
+            "En el Manual práctico de Renta de la AEAT, sección de deducciones autonómicas",
+            "No existen"
+          ],
+          "correcta": 2,
+          "explicacion": "La AEAT publica un manual con las deducciones autonómicas por comunidad y por año. Es la fuente fiable."
+        }
       ]
     },
     {
@@ -256,8 +565,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Si pagas alquiler, mira esto\n### Deducción estatal\nLa deducción estatal por alquiler de vivienda habitual solo se mantiene para **contratos anteriores a 2015**. Si has alquilado tu primera vivienda hace poco, no te afecta.\n\n### Deducciones autonómicas\nVarias comunidades tienen **deducciones por alquiler** dirigidas a jóvenes. Se parecen en estructura, pero **cambian**:\n\n→ **Edad máxima** del inquilino.\n→ **Nivel máximo de renta**.\n→ **Porcentaje** del alquiler que se deduce y **tope** anual.\n→ Requisitos del contrato (por ejemplo, depósito de la fianza o contrato escrito).\n\n### Qué necesitas\n→ **Contrato** de alquiler.\n→ **Justificantes** de pago (transferencias, recibos).\n→ Los **datos del casero** que pida la declaración.\n\n### Qué NO haces\nNo asumas que te corresponde: **compruébalo en la fuente de tu comunidad**. Y guarda los papeles unos años.\n\nSi aún vives con tu familia o eres menor, no hay nada que hacer ahora, pero ya sabes qué buscar." },
-        { "tipo": "quiz", "pregunta": "Pagas alquiler en una comunidad que tiene deducción para jóvenes. ¿Qué es lo correcto?", "opciones": ["Asumir que te corresponde la cuantía que dijo un amigo", "Comprobar requisitos y límites en la fuente oficial de tu comunidad y guardar contrato y justificantes", "No declarar nunca", "Pagar el alquiler en efectivo para no dejar rastro"], "correcta": 1, "explicacion": "Los requisitos varían por comunidad. Mira la fuente oficial y conserva contrato y pagos. Los pagos en efectivo dificultan justificar la deducción." }
+        {
+          "tipo": "texto",
+          "md": "## Si pagas alquiler, mira esto\n### Deducción estatal\nLa deducción estatal por alquiler de vivienda habitual solo se mantiene para **contratos anteriores a 2015**. Si has alquilado tu primera vivienda hace poco, no te afecta.\n\n### Deducciones autonómicas\nVarias comunidades tienen **deducciones por alquiler** dirigidas a jóvenes. Se parecen en estructura, pero **cambian**:\n\n→ **Edad máxima** del inquilino.\n→ **Nivel máximo de renta**.\n→ **Porcentaje** del alquiler que se deduce y **tope** anual.\n→ Requisitos del contrato (por ejemplo, depósito de la fianza o contrato escrito).\n\n### Qué necesitas\n→ **Contrato** de alquiler.\n→ **Justificantes** de pago (transferencias, recibos).\n→ Los **datos del casero** que pida la declaración.\n\n### Qué NO haces\nNo asumas que te corresponde: **compruébalo en la fuente de tu comunidad**. Y guarda los papeles unos años.\n\nSi aún vives con tu familia o eres menor, no hay nada que hacer ahora, pero ya sabes qué buscar."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Pagas alquiler en una comunidad que tiene deducción para jóvenes. ¿Qué es lo correcto?",
+          "opciones": [
+            "Asumir que te corresponde la cuantía que dijo un amigo",
+            "No declarar nunca",
+            "Comprobar requisitos y límites en la fuente oficial de tu comunidad y guardar contrato y justificantes",
+            "Pagar el alquiler en efectivo para no dejar rastro"
+          ],
+          "correcta": 2,
+          "explicacion": "Los requisitos varían por comunidad. Mira la fuente oficial y conserva contrato y pagos. Los pagos en efectivo dificultan justificar la deducción."
+        }
       ]
     },
     {
@@ -267,9 +590,27 @@
       "tipo": "practica",
       "xp": 50,
       "bloques": [
-        { "tipo": "texto", "md": "## Aprende a buscar en la fuente\nNo te damos una cifra: te enseñamos a encontrarla. Esto te servirá cada año.\n\n### Pasos\n1. Entra en la web oficial de la **Agencia Tributaria** y busca **«Manual práctico de Renta»** del último ejercicio.\n2. Localiza el capítulo de **deducciones autonómicas** y elige **tu comunidad**.\n3. Busca **alquiler de vivienda habitual** (y otras que te sirvan: estudios, familia).\n4. Apunta: **edad máxima**, **límite de renta**, **porcentaje y tope**, **requisitos** y **ejercicio** del dato.\n5. Pregúntate: ¿cumplo hoy? ¿Qué tendría que cambiar?\n\n### Si vives en otra comunidad del lugar donde estudias\nLa deducción depende de la **residencia fiscal** y de dónde está la vivienda según la norma de cada comunidad. Mira los requisitos exactos." },
-        { "tipo": "reto", "enunciado": "Encuentra y resume la deducción por alquiler de tu comunidad (o la de la comunidad donde vivirás).", "accion": "Anota en tus notas: comunidad, ejercicio del manual, edad máxima, límite de renta, porcentaje y tope, y los requisitos de contrato. Si no existe deducción por alquiler, apunta cuál otra podría aplicarte. Si no cumples requisitos, escribe qué te falta." },
-        { "tipo": "quiz", "pregunta": "Encuentras una deducción en un blog sin fecha. ¿Qué haces antes de fiarte?", "opciones": ["La aplico tal cual", "La contrasto con el manual oficial de la AEAT del ejercicio que declaras", "La pongo en mi presupuesto", "La olvido para siempre"], "correcta": 1, "explicacion": "Las deducciones cambian por comunidad y año. Solo la fuente oficial con fecha es fiable." }
+        {
+          "tipo": "texto",
+          "md": "## Aprende a buscar en la fuente\nNo te damos una cifra: te enseñamos a encontrarla. Esto te servirá cada año.\n\n### Pasos\n1. Entra en la web oficial de la **Agencia Tributaria** y busca **«Manual práctico de Renta»** del último ejercicio.\n2. Localiza el capítulo de **deducciones autonómicas** y elige **tu comunidad**.\n3. Busca **alquiler de vivienda habitual** (y otras que te sirvan: estudios, familia).\n4. Apunta: **edad máxima**, **límite de renta**, **porcentaje y tope**, **requisitos** y **ejercicio** del dato.\n5. Pregúntate: ¿cumplo hoy? ¿Qué tendría que cambiar?\n\n### Si vives en otra comunidad del lugar donde estudias\nLa deducción depende de la **residencia fiscal** y de dónde está la vivienda según la norma de cada comunidad. Mira los requisitos exactos."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Encuentra y resume la deducción por alquiler de tu comunidad (o la de la comunidad donde vivirás).",
+          "accion": "Anota en tus notas: comunidad, ejercicio del manual, edad máxima, límite de renta, porcentaje y tope, y los requisitos de contrato. Si no existe deducción por alquiler, apunta cuál otra podría aplicarte. Si no cumples requisitos, escribe qué te falta."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Encuentras una deducción en un blog sin fecha. ¿Qué haces antes de fiarte?",
+          "opciones": [
+            "La aplico tal cual",
+            "La olvido para siempre",
+            "La contrasto con el manual oficial de la AEAT del ejercicio que declaras",
+            "La pongo en mi presupuesto"
+          ],
+          "correcta": 2,
+          "explicacion": "Las deducciones cambian por comunidad y año. Solo la fuente oficial con fecha es fiable."
+        }
       ]
     },
     {
@@ -279,8 +620,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## El dinero que genera dinero también cuenta\nEn el módulo 3 viste que las cuentas remuneradas dan intereses. En la renta aparecen en el apartado del **ahorro**.\n\n### Tipos de ingresos del ahorro\n→ **Intereses** de cuentas y depósitos.\n→ **Dividendos** de acciones o fondos que los repartan.\n→ **Ganancias o pérdidas** al vender fondos, acciones u otros activos.\n\n### Cómo se ve en la declaración\n→ Se agrupan en la **base del ahorro**, que se calcula aparte de la del trabajo.\n→ Tributan por una **escala propia**, que fija la ley cada año. Consulta los tramos del ejercicio en la AEAT.\n→ Muchos intereses ya **vienen en tus datos fiscales**, porque el banco los comunica.\n\n### Si no has vendido nada\nSolo tendrás los intereses. Si tienes pequeños importes, revisa que estén y no más.\n\n### Para el módulo 11\nCuando veas fondos, acciones y ETF, volveremos con las **ganancias patrimoniales**: aquí solo necesitas saber que existen y dónde aparecen." },
-        { "tipo": "quiz", "pregunta": "Los intereses de tu cuenta remunerada, ¿dónde aparecen en la renta?", "opciones": ["No aparecen", "En el apartado del ahorro, normalmente ya en tus datos fiscales", "Como nómina", "Como una deducción"], "correcta": 1, "explicacion": "Son rendimientos del capital mobiliario y se integran en la base del ahorro. El banco los comunica a Hacienda." }
+        {
+          "tipo": "texto",
+          "md": "## El dinero que genera dinero también cuenta\nEn el módulo 3 viste que las cuentas remuneradas dan intereses. En la renta aparecen en el apartado del **ahorro**.\n\n### Tipos de ingresos del ahorro\n→ **Intereses** de cuentas y depósitos.\n→ **Dividendos** de acciones o fondos que los repartan.\n→ **Ganancias o pérdidas** al vender fondos, acciones u otros activos.\n\n### Cómo se ve en la declaración\n→ Se agrupan en la **base del ahorro**, que se calcula aparte de la del trabajo.\n→ Tributan por una **escala propia**, que fija la ley cada año. Consulta los tramos del ejercicio en la AEAT.\n→ Muchos intereses ya **vienen en tus datos fiscales**, porque el banco los comunica.\n\n### Si no has vendido nada\nSolo tendrás los intereses. Si tienes pequeños importes, revisa que estén y no más.\n\n### Para el módulo 11\nCuando veas fondos, acciones y ETF, volveremos con las **ganancias patrimoniales**: aquí solo necesitas saber que existen y dónde aparecen."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Los intereses de tu cuenta remunerada, ¿dónde aparecen en la renta?",
+          "opciones": [
+            "No aparecen",
+            "Como nómina",
+            "Como una deducción",
+            "En el apartado del ahorro, normalmente ya en tus datos fiscales"
+          ],
+          "correcta": 3,
+          "explicacion": "Son rendimientos del capital mobiliario y se integran en la base del ahorro. El banco los comunica a Hacienda."
+        }
       ]
     },
     {
@@ -290,8 +645,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## El final del recorrido\n### Si sale a devolver\n→ Indica **tu IBAN** (una cuenta de la que seas titular).\n→ Hacienda tiene seis meses desde el fin del plazo de presentación (o desde que la presentas, si es fuera de plazo) para devolverte. Si se retrasa, te paga intereses de demora (art. 103 LIRPF).\n→ Puedes consultar el estado en la sede electrónica.\n\n### Si sale a pagar\nTienes varias opciones, según la campaña de Renta 2025 (Orden HAC/277/2026, BOE):\n\n→ **Pagarlo de una vez** al presentar.\n→ **Domiciliarlo**: pedirlo hasta el **25 de junio de 2026**.\n→ **Fraccionarlo**: si te sale a pagar, puedes dividirlo en dos: 60 % al presentar y 40 % el 5 de noviembre de 2026. El segundo pago tiene que ir domiciliado; los plazos para domiciliarlo los explica la AEAT en su manual de fraccionamiento.\n\n### Qué NO haces\nNo dejes de presentar «porque no puedes pagar». Presentar y pagar son cosas distintas: si presentas a tiempo evitas problemas mayores y puedes explorar fraccionar.\n\n### Planifica\nSi sabes que saldrá a pagar (dos pagadores, por ejemplo), **aparta un poco cada mes**. Es un «gasto anual» de los que viste en el módulo 2." },
-        { "tipo": "quiz", "pregunta": "Tu declaración sale a pagar y no puedes asumirlo de una vez. ¿Qué haces?", "opciones": ["No presento", "Presento a tiempo y valoro fraccionar el pago en dos plazos", "Espero a que Hacienda me avise", "Cambio de comunidad"], "correcta": 1, "explicacion": "Presentar a tiempo evita problemas mayores y permite fraccionar el pago en dos plazos si cumples las condiciones." }
+        {
+          "tipo": "texto",
+          "md": "## El final del recorrido\n### Si sale a devolver\n→ Indica **tu IBAN** (una cuenta de la que seas titular).\n→ Hacienda tiene seis meses desde el fin del plazo de presentación (o desde que la presentas, si es fuera de plazo) para devolverte. Si se retrasa, te paga intereses de demora (art. 103 LIRPF).\n→ Puedes consultar el estado en la sede electrónica.\n\n### Si sale a pagar\nTienes varias opciones, según la campaña de Renta 2025 (Orden HAC/277/2026, BOE):\n\n→ **Pagarlo de una vez** al presentar.\n→ **Domiciliarlo**: pedirlo hasta el **25 de junio de 2026**.\n→ **Fraccionarlo**: si te sale a pagar, puedes dividirlo en dos: 60 % al presentar y 40 % el 5 de noviembre de 2026. El segundo pago tiene que ir domiciliado; los plazos para domiciliarlo los explica la AEAT en su manual de fraccionamiento.\n\n### Qué NO haces\nNo dejes de presentar «porque no puedes pagar». Presentar y pagar son cosas distintas: si presentas a tiempo evitas problemas mayores y puedes explorar fraccionar.\n\n### Planifica\nSi sabes que saldrá a pagar (dos pagadores, por ejemplo), **aparta un poco cada mes**. Es un «gasto anual» de los que viste en el módulo 2."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tu declaración sale a pagar y no puedes asumirlo de una vez. ¿Qué haces?",
+          "opciones": [
+            "Espero a que Hacienda me avise",
+            "Cambio de comunidad",
+            "Presento a tiempo y valoro fraccionar el pago en dos plazos",
+            "No presento"
+          ],
+          "correcta": 2,
+          "explicacion": "Presentar a tiempo evita problemas mayores y permite fraccionar el pago en dos plazos si cumples las condiciones."
+        }
       ]
     },
     {
@@ -301,8 +670,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## Los fallos que se repiten\n→ **Confirmar el borrador sin revisarlo**: no aparece tu alquiler o falta un pagador.\n→ **Olvidar un segundo pagador** o un ingreso sin retención.\n→ **IBAN equivocado** o de una cuenta de la que no eres titular.\n→ **Datos personales o familiares incorrectos**.\n→ **Dejarlo para el último día** y presentar con prisas.\n→ **Aplicar una deducción sin cumplir requisitos** por fiarte de un amigo.\n\n### Si te equivocas\n→ Si dejaste de **ingresar** lo que debías, se presenta una **declaración complementaria**.\n→ Si pagaste **de más** o no aplicaste algo, se solicita una **rectificación de la autoliquidación** en la sede electrónica.\n→ El plazo es el de prescripción: cuatro años (art. 66 de la Ley General Tributaria).\n\n### Prevención\n**Compara siempre el borrador con tus nóminas** y guarda copia del justificante." },
-        { "tipo": "quiz", "pregunta": "Presentaste tu declaración y descubres que olvidaste un pagador y debías pagar más. ¿Qué haces?", "opciones": ["Nada, ya está presentada", "Presento una declaración complementaria y corrijo cuanto antes", "Espero 10 años", "Borro el justificante"], "correcta": 1, "explicacion": "Si debías ingresar más, se corrige con una complementaria. Cuanto antes lo hagas, menos recargos." }
+        {
+          "tipo": "texto",
+          "md": "## Los fallos que se repiten\n→ **Confirmar el borrador sin revisarlo**: no aparece tu alquiler o falta un pagador.\n→ **Olvidar un segundo pagador** o un ingreso sin retención.\n→ **IBAN equivocado** o de una cuenta de la que no eres titular.\n→ **Datos personales o familiares incorrectos**.\n→ **Dejarlo para el último día** y presentar con prisas.\n→ **Aplicar una deducción sin cumplir requisitos** por fiarte de un amigo.\n\n### Si te equivocas\n→ Si dejaste de **ingresar** lo que debías, se presenta una **declaración complementaria**.\n→ Si pagaste **de más** o no aplicaste algo, se solicita una **rectificación de la autoliquidación** en la sede electrónica.\n→ El plazo es el de prescripción: cuatro años (art. 66 de la Ley General Tributaria).\n\n### Prevención\n**Compara siempre el borrador con tus nóminas** y guarda copia del justificante."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Presentaste tu declaración y descubres que olvidaste un pagador y debías pagar más. ¿Qué haces?",
+          "opciones": [
+            "Espero 10 años",
+            "Borro el justificante",
+            "Nada, ya está presentada",
+            "Presento una declaración complementaria y corrijo cuanto antes"
+          ],
+          "correcta": 3,
+          "explicacion": "Si debías ingresar más, se corrige con una complementaria. Cuanto antes lo hagas, menos recargos."
+        }
       ]
     },
     {
@@ -312,8 +695,22 @@
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        { "tipo": "texto", "md": "## La campaña también atrae a los estafadores\nEn los meses de la renta se multiplican los mensajes falsos que suplantan a Hacienda.\n\n### Señales de alarma\n→ **SMS o email con enlace** para «cobrar tu devolución» o «regularizar tu situación».\n→ Piden **claves, tarjeta o un pago urgente**.\n→ **Prisa** y amenazas.\n→ Una web que **imita** la de la AEAT.\n→ Alguien que te ofrece **«hacerte la renta»** y te pide tu Cl@ve.\n\n### Reglas simples\n→ Entra solo **escribiendo tú** la dirección oficial (sede.agenciatributaria.gob.es).\n→ **Nunca des tus claves** por teléfono, WhatsApp o correo.\n→ La devolución se ingresa en **tu IBAN**; no se «cobra» pinchando.\n→ Ante la duda, **para** y consulta con tu familia o la propia AEAT.\n\n### Si has caído\nCambia tus claves, avisa a tu banco y denuncia. En el módulo 5 verás qué hacer paso a paso." },
-        { "tipo": "quiz", "pregunta": "Te llega un correo: «Pulsa aquí para recibir tu devolución de Hacienda». ¿Qué haces?", "opciones": ["Pulso y relleno mis datos", "No pulso, entro escribiendo yo la web oficial y compruebo ahí mi declaración", "Reenvío a mis contactos", "Pago una tasa que piden"], "correcta": 1, "explicacion": "Es phishing típico. La devolución se ingresa en tu IBAN y no hace falta pulsar ningún enlace para cobrarla." }
+        {
+          "tipo": "texto",
+          "md": "## La campaña también atrae a los estafadores\nEn los meses de la renta se multiplican los mensajes falsos que suplantan a Hacienda.\n\n### Señales de alarma\n→ **SMS o email con enlace** para «cobrar tu devolución» o «regularizar tu situación».\n→ Piden **claves, tarjeta o un pago urgente**.\n→ **Prisa** y amenazas.\n→ Una web que **imita** la de la AEAT.\n→ Alguien que te ofrece **«hacerte la renta»** y te pide tu Cl@ve.\n\n### Reglas simples\n→ Entra solo **escribiendo tú** la dirección oficial (sede.agenciatributaria.gob.es).\n→ **Nunca des tus claves** por teléfono, WhatsApp o correo.\n→ La devolución se ingresa en **tu IBAN**; no se «cobra» pinchando.\n→ Ante la duda, **para** y consulta con tu familia o la propia AEAT.\n\n### Si has caído\nCambia tus claves, avisa a tu banco y denuncia. En el módulo 5 verás qué hacer paso a paso."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te llega un correo: «Pulsa aquí para recibir tu devolución de Hacienda». ¿Qué haces?",
+          "opciones": [
+            "Pulso y relleno mis datos",
+            "No pulso, entro escribiendo yo la web oficial y compruebo ahí mi declaración",
+            "Reenvío a mis contactos",
+            "Pago una tasa que piden"
+          ],
+          "correcta": 1,
+          "explicacion": "Es phishing típico. La devolución se ingresa en tu IBAN y no hace falta pulsar ningún enlace para cobrarla."
+        }
       ]
     },
     {
@@ -323,8 +720,22 @@
       "tipo": "caso",
       "xp": 70,
       "bloques": [
-        { "tipo": "texto", "md": "## Un caso completo, paso a paso\n*Caso ilustrativo, personaje y cifras inventados. Límites de la campaña de Renta 2025.*\n\nMarta tiene 24 años y es su primer año con contrato. Datos:\n\n→ **Un pagador**: **18.500 €** brutos.\n→ **Cotización** a la Seguridad Social: **1.175 €**.\n→ **Retenciones** de IRPF: **1.480 €**.\n→ Paga **alquiler** de una habitación. Su comunidad tiene una deducción por alquiler para jóvenes. *Para el ejemplo, supongamos que le resulta una deducción de **300 €**; en la realidad se busca en la fuente de la comunidad.*\n→ Algunos **intereses** de su cuenta: ya vienen en sus datos fiscales.\n\n### Paso 1: ¿obligada?\n18.500 € < 22.000 € con un pagador: **no obligada**.\n\n### Paso 2: ¿le interesa?\nTiene retenciones y deducción: **sí**.\n\n### Paso 3: rendimiento neto\n18.500 − 1.175 − 2.000 = **15.325 €**.\n\n### Paso 4: del impuesto al resultado (cifras de ejemplo)\n→ Cuota tras el mínimo: **1.350 €**.\n→ Menos deducción de alquiler: 1.350 − 300 = **1.050 €**.\n→ Menos retenciones: 1.050 − 1.480 = **−430 €**.\n\n### Resultado\n**430 € a devolver.** Revisa el borrador: **aparece el alquiler**; si no, lo añade.\n\n### Qué guarda\nEl justificante, el contrato, los pagos del alquiler y su certificado de retenciones." },
-        { "tipo": "quiz", "pregunta": "Cuota de Marta tras el mínimo: 1.350 €; deducción de alquiler: 300 €; retenciones: 1.480 €. ¿Resultado?", "opciones": ["430 € a pagar", "430 € a devolver", "130 € a devolver", "1.050 € a devolver"], "correcta": 1, "explicacion": "1.350 − 300 = 1.050 € de cuota. Como se retuvieron 1.480 €, te devuelven 1.480 − 1.050 = 430 €." }
+        {
+          "tipo": "texto",
+          "md": "## Un caso completo, paso a paso\n*Caso ilustrativo, personaje y cifras inventados. Límites de la campaña de Renta 2025.*\n\nMarta tiene 24 años y es su primer año con contrato. Datos:\n\n→ **Un pagador**: **18.500 €** brutos.\n→ **Cotización** a la Seguridad Social: **1.175 €**.\n→ **Retenciones** de IRPF: **1.480 €**.\n→ Paga **alquiler** de una habitación. Su comunidad tiene una deducción por alquiler para jóvenes. *Para el ejemplo, supongamos que le resulta una deducción de **300 €**; en la realidad se busca en la fuente de la comunidad.*\n→ Algunos **intereses** de su cuenta: ya vienen en sus datos fiscales.\n\n### Paso 1: ¿obligada?\n18.500 € < 22.000 € con un pagador: **no obligada**.\n\n### Paso 2: ¿le interesa?\nTiene retenciones y deducción: **sí**.\n\n### Paso 3: rendimiento neto\n18.500 − 1.175 − 2.000 = **15.325 €**.\n\n### Paso 4: del impuesto al resultado (cifras de ejemplo)\n→ Cuota tras el mínimo: **1.350 €**.\n→ Menos deducción de alquiler: 1.350 − 300 = **1.050 €**.\n→ Menos retenciones: 1.050 − 1.480 = **−430 €**.\n\n### Resultado\n**430 € a devolver.** Revisa el borrador: **aparece el alquiler**; si no, lo añade.\n\n### Qué guarda\nEl justificante, el contrato, los pagos del alquiler y su certificado de retenciones."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cuota de Marta tras el mínimo: 1.350 €; deducción de alquiler: 300 €; retenciones: 1.480 €. ¿Resultado?",
+          "opciones": [
+            "430 € a pagar",
+            "430 € a devolver",
+            "1.050 € a devolver",
+            "130 € a devolver"
+          ],
+          "correcta": 1,
+          "explicacion": "1.350 − 300 = 1.050 € de cuota. Como se retuvieron 1.480 €, te devuelven 1.480 − 1.050 = 430 €."
+        }
       ]
     },
     {
@@ -334,10 +745,31 @@
       "tipo": "reto",
       "xp": 85,
       "bloques": [
-        { "tipo": "texto", "md": "## Tu simulacro\nHoy haces una declaración **entera** sobre el papel. Sin datos reales de nadie: personaje ficticio.\n\n*Personaje y cifras inventados.*\n\n**Álex, 23 años.** Un pagador. **14.800 €** brutos. Cotización: **940 €**. Retenciones: **700 €**. Paga alquiler (deducción de **250 €** supuesta). Sin otros ingresos.\n\n### Pasos\n1. **¿Obligado?** Aplica los límites.\n2. **Rendimiento neto**: bruto − cotizaciones − 2.000 €.\n3. **Cuota** (inventa una cifra razonable, por ejemplo, 800 €).\n4. **Resta la deducción** de alquiler.\n5. **Resta las retenciones**.\n6. **Resultado**: a pagar o a devolver.\n7. **Lista de documentos** que guardaría.\n8. **Frase final**: ¿le conviene declarar?\n\nUsa la calculadora de nómina para comprobar que su retención tiene sentido con ese bruto." },
-        { "tipo": "calculadora", "id": "nomina-neta" },
-        { "tipo": "reto", "enunciado": "Completa el simulacro de Álex por escrito.", "accion": "Entrega los 8 pasos con tus números: obligación, rendimiento neto (14.800 − 940 − 2.000), cuota de ejemplo, deducción de 250 €, retenciones de 700 €, resultado, documentos y conclusión. Después repite el esquema con tus propios datos o con otro personaje inventado." },
-        { "tipo": "quiz", "pregunta": "Rendimiento neto de Álex: bruto 14.800 €, cotizaciones 940 €, otros gastos 2.000 €.", "opciones": ["11.860 €", "12.800 €", "13.860 €", "14.800 €"], "correcta": 0, "explicacion": "14.800 − 940 − 2.000 = 11.860 €. Sobre esa cifra se continúa el cálculo del impuesto." }
+        {
+          "tipo": "texto",
+          "md": "## Tu simulacro\nHoy haces una declaración **entera** sobre el papel. Sin datos reales de nadie: personaje ficticio.\n\n*Personaje y cifras inventados.*\n\n**Álex, 23 años.** Un pagador. **14.800 €** brutos. Cotización: **940 €**. Retenciones: **700 €**. Paga alquiler (deducción de **250 €** supuesta). Sin otros ingresos.\n\n### Pasos\n1. **¿Obligado?** Aplica los límites.\n2. **Rendimiento neto**: bruto − cotizaciones − 2.000 €.\n3. **Cuota** (inventa una cifra razonable, por ejemplo, 800 €).\n4. **Resta la deducción** de alquiler.\n5. **Resta las retenciones**.\n6. **Resultado**: a pagar o a devolver.\n7. **Lista de documentos** que guardaría.\n8. **Frase final**: ¿le conviene declarar?\n\nUsa la calculadora de nómina para comprobar que su retención tiene sentido con ese bruto."
+        },
+        {
+          "tipo": "calculadora",
+          "id": "nomina-neta"
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Completa el simulacro de Álex por escrito.",
+          "accion": "Entrega los 8 pasos con tus números: obligación, rendimiento neto (14.800 − 940 − 2.000), cuota de ejemplo, deducción de 250 €, retenciones de 700 €, resultado, documentos y conclusión. Después repite el esquema con tus propios datos o con otro personaje inventado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Rendimiento neto de Álex: bruto 14.800 €, cotizaciones 940 €, otros gastos 2.000 €.",
+          "opciones": [
+            "11.860 €",
+            "14.800 €",
+            "12.800 €",
+            "13.860 €"
+          ],
+          "correcta": 0,
+          "explicacion": "14.800 − 940 − 2.000 = 11.860 €. Sobre esa cifra se continúa el cálculo del impuesto."
+        }
       ]
     },
     {
@@ -347,9 +779,27 @@
       "tipo": "reto",
       "xp": 40,
       "bloques": [
-        { "tipo": "texto", "md": "## Lo que ya sabes\n→ **Renta** = ajuste entre lo retenido y lo que debes. Se presenta el año siguiente.\n→ **Obligación** (Renta 2025): 22.000 € con un pagador; 15.876 € con dos o más si el segundo y siguientes suman más de 1.500 € (AEAT, consultado el 9-12-2026).\n→ **Aunque no estés obligado**, puede convenirte declarar.\n→ **Campaña de Renta 2025**: 8 de abril a 30 de junio de 2026; cada año se publica en marzo.\n→ **Datos fiscales y borrador**: tú revisas y completas.\n→ **Rendimiento neto**: bruto − cotizaciones − gastos.\n→ **Mínimo** de 5.550 € y **deducciones** autonómicas (alquiler) en la fuente oficial.\n→ **Dos pagadores** y **prácticas**: más probabilidad de pagar.\n→ **Estafas**: nunca enlaces, nunca claves.\n\n## Lo que viene\nEn el módulo 8 verás **deuda y crédito**: cuándo ayuda y cuándo no." },
-        { "tipo": "reto", "enunciado": "Elige tu compromiso fiscal del próximo año.", "accion": "Escribe con fecha: dónde guardarás tus nóminas y certificados, qué mes harás tu borrador (mejor abril o mayo) y qué dudas vas a resolver. Si eres menor, escribe con quién lo hablarás." },
-        { "tipo": "quiz", "pregunta": "¿Qué resume mejor el módulo?", "opciones": ["La renta es solo para ricos", "Saber si estás obligado, revisar el borrador, guardar papeles y buscar deducciones en la fuente oficial te ahorra dinero y sustos", "Hay que dejarlo siempre para el último día", "Es mejor no declarar si te da miedo"], "correcta": 1, "explicacion": "Entender el proceso y usar fuentes oficiales con fecha te permite declarar bien, recuperar lo que es tuyo y evitar fraudes." }
+        {
+          "tipo": "texto",
+          "md": "## Lo que ya sabes\n→ **Renta** = ajuste entre lo retenido y lo que debes. Se presenta el año siguiente.\n→ **Obligación** (Renta 2025): 22.000 € con un pagador; 15.876 € con dos o más si el segundo y siguientes suman más de 1.500 € (AEAT, consultado el 9-12-2026).\n→ **Aunque no estés obligado**, puede convenirte declarar.\n→ **Campaña de Renta 2025**: 8 de abril a 30 de junio de 2026; cada año se publica en marzo.\n→ **Datos fiscales y borrador**: tú revisas y completas.\n→ **Rendimiento neto**: bruto − cotizaciones − gastos.\n→ **Mínimo** de 5.550 € y **deducciones** autonómicas (alquiler) en la fuente oficial.\n→ **Dos pagadores** y **prácticas**: más probabilidad de pagar.\n→ **Estafas**: nunca enlaces, nunca claves.\n\n## Lo que viene\nEn el módulo 8 verás **deuda y crédito**: cuándo ayuda y cuándo no."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Elige tu compromiso fiscal del próximo año.",
+          "accion": "Escribe con fecha: dónde guardarás tus nóminas y certificados, qué mes harás tu borrador (mejor abril o mayo) y qué dudas vas a resolver. Si eres menor, escribe con quién lo hablarás."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué resume mejor el módulo?",
+          "opciones": [
+            "La renta es solo para ricos",
+            "Saber si estás obligado, revisar el borrador, guardar papeles y buscar deducciones en la fuente oficial te ahorra dinero y sustos",
+            "Hay que dejarlo siempre para el último día",
+            "Es mejor no declarar si te da miedo"
+          ],
+          "correcta": 1,
+          "explicacion": "Entender el proceso y usar fuentes oficiales con fecha te permite declarar bien, recuperar lo que es tuyo y evitar fraudes."
+        }
       ]
     }
   ]
