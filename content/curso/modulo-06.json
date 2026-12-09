@@ -3,719 +3,688 @@
   "n": 6,
   "titulo": "Leer tu nómina",
   "nivel": "intermedio",
-  "horas": 8,
+  "horas": 4,
   "objetivos": [
-    "Identificar en una nómina real los devengos, la base de cotización, las deducciones y el líquido a percibir",
-    "Calcular a mano las cuatro cotizaciones del trabajador de 2026 (contingencias comunes, desempleo, formación profesional y MEI) para un sueldo dado",
+    "Pasar de bruto a neto con un ejemplo completo y saber qué preguntar ante una oferta («¿bruto o neto? ¿cuántas pagas?»)",
+    "Localizar en una nómina la cabecera, los devengos, las deducciones, las bases y el líquido a percibir, y comprobar que cuadran",
+    "Calcular a mano las cuatro cotizaciones del trabajador en 2026 (contingencias comunes, desempleo, formación profesional y MEI) y entender qué paga la empresa",
     "Explicar qué es la retención de IRPF, de qué depende tu tipo y por qué no es el impuesto final",
-    "Estimar tu sueldo neto con la calculadora y entender por qué difiere de tu nómina real",
-    "Comparar dos ofertas de trabajo en bruto anual, número de pagas y tipo de contrato",
-    "Distinguir prácticas no remuneradas, becas con bolsa de ayuda y contrato formativo, y detectar un falso becario",
-    "Convertir tu neto en un presupuesto mensual (módulo 2) sin gastarte las pagas extra"
+    "Distinguir contratos (indefinido, temporal, fijo discontinuo), prácticas no remuneradas, becas y contrato formativo, y detectar un falso becario",
+    "Conocer tus derechos básicos con fuente oficial: jornada, horas extra, registro horario, vacaciones, SMI, baja, finiquito y paro",
+    "Comparar dos ofertas por neto anual y condiciones, y convertir tu neto en un presupuesto sin gastarte las pagas extra"
   ],
   "lecciones": [
     {
       "id": "m06-l01",
-      "titulo": "Qué es una nómina y para qué sirve",
-      "minutos": 15,
+      "titulo": "Del bruto al neto",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El recibo de tu sueldo\nLa **nómina** es el documento que detalla cuánto te paga la empresa, qué se descuenta y cuánto llega a tu cuenta. Tu empresa debe entregártela cada vez que te paga.\n\n### Sus cuatro partes\n→ **Datos**: empresa, tú, periodo, tipo de contrato.\n→ **Devengos**: lo que ganas (sueldo base, complementos, pagas).\n→ **Deducciones**: lo que se descuenta (Seguridad Social e IRPF).\n→ **Líquido a percibir**: lo que llega a tu cuenta.\n\n### Por qué importa leerla\n→ Comprobar que te pagan lo correcto.\n→ Te la pedirán para alquilar un piso o pedir un préstamo.\n→ La necesitarás cuando hagas la renta (módulo 7).\n\n**Guárdalas todas**, en una carpeta digital privada. Ojo: contienen datos personales, no las compartas ni las subas a sitios abiertos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál es la cifra que de verdad llega a tu cuenta en la nómina?",
-          "opciones": [
-            "El total devengado",
-            "El líquido a percibir",
-            "La base de cotización",
-            "El total de deducciones"
-          ],
-          "correcta": 1,
-          "explicacion": "El líquido a percibir es lo que queda tras restar las deducciones al total devengado. Es lo que ves ingresado en tu cuenta."
-        }
+        {"tipo": "texto", "md": "## Lo que te ofrecen frente a lo que cobras\nLa primera cifra que oyes en un trabajo es el **bruto**. La que llega a tu cuenta es el **neto**.\n\n→ **Bruto**: lo que paga la empresa antes de descuentos.\n→ **Neto** (líquido a percibir): lo que ingresas de verdad.\n\n**Bruto − Seguridad Social − retención de IRPF = neto.**\n\nEjemplo ficticio que usaremos en todo el módulo: **21.600 € brutos al año**, 12 pagas, **1.800 € brutos al mes**."},
+        {"tipo": "quiz", "pregunta": "¿Qué cifra llega a tu cuenta cada mes?", "opciones": ["El bruto", "La base de cotización", "El neto, o líquido a percibir", "El total de deducciones"], "correcta": 2, "explicacion": "El neto es lo que queda del bruto tras restar la Seguridad Social y el IRPF. Es lo que ves ingresado."},
+        {"tipo": "vf", "afirmacion": "El sueldo bruto es lo que ingresas en tu cuenta.", "correcta": false, "explicacion": "El bruto es antes de descuentos. Lo que ingresas es el neto."},
+        {"tipo": "huecos", "frase": "Bruto menos descuentos es igual al ___.", "opciones": ["devengo", "neto", "convenio"], "correcta": 1, "explicacion": "Neto es lo que queda tras las deducciones."},
+        {"tipo": "texto", "md": "## Ejemplo con números\nNómina ficticia de 1.800 € brutos al mes:\n\n→ Seguridad Social del trabajador: **117,00 €**.\n→ Retención de IRPF (ejemplo): **180,00 €**.\n→ **Neto: 1.503,00 €.**\n\nEl IRPF de 180 € es un 10 % inventado para que las cuentas salgan limpias. En tu caso depende de tu situación (lecciones 7 y 8)."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Bruto", "Lo que paga la empresa antes de descuentos"], ["Neto", "Lo que llega a tu cuenta"], ["Deducciones", "Lo que se resta: Seguridad Social e IRPF"], ["Pagas", "Cuántas veces cobras al año"]], "explicacion": "Cada palabra nombra un trozo distinto del recibo. Confundirlas es el error número uno."},
+        {"tipo": "numero", "pregunta": "Bruto 1.800 €, Seguridad Social 117 € e IRPF 180 €. ¿Cuál es el neto?", "respuesta": 1503, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 − 117 − 180 = 1.503 €."},
+        {"tipo": "quiz", "pregunta": "Te ofrecen «1.800 al mes». ¿Qué debes preguntar primero?", "opciones": ["¿Es bruto o neto, y en cuántas pagas?", "¿Cuántos compañeros hay en el equipo?", "¿Se puede cobrar en efectivo?", "¿Hay que declarar ese dinero?"], "correcta": 0, "explicacion": "Sin saber si es bruto o neto y cuántas pagas, no puedes comparar la cifra con nada."},
+        {"tipo": "texto", "md": "## Doce o catorce pagas\n21.600 € al año se pueden cobrar de dos formas:\n\n→ **12 pagas**: 21.600 ÷ 12 = 1.800 € al mes (extras prorrateadas).\n→ **14 pagas**: 21.600 ÷ 14 = 1.542,86 € al mes, y dos pagas extra.\n\nEl total anual es el mismo. Cambia cuándo lo cobras."},
+        {"tipo": "numero", "pregunta": "21.600 € brutos al año en 14 pagas. ¿Cuánto es cada paga bruta?", "respuesta": 1542.86, "tolerancia": 0.01, "unidad": "€", "explicacion": "21.600 ÷ 14 = 1.542,857…, es decir, 1.542,86 €."},
+        {"tipo": "vf", "afirmacion": "Con 14 pagas ganas más al año que con 12, si el bruto anual es el mismo.", "correcta": false, "explicacion": "El total anual es el mismo. Solo cambia cómo se reparte entre los meses."},
+        {"tipo": "ordenar", "enunciado": "Ordena el camino del bruto al neto.", "pasos": ["Partes del bruto mensual", "Restas la Seguridad Social", "Restas la retención de IRPF", "Obtienes el neto"], "explicacion": "Se parte del bruto, se restan las dos deducciones y queda el neto."},
+        {"tipo": "texto", "md": "## Qué parte se va\nEn el ejemplo: 117 + 180 = 297 € de descuentos sobre 1.800 €. Es el **16,5 %** del bruto.\n\nNo es dinero perdido. La Seguridad Social te da derecho a paro, baja y pensión. El IRPF es un anticipo del impuesto de la renta (módulo 7)."},
+        {"tipo": "numero", "pregunta": "Con 297 € de descuentos sobre 1.800 € brutos, ¿qué porcentaje del bruto se va?", "respuesta": 16.5, "tolerancia": 0.1, "unidad": "%", "explicacion": "297 ÷ 1.800 = 0,165, es decir, un 16,5 %."},
+        {"tipo": "quiz", "pregunta": "Dos ofertas con el mismo bruto anual: una de 12 pagas y otra de 14. ¿Qué cambia?", "opciones": ["Lo que ganas en total al año", "El número de días de vacaciones", "Los impuestos que existen", "Cuánto cobras cada mes y cuándo"], "correcta": 3, "explicacion": "El total es el mismo; lo que cambia es el importe mensual y el momento de las extras."},
+        {"tipo": "huecos", "frase": "Las 14 pagas incluyen dos pagas ___.", "opciones": ["extra", "fiscales", "dobles de vacaciones"], "correcta": 0, "explicacion": "Son las dos pagas extraordinarias; en 12 pagas van repartidas dentro de cada mes."}
       ]
     },
     {
       "id": "m06-l02",
-      "titulo": "Tipos de contrato: lo que cambia en tu nómina",
-      "minutos": 15,
+      "titulo": "Anatomía de una nómina",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El contrato condiciona tu nómina\nNo todos los contratos son iguales, y se nota en los descuentos y en tus derechos.\n\n→ **Indefinido**: sin fecha de fin. Incluye el tiempo parcial y el fijo discontinuo.\n→ **De duración determinada (temporal)**: con causa y fecha o evento de fin.\n→ **Formativo**: para formarte mientras trabajas (en alternancia con estudios) o para ganar práctica profesional tras acabar tus estudios.\n→ **Tiempo parcial**: menos horas, sueldo proporcional. Puede ser indefinido o temporal.\n\n### Qué cambia en la práctica\n→ El **tipo de cotización por desempleo** es distinto en indefinido y en temporal (lo verás en la lección 7).\n→ La **duración** y la **jornada** influyen en tu sueldo y en tu estabilidad.\n→ Un contrato formativo tiene reglas propias de retribución. Lo vemos en el caso de prácticas.\n\nSi no tienes claro qué contrato tienes, mira el contrato firmado o el apartado «tipo de contrato» de tu nómina."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué dato de tu contrato cambia el porcentaje de desempleo que se te descuenta?",
-          "opciones": [
-            "El mes en que cobras",
-            "Si es indefinido o de duración determinada",
-            "El color de la empresa",
-            "El banco donde cobras"
-          ],
-          "correcta": 1,
-          "explicacion": "El tipo de desempleo del trabajador es distinto en contratos indefinidos y de duración determinada. Lo verás con las cifras de 2026 en dos lecciones."
-        }
+        {"tipo": "texto", "md": "## Cuatro zonas\nTodas las nóminas siguen un modelo parecido.\n\n→ **Cabecera**: empresa, tus datos, categoría, grupo de cotización, antigüedad y periodo.\n→ **Devengos**: lo que ganas.\n→ **Deducciones**: lo que se descuenta.\n→ **Líquido a percibir**: el neto.\n\nAbajo suele haber un cuadro de **bases**: las cifras sobre las que se calculan las cotizaciones y la retención."},
+        {"tipo": "quiz", "pregunta": "¿En qué zona ves tu categoría y tu grupo de cotización?", "opciones": ["En el líquido a percibir", "En la cabecera", "En las deducciones", "En los devengos"], "correcta": 1, "explicacion": "La cabecera recoge los datos de la empresa, los tuyos y el periodo."},
+        {"tipo": "vf", "afirmacion": "El pago del salario debe hacerse de forma documentada: el recibo de nómina no es opcional.", "correcta": true, "explicacion": "El Estatuto de los Trabajadores (art. 29.1, BOE) dice que la liquidación y el pago del salario se hacen «puntual y documentalmente»."},
+        {"tipo": "huecos", "frase": "La cifra final, lo que ingresas, se llama líquido a ___.", "opciones": ["cotizar", "deducir", "percibir"], "correcta": 2, "explicacion": "Líquido a percibir es el neto de ese mes."},
+        {"tipo": "texto", "md": "## El camino de las cifras\nSe lee de arriba abajo:\n\n**Total devengado − total deducciones = líquido a percibir.**\n\nEn el ejemplo: 1.800,00 − 297,00 = **1.503,00 €**.\nDentro de deducciones van dos bloques: la Seguridad Social (cuatro líneas) y la retención de IRPF."},
+        {"tipo": "numero", "pregunta": "Total devengado 2.100 €, total deducciones 380 €. ¿Cuál es el líquido a percibir?", "respuesta": 1720, "tolerancia": 0, "unidad": "€", "explicacion": "2.100 − 380 = 1.720 €."},
+        {"tipo": "parejas", "enunciado": "Une cada zona con su contenido.", "pares": [["Cabecera", "Datos de la empresa, tuyos y del periodo"], ["Devengos", "Sueldo y complementos"], ["Deducciones", "Seguridad Social e IRPF"], ["Bases", "Cifras sobre las que se calculan los descuentos"]], "explicacion": "Cada zona responde a una pregunta: quién, cuánto ganas, cuánto se resta y sobre qué."},
+        {"tipo": "quiz", "pregunta": "¿Qué cuadro recoge las cifras sobre las que se calculan los descuentos?", "opciones": ["La cabecera", "El líquido a percibir", "Las bases", "Los devengos"], "correcta": 2, "explicacion": "Las bases son la referencia para las cotizaciones y la retención."},
+        {"tipo": "texto", "md": "## Qué revisar cada mes\n→ Que tus datos, categoría y antigüedad sean correctos.\n→ Que el sueldo base coincida con tu contrato.\n→ Que no falten horas extra o complementos que te corresponden.\n→ Que el líquido coincida con lo ingresado.\n\nSi algo no cuadra, pregunta a la empresa **por escrito**. Muchas veces es un despiste y se arregla."},
+        {"tipo": "quiz", "pregunta": "Tu nómina dice 1.503 € pero te ingresan 1.403 €. ¿Qué haces?", "opciones": ["Preguntas a la empresa por escrito y guardas la nómina", "Lo dejas pasar", "Lo cuentas solo en redes", "Cancelas tu contrato"], "correcta": 0, "explicacion": "Primero se aclara con la empresa y por escrito, para tener prueba."},
+        {"tipo": "vf", "afirmacion": "Guardar tus nóminas en una carpeta privada es buena idea.", "correcta": true, "explicacion": "Te las pedirán para alquilar, pedir un préstamo o hacer la renta. Contienen datos personales: no las compartas en sitios abiertos."},
+        {"tipo": "texto", "md": "## Tu turno\nUsa tu nómina si ya la tienes, o el ejemplo de 1.800 € si aún no trabajas. No subas tu nómina a sitios abiertos ni a la app: lleva datos personales. Si aún no trabajas, esto es tu plantilla para **cuando empieces a trabajar**."},
+        {"tipo": "reto", "enunciado": "Etiqueta las cuatro zonas de una nómina.", "accion": "Coge una nómina (la tuya, la de un familiar con su permiso o el ejemplo del módulo) y marca con cuatro colores la cabecera, los devengos, las deducciones y el líquido. Apunta el neto y comprueba que devengos menos deducciones da esa cifra. Si aún no trabajas, hazlo con el ejemplo de 1.800 €."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 1: 21.600 € brutos al año en 12 pagas. ¿Cuántos euros brutos son al mes?", "respuesta": 1800, "tolerancia": 0, "unidad": "€", "explicacion": "21.600 ÷ 12 = 1.800 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 1: ¿qué es el neto?", "opciones": ["La cifra que promete la empresa en la oferta", "El total que paga la empresa por ti", "El importe sobre el que cotizas", "Lo que queda del bruto tras la Seguridad Social y el IRPF"], "correcta": 3, "explicacion": "Neto = bruto menos cotizaciones menos retención."}
       ]
     },
     {
       "id": "m06-l03",
-      "titulo": "Bruto, neto y la cifra que importa",
-      "minutos": 15,
+      "titulo": "Devengos: salario base y complementos",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## De lo que te ofrecen a lo que cobras\n→ **Bruto**: lo que te paga la empresa antes de descuentos.\n→ **Neto** (o líquido): lo que llega a tu cuenta.\n\n**Bruto − cotizaciones a la Seguridad Social − retención de IRPF = neto.**\n\n### Ejemplo que usaremos todo el módulo\n*Cifras de ejemplo, no una nómina real.* Sueldo bruto de **21.600 € al año**, con pagas prorrateadas: **1.800 € brutos al mes**.\n\n→ Seguridad Social del trabajador: **117,00 €**.\n→ Retención de IRPF (ejemplo): **180,00 €**.\n→ **Neto: 1.503,00 €.**\n\n### Una trampa habitual\nCuando alguien dice «cobro 1.800» puede hablar de bruto o de neto, de 12 o de 14 pagas. **Pregunta siempre: ¿bruto o neto? ¿cuántas pagas?** Son cifras muy distintas."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Bruto mensual 1.800 €, Seguridad Social 117 € e IRPF 180 €. ¿Cuál es el neto?",
-          "opciones": [
-            "1.800 €",
-            "1.683 €",
-            "1.620 €",
-            "1.503 €"
-          ],
-          "correcta": 3,
-          "explicacion": "1.800 − 117 − 180 = 1.503 €. Los descuentos suman 297 €."
-        }
+        {"tipo": "texto", "md": "## Lo que ganas, línea a línea\nLos **devengos** son todo lo que la empresa te debe por tu trabajo en ese periodo. Hay dos tipos de piezas:\n\n→ **Salario base**: la parte fija. Sale de tu contrato y del convenio.\n→ **Complementos**: extras sobre la base, por tu antigüedad, tu puesto o tus resultados.\n\nLa suma de todos es el **total devengado**."},
+        {"tipo": "quiz", "pregunta": "¿Qué es el salario base?", "opciones": ["Lo que queda tras descontar el IRPF", "Un extra por hacer horas de más", "El total que ingresas en tu cuenta", "La parte fija del sueldo, antes de los complementos"], "correcta": 3, "explicacion": "Es la parte fija pactada en contrato y convenio. Los complementos se suman encima."},
+        {"tipo": "vf", "afirmacion": "Los complementos están incluidos siempre dentro del salario base.", "correcta": false, "explicacion": "Son líneas aparte que se suman al salario base."},
+        {"tipo": "huecos", "frase": "La suma de todos tus devengos es el total ___.", "opciones": ["devengado", "cotizado", "retenido"], "correcta": 0, "explicacion": "El total devengado es el punto de partida antes de las deducciones."},
+        {"tipo": "texto", "md": "## Tipos de complemento\n→ **Personales**: antigüedad o titulación.\n→ **De puesto**: nocturnidad, turnos, peligrosidad.\n→ **De resultados**: bonus o comisiones por objetivos.\n→ **No salariales**: plus de transporte o dietas, que compensan un gasto.\n\nEjemplo ficticio: base 1.500 € + antigüedad 100 € + nocturnidad 200 € = **1.800 € de devengos**."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su tipo.", "pares": [["Antigüedad", "Complemento personal"], ["Nocturnidad", "Complemento de puesto"], ["Comisión por ventas", "Complemento de resultados"], ["Dieta de viaje", "Compensa un gasto, no es sueldo"]], "explicacion": "Saber de qué tipo es cada línea te ayuda a saber si es fija o puede desaparecer."},
+        {"tipo": "numero", "pregunta": "Base 1.400 €, nocturnidad 180 € y antigüedad 120 €. ¿Cuál es el total devengado?", "respuesta": 1700, "tolerancia": 0, "unidad": "€", "explicacion": "1.400 + 180 + 120 = 1.700 €."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es un complemento de puesto?", "opciones": ["Una comisión por ventas", "Un plus por trabajar de noche", "La antigüedad", "El salario base"], "correcta": 1, "explicacion": "La nocturnidad depende del puesto y del horario, no de ti ni de tus resultados."},
+        {"tipo": "texto", "md": "## Fijo frente a variable\nUn complemento **fijo** lo cobras todos los meses. Uno **variable** depende de algo (objetivos, horas, turnos) y puede ser cero.\n\nPara tu presupuesto (módulo 2) cuenta con el **fijo**. Lo variable, cuando llegue, va al ahorro o a un objetivo."},
+        {"tipo": "vf", "afirmacion": "Para tu presupuesto conviene contar con el bonus antes de cobrarlo.", "correcta": false, "explicacion": "Hasta que no lo cobras no es seguro. Presupuesta con lo fijo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se forma el total devengado.", "pasos": ["Escribes el salario base", "Sumas los complementos fijos", "Añades los variables del mes", "Obtienes el total devengado"], "explicacion": "Primero lo seguro y luego lo variable."},
+        {"tipo": "texto", "md": "## Al comparar ofertas\nDos ofertas con el mismo bruto anual pueden repartirse distinto. 24.000 € con 4.000 € ligados a objetivos no equivalen a 24.000 € fijos.\n\nPregunta **cuánto es fijo** y **cómo se mide lo variable**. Y pídelo por escrito."},
+        {"tipo": "quiz", "pregunta": "Oferta de 24.000 € brutos con 4.000 € ligados a objetivos. ¿Cuánto es fijo?", "opciones": ["24.000 €", "4.000 €", "20.000 €", "Nadie lo sabe"], "correcta": 2, "explicacion": "24.000 − 4.000 = 20.000 € fijos. El resto depende de cumplir objetivos."},
+        {"tipo": "numero", "pregunta": "Una oferta de 20.000 € fijos y 5.000 € variables. ¿Qué porcentaje del total es variable?", "respuesta": 20, "tolerancia": 0, "unidad": "%", "explicacion": "5.000 ÷ 25.000 = 0,20, es decir, un 20 %."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 2: devengos menos ___ da el líquido a percibir.", "opciones": ["bases", "deducciones", "convenios"], "correcta": 1, "explicacion": "Total devengado menos total de deducciones es el líquido."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 2: ¿dónde ves tu categoría profesional?", "opciones": ["En la cabecera", "En el líquido", "En las deducciones", "En el total devengado"], "correcta": 0, "explicacion": "La cabecera recoge los datos del trabajador y del puesto."}
       ]
     },
     {
       "id": "m06-l04",
-      "titulo": "Devengos: de qué se compone tu sueldo",
-      "minutos": 15,
+      "titulo": "Pagas extra y prorrata",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que ganas, línea a línea\nLos **devengos** son todo lo que la empresa te abona. Suelen aparecer así:\n\n→ **Salario base**: la parte fija pactada o fijada por convenio.\n→ **Complementos**: por puesto, antigüedad, nocturnidad, idiomas, objetivos…\n→ **Horas extra**: si las haces y se pagan.\n→ **Pagas extra**: dos al año en muchos contratos (o prorrateadas).\n→ **Percepciones no salariales**: por ejemplo ayudas de transporte o dietas, con sus propias reglas fiscales.\n\n### Qué mirar\n→ Que el **salario base** y los **complementos** coincidan con lo pactado.\n→ Que no falte ningún concepto que te corresponda por convenio.\n→ Que las **horas extra** estén bien contadas.\n\nEl **convenio colectivo** de tu sector marca mínimos de salario y complementos. Está publicado de forma oficial y puedes consultarlo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué marca los salarios mínimos y complementos de tu sector?",
-          "opciones": [
-            "Tu compañero de trabajo",
-            "Tu banco",
-            "La app de la nómina",
-            "El convenio colectivo aplicable"
-          ],
-          "correcta": 3,
-          "explicacion": "El convenio colectivo del sector establece tablas salariales y complementos mínimos. Compara siempre tu nómina con él."
-        }
+        {"tipo": "texto", "md": "## Dos pagas extra al año\nEl Estatuto de los Trabajadores (art. 31, BOE, consulta 9-12-2026) reconoce **dos gratificaciones extraordinarias al año**. Suelen ser en verano y en Navidad, pero lo fija el convenio.\n\nEl convenio también puede **prorratearlas**: repartirlas entre los 12 meses."},
+        {"tipo": "quiz", "pregunta": "¿Cuántas gratificaciones extraordinarias al año reconoce el Estatuto de los Trabajadores?", "opciones": ["Dos", "Una", "Cuatro", "Ninguna"], "correcta": 0, "explicacion": "El art. 31 dice que el trabajador tiene derecho a dos gratificaciones extraordinarias al año."},
+        {"tipo": "vf", "afirmacion": "Las pagas extra son un regalo voluntario de la empresa.", "correcta": false, "explicacion": "Son un derecho recogido en el Estatuto de los Trabajadores; el convenio fija cuándo y cómo se cobran."},
+        {"tipo": "huecos", "frase": "Repartir las pagas extra entre los doce meses se llama ___.", "opciones": ["amortizar", "prorratear", "regularizar"], "correcta": 1, "explicacion": "Prorratear es repartir de forma proporcional."},
+        {"tipo": "texto", "md": "## Mismo dinero, dos calendarios\nEjemplo ficticio con 21.600 € brutos al año:\n\n→ **12 pagas (prorrateadas)**: 1.800 € brutos cada mes.\n→ **14 pagas**: 1.542,86 € cada mes y dos pagas extra de 1.542,86 €.\n\nEl neto anual es el mismo en los dos casos (18.036 € con nuestro ejemplo). Cambia cuándo llega."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Prorrateadas", "Las extras repartidas en 12 meses"], ["14 pagas", "Dos pagas extra aparte"], ["Paga extra", "Gratificación extraordinaria del Estatuto"], ["Neto anual", "Lo que cobras en el año tras los descuentos"]], "explicacion": "Son dos formas de cobrar lo mismo."},
+        {"tipo": "numero", "pregunta": "Un bruto anual de 19.600 € en 14 pagas. ¿Cuánto es cada paga bruta?", "respuesta": 1400, "tolerancia": 0, "unidad": "€", "explicacion": "19.600 ÷ 14 = 1.400 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué pasa con el total anual si pasas de 14 pagas a 12 prorrateadas?", "opciones": ["Sube", "Baja", "No cambia, solo cambia cómo se reparte", "Desaparece la retención"], "correcta": 2, "explicacion": "Se reparte lo mismo de otra forma."},
+        {"tipo": "texto", "md": "## Cómo se ve en un mes de extra\nCon 14 pagas, en un mes normal ves 1.542,86 € brutos. En junio y diciembre cobras además la paga extra: 1.542,86 € brutos más tu mensualidad de 1.542,86 €.\n\nEjemplo ficticio con IRPF del 10 %: mes normal, neto **1.271,57 €**; mes con extra, neto **2.660,15 €** (3.085,72 − 117,00 − 308,57). La cotización no se repite: la base ya incluye la prorrata."},
+        {"tipo": "numero", "pregunta": "Paga de 1.542,86 € brutos, IRPF del 10 % (154,29 €) y Seguridad Social de 117 €. ¿Neto del mes normal?", "respuesta": 1271.57, "tolerancia": 0.02, "unidad": "€", "explicacion": "1.542,86 − 117,00 − 154,29 = 1.271,57 €."},
+        {"tipo": "vf", "afirmacion": "En el ejemplo, en el mes de paga extra llega más dinero neto que en un mes normal.", "correcta": true, "explicacion": "2.660,15 € frente a 1.271,57 €: en ese mes cobras la mensualidad y la extra, y la Seguridad Social no se repite porque la base ya incluye la prorrata."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo planificas tus pagas.", "pasos": ["Calculas el bruto anual", "Lo divides entre las pagas", "Restas Seguridad Social e IRPF de cada paga", "Pones cada neto en su mes del calendario"], "explicacion": "Primero el total, luego el reparto, luego los descuentos y por último el calendario."},
+        {"tipo": "texto", "md": "## La trampa para tu presupuesto\nSi cobras 14 pagas, el neto de un mes normal es menor que el neto medio. Para el presupuesto (módulo 2), calcula **neto anual ÷ 12** y vive con eso. Las extras sirven para gastos grandes que ya sabes que llegan: un seguro anual, un viaje, una matrícula."},
+        {"tipo": "quiz", "pregunta": "Cobras en 14 pagas. ¿Qué es lo más prudente para tu presupuesto mensual?", "opciones": ["Gastar la paga extra en cuanto llegue", "Usar el neto anual ÷ 12 como referencia", "Presupuestar solo con las pagas extra", "Ignorar el IRPF"], "correcta": 1, "explicacion": "Así no dependes de los meses con extra para llegar a fin de mes."},
+        {"tipo": "numero", "pregunta": "Neto anual de 18.036 €. ¿Cuánto es neto anual ÷ 12?", "respuesta": 1503, "tolerancia": 0, "unidad": "€", "explicacion": "18.036 ÷ 12 = 1.503 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 3: ¿cuál de estos NO es un complemento?", "opciones": ["Nocturnidad", "Antigüedad", "Comisión por ventas", "Retención de IRPF"], "correcta": 3, "explicacion": "La retención es una deducción, no un devengo."}
       ]
     },
     {
       "id": "m06-l05",
-      "titulo": "Pagas extra y prorrata",
-      "minutos": 15,
+      "titulo": "Cotizaciones a la Seguridad Social",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El mismo sueldo anual, dos formas de cobrarlo\nTu sueldo anual se puede repartir de dos maneras:\n\n→ **14 pagas**: 12 mensualidades más 2 pagas extra (por ejemplo, verano y Navidad).\n→ **12 pagas con prorrata**: las extras se reparten dentro de cada mes.\n\n**Ejemplo con 21.000 € brutos al año:**\n→ En 14 pagas: **1.500 € brutos** por paga.\n→ En 12 pagas: **1.750 € brutos** al mes.\n\nEl total anual es el mismo.\n\n### Qué cambia\n→ Con 14 pagas, dos meses al año cobras casi el doble: tentador de gastar.\n→ Con prorrata, cobras algo más cada mes y no hay sorpresas.\n→ Para comparar ofertas, convierte siempre todo a **bruto anual**.\n\nEn el módulo 2 aprendiste a prorratear gastos anuales. Con las pagas extra, haz lo mismo al revés."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tu sueldo es 21.000 € brutos al año en 14 pagas. ¿Cuánto es cada paga bruta?",
-          "opciones": [
-            "1.500 €",
-            "1.400 €",
-            "2.100 €",
-            "1.750 €"
-          ],
-          "correcta": 0,
-          "explicacion": "21.000 ÷ 14 = 1.500 €. En 12 pagas serían 1.750 €."
-        }
+        {"tipo": "texto", "md": "## Qué es cotizar\nCada mes, empresa y trabajador pagan a la **Seguridad Social**. A eso se le llama **cotizar**. Te da derecho, entre otras cosas, a paro, baja médica y pensión.\n\nLa parte que pagas tú sale de tu nómina. La de la empresa, no."},
+        {"tipo": "quiz", "pregunta": "¿Qué es cotizar?", "opciones": ["Pagar el IRPF al cobrar", "Pedir una nómina a la empresa", "Pagar a la Seguridad Social, empresa y trabajador, cada mes", "Firmar el contrato"], "correcta": 2, "explicacion": "Cotizar es aportar a la Seguridad Social, y es lo que te da derecho a prestaciones."},
+        {"tipo": "vf", "afirmacion": "Las cotizaciones las paga solo la empresa.", "correcta": false, "explicacion": "Las pagan empresa y trabajador. La del trabajador sale de su nómina."},
+        {"tipo": "huecos", "frase": "Cotizar te da derecho a prestaciones como paro, baja o ___.", "opciones": ["pensión", "IRPF", "convenio"], "correcta": 0, "explicacion": "Cada mes cotizado suma para tus derechos futuros."},
+        {"tipo": "texto", "md": "## La base de cotización\nLos porcentajes se aplican sobre la **base de cotización**. Suele ser tu sueldo mensual **con la parte proporcional de las pagas extra**. Tiene un suelo y un techo.\n\nEn 2026 (Orden PJC/297/2026, BOE 31/03/2026; tablas de la Seguridad Social, consulta 9-12-2026):\n→ Base máxima: **5.101,20 €/mes**.\n→ Base mínima: depende del grupo. En el grupo 1, **1.989,30 €**; en los grupos 4 a 7, **1.424,40 €**.\n\nNuestro ejemplo (1.800 €) supera el mínimo de los grupos 2 a 7."},
+        {"tipo": "numero", "pregunta": "Cobras 6.000 € brutos al mes (con prorrata). La base máxima es 5.101,20 €. ¿Sobre cuántos euros cotizas?", "respuesta": 5101.2, "tolerancia": 0.01, "unidad": "€", "explicacion": "Por encima del techo no se cotiza: cotizas sobre 5.101,20 €."},
+        {"tipo": "quiz", "pregunta": "¿Sobre qué cifra se calculan las cotizaciones?", "opciones": ["El líquido a percibir", "La base de cotización", "El neto anual", "El saldo de tu cuenta"], "correcta": 1, "explicacion": "Los porcentajes de la Seguridad Social se aplican a la base de cotización."},
+        {"tipo": "parejas", "enunciado": "Une cada cifra de 2026 con su significado.", "pares": [["5.101,20 €/mes", "Base máxima"], ["1.989,30 €/mes", "Base mínima del grupo 1"], ["1.424,40 €/mes", "Base mínima de los grupos 4 a 7"], ["Cotizar", "Pagar a la Seguridad Social cada mes"]], "explicacion": "Las bases tienen suelo y techo, y cambian cada año con la Orden de cotización."},
+        {"tipo": "texto", "md": "## Quién paga qué\nLa empresa paga bastante más que tú. Con los cuatro conceptos que vemos en la siguiente lección:\n\n→ **Tú**: 6,50 % de tu base (contrato indefinido).\n→ **Empresa**: 30,45 % de tu base, sin contar accidentes de trabajo ni FOGASA.\n\nEn el ejemplo: tú 117,00 €; la empresa unos 548,10 € más. Un empleo cuesta a la empresa más que el bruto."},
+        {"tipo": "numero", "pregunta": "Con base 1.800 € y un 30,45 % a cargo de la empresa, ¿cuántos euros paga la empresa (sin accidentes de trabajo ni FOGASA)?", "respuesta": 548.1, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.800 × 0,3045 = 548,10 €."},
+        {"tipo": "vf", "afirmacion": "La empresa paga menos Seguridad Social que el trabajador.", "correcta": false, "explicacion": "Paga bastante más: 30,45 % frente al 6,50 % del trabajador, en los cuatro conceptos del módulo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se cotiza cada mes.", "pasos": ["Se fija tu base de cotización", "Se aplican los tipos de cada concepto", "Tu parte se resta de la nómina", "La empresa ingresa las dos partes"], "explicacion": "Base, tipos, descuento al trabajador e ingreso conjunto."},
+        {"tipo": "texto", "md": "## Si trabajas sin alta\nCotizas **cuando empiezas a trabajar con contrato**. Desde ese momento cada mes cuenta para tu futuro paro y pensión. Por eso conviene que **te den de alta** siempre: trabajar sin alta ni contrato no cotiza ni te protege."},
+        {"tipo": "quiz", "pregunta": "Trabajas sin contrato ni alta. ¿Qué pasa con tu cotización?", "opciones": ["Cotizas el doble", "Cotiza solo el IRPF", "Cotizas igual por defecto", "No cotizas ni generas derechos"], "correcta": 3, "explicacion": "Sin alta no se cotiza, así que ese tiempo no cuenta para paro, baja ni pensión."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 4: ¿qué significa prorratear las pagas extra?", "opciones": ["Repartirlas entre los 12 meses", "Cobrarlas dos veces", "Eliminarlas", "Pagarlas en especie"], "correcta": 0, "explicacion": "Se reparten dentro de cada nómina mensual."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 4: un bruto anual de 28.000 € en 14 pagas. ¿Cuánto es cada paga bruta?", "respuesta": 2000, "tolerancia": 0, "unidad": "€", "explicacion": "28.000 ÷ 14 = 2.000 €."}
       ]
     },
     {
       "id": "m06-l06",
-      "titulo": "Cotizaciones I: contingencias comunes",
-      "minutos": 15,
+      "titulo": "Contingencias comunes, desempleo y formación",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu parte de la Seguridad Social\nCada mes se descuenta de tu nómina una parte para la **Seguridad Social**, y la empresa paga otra aparte. Con esas cotizaciones se financian pensiones, bajas por enfermedad, maternidad y paternidad y prestaciones por desempleo.\n\n### Contingencias comunes (2026)\nSegún la **Orden PJC/297/2026, de 30 de marzo** (BOE, de 31/03/2026), el tipo de contingencias comunes en 2026 es:\n\n→ **28,30 %** en total.\n→ **4,70 %** a cargo del trabajador (tú).\n→ **23,60 %** a cargo de la empresa.\n\n**Ejemplo:** con una base de 1.800 €, tu parte es 1.800 × 4,70 % = **84,60 €**.\n\n### Un detalle\nLa empresa paga bastante más que tú, pero ese coste no aparece en tu neto: forma parte de lo que cuestas (lección 15).\n\nFuente: BOE, Orden PJC/297/2026, de 30 de marzo, art. 4. Revisa cada año el tipo vigente."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con una base de cotización de 2.000 €, ¿cuánto pagas tú de contingencias comunes en 2026 (4,70 %)?",
-          "opciones": [
-            "141 €",
-            "47 €",
-            "94 €",
-            "566 €"
-          ],
-          "correcta": 2,
-          "explicacion": "2.000 × 0,047 = 94 €. Los 566 € serían el 28,30 % total, pero la mayor parte lo paga la empresa."
-        }
+        {"tipo": "texto", "md": "## Las cuatro líneas del trabajador (2026)\nFuente: Orden PJC/297/2026 (BOE 31/03/2026) y tablas de la Seguridad Social, consulta 9-12-2026.\n\n→ **Contingencias comunes**: 4,70 % (enfermedad común, jubilación…).\n→ **Desempleo**: 1,55 % si eres indefinido; 1,60 % si el contrato es de duración determinada.\n→ **Formación profesional**: 0,10 %.\n→ **MEI** (Mecanismo de Equidad Intergeneracional): 0,15 %.\n\nSuman **6,50 %** (6,55 % en un contrato temporal)."},
+        {"tipo": "quiz", "pregunta": "¿Qué porcentaje de contingencias comunes paga el trabajador en 2026?", "opciones": ["1,55 %", "4,70 %", "6,50 %", "0,10 %"], "correcta": 1, "explicacion": "4,70 % para el trabajador (23,60 % la empresa; 28,30 % en total). El 6,50 % es la suma de las cuatro líneas."},
+        {"tipo": "vf", "afirmacion": "El tipo de desempleo del trabajador es igual en un contrato indefinido y en uno temporal.", "correcta": false, "explicacion": "Es 1,55 % en indefinido y 1,60 % en duración determinada."},
+        {"tipo": "huecos", "frase": "Pagas un 1,60 % de desempleo si tu contrato es de duración ___.", "opciones": ["parcial", "completa", "determinada"], "correcta": 2, "explicacion": "Duración determinada es el contrato temporal."},
+        {"tipo": "texto", "md": "## Las cuentas con una base de 1.800 €\n→ Contingencias comunes: 1.800 × 4,70 % = **84,60 €**.\n→ Desempleo (indefinido): 1.800 × 1,55 % = **27,90 €**.\n→ Formación profesional: 1.800 × 0,10 % = **1,80 €**.\n→ MEI: 1.800 × 0,15 % = **2,70 €**.\n\nTotal: **117,00 €**."},
+        {"tipo": "numero", "pregunta": "Base 1.800 €. ¿Cuánto son las contingencias comunes al 4,70 %?", "respuesta": 84.6, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.800 × 0,047 = 84,60 €."},
+        {"tipo": "numero", "pregunta": "Base 1.800 €, contrato indefinido. ¿Cuánto es el desempleo al 1,55 %?", "respuesta": 27.9, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.800 × 0,0155 = 27,90 €."},
+        {"tipo": "parejas", "enunciado": "Une cada porcentaje del trabajador con su concepto.", "pares": [["4,70 %", "Contingencias comunes"], ["1,55 %", "Desempleo en indefinido"], ["0,10 %", "Formación profesional"], ["0,15 %", "MEI"]], "explicacion": "Cuatro líneas: 4,70 + 1,55 + 0,10 + 0,15 = 6,50 %."},
+        {"tipo": "quiz", "pregunta": "Misma base de 1.800 €, contrato temporal. ¿Cuánto cotiza en total el trabajador?", "opciones": ["117,00 €", "115,20 €", "118,80 €", "117,90 €"], "correcta": 3, "explicacion": "El tipo total es 6,55 %: 1.800 × 0,0655 = 117,90 €."},
+        {"tipo": "texto", "md": "## Y la empresa\nLa empresa paga además: contingencias comunes 23,60 %, desempleo 5,50 % (indefinido) o 6,70 % (temporal), formación 0,60 % y MEI 0,75 %. Suma de empresa más trabajador: 28,30 %, 7,05 % o 8,30 %, 0,70 % y 0,90 %.\n\nEl desempleo temporal cuesta más a las dos partes: es una forma de desincentivar el contrato corto."},
+        {"tipo": "numero", "pregunta": "Base 1.800 € y contrato temporal. ¿Cuánto es el desempleo del trabajador al 1,60 %?", "respuesta": 28.8, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.800 × 0,016 = 28,80 €."},
+        {"tipo": "vf", "afirmacion": "En un contrato temporal, tanto la empresa como el trabajador cotizan más por desempleo que en uno indefinido.", "correcta": true, "explicacion": "Empresa 6,70 % frente a 5,50 %, y trabajador 1,60 % frente a 1,55 %."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calculas tus cotizaciones.", "pasos": ["Tomas tu base de cotización", "Calculas cada línea con su porcentaje", "Sumas las cuatro líneas", "Restas el total del bruto"], "explicacion": "Base, porcentajes, suma y resta."},
+        {"tipo": "texto", "md": "## En tu nómina\nBusca el bloque de deducciones: cuatro líneas, cada una con **base**, **tipo (%)** e **importe**. Comprueba que base × tipo = importe. Las cifras cambian cada año con la Orden de cotización, así que busca la del año de tu nómina."},
+        {"tipo": "quiz", "pregunta": "Tu contrato es temporal y la nómina aplica desempleo al 1,55 %. ¿Qué haces?", "opciones": ["Preguntas a la empresa qué tipo aplica, porque en 2026 el de duración determinada es 1,60 %", "Nada, es normal", "Cambias de contrato", "Pides que te quiten la línea"], "correcta": 0, "explicacion": "Un error de 0,05 puntos es pequeño, pero conviene aclararlo por escrito."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 5: ¿cuál es la base máxima de cotización en 2026?", "opciones": ["1.424,40 €", "1.989,30 €", "5.101,20 €", "6.000 €"], "correcta": 2, "explicacion": "5.101,20 €/mes según la Orden PJC/297/2026."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 5: base 2.000 €. ¿Cuánto cotiza el trabajador con el 6,50 %?", "respuesta": 130, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 × 0,065 = 130 €."}
       ]
     },
     {
       "id": "m06-l07",
-      "titulo": "Cotizaciones II: desempleo, formación profesional y MEI",
-      "minutos": 15,
+      "titulo": "Retención de IRPF: qué es y cómo se calcula",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Los otros tres descuentos de la Seguridad Social\nSegún la **Orden PJC/297/2026** (BOE, 31/03/2026), el trabajador cotiza en 2026:\n\n→ **Desempleo**: **1,55 %** si el contrato es indefinido; **1,60 %** si es de duración determinada.\n→ **Formación profesional**: **0,10 %** (el tipo total es 0,70 %; la empresa paga 0,60 %).\n→ **MEI (Mecanismo de Equidad Intergeneracional)**: **0,15 %** a cargo del trabajador (el total es 0,90 %; la empresa paga 0,75 %). Es una aportación a un fondo de reserva para las pensiones futuras.\n\n### Suma de tu parte\nContrato indefinido: 4,70 + 1,55 + 0,10 + 0,15 = **6,50 %**.\nContrato temporal: 4,70 + 1,60 + 0,10 + 0,15 = **6,55 %**.\n\n**Ejemplo con 1.800 € de base (temporal):** desempleo = 1.800 × 1,60 % = **28,80 €**.\n\nFuente: BOE, Orden PJC/297/2026, de 30 de marzo, arts. 4 y 16. Estos tipos cambian por año."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con una base de 1.800 € y contrato temporal, ¿cuánto pagas de desempleo en 2026 (1,60 %)?",
-          "opciones": [
-            "28,80 €",
-            "27,90 €",
-            "31,50 €",
-            "90,00 €"
-          ],
-          "correcta": 0,
-          "explicacion": "1.800 × 0,016 = 28,80 €. Con contrato indefinido (1,55 %) serían 27,90 €."
-        }
+        {"tipo": "texto", "md": "## Un anticipo, no el impuesto final\nLa **retención de IRPF** es una parte de tu sueldo que la empresa descuenta y paga a Hacienda (AEAT) por ti, como adelanto del impuesto de la renta.\n\nNo es el impuesto definitivo: ese se calcula cuando haces la declaración (módulo 7) y se **regulariza**. Si retuvieron de más, te devuelven. Si retuvieron de menos, pagas la diferencia."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la retención de IRPF?", "opciones": ["Un anticipo del impuesto que la empresa descuenta y paga a Hacienda", "Una cotización a la Seguridad Social", "Una multa por cobrar demasiado", "El impuesto final, sin ajuste posterior"], "correcta": 0, "explicacion": "Es un pago a cuenta. El ajuste definitivo llega con la declaración de la renta."},
+        {"tipo": "vf", "afirmacion": "Si te han retenido de más durante el año, nunca lo recuperas.", "correcta": false, "explicacion": "En la declaración de la renta se compara lo retenido con el impuesto real y te devuelven lo que sobre."},
+        {"tipo": "huecos", "frase": "Al hacer la renta se ___ lo retenido con el impuesto real.", "opciones": ["olvida", "anula", "regulariza"], "correcta": 2, "explicacion": "Regularizar es ajustar la diferencia."},
+        {"tipo": "texto", "md": "## Qué decide tu porcentaje\nLa empresa calcula tu tipo con:\n\n→ **Lo que prevés ganar en el año** (bruto anual y pagas).\n→ **Tu situación personal y familiar**, que le comunicas tú.\n→ **El tipo de contrato** y su duración.\n\nCuanto más ganas, mayor es el porcentaje: el IRPF es **progresivo**. Los tramos concretos los verás en el módulo 7. Aquí usamos un **10 % inventado**. La AEAT tiene un simulador de retenciones en su sede electrónica para comprobarlo."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Retención", "Anticipo del IRPF que va en tu nómina"], ["Cotización", "Pago a la Seguridad Social"], ["Regularización", "Ajuste final al hacer la renta"], ["Progresivo", "A más ingresos, mayor porcentaje"]], "explicacion": "Retención y cotización parecen iguales en la nómina, pero van a sitios distintos."},
+        {"tipo": "numero", "pregunta": "Bruto de 1.800 € al mes y retención del 10 %. ¿Cuántos euros se retienen?", "respuesta": 180, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,10 = 180 €."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estas cosas NO influye en tu tipo de retención?", "opciones": ["Tus ingresos previstos en el año", "Tu situación familiar comunicada", "El número de compañeros de tu oficina", "La duración del contrato"], "correcta": 2, "explicacion": "Influyen tus ingresos, tu situación personal y familiar y la duración del contrato."},
+        {"tipo": "texto", "md": "## Cómo se ve en la nómina\nEn la nómina aparece una línea de IRPF con **base**, **%** e **importe**. La base suele coincidir con lo que has ganado ese mes.\n\nRetener más no es ahorrar: es prestar a Hacienda sin interés. Retener menos no es ganar: puedes tener que pagar después. Lo sano es que la retención se parezca al impuesto real."},
+        {"tipo": "vf", "afirmacion": "Que te retengan de más es una forma eficaz de ahorrar.", "correcta": false, "explicacion": "No es ahorro: es adelantar dinero que recuperas sin intereses, y solo cuando haces la renta."},
+        {"tipo": "ordenar", "enunciado": "Ordena el ciclo de la retención.", "pasos": ["La empresa calcula tu tipo", "Lo descuenta cada mes", "Lo ingresa en Hacienda", "Haces la renta y se regulariza"], "explicacion": "Se calcula, se descuenta, se ingresa y se ajusta al final."},
+        {"tipo": "quiz", "pregunta": "Te retuvieron 2.160 € en el año y tu impuesto real fue 1.900 €. ¿Qué pasa en la renta?", "opciones": ["Pagas 2.160 € más", "Pagas 260 € más", "No pasa nada", "Te devuelven 260 €"], "correcta": 3, "explicacion": "2.160 − 1.900 = 260 €: retuvieron de más y te lo devuelven."},
+        {"tipo": "numero", "pregunta": "Mes de 1.800 € brutos con retención del 10 % durante 12 meses. ¿Cuánto te retienen en el año?", "respuesta": 2160, "tolerancia": 0, "unidad": "€", "explicacion": "180 × 12 = 2.160 €."},
+        {"tipo": "texto", "md": "## Aviso\nLa retención no depende de lo que gastes ni de lo que ahorres. Y si aún no trabajas, esto es teoría que te servirá **cuando empieces a trabajar**: en tu primera nómina, mira la línea de IRPF y compárala con el simulador de la AEAT."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 6: ¿cuál es el tipo de MEI del trabajador en 2026?", "opciones": ["0,10 %", "0,15 %", "1,55 %", "4,70 %"], "correcta": 1, "explicacion": "El MEI del trabajador es 0,15 % (la empresa paga 0,75 %, total 0,90 %)."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 6: 117 € de cotización sobre una base de 1.800 €. ¿Qué porcentaje total es?", "respuesta": 6.5, "tolerancia": 0.01, "unidad": "%", "explicacion": "117 ÷ 1.800 = 0,065, es decir, un 6,50 %."}
       ]
     },
     {
       "id": "m06-l08",
-      "titulo": "La base de cotización y sus límites",
-      "minutos": 15,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Cómo cambia la retención según tu situación",
+      "minutos": 9,
+      "tipo": "practica",
+      "xp": 35,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Sobre qué cantidad se calculan los porcentajes\nLos porcentajes se aplican sobre la **base de cotización**: básicamente tus devengos salariales del mes, incluyendo la parte proporcional de las pagas extra.\n\nExisten una **base mínima** (según tu grupo de cotización) y una **base máxima**. Según la Orden PJC/297/2026 (BOE, 31/03/2026), en 2026:\n\n→ **Base máxima: 5.101,20 € al mes** para todos los grupos.\n→ **Base mínima**: depende del grupo. Por ejemplo, 1.989,30 € al mes para el grupo 1 (ingenieros y licenciados). Grupo 2: 1.649,70 €; grupo 3: 1.435,20 €; grupos 4 a 7: 1.424,40 € al mes (Orden PJC/297/2026, art. 3, BOE 31/03/2026).\n\n### Qué significa la base máxima\nSi cobras más de 5.101,20 € brutos al mes, solo cotizas por 5.101,20 €. Con el tipo de contingencias comunes del trabajador: 5.101,20 × 4,70 % = **239,76 €**.\n\n### Para ti, hoy\nLo habitual para un primer empleo es cotizar por el total de tu sueldo bruto mensual con prorrata, muy por debajo del máximo.\n\nFuente: BOE, Orden PJC/297/2026, de 30 de marzo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Una persona cobra 6.000 € brutos al mes. ¿Cuánto paga de contingencias comunes (4,70 %) en 2026 con la base máxima de 5.101,20 €?",
-          "opciones": [
-            "28,30 €",
-            "300,00 €",
-            "239,76 €",
-            "282,00 €"
-          ],
-          "correcta": 2,
-          "explicacion": "Solo cotiza por 5.101,20 €: 5.101,20 × 0,047 = 239,76 €. Por encima de la base máxima no se cotiza."
-        }
+        {"tipo": "texto", "md": "## Tu situación mueve el porcentaje\nDos personas con el mismo bruto pueden tener retenciones distintas. Lo que lo cambia: personas a cargo, discapacidad, tener más de un pagador y otras circunstancias.\n\nLa empresa solo sabe lo que tú le comunicas, normalmente con el **modelo 145** de la AEAT."},
+        {"tipo": "quiz", "pregunta": "¿Cómo sabe la empresa tu situación familiar para calcular la retención?", "opciones": ["La adivina por tu sueldo", "La mira en tus redes", "Se la comunicas tú, normalmente con el modelo 145", "La descarga sin que lo pidas"], "correcta": 2, "explicacion": "La empresa no la conoce hasta que se la comunicas."},
+        {"tipo": "vf", "afirmacion": "El modelo 145 sirve para comunicar a la empresa tu situación personal y familiar.", "correcta": true, "explicacion": "Es el modelo de la AEAT con el que se comunican esos datos al pagador."},
+        {"tipo": "huecos", "frase": "Si cambia tu situación personal o familiar, debes ___ a la empresa.", "opciones": ["comunicárselo", "ocultarlo", "esperar a la renta"], "correcta": 0, "explicacion": "Así ajusta el tipo cuanto antes."},
+        {"tipo": "texto", "md": "## Mismo bruto, distinto neto\nEjemplo ficticio con 1.800 € brutos al mes:\n\n→ Persona A, sin circunstancias que reduzcan la retención: 10 % = 180 €.\n→ Persona B, con circunstancias que la reducen: 8 % = 144 €.\n\nB ve más neto cada mes, pero eso no significa que pague menos impuesto al final: el ajuste llega en la renta."},
+        {"tipo": "numero", "pregunta": "Persona B: retención del 8 % sobre 1.800 €. ¿Cuántos euros se retienen?", "respuesta": 144, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,08 = 144 €."},
+        {"tipo": "numero", "pregunta": "A retiene 180 € y B retiene 144 €. ¿Cuántos euros más de neto ve B cada mes?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "180 − 144 = 36 € más cada mes."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con lo que conviene hacer.", "pares": [["Cambio familiar", "Avisar a la empresa"], ["Dos pagadores", "Revisar la retención con el simulador"], ["Modelo 145", "Comunicar tu situación al pagador"], ["Renta", "Regulariza todo al final del año"]], "explicacion": "Avisar y revisar evita sorpresas en la renta."},
+        {"tipo": "quiz", "pregunta": "Tienes un cambio familiar importante. ¿Qué haces con la retención?", "opciones": ["Se lo comunicas a la empresa para que ajuste el tipo", "Esperas a que lo detecte sola", "No haces nada, ni en la renta", "Cambias de empleo"], "correcta": 0, "explicacion": "La empresa solo ajusta con los datos que le das."},
+        {"tipo": "texto", "md": "## Contratos cortos y varios pagadores\n→ En contratos de **menos de un año** el tipo de retención no puede ser inferior al **2 %** (Reglamento del IRPF, art. 86.2, BOE, consulta 9-12-2026).\n→ Si tienes **dos empleos a la vez**, cada empresa retiene por su lado y puede que al final tengas que pagar en la renta.\n\nRegla práctica: al empezar un segundo empleo, repasa tu retención con el simulador de la AEAT."},
+        {"tipo": "vf", "afirmacion": "Con dos empleos a la vez nunca hay que pagar nada en la renta.", "correcta": false, "explicacion": "Cada empresa retiene sin saber lo que gana la otra, así que puede salir una diferencia a pagar."},
+        {"tipo": "quiz", "pregunta": "Empiezas un segundo trabajo. ¿Qué es lo más prudente?", "opciones": ["Ignorar la retención", "Revisar tu retención con el simulador de la AEAT", "Pedir que te retengan 0 %", "Esperar al año siguiente"], "correcta": 1, "explicacion": "Así reduces el riesgo de una sorpresa en la renta."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo actualizas tu retención.", "pasos": ["Cambia tu situación", "Rellenas el modelo 145", "La empresa ajusta el tipo", "Ves el cambio en tu siguiente nómina"], "explicacion": "Tú avisas, la empresa ajusta y lo ves en la nómina."},
+        {"tipo": "texto", "md": "## Practica\nCambiar tu retención no cambia tu impuesto definitivo, solo cuándo lo pagas. Subirla sirve de colchón si no quieres sorpresas en la renta. Bajarla da más caja ahora. Decide con números, no con ganas."},
+        {"tipo": "numero", "pregunta": "Quieres más colchón y subes la retención del 10 % al 12 % sobre 1.800 €. ¿Cuántos euros retienen al mes?", "respuesta": 216, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,12 = 216 €, o sea, 36 € más al mes."},
+        {"tipo": "quiz", "pregunta": "Te han retenido más de lo debido. ¿Qué ocurre normalmente?", "opciones": ["Se lo queda Hacienda", "Pagas una multa", "Pierdes el derecho a hacer la renta", "Te lo devuelven en la renta si el resultado es a tu favor"], "correcta": 3, "explicacion": "Esa es la función de la regularización."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 7: la retención es un ___ del impuesto.", "opciones": ["castigo", "anticipo", "descuento fijo"], "correcta": 1, "explicacion": "Es un pago a cuenta del impuesto final."}
       ]
     },
     {
       "id": "m06-l09",
-      "titulo": "Práctica: calcula las cotizaciones de una nómina",
-      "minutos": 20,
-      "tipo": "practica",
-      "xp": 40,
+      "titulo": "Contratos: indefinido, temporal y fijo discontinuo",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Hazlo a mano\nCon contrato indefinido, tu parte de la Seguridad Social en 2026 es **6,50 %** de la base (4,70 + 1,55 + 0,10 + 0,15). Fuente: Orden PJC/297/2026 (BOE, 31/03/2026).\n\n→ Base 1.400 € → **91,00 €**.\n→ Base 1.800 € → **117,00 €**.\n→ Base 2.200 € → **143,00 €**.\n\nTrucos para ir rápido:\n→ El 1 % de 1.800 € son 18 €. El 6,50 % son 6,5 × 18 = 117 €.\n→ Haz las cuatro líneas por separado y súmalas: te servirá para comprobar tu nómina."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula las cuatro cotizaciones del trabajador para un sueldo bruto mensual de 1.600 € con contrato indefinido.",
-          "accion": "Apunta: contingencias comunes (4,70 %), desempleo (1,55 %), formación profesional (0,10 %), MEI (0,15 %) y el total. Debe darte 104,00 € en total. Repite con un sueldo de tu elección."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Base de 1.600 € y contrato indefinido. ¿Cuánto suman tus cuatro cotizaciones en 2026 (6,50 %)?",
-          "opciones": [
-            "96,00 €",
-            "112,00 €",
-            "104,00 €",
-            "128,00 €"
-          ],
-          "correcta": 2,
-          "explicacion": "1.600 × 0,065 = 104 €. Desglosado: 75,20 + 24,80 + 1,60 + 2,40 = 104,00 €."
-        }
+        {"tipo": "texto", "md": "## Tres contratos habituales\n→ **Indefinido**: sin fecha de fin.\n→ **De duración determinada (temporal)**: necesita una causa (aumento de trabajo, sustitución) y tiene fecha o evento de fin.\n→ **Fijo discontinuo**: es indefinido, pero trabajas por temporadas y te llaman cuando empieza la campaña.\n\nEl contrato marca tu estabilidad, tu tipo de desempleo y tu indemnización al acabar."},
+        {"tipo": "quiz", "pregunta": "¿Qué contrato es indefinido pero con trabajo por temporadas?", "opciones": ["Temporal", "De prácticas", "A tiempo parcial", "Fijo discontinuo"], "correcta": 3, "explicacion": "El fijo discontinuo es indefinido: trabajas en campañas y te llaman al empezar cada una."},
+        {"tipo": "vf", "afirmacion": "Un contrato temporal puede firmarse sin ninguna causa.", "correcta": false, "explicacion": "El contrato de duración determinada necesita una causa que lo justifique."},
+        {"tipo": "huecos", "frase": "El contrato fijo discontinuo es, en realidad, un contrato ___.", "opciones": ["temporal", "formativo", "indefinido"], "correcta": 2, "explicacion": "Es indefinido, aunque el trabajo sea por temporadas."},
+        {"tipo": "texto", "md": "## Lo que se nota en tu bolsillo\n→ Desempleo del trabajador: 1,55 % en indefinido y 1,60 % en duración determinada (2026, consulta 9-12-2026).\n→ Al terminar un temporal, el Estatuto de los Trabajadores (art. 49.1.c, BOE) reconoce **12 días de salario por año de servicio**, con excepciones como los contratos formativos y de sustitución.\n→ Periodo de prueba (art. 14): como máximo 2 meses, 3 en empresas de menos de 25 personas, y 6 meses para técnicos titulados."},
+        {"tipo": "numero", "pregunta": "Un contrato temporal dura 1 año completo. Con 12 días por año, ¿cuántos días de salario de indemnización corresponden?", "respuesta": 12, "tolerancia": 0, "unidad": "días", "explicacion": "12 días × 1 año = 12 días de salario."},
+        {"tipo": "numero", "pregunta": "Un contrato temporal dura 6 meses (medio año). Con 12 días por año, ¿cuántos días corresponden?", "respuesta": 6, "tolerancia": 0, "unidad": "días", "explicacion": "12 × 0,5 = 6 días. Se prorratea por el tiempo trabajado."},
+        {"tipo": "parejas", "enunciado": "Une cada contrato con su rasgo.", "pares": [["Indefinido", "Sin fecha de fin"], ["Temporal", "Con causa y fecha o evento de fin"], ["Fijo discontinuo", "Indefinido con trabajo por temporadas"], ["Periodo de prueba", "Tramo inicial con límite legal de duración"]], "explicacion": "El tipo de contrato cambia tus derechos y tu estabilidad."},
+        {"tipo": "quiz", "pregunta": "Un contrato temporal acaba. ¿Cuántos días de salario por año de servicio prevé el Estatuto como indemnización (salvo excepciones)?", "opciones": ["20", "12", "33", "45"], "correcta": 1, "explicacion": "El art. 49.1.c fija 12 días por año de servicio. Los 20 y 33 días corresponden a despidos, no a fin de contrato."},
+        {"tipo": "texto", "md": "## Encadenar temporales\nLa reforma laboral de 2021 limitó los contratos temporales: si el puesto es estable, el contrato debe ser indefinido. Los de circunstancias de la producción tienen una duración máxima de 6 meses, ampliable a 1 año por convenio sectorial (art. 15.2 del Estatuto).\n\nSi encadenas temporales para el mismo puesto, puede ser irregular. Consulta con la Inspección de Trabajo o un sindicato."},
+        {"tipo": "vf", "afirmacion": "Encadenar contratos temporales para el mismo puesto puede ser irregular.", "correcta": true, "explicacion": "La norma busca que los puestos estables tengan contrato indefinido."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo se refleja tu contrato en la nómina.", "pasos": ["Firmas el contrato", "Se indica el tipo y la causa", "Te dan de alta en la Seguridad Social", "Aparece tu tipo de desempleo en la nómina"], "explicacion": "Del contrato al alta y a la línea de desempleo."},
+        {"tipo": "texto", "md": "## El primer empleo de Pablo\nPablo (ficticio, 19 años) recibe dos ofertas con el mismo bruto: una indefinida y otra temporal de 6 meses. En la temporal el desempleo es 0,05 puntos más alto (1,60 % frente a 1,55 %). Con 1.800 € de base son **0,90 €** al mes de diferencia. Lo que pesa de verdad es otra cosa: estabilidad y qué pasa cuando acaba."},
+        {"tipo": "numero", "pregunta": "Base 1.800 €. ¿Cuánto es la diferencia de 0,05 puntos de desempleo entre temporal e indefinido?", "respuesta": 0.9, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.800 × 0,0005 = 0,90 €."},
+        {"tipo": "quiz", "pregunta": "Pablo compara un contrato indefinido y uno temporal con el mismo bruto. ¿Qué diferencia pesa más?", "opciones": ["La de 0,90 € al mes de cotización", "El color del contrato", "La estabilidad y qué pasa al terminar", "El día de cobro"], "correcta": 2, "explicacion": "La cotización cambia poco. La estabilidad y la indemnización o el paro pesan más."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 8: el modelo 145 sirve para comunicar tu situación a la empresa.", "correcta": true, "explicacion": "Es el modelo de la AEAT para eso."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 8: si cambia tu situación familiar, ¿quién debe avisar a la empresa?", "opciones": ["Tú", "La Seguridad Social, sola", "Tu vecino", "Nadie"], "correcta": 0, "explicacion": "La empresa solo conoce lo que tú le comunicas."}
       ]
     },
     {
       "id": "m06-l10",
-      "titulo": "La retención de IRPF: ni multa ni impuesto final",
-      "minutos": 15,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Prácticas, formación y becas",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un adelanto de tu impuesto\nEl **IRPF** (Impuesto sobre la Renta de las Personas Físicas) es el impuesto sobre lo que ganas. La **retención** que ves en tu nómina es un **adelanto**: la empresa lo calcula y lo ingresa a Hacienda en tu nombre.\n\n### Lo importante\n→ No es una multa ni un recargo.\n→ **No es el impuesto final**: ese se calcula al hacer la renta (módulo 7), con todos tus datos del año.\n→ Si te retuvieron de más, **te devuelven la diferencia**. Si fue de menos, **pagas la diferencia**.\n\n### Cómo se ve\nSe expresa como un **porcentaje** de tu bruto. En nuestro ejemplo: 10 % de 1.800 € = **180 €**.\n\n### Idea clave\nQue te devuelvan dinero en la renta no es un premio: significa que Hacienda te había retenido de más durante el año."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "La retención de IRPF de tu nómina es…",
-          "opciones": [
-            "Una cotización a la Seguridad Social",
-            "El impuesto definitivo",
-            "Una multa",
-            "Un adelanto del impuesto que se ajusta en la renta"
-          ],
-          "correcta": 3,
-          "explicacion": "Es un adelanto a cuenta del IRPF. El impuesto definitivo se calcula al presentar la declaración de la renta."
-        }
+        {"tipo": "texto", "md": "## No todo lo que se llama «prácticas» es lo mismo\n→ **Prácticas académicas**: vinculadas a tus estudios y a un convenio con el centro. No son un contrato de trabajo y a menudo no se remuneran.\n→ **Beca**: ayuda económica, también sin contrato laboral.\n→ **Contrato formativo**: es un contrato de trabajo, con nómina, alta y salario.\n\nLas prácticas académicas no laborales tienen alta obligatoria en la Seguridad Social desde el 1-1-2024."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estas figuras es un contrato de trabajo con nómina?", "opciones": ["Beca", "Contrato formativo", "Prácticas no remuneradas", "Voluntariado"], "correcta": 1, "explicacion": "El contrato formativo es laboral: tiene nómina, alta y salario."},
+        {"tipo": "vf", "afirmacion": "Unas prácticas académicas con convenio son lo mismo que un contrato de trabajo.", "correcta": false, "explicacion": "Son una actividad formativa vinculada a tu centro; no son un contrato laboral."},
+        {"tipo": "huecos", "frase": "El contrato formativo es un contrato de ___.", "opciones": ["trabajo", "estudios", "voluntariado"], "correcta": 0, "explicacion": "Por eso lleva nómina y alta."},
+        {"tipo": "texto", "md": "## El contrato formativo (Estatuto, art. 11, BOE, consulta 9-12-2026)\n→ **En alternancia con estudios**: de 3 meses a 2 años. Sin convenio que diga otra cosa, la retribución no baja del **60 %** el primer año del salario del puesto, proporcional al tiempo de trabajo efectivo.\n→ **De práctica profesional**: de 6 meses a 1 año, con retribución nunca inferior al **SMI** en proporción al tiempo de trabajo efectivo.\n\nSMI 2026: 1.221 € al mes en 14 pagas (Real Decreto 126/2026)."},
+        {"tipo": "numero", "pregunta": "SMI de 1.221 € al mes en 14 pagas. Trabajas el 50 % del tiempo efectivo. ¿Cuál es el SMI proporcional?", "respuesta": 610.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.221 × 0,5 = 610,50 €."},
+        {"tipo": "parejas", "enunciado": "Une cada figura con su rasgo.", "pares": [["Contrato en alternancia", "De 3 meses a 2 años"], ["Contrato de práctica profesional", "De 6 meses a 1 año"], ["Prácticas académicas", "Convenio con el centro de estudios"], ["Beca", "Ayuda económica sin contrato laboral"]], "explicacion": "Cada figura tiene sus reglas y su duración."},
+        {"tipo": "quiz", "pregunta": "En un contrato formativo para práctica profesional, ¿qué mínimo de retribución se aplica?", "opciones": ["Cero, porque es formación", "El doble del SMI", "El SMI en proporción al tiempo de trabajo efectivo", "Lo que decida la empresa"], "correcta": 2, "explicacion": "El Estatuto dice que no puede ser inferior al SMI en proporción al tiempo de trabajo efectivo."},
+        {"tipo": "texto", "md": "## El falso becario\nAlgunas empresas usan prácticas o becas para cubrir un puesto real sin pagar ni dar contrato. Señales:\n\n→ Haces el trabajo de la plantilla, sin tutor ni plan formativo.\n→ Jornada completa durante meses.\n→ No hay convenio con tu centro.\n→ Te dicen «ya te contratarán» sin nada por escrito.\n\nSi ves varias, pide aclararlo por escrito. Si no se arregla, puedes consultar con la Inspección de Trabajo."},
+        {"tipo": "vf", "afirmacion": "Hacer el trabajo de la plantilla a jornada completa, sin tutor ni plan formativo, es un caso normal de prácticas.", "correcta": false, "explicacion": "Es una señal típica de falso becario."},
+        {"tipo": "quiz", "pregunta": "¿Cuál de estas es una señal de falso becario?", "opciones": ["Hace trabajo de plantilla a jornada completa sin tutor ni plan formativo", "Tiene tutor y plan formativo", "Hay convenio con su centro", "Hay un horario acordado por escrito"], "correcta": 0, "explicacion": "Sin formación real ni tutor, es trabajo encubierto."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo compruebas unas prácticas.", "pasos": ["Pides el convenio o contrato por escrito", "Preguntas quién es tu tutor", "Revisas si hay plan formativo", "Decides si aceptas o consultas con alguien"], "explicacion": "Primero papeles, luego tutor, luego plan, y al final decides."},
+        {"tipo": "texto", "md": "## Antes de aceptar\nSi tienes menos de 16 años, el Estatuto de los Trabajadores (art. 6) prohíbe la admisión al trabajo. Entre 16 y 17 años puedes firmar un contrato con el consentimiento o la autorización de tus padres o tutores (art. 7.b), sin trabajo nocturno ni horas extra (art. 6). Las prácticas de tu centro las organiza tu centro, no una empresa por su cuenta."},
+        {"tipo": "reto", "enunciado": "Prepara tu lista de preguntas antes de aceptar unas prácticas o una beca.", "accion": "Escribe cinco preguntas: ¿hay convenio o contrato? ¿Quién es mi tutor? ¿Qué voy a aprender? ¿Cuántas horas y hasta cuándo? ¿Habrá alta en la Seguridad Social y remuneración? Si aún no vas a hacer prácticas, escríbelas pensando en las de tu centro o en las que harás cuando empieces a trabajar."},
+        {"tipo": "quiz", "pregunta": "¿Qué dice el Estatuto de los Trabajadores (art. 6) sobre trabajar con menos de 16 años?", "opciones": ["Se puede con permiso del centro", "Se puede si lo pide la empresa", "Se puede a media jornada", "Se prohíbe la admisión al trabajo a los menores de dieciséis años"], "correcta": 3, "explicacion": "Es una prohibición general; entre 16 y 17 hay condiciones y límites."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 9: un contrato temporal dura 2 años. Con 12 días por año, ¿cuántos días de indemnización corresponden?", "respuesta": 24, "tolerancia": 0, "unidad": "días", "explicacion": "12 × 2 = 24 días."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 9: el contrato fijo discontinuo es un contrato temporal.", "correcta": false, "explicacion": "Es indefinido, con trabajo por temporadas."}
       ]
     },
     {
       "id": "m06-l11",
-      "titulo": "De qué depende tu tipo de retención",
-      "minutos": 15,
+      "titulo": "Convenio colectivo y categoría profesional",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu porcentaje no es el de tu amigo\nEl tipo de retención lo calcula la empresa con los datos que tiene de ti. Depende sobre todo de:\n\n→ **Tu retribución anual prevista**: a más sueldo, mayor porcentaje (el IRPF es progresivo).\n→ **Tu situación personal y familiar**: hijos, discapacidad, otras circunstancias.\n→ **Tu lugar de residencia fiscal**, porque cada comunidad autónoma tiene su parte de la tarifa.\n→ **Cuántos pagadores tengas** y el tipo de contrato.\n\n### El modelo 145\nEs el formulario donde comunicas a tu empresa tu situación personal y familiar para que calcule bien la retención. Si no lo entregas, se aplican reglas generales.\n\n### Por qué la comparación falla\nDos personas con el mismo bruto pueden tener retenciones distintas. No compares tu porcentaje con el de nadie.\n\nLas reglas y los tramos los fija la **AEAT** (Agencia Tributaria). Consulta la información vigente del año en su web oficial."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Dos compañeros cobran el mismo bruto pero tienen retenciones distintas. ¿Qué lo explica más probablemente?",
-          "opciones": [
-            "Un error seguro",
-            "Su situación personal, familiar o de residencia es distinta",
-            "La marca de su móvil",
-            "El día en que cobran"
-          ],
-          "correcta": 1,
-          "explicacion": "La retención depende de la situación personal y familiar, de la residencia fiscal y de otros datos. No tiene por qué ser un error."
-        }
+        {"tipo": "texto", "md": "## El convenio: las reglas de tu sector\nUn **convenio colectivo** es un acuerdo entre empresas y sindicatos de un sector o de una empresa. Fija condiciones para ti: salario por categoría, jornada, vacaciones, pluses y permisos. No puede bajar de los mínimos que marca la ley. Se publica en el BOE o en el boletín oficial de tu provincia."},
+        {"tipo": "quiz", "pregunta": "¿Qué es un convenio colectivo?", "opciones": ["Un contrato individual tuyo", "Una ley aprobada por el Congreso", "Un acuerdo entre empresas y sindicatos que fija condiciones de un sector o empresa", "Un impuesto sobre el sueldo"], "correcta": 2, "explicacion": "Negocia condiciones comunes: salarios por categoría, jornada, vacaciones y más."},
+        {"tipo": "vf", "afirmacion": "El convenio puede fijar condiciones por debajo de los mínimos legales.", "correcta": false, "explicacion": "El convenio puede mejorar la ley, no empeorarla."},
+        {"tipo": "huecos", "frase": "Los convenios se publican en el ___ o en el boletín oficial de la provincia.", "opciones": ["IPC", "BOE", "SMI"], "correcta": 1, "explicacion": "Allí puedes buscar el tuyo por nombre."},
+        {"tipo": "texto", "md": "## Categoría y grupo de cotización\nSon dos cosas distintas.\n\n→ **Categoría o grupo profesional**: el nivel de tu puesto en el convenio. Marca tu salario mínimo.\n→ **Grupo de cotización**: un código de la Seguridad Social (1 a 11) que fija tus bases mínima y máxima.\n\nSi te asignan una categoría inferior a lo que haces, cobras menos de lo debido."},
+        {"tipo": "numero", "pregunta": "La tabla del convenio fija 1.350 € al mes para tu categoría en 14 pagas. ¿Cuál es el bruto anual?", "respuesta": 18900, "tolerancia": 0, "unidad": "€", "explicacion": "1.350 × 14 = 18.900 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué marca tu salario mínimo en el convenio?", "opciones": ["Tu categoría profesional", "Tu grupo de cotización", "Tu edad", "Tu hora de entrada"], "correcta": 0, "explicacion": "La tabla salarial asigna un sueldo mínimo a cada categoría. El grupo de cotización fija las bases de la Seguridad Social."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Convenio", "Fija condiciones de un sector o empresa"], ["Categoría profesional", "Nivel de tu puesto; marca el sueldo mínimo"], ["Grupo de cotización", "Código de la Seguridad Social"], ["Tabla salarial", "Sueldos mínimos por categoría"]], "explicacion": "Categoría y grupo de cotización se confunden mucho: una marca el sueldo, el otro las bases."},
+        {"tipo": "texto", "md": "## Cómo buscar tu convenio\n→ Mira tu contrato: casi siempre dice cuál se aplica.\n→ Mira la cabecera de tu nómina.\n→ Busca su nombre en el BOE o en el boletín de tu provincia.\n→ Lee la tabla salarial, la jornada anual, las vacaciones y los pluses.\n\nSi no lo encuentras, pregúntalo a la empresa por escrito."},
+        {"tipo": "vf", "afirmacion": "El convenio que se te aplica puede aparecer indicado en tu contrato.", "correcta": true, "explicacion": "Suele figurar en el contrato o en la nómina."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo compruebas tu sueldo con el convenio.", "pasos": ["Localizas el nombre del convenio en tu contrato", "Lo buscas en el BOE o en el boletín provincial", "Buscas tu categoría en la tabla salarial", "Comparas con tu nómina"], "explicacion": "Del nombre del convenio a la tabla y de la tabla a tu nómina."},
+        {"tipo": "quiz", "pregunta": "Tu nómina muestra 1.200 € y la tabla de tu categoría fija 1.350 € en jornada completa. ¿Qué haces?", "opciones": ["Lo dejas pasar", "Preguntas por escrito a la empresa y, si no hay respuesta, consultas con un sindicato o la Inspección de Trabajo", "Dejas el trabajo ya", "Te cambias de categoría tú mismo"], "correcta": 1, "explicacion": "Primero se aclara por escrito y después se consulta con quien pueda ayudarte."},
+        {"tipo": "texto", "md": "## Un ejemplo ficticio\nSara trabaja de auxiliar pero hace tareas de oficial. Su contrato dice «auxiliar»; el convenio paga más a «oficial». Si hace de oficial de forma habitual, puede haber una diferencia que reclamar. Antes de hacer nada, habla con un sindicato o un asesor laboral: aquí solo aprendes a detectarlo."},
+        {"tipo": "numero", "pregunta": "Sara cobra 1.250 € y la categoría de oficial pagaría 1.400 € (cifras ficticias). ¿Cuánto es la diferencia mensual?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "1.400 − 1.250 = 150 € al mes."},
+        {"tipo": "quiz", "pregunta": "Sara hace tareas de una categoría superior. ¿Qué es lo más prudente?", "opciones": ["Callarse", "Reclamar sin ninguna prueba", "Dejar el puesto sin avisar", "Documentar sus tareas y consultar con un sindicato o asesor laboral"], "correcta": 3, "explicacion": "Con pruebas y asesoramiento tienes más opciones."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 10: el contrato formativo es un contrato de trabajo.", "correcta": true, "explicacion": "Tiene nómina, alta en la Seguridad Social y salario."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 10: unas prácticas académicas con convenio no son un contrato de ___.", "opciones": ["trabajo", "estudios", "prueba"], "correcta": 0, "explicacion": "Son una actividad formativa vinculada a tu centro."}
       ]
     },
     {
       "id": "m06-l12",
-      "titulo": "Práctica: simula una retención con datos ficticios",
-      "minutos": 20,
-      "tipo": "practica",
-      "xp": 40,
+      "titulo": "Jornada, horas extra y registro horario",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Deja que lo calcule la AEAT\nLa Agencia Tributaria ofrece en su sede electrónica una herramienta de ayuda para calcular el tipo de retención sobre rendimientos del trabajo: el simulador de retenciones de 2026 que la AEAT publica en su sede electrónica (apartado de programas de ayuda, Retenciones): https://sede.agenciatributaria.gob.es.\n\n### Pasos\n1. Busca en la web de la AEAT la ayuda para el cálculo de retenciones del trabajo.\n2. Introduce **datos ficticios**: soltero/a, sin hijos, retribución anual 21.600 €.\n3. Anota el tipo que te da.\n4. Cambia un dato (por ejemplo, un hijo o una retribución de 24.000 €) y mira cómo varía.\n\n### Qué esperar\nNuestro ejemplo usa un **10 % redondeado** para que las cuentas sean limpias. El tipo real que salga puede ser distinto, y eso es normal.\n\n**Privacidad:** no metas datos reales (DNI, NIF, cuentas) en esta práctica."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Simula la retención de un caso ficticio y de una variante.",
-          "accion": "Anota los dos tipos obtenidos (caso base y variante), qué cambiaste y cómo varió el porcentaje. Escribe en una línea qué has aprendido sobre de qué depende la retención."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "En la práctica, ¿por qué usamos datos ficticios?",
-          "opciones": [
-            "Porque los datos reales dan resultados falsos",
-            "Porque la herramienta no funciona con datos reales",
-            "Porque lo obliga la ley",
-            "Para practicar sin compartir datos personales sensibles"
-          ],
-          "correcta": 3,
-          "explicacion": "Es un ejercicio de aprendizaje. Con datos ficticios practicas sin exponer información personal."
-        }
+        {"tipo": "texto", "md": "## Cuántas horas\nEstatuto de los Trabajadores (art. 34, BOE, consulta 9-12-2026): la jornada ordinaria máxima es de **40 horas semanales** de promedio en cómputo anual, y entre el final de una jornada y el comienzo de la siguiente deben mediar **12 horas** como mínimo. Tu convenio puede mejorarlo."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es la jornada ordinaria máxima semanal según el Estatuto?", "opciones": ["40 horas de promedio en cómputo anual", "48 horas fijas", "35 horas", "No hay límite"], "correcta": 0, "explicacion": "El art. 34.1 fija 40 horas semanales de promedio anual."},
+        {"tipo": "vf", "afirmacion": "Entre el final de una jornada y el comienzo de la siguiente deben mediar al menos 12 horas.", "correcta": true, "explicacion": "Lo dice el art. 34.3 del Estatuto."},
+        {"tipo": "huecos", "frase": "La jornada ordinaria máxima es de cuarenta horas ___.", "opciones": ["diarias", "mensuales", "semanales"], "correcta": 2, "explicacion": "Son 40 horas semanales de promedio anual."},
+        {"tipo": "texto", "md": "## Horas extra\nSon las que superan la jornada pactada. Máximo **80 al año** (art. 35). Se compensan con **dinero o con descanso**, según lo pactado. Aparecen en nómina como un devengo aparte y cotizan: el trabajador cotiza por contingencias comunes un 4,70 % (2,00 % si son de fuerza mayor), según las tablas de la Seguridad Social de 2026, consulta 9-12-2026. Los menores de 18 años no pueden hacerlas (art. 6)."},
+        {"tipo": "numero", "pregunta": "Una hora extra se paga a 15 € y haces 6. ¿Cuánto importan en bruto?", "respuesta": 90, "tolerancia": 0, "unidad": "€", "explicacion": "15 × 6 = 90 € brutos."},
+        {"tipo": "numero", "pregunta": "El máximo es de 80 horas extra al año y ya llevas 52. ¿Cuántas te quedan?", "respuesta": 28, "tolerancia": 0, "unidad": "horas", "explicacion": "80 − 52 = 28 horas."},
+        {"tipo": "parejas", "enunciado": "Une cada regla con su dato.", "pares": [["Jornada máxima", "40 horas semanales de promedio"], ["Descanso entre jornadas", "12 horas como mínimo"], ["Horas extra", "Máximo 80 al año"], ["Registro de jornada", "Diario, garantizado por la empresa"]], "explicacion": "Son los cuatro límites básicos del Estatuto."},
+        {"tipo": "quiz", "pregunta": "Tienes 17 años. ¿Puedes hacer horas extra?", "opciones": ["Sí, si te lo piden", "Solo en verano", "Sí, hasta 80 al año", "No: están prohibidas a menores de 18 años"], "correcta": 3, "explicacion": "El art. 6 del Estatuto prohíbe las horas extra y el trabajo nocturno a menores de 18 años."},
+        {"tipo": "texto", "md": "## Registro horario\nLa empresa debe garantizar el **registro diario de jornada** (art. 34.9): la hora de inicio y de fin de cada persona. Debe conservar los registros **cuatro años**. Sin registro es más difícil probar horas extra. Si dudas, anota tus horas por tu cuenta; una nota en el móvil sirve."},
+        {"tipo": "vf", "afirmacion": "El registro diario de jornada es opcional.", "correcta": false, "explicacion": "El Estatuto obliga a la empresa a garantizarlo."},
+        {"tipo": "quiz", "pregunta": "¿Cuánto tiempo debe conservar la empresa los registros de jornada?", "opciones": ["Un año", "Un mes", "Cuatro años", "Diez años"], "correcta": 2, "explicacion": "El art. 34.9 dice que se conservan cuatro años y que están a disposición de las personas trabajadoras."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo controlas tus horas.", "pasos": ["Registras tu hora de entrada", "Registras tu hora de salida", "Anotas las horas de más", "Comparas con tu nómina a fin de mes"], "explicacion": "Entrada, salida, horas extra y comprobación."},
+        {"tipo": "texto", "md": "## Pagar o compensar\nUna hora extra puede pagarse o compensarse con descanso, según pacto. Revisa que la nómina refleje las pagadas y apunta las que compensas con tiempo libre."},
+        {"tipo": "numero", "pregunta": "Haces 4 horas extra al mes durante 6 meses. ¿Cuántas llevas?", "respuesta": 24, "tolerancia": 0, "unidad": "horas", "explicacion": "4 × 6 = 24 horas."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 11: ¿dónde se publican los convenios colectivos?", "opciones": ["En tu perfil de red social", "En el BOE o en el boletín oficial de tu provincia", "Solo en la empresa", "En tu DNI"], "correcta": 1, "explicacion": "Allí puedes consultarlos por nombre."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 11: cobras 1.250 € y tu categoría pagaría 1.400 €. ¿Cuál es la diferencia?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "1.400 − 1.250 = 150 €."}
       ]
     },
     {
       "id": "m06-l13",
-      "titulo": "Anatomía de una nómina, línea a línea",
-      "minutos": 20,
+      "titulo": "Vacaciones, permisos y festivos",
+      "minutos": 9,
       "tipo": "leccion",
-      "xp": 40,
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una nómina de ejemplo, desglosada\n*Nómina inventada con cifras redondeadas para aprender. Contrato indefinido, jornada completa, 21.600 € brutos al año con pagas prorrateadas. Tipos de cotización del trabajador de 2026 según la Orden PJC/297/2026, BOE 31/03/2026.*\n\n### Devengos\n→ Salario base: **1.500,00 €**\n→ Complemento de puesto: **150,00 €**\n→ Prorrata de pagas extra: **150,00 €**\n→ **Total devengado (bruto mensual): 1.800,00 €**\n\n### Base de cotización\n→ Contingencias comunes: **1.800,00 €**\n\n### Deducciones\n→ Contingencias comunes (4,70 %): **84,60 €**\n→ Desempleo, indefinido (1,55 %): **27,90 €**\n→ Formación profesional (0,10 %): **1,80 €**\n→ MEI (0,15 %): **2,70 €**\n→ **Total Seguridad Social: 117,00 €**\n→ Retención de IRPF (10 % de ejemplo, redondeado): **180,00 €**\n→ **Total deducciones: 297,00 €**\n\n### Líquido a percibir\n**1.800,00 − 297,00 = 1.503,00 €**"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál de estas líneas NO forma parte de la cotización a la Seguridad Social?",
-          "opciones": [
-            "Retención de IRPF",
-            "MEI",
-            "Contingencias comunes",
-            "Desempleo"
-          ],
-          "correcta": 0,
-          "explicacion": "La retención de IRPF va a Hacienda. Contingencias comunes, desempleo, formación profesional y MEI son cotizaciones a la Seguridad Social."
-        }
+        {"tipo": "texto", "md": "## Vacaciones: un derecho pagado\nEstatuto de los Trabajadores (art. 38, BOE, consulta 9-12-2026): vacaciones anuales retribuidas de **al menos 30 días naturales**. Mientras el contrato siga vigente no se pueden cambiar por dinero. Las fechas se acuerdan con la empresa, según el convenio."},
+        {"tipo": "quiz", "pregunta": "¿Cuántos días naturales de vacaciones al año reconoce como mínimo el Estatuto?", "opciones": ["15", "22", "21", "30"], "correcta": 3, "explicacion": "El art. 38 dice que en ningún caso serán inferiores a treinta días naturales."},
+        {"tipo": "vf", "afirmacion": "Puedes cambiar tus vacaciones por dinero mientras sigues trabajando.", "correcta": false, "explicacion": "Las vacaciones son para descansar. Si el contrato termina con días pendientes, sí se pagan en el finiquito."},
+        {"tipo": "huecos", "frase": "Las vacaciones son ___: cobras tu sueldo mientras las disfrutas.", "opciones": ["gratuitas", "retribuidas", "opcionales"], "correcta": 1, "explicacion": "Retribuidas significa pagadas."},
+        {"tipo": "texto", "md": "## Cuántos días generas\nSi trabajas parte del año, generas vacaciones en proporción. 30 días al año son **2,5 días por mes trabajado**. Con 8 meses trabajados: 20 días. Si no las disfrutas antes de acabar el contrato, se pagan en el finiquito."},
+        {"tipo": "numero", "pregunta": "Has trabajado 6 meses. A 2,5 días por mes, ¿cuántos días de vacaciones has generado?", "respuesta": 15, "tolerancia": 0, "unidad": "días", "explicacion": "2,5 × 6 = 15 días."},
+        {"tipo": "numero", "pregunta": "Te quedan 5 días sin disfrutar y tu salario diario es de 40 €. ¿Cuánto cobras por ellos en el finiquito?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "5 × 40 = 200 €."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Vacaciones", "Al menos 30 días naturales al año"], ["2,5 días", "Lo que generas por mes trabajado"], ["Finiquito", "Incluye las vacaciones no disfrutadas"], ["Convenio", "Puede mejorar el mínimo legal"]], "explicacion": "El mínimo lo marca el Estatuto; el convenio puede mejorarlo."},
+        {"tipo": "quiz", "pregunta": "Has trabajado 4 meses. ¿Cuántos días de vacaciones has generado, a 30 días al año?", "opciones": ["12", "10", "8", "15"], "correcta": 1, "explicacion": "2,5 × 4 = 10 días."},
+        {"tipo": "texto", "md": "## Festivos y permisos\nLos **festivos** los fija el calendario laboral oficial de cada año. Si trabajas en festivo, el convenio suele prever un plus o un descanso. Los **permisos retribuidos** (por ejemplo, matrimonio o fallecimiento de un familiar) los regulan el Estatuto (art. 37) y tu convenio. Mira los días exactos en el convenio: pueden mejorar la ley."},
+        {"tipo": "vf", "afirmacion": "Un permiso retribuido se cobra como si estuvieras trabajando.", "correcta": true, "explicacion": "Retribuido significa que no pierdes sueldo por esos días."},
+        {"tipo": "quiz", "pregunta": "¿Dónde ves los días exactos de tus permisos retribuidos?", "opciones": ["En el Estatuto y en tu convenio", "En una aplicación de tu móvil", "En tu horario de entrada", "No existen"], "correcta": 0, "explicacion": "El Estatuto da el mínimo; el convenio puede ampliarlo."},
+        {"tipo": "ordenar", "enunciado": "Ordena el ciclo de tus vacaciones.", "pasos": ["Calculas tus días generados", "Pactas las fechas con la empresa", "Disfrutas las vacaciones", "Compruebas la nómina de ese mes"], "explicacion": "Cálculo, acuerdo, disfrute y comprobación."},
+        {"tipo": "texto", "md": "## Tu presupuesto en vacaciones\nEn vacaciones cobras igual, pero gastas distinto: viaje, ocio. Si cobras 14 pagas, la extra de verano puede cubrirlo. Apunta el gasto en tu presupuesto (módulo 2) como una categoría, no como una sorpresa."},
+        {"tipo": "numero", "pregunta": "Quieres juntar 600 € para un viaje y ahorras 50 € al mes. ¿Cuántos meses necesitas?", "respuesta": 12, "tolerancia": 0, "unidad": "meses", "explicacion": "600 ÷ 50 = 12 meses."},
+        {"tipo": "quiz", "pregunta": "Cobras 14 pagas y quieres pagar un viaje en verano. ¿Qué es lo más prudente?", "opciones": ["Gastar sin apuntarlo", "Pedir dinero a cuenta de una paga que aún no existe", "Planificarlo en el presupuesto y usar, si quieres, la extra de verano", "Ignorar el gasto"], "correcta": 2, "explicacion": "Planificar evita descuadres. La extra ayuda, pero cuéntala dentro del presupuesto."},
+        {"tipo": "huecos", "frase": "Repaso de la lección 12: el máximo de horas extra al año es ___.", "opciones": ["80", "120", "40"], "correcta": 0, "explicacion": "El art. 35 fija un máximo de 80 horas extra al año."}
       ]
     },
     {
       "id": "m06-l14",
-      "titulo": "Práctica: la calculadora de nómina neta",
-      "minutos": 20,
-      "tipo": "practica",
-      "xp": 40,
+      "titulo": "El SMI (con fecha y fuente)",
+      "minutos": 9,
+      "tipo": "leccion",
+      "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Estima tu neto en segundos\nUsa la calculadora con el ejemplo del módulo:\n\n→ Sueldo bruto anual: **21.600 €**.\n→ Prueba con **12 pagas** y luego con **14 pagas**.\n\nObserva: el **neto anual** es casi el mismo; cambia el reparto mensual.\n\n### Compara con la nómina de ejemplo\nLa calculadora da un resultado **aproximado**: usa tramos medios y cotización estándar. Por eso puede diferir de la nómina de la lección anterior (1.503,00 € netos al mes).\n\n### Por qué tu nómina real puede variar\n→ Tu comunidad autónoma y tu situación familiar.\n→ Tu tipo de contrato (indefinido o temporal).\n→ Complementos y retribuciones no salariales.\n\nÚsala para orientarte, no como cifra exacta. **Es una herramienta educativa, no asesoramiento fiscal.**"
-        },
-        {
-          "tipo": "calculadora",
-          "id": "nomina-neta"
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Estima tu neto con la calculadora y compáralo con la nómina de ejemplo.",
-          "accion": "Anota el neto mensual con 12 y con 14 pagas para un bruto de 21.600 €, y la diferencia con 1.503 €. Escribe dos motivos por los que la estimación no coincide exactamente con una nómina real."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué el resultado de la calculadora puede no coincidir con tu nómina real?",
-          "opciones": [
-            "Porque las nóminas siempre se calculan mal",
-            "Porque es una estimación con tramos medios y no conoce tu situación concreta",
-            "Porque la calculadora está rota",
-            "Porque no usa números"
-          ],
-          "correcta": 1,
-          "explicacion": "La calculadora aproxima con datos generales. Tu nómina real depende de tu contrato, de tu residencia fiscal y de tu situación personal."
-        }
+        {"tipo": "texto", "md": "## Qué es el SMI\nEl **salario mínimo interprofesional** es el sueldo bruto mínimo por jornada completa que el Gobierno fija cada año por real decreto.\n\n**SMI 2026** (Real Decreto 126/2026, de 18 de febrero, BOE 19/02/2026; consulta 9-12-2026): **40,70 €/día**, **1.221 €/mes en 14 pagas**, **17.094 €/año**."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es el SMI 2026 al mes en 14 pagas?", "opciones": ["1.134 €", "1.221 €", "1.184 €", "1.424 €"], "correcta": 1, "explicacion": "1.221 € al mes en 14 pagas, según el Real Decreto 126/2026."},
+        {"tipo": "vf", "afirmacion": "El SMI es el sueldo neto que llega a tu cuenta.", "correcta": false, "explicacion": "Es una cifra bruta: antes de Seguridad Social e IRPF."},
+        {"tipo": "huecos", "frase": "El SMI 2026 es de 1.221 € al mes en ___ pagas.", "opciones": ["14", "12", "10"], "correcta": 0, "explicacion": "Son 14 pagas; en 12 prorrateadas sería más al mes."},
+        {"tipo": "texto", "md": "## El SMI en 12 pagas y por día\nLos mismos 17.094 € al año:\n\n→ En 14 pagas: 1.221 €.\n→ En 12 pagas prorrateadas: 17.094 ÷ 12 = **1.424,50 €**.\n→ Por día: 40,70 €.\n\nA tiempo parcial, el SMI es proporcional a la jornada."},
+        {"tipo": "numero", "pregunta": "SMI anual de 17.094 € repartido en 12 pagas. ¿Cuánto es al mes?", "respuesta": 1424.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "17.094 ÷ 12 = 1.424,50 €."},
+        {"tipo": "numero", "pregunta": "Trabajas el 75 % de la jornada. ¿Cuál es el SMI proporcional al mes en 14 pagas (1.221 €)?", "respuesta": 915.75, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.221 × 0,75 = 915,75 €."},
+        {"tipo": "parejas", "enunciado": "Une cada cifra del SMI 2026 con su significado.", "pares": [["40,70 €", "SMI por día"], ["1.221 €", "SMI mensual en 14 pagas"], ["17.094 €", "SMI anual"], ["RD 126/2026", "Norma que lo fija"]], "explicacion": "Las tres cifras son la misma cantidad en distintas unidades."},
+        {"tipo": "quiz", "pregunta": "El SMI 2026 en 12 pagas prorrateadas es...", "opciones": ["1.221 €", "1.686 €", "1.424,50 €", "1.100 €"], "correcta": 2, "explicacion": "17.094 ÷ 12 = 1.424,50 €."},
+        {"tipo": "texto", "md": "## SMI 2027 (ya aprobado)\nReal Decreto 1013/2026, de 18 de noviembre (BOE 19/11/2026; consulta 9-12-2026): **42,87 €/día**, **1.286 €/mes en 14 pagas**, **18.004 €/año**, desde el 1-1-2027. Para tu nómina de hoy vale el de 2026."},
+        {"tipo": "numero", "pregunta": "El SMI pasa de 1.221 € a 1.286 € al mes en 14 pagas. ¿Cuántos euros sube?", "respuesta": 65, "tolerancia": 0, "unidad": "€", "explicacion": "1.286 − 1.221 = 65 € al mes."},
+        {"tipo": "vf", "afirmacion": "El SMI de 2027 ya está aprobado por real decreto.", "correcta": true, "explicacion": "Real Decreto 1013/2026, publicado en el BOE el 19/11/2026."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas tu sueldo con el SMI.", "pasos": ["Miras el año de tu nómina", "Buscas el SMI de ese año", "Lo conviertes a 12 o 14 pagas", "Lo comparas con tu bruto"], "explicacion": "Mismo año, mismas pagas y misma jornada."},
+        {"tipo": "texto", "md": "## Comparar una oferta con el SMI\nSi una oferta de jornada completa queda por debajo del SMI, algo falla. Si la jornada es parcial, compara en proporción. Y recuerda que el SMI es bruto: tu neto será menor."},
+        {"tipo": "numero", "pregunta": "Oferta de 1.100 € brutos al mes en 14 pagas, jornada completa. ¿Cuántos euros le faltan para llegar al SMI 2026?", "respuesta": 121, "tolerancia": 0, "unidad": "€", "explicacion": "1.221 − 1.100 = 121 € al mes."},
+        {"tipo": "quiz", "pregunta": "Una oferta de jornada completa paga 1.100 € brutos al mes en 14 pagas. ¿Qué indica?", "opciones": ["Está por encima del SMI 2026", "Que es un contrato formativo, sin más", "Nada relevante", "Está por debajo del SMI 2026: algo falla"], "correcta": 3, "explicacion": "El SMI 2026 es de 1.221 € al mes en 14 pagas para jornada completa."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 13: ¿cuántos días de vacaciones se generan por mes trabajado?", "opciones": ["2,5", "3", "1", "5"], "correcta": 0, "explicacion": "30 ÷ 12 = 2,5 días por mes."}
       ]
     },
     {
       "id": "m06-l15",
-      "titulo": "Lo que cuestas a tu empresa",
-      "minutos": 15,
+      "titulo": "Baja por enfermedad e incapacidad temporal",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu sueldo bruto no es el coste total\nAdemás de tu bruto, la empresa paga su parte de la Seguridad Social. En 2026, según la Orden PJC/297/2026 (BOE, 31/03/2026), a cargo de la empresa:\n\n→ Contingencias comunes: **23,60 %**.\n→ Desempleo (contrato indefinido): **5,50 %** (6,70 % en temporal).\n→ Formación profesional: **0,60 %**.\n→ MEI: **0,75 %**.\n→ Suma de estos cuatro: **30,45 %** (indefinido).\n→ Accidentes de trabajo y FOGASA no se incluyen aquí: su tipo depende de la actividad de la empresa y lo paga solo la empresa.\n\n**Ejemplo con 1.800 € brutos:** 1.800 × 30,45 % = **548,10 €**. El coste para la empresa ronda los **2.348 € al mes**, y a ti te llegan **1.503 €**.\n\n### Para qué te sirve saberlo\n→ Entiendes por qué subir el sueldo neto cuesta más a la empresa.\n→ Ves que cotizar no es perder dinero: es lo que financia tus prestaciones y tu futura pensión.\n\nFuente: BOE, Orden PJC/297/2026, de 30 de marzo."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con un bruto de 1.800 €, ¿cuánto añade la empresa por contingencias comunes, desempleo, formación profesional y MEI (30,45 % en indefinido)?",
-          "opciones": [
-            "117,00 €",
-            "297,00 €",
-            "548,10 €",
-            "1.800,00 €"
-          ],
-          "correcta": 2,
-          "explicacion": "1.800 × 0,3045 = 548,10 €. Es un coste que no ves en tu nómina y que se suma al bruto."
-        }
+        {"tipo": "texto", "md": "## La baja médica\nLa **incapacidad temporal (IT)** es la situación en la que, por enfermedad o accidente, tu médico te da la baja porque no puedes trabajar. Sigues de alta en la Seguridad Social y cobras una **prestación** en lugar del sueldo.\n\nNo tienes obligación de contarle tu diagnóstico a la empresa."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la incapacidad temporal?", "opciones": ["La situación en la que, por enfermedad o accidente, no puedes trabajar y cobras una prestación", "Un permiso por matrimonio", "Unas vacaciones pagadas", "Un tipo de despido"], "correcta": 0, "explicacion": "Es la baja médica: dejas de trabajar temporalmente y cobras una prestación."},
+        {"tipo": "vf", "afirmacion": "Estar de baja médica significa que dejas de estar de alta en la Seguridad Social.", "correcta": false, "explicacion": "Sigues de alta. La prestación la cobras precisamente porque cotizas."},
+        {"tipo": "huecos", "frase": "En una baja cobras una ___ en lugar del sueldo completo.", "opciones": ["multa", "comisión", "prestación"], "correcta": 2, "explicacion": "La prestación depende de tu base y de los días de baja."},
+        {"tipo": "texto", "md": "## Cuánto cobras en una baja por enfermedad común\nSegún el portal de la Seguridad Social (seg-social.es, consulta 9-12-2026):\n\n→ Días 1 a 3: sin prestación pública, salvo mejora del convenio.\n→ Días 4 a 20: **60 %** de la base reguladora.\n→ Desde el día 21: **75 %**.\n→ Días 4 a 15 los paga la empresa; desde el 16, la Seguridad Social o la mutua.\n\nLa **base reguladora** es, simplificando, tu base de cotización del mes anterior entre los días de ese mes."},
+        {"tipo": "numero", "pregunta": "Base de cotización de 1.800 € en un mes de 30 días. ¿Cuánto es la base reguladora diaria?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 ÷ 30 = 60 € al día."},
+        {"tipo": "numero", "pregunta": "Base reguladora diaria de 60 €. ¿Cuánto cobras por día de baja en el tramo del 60 %?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "60 × 0,60 = 36 €."},
+        {"tipo": "numero", "pregunta": "Una baja de 10 días por enfermedad común. Los días 4 a 10 cobras 36 € al día. ¿Cuánto es en total (ejemplo simplificado)?", "respuesta": 252, "tolerancia": 0, "unidad": "€", "explicacion": "7 días × 36 = 252 €. Los días 1 a 3 no tienen prestación pública."},
+        {"tipo": "parejas", "enunciado": "Une cada tramo con su regla.", "pares": [["Días 1 a 3", "Sin prestación pública (salvo convenio)"], ["Días 4 a 20", "60 % de la base reguladora"], ["Desde el día 21", "75 % de la base reguladora"], ["Base reguladora", "Base de cotización del mes anterior entre sus días"]], "explicacion": "El porcentaje sube con los días de baja."},
+        {"tipo": "quiz", "pregunta": "Con una baja por enfermedad común, ¿qué porcentaje de la base reguladora se cobra del día 4 al 20?", "opciones": ["50 %", "60 %", "75 %", "100 %"], "correcta": 1, "explicacion": "60 % del día 4 al 20; 75 % desde el 21."},
+        {"tipo": "texto", "md": "## Qué hacer en una baja\n→ Vas al médico, que tramita el parte de baja.\n→ Sigues las revisiones médicas.\n→ Cuando te den el alta, vuelves a trabajar.\n\nTu convenio puede mejorar la prestación, por ejemplo con un complemento hasta el 100 %. En la nómina se verá como una línea aparte."},
+        {"tipo": "ordenar", "enunciado": "Ordena el proceso de una baja.", "pasos": ["Vas al médico", "Se tramita el parte de baja", "Cobras la prestación", "Recibes el alta y vuelves a trabajar"], "explicacion": "Del médico al alta."},
+        {"tipo": "vf", "afirmacion": "Tu convenio puede mejorar lo que cobras en una baja.", "correcta": true, "explicacion": "Algunos convenios añaden un complemento sobre la prestación legal."},
+        {"tipo": "quiz", "pregunta": "¿Estás obligado a contarle a tu empresa tu diagnóstico?", "opciones": ["Sí, siempre", "Solo si es grave", "Solo por escrito", "No tienes obligación de contarle el diagnóstico"], "correcta": 3, "explicacion": "La baja se tramita por el sistema sanitario y no hace falta detallar qué tienes."},
+        {"tipo": "texto", "md": "## Y tu presupuesto\nUna baja larga reduce tus ingresos: un 40 % menos con el 60 % y un 25 % menos con el 75 %. Para eso sirve el fondo de emergencia (módulo 4): cubre la diferencia sin endeudarte."},
+        {"tipo": "numero", "pregunta": "Cobras 1.800 € al mes y en la baja cobras el 75 % (aproximado). ¿Cuánto cobras al mes?", "respuesta": 1350, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,75 = 1.350 € brutos aproximados. Es 450 € menos."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 14: ¿cuál es el SMI 2026 al mes en 14 pagas?", "opciones": ["1.100 €", "1.286 €", "1.221 €", "1.424,50 €"], "correcta": 2, "explicacion": "1.221 € en 14 pagas. Los 1.286 € son el SMI de 2027."}
       ]
     },
     {
       "id": "m06-l16",
-      "titulo": "Finiquito y vacaciones: lo básico",
-      "minutos": 15,
+      "titulo": "Despido y finiquito: qué te deben",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Cuando un contrato termina\nAl acabar un contrato, la empresa te entrega un **finiquito**: la liquidación de lo que te debe hasta ese día.\n\n### Qué suele incluir\n→ Salario de los días trabajados y no cobrados.\n→ **Vacaciones devengadas y no disfrutadas**.\n→ La parte proporcional de las pagas extra, si no estaban prorrateadas.\n\n### Indemnización: es otra cosa\nLa indemnización depende de **cómo y por qué** termina el contrato (despido, fin de contrato temporal, etc.). No siempre existe ni es igual para todos.\n\n### Vacaciones\nEl Estatuto de los Trabajadores fija un mínimo de **30 días naturales al año** (art. 38). Si trabajas 6 meses, has generado unos **15 días**.\n\n### Antes de firmar\n→ Revisa cada concepto y cada cifra.\n→ Si no estás de acuerdo, puedes firmar **«no conforme»** y consultar a un sindicato o asesor laboral."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Has trabajado 6 meses y no has cogido vacaciones. Con un mínimo legal de 30 días naturales al año, ¿cuántos días has generado?",
-          "opciones": [
-            "15 días",
-            "10 días",
-            "5 días",
-            "30 días"
-          ],
-          "correcta": 0,
-          "explicacion": "30 días al año son 2,5 días por mes. En 6 meses, 15 días. Esos días no disfrutados se liquidan en el finiquito."
-        }
+        {"tipo": "texto", "md": "## Finiquito: lo que te deben al acabar\nEl **finiquito** es la liquidación de lo pendiente al terminar tu contrato. Incluye el salario de los días trabajados sin cobrar, las vacaciones no disfrutadas y la parte proporcional de las pagas extra (si no estaban prorrateadas).\n\nNo es una indemnización. Esta es otra cosa y solo aparece en ciertos casos."},
+        {"tipo": "quiz", "pregunta": "¿Qué es el finiquito?", "opciones": ["Una multa", "Un tipo de contrato", "La liquidación de lo que te deben al terminar el contrato", "Un permiso retribuido"], "correcta": 2, "explicacion": "Es la suma de lo pendiente: días trabajados, vacaciones y pagas proporcionales."},
+        {"tipo": "vf", "afirmacion": "El finiquito y la indemnización son lo mismo.", "correcta": false, "explicacion": "El finiquito liquida lo pendiente. La indemnización compensa por la forma de terminar el contrato."},
+        {"tipo": "huecos", "frase": "El finiquito incluye las vacaciones no ___.", "opciones": ["pagadas", "disfrutadas", "pactadas"], "correcta": 1, "explicacion": "Las vacaciones que no has disfrutado se pagan."},
+        {"tipo": "texto", "md": "## Cuánta indemnización (Estatuto, BOE, consulta 9-12-2026)\n→ **Fin de contrato temporal** (art. 49.1.c): 12 días de salario por año de servicio.\n→ **Despido objetivo** (art. 53.1): 20 días por año, máximo 12 mensualidades, y **15 días de preaviso**.\n→ **Despido improcedente** (art. 56.1): 33 días por año, máximo 24 mensualidades (o readmisión, si la empresa opta).\n\nEn un despido disciplinario procedente no hay indemnización."},
+        {"tipo": "numero", "pregunta": "Salario diario de 60 €, 2 años de servicio y despido objetivo (20 días por año). ¿Cuánto es la indemnización?", "respuesta": 2400, "tolerancia": 0, "unidad": "€", "explicacion": "20 × 2 = 40 días; 40 × 60 = 2.400 €."},
+        {"tipo": "numero", "pregunta": "Mismo caso, pero despido improcedente (33 días por año). ¿Cuánto es la indemnización?", "respuesta": 3960, "tolerancia": 0, "unidad": "€", "explicacion": "33 × 2 = 66 días; 66 × 60 = 3.960 €."},
+        {"tipo": "parejas", "enunciado": "Une cada cifra con su caso.", "pares": [["12 días por año", "Fin de contrato temporal"], ["20 días por año", "Despido objetivo"], ["33 días por año", "Despido improcedente"], ["15 días", "Preaviso en despido objetivo"]], "explicacion": "Son las cifras del Estatuto para cada situación."},
+        {"tipo": "quiz", "pregunta": "¿Cuántos días de salario por año prevé el Estatuto en un despido improcedente?", "opciones": ["12", "20", "45", "33"], "correcta": 3, "explicacion": "El art. 56.1 fija 33 días por año, con un máximo de 24 mensualidades."},
+        {"tipo": "texto", "md": "## Antes de firmar\n→ Pide el finiquito y revisa cada línea: días, vacaciones, pagas.\n→ Si no estás de acuerdo, puedes firmar «no conforme».\n→ Guarda una copia.\n→ Reclamar cantidades pendientes prescribe al año de terminar el contrato (art. 59.1). Para impugnar un despido tienes 20 días hábiles desde que se produce (caducidad, art. 59.4)."},
+        {"tipo": "vf", "afirmacion": "Puedes reclamar cantidades pendientes hasta un año después de terminar el contrato.", "correcta": true, "explicacion": "El art. 59.1 fija un año desde la terminación del contrato."},
+        {"tipo": "quiz", "pregunta": "Te dan un finiquito que no cuadra. ¿Qué es lo más prudente?", "opciones": ["Firmarlo sin leer", "Revisarlo, pedir aclaración por escrito y no firmar «conforme» si no lo estás", "Romperlo", "Esperar tres años sin hacer nada"], "correcta": 1, "explicacion": "Revisa, pregunta por escrito y firma según lo que opines."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo revisas un finiquito.", "pasos": ["Recibes el finiquito", "Revisas cada línea", "Pides aclaración por escrito si hay dudas", "Firmas conforme o no conforme y guardas copia"], "explicacion": "Recibir, revisar, preguntar y firmar con criterio."},
+        {"tipo": "texto", "md": "## Un ejemplo ficticio\nNora (ficticia) termina un contrato temporal de 2 meses. Cobra 1.500 € al mes, es decir, 50 € por día natural. Vacaciones generadas: 30 × 2 ÷ 12 = 5 días, que valen 250 €. Indemnización de fin de contrato: 12 días × (2 ÷ 12) = 2 días, es decir, 100 €."},
+        {"tipo": "numero", "pregunta": "Nora genera 5 días de vacaciones no disfrutadas, a 50 € por día. ¿Cuánto es?", "respuesta": 250, "tolerancia": 0, "unidad": "€", "explicacion": "5 × 50 = 250 €."},
+        {"tipo": "numero", "pregunta": "La indemnización de Nora son 2 días a 50 € por día. ¿Cuánto es?", "respuesta": 100, "tolerancia": 0, "unidad": "€", "explicacion": "2 × 50 = 100 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 15: ¿qué porcentaje de la base reguladora se cobra desde el día 21 de una baja por enfermedad común?", "opciones": ["75 %", "60 %", "50 %", "100 %"], "correcta": 0, "explicacion": "75 % desde el día 21."}
       ]
     },
     {
       "id": "m06-l17",
-      "titulo": "El SMI: el suelo del sueldo",
-      "minutos": 15,
+      "titulo": "Paro: cuándo y cuánto",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo mínimo que te pueden pagar\nEl **salario mínimo interprofesional (SMI)** es la retribución mínima por una jornada completa.\n\nSegún el **Real Decreto 126/2026, de 18 de febrero** (BOE, de 19/02/2026), el SMI de 2026 es:\n\n→ **40,70 €** al día.\n→ **1.221 €** al mes en **14 pagas**.\n→ **17.094 €** al año (1.221 × 14).\n\nSi cobras en 12 pagas, el mínimo equivale a 17.094 ÷ 12 = **1.424,50 € al mes**. Son cifras **brutas**: el neto es menor.\n\n### Jornada parcial\nA media jornada, el mínimo es proporcional: **610,50 €** al mes en 14 pagas.\n\n### Qué recordar\n→ El SMI se actualiza cada año por real decreto. Para 2027, el Real Decreto 1013/2026, de 18 de noviembre (BOE 19/11/2026), fija 42,87 €/día, 1.286 €/mes en 14 pagas y 18.004 € al año.\n→ Si cobras menos que el SMI proporcional a tu jornada, algo no va bien: pregunta y, si hace falta, acude a un sindicato o a la Inspección de Trabajo.\n\nFuente: BOE, Real Decreto 126/2026, de 18 de febrero."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con un SMI de 2026 de 1.221 € al mes en 14 pagas, ¿cuál es el mínimo mensual bruto a media jornada?",
-          "opciones": [
-            "610,50 €",
-            "1.424,50 €",
-            "1.221,00 €",
-            "407,00 €"
-          ],
-          "correcta": 0,
-          "explicacion": "La mitad de 1.221 € es 610,50 €. Los 1.424,50 € serían el SMI a jornada completa en 12 pagas."
-        }
+        {"tipo": "texto", "md": "## Qué es el paro\nLa **prestación por desempleo** (paro) es el dinero que cobras del SEPE si pierdes tu trabajo sin quererlo y has cotizado lo suficiente. Se financia con la cotización por desempleo que ves en tu nómina (1,55 % o 1,60 % tú, y la de la empresa)."},
+        {"tipo": "quiz", "pregunta": "¿De dónde sale el derecho a cobrar paro?", "opciones": ["De tener estudios", "De haber cotizado por desempleo", "De ser mayor de edad", "De pedirlo en cualquier oficina"], "correcta": 1, "explicacion": "El paro contributivo se gana cotizando por desempleo mientras trabajas."},
+        {"tipo": "vf", "afirmacion": "El paro lo cobra cualquiera que deje de trabajar, sin requisitos.", "correcta": false, "explicacion": "Hay que haber perdido el empleo sin quererlo y haber cotizado lo suficiente."},
+        {"tipo": "huecos", "frase": "La prestación por desempleo la gestiona el ___.", "opciones": ["SMI", "IPC", "SEPE"], "correcta": 2, "explicacion": "El SEPE es el Servicio Público de Empleo Estatal."},
+        {"tipo": "texto", "md": "## Cuánto tiempo cotizado y cuánto cobras (SEPE, consulta 9-12-2026)\n→ Hacen falta **al menos 360 días cotizados** por desempleo en los 6 años anteriores.\n→ Cuantía: **70 %** de la base reguladora los primeros 180 días y **60 %** desde el día 181.\n→ La base reguladora sale de las cotizaciones de los últimos 180 días trabajados.\n→ La duración depende de lo cotizado: de 360 a 539 días cotizados, 120 días de prestación; de 540 a 719, 180 días. La escala completa está en sepe.es.\n→ Hay un máximo y un mínimo mensuales ligados al IPREM: en 2026, sin hijos, máximo 1.225 € y mínimo 560 € al mes (IPREM 600 €; sepe.es)."},
+        {"tipo": "numero", "pregunta": "Base reguladora de 1.800 €. ¿Cuánto cobras al mes con el 70 % (sin aplicar topes)?", "respuesta": 1260, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,70 = 1.260 €."},
+        {"tipo": "numero", "pregunta": "Misma base de 1.800 €. ¿Cuánto cobras al mes desde el día 181 con el 60 % (sin topes)?", "respuesta": 1080, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 × 0,60 = 1.080 €."},
+        {"tipo": "parejas", "enunciado": "Une cada cifra con su significado.", "pares": [["360 días", "Mínimo cotizado en los 6 años anteriores"], ["70 %", "Primeros 180 días de paro"], ["60 %", "Desde el día 181"], ["Base reguladora", "Cotizaciones de los últimos 180 días trabajados"]], "explicacion": "Son las cuatro cifras para entender cuánto y cuándo."},
+        {"tipo": "quiz", "pregunta": "¿Qué porcentaje de la base reguladora cobras en los primeros 180 días de paro contributivo?", "opciones": ["70 %", "60 %", "50 %", "100 %"], "correcta": 0, "explicacion": "70 % los primeros 180 días y 60 % desde el 181, según el SEPE."},
+        {"tipo": "texto", "md": "## Cuándo sí y cuándo no\nLa prestación es para quien **pierde el empleo sin querer**: despido, fin de contrato temporal, etc. Si dejas el trabajo por voluntad propia, en general no cobras paro, salvo causas justificadas.\n\nEl plazo importa: hay que solicitarla pronto tras quedarte sin empleo, dentro del plazo que fija el SEPE, que puedes consultar en sepe.es. Se solicita con cita previa o en la sede electrónica del SEPE."},
+        {"tipo": "vf", "afirmacion": "Si dejas el trabajo por voluntad propia, en general cobras paro igual.", "correcta": false, "explicacion": "En general no, salvo causas justificadas. El paro es para el desempleo involuntario."},
+        {"tipo": "quiz", "pregunta": "Se te acaba un contrato temporal. ¿Qué tienes que hacer para cobrar paro, si cumples los requisitos?", "opciones": ["Esperar sin hacer nada", "Pedirlo a la empresa", "Esperar al año siguiente", "Solicitarlo al SEPE en el plazo establecido"], "correcta": 3, "explicacion": "Se solicita al SEPE y dentro de plazo."},
+        {"tipo": "ordenar", "enunciado": "Ordena el camino hacia el paro.", "pasos": ["Pierdes el empleo sin querer", "Compruebas tus días cotizados", "Solicitas la prestación en plazo", "Empiezas a cobrar si cumples los requisitos"], "explicacion": "Primero la situación, luego los requisitos y la solicitud."},
+        {"tipo": "texto", "md": "## Paro y presupuesto\nCon 1.800 € de base, el 70 % daría 1.260 €, pero el tope de 2026 sin hijos es 1.225 € al mes: 1.225 € los primeros 180 días y 1.080 € después (60 %). Es menos que tu sueldo: el fondo de emergencia (módulo 4) sigue siendo tu primera defensa. Y cada mes cotizado, **cuando empieces a trabajar**, cuenta para tus derechos."},
+        {"tipo": "numero", "pregunta": "Sueldo de 1.800 € y paro de 1.225 €. ¿Cuántos euros menos cobras al mes?", "respuesta": 575, "tolerancia": 0, "unidad": "€", "explicacion": "1.800 − 1.225 = 575 €."},
+        {"tipo": "quiz", "pregunta": "Aunque cobres paro, ¿para qué sirve tener fondo de emergencia?", "opciones": ["Para no cotizar", "Para que el paro sea mayor", "Para cubrir la diferencia entre tu sueldo y la prestación", "Para eliminar la retención"], "correcta": 2, "explicacion": "El paro es menor que el sueldo. El fondo cubre esa diferencia sin endeudarte."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 16: la indemnización por fin de un contrato temporal es de 12 días por año de servicio.", "correcta": true, "explicacion": "Lo dice el art. 49.1.c del Estatuto, con excepciones."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 16: salario diario de 50 €, 1 año de servicio y despido improcedente (33 días por año). ¿Cuánto es?", "respuesta": 1650, "tolerancia": 0, "unidad": "€", "explicacion": "33 × 50 = 1.650 €."}
       ]
     },
     {
       "id": "m06-l18",
-      "titulo": "Comparar ofertas: bruto anual, no mensual",
-      "minutos": 15,
+      "titulo": "Asalariado o autónomo: diferencias de base",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos ofertas, una comparación justa\nPara comparar de verdad, pasa todo a **bruto anual** y mira el resto de condiciones.\n\n**Ejemplo:**\n→ Oferta A: **1.500 € brutos** en **14 pagas** = **21.000 €** al año.\n→ Oferta B: **1.700 € brutos** en **12 pagas** = **20.400 €** al año.\n\nLa B parece mejor por la cifra mensual, pero la A paga **600 € más al año**.\n\n### Qué más mirar\n→ **Tipo de contrato**: indefinido o temporal, y su duración.\n→ **Jornada y horarios**: ¿cuántas horas reales?\n→ **Variable**: ¿es fijo o depende de objetivos?\n→ **Convenio**: tablas salariales y vacaciones.\n→ **Transporte, formación y beneficios** que ahorran gasto.\n\n### Pregunta que siempre funciona\n*¿Bruto anual, cuántas pagas y qué convenio?* Con eso ya puedes comparar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Oferta A: 1.500 € brutos en 14 pagas. Oferta B: 1.700 € brutos en 12 pagas. ¿Cuál paga más al año?",
-          "opciones": [
-            "Pagan lo mismo",
-            "La A, 21.000 € frente a 20.400 €",
-            "No se puede saber",
-            "La B, por 1.700 € al mes"
-          ],
-          "correcta": 1,
-          "explicacion": "A: 1.500 × 14 = 21.000 €. B: 1.700 × 12 = 20.400 €. Comparar siempre en bruto anual evita confundirse con las pagas."
-        }
+        {"tipo": "texto", "md": "## Dos formas de ganar dinero con tu trabajo\n→ **Asalariado**: trabajas para una empresa con contrato. Recibes nómina y la empresa retiene tu IRPF y cotiza por ti.\n→ **Autónomo**: trabajas por tu cuenta. Facturas a tus clientes y tú gestionas tus impuestos y tu cuota a la Seguridad Social.\n\nEl autónomo no recibe nómina: recibe **ingresos**, y de ellos salen cuota, impuestos y gastos."},
+        {"tipo": "quiz", "pregunta": "¿Quién ingresa la cuota a la Seguridad Social de un autónomo?", "opciones": ["El cliente", "Hacienda por su cuenta", "Nadie", "El propio autónomo"], "correcta": 3, "explicacion": "El autónomo paga su cuota; no hay empresa que lo haga por él."},
+        {"tipo": "vf", "afirmacion": "Un autónomo recibe una nómina de sus clientes.", "correcta": false, "explicacion": "Emite facturas. La nómina es de los asalariados."},
+        {"tipo": "huecos", "frase": "El asalariado recibe nómina; el autónomo emite ___.", "opciones": ["nóminas", "facturas", "convenios"], "correcta": 1, "explicacion": "La factura es el documento con el que cobra."},
+        {"tipo": "texto", "md": "## Mismo importe, distinto bolsillo\nSi un cliente te paga 2.000 € al mes como autónomo, no son 2.000 € netos. Ejemplo ficticio:\n\n→ Ingresos: 2.000 €.\n→ Gastos del negocio: 200 €.\n→ Cuota de autónomos: 300 € (inventada).\n→ Antes de IRPF te quedan **1.500 €**.\n\nLos 2.000 € de un autónomo no son comparables con 2.000 € de nómina."},
+        {"tipo": "numero", "pregunta": "Ingresos 2.000 €, gastos 200 € y cuota 300 €. ¿Cuánto queda antes de IRPF?", "respuesta": 1500, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 − 200 − 300 = 1.500 €."},
+        {"tipo": "numero", "pregunta": "Ingresos 2.400 €, gastos 300 € y cuota 350 € (ficticios). ¿Cuánto queda antes de IRPF?", "respuesta": 1750, "tolerancia": 0, "unidad": "€", "explicacion": "2.400 − 300 − 350 = 1.750 €."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Asalariado", "Recibe nómina; la empresa retiene y cotiza"], ["Autónomo", "Factura y gestiona su cuota e impuestos"], ["Factura", "Documento con el que cobra el autónomo"], ["Nómina", "Recibo de sueldo del asalariado"]], "explicacion": "Cada figura tiene su propio documento y su propia gestión."},
+        {"tipo": "quiz", "pregunta": "Un autónomo factura 2.000 € al mes. ¿Qué tiene que restar para saber cuánto se queda?", "opciones": ["Nada, son netos", "Solo el IRPF", "Gastos, cuota de autónomos e impuestos", "La nómina"], "correcta": 2, "explicacion": "Gastos del negocio, cuota e impuestos. Por eso 2.000 € de factura no son 2.000 € netos."},
+        {"tipo": "texto", "md": "## Ventajas y riesgos, sin juzgar\n→ **Asalariado**: ingreso regular y gestión más simple; menos libertad.\n→ **Autónomo**: más libertad y potencial de ingresos; ingresos variables, gestión propia y menos colchón.\n\nUn **falso autónomo** es quien trabaja para un solo cliente con horario y órdenes como si fuera empleado. Puede ser irregular."},
+        {"tipo": "vf", "afirmacion": "Un autónomo cobra siempre lo mismo cada mes.", "correcta": false, "explicacion": "Sus ingresos suelen ser variables."},
+        {"tipo": "quiz", "pregunta": "¿Qué señala una posible situación de falso autónomo?", "opciones": ["Trabajar con horario y órdenes para un solo cliente como si fueras empleado", "Tener varios clientes", "Emitir facturas", "Elegir tu horario"], "correcta": 0, "explicacion": "Es una relación laboral encubierta."},
+        {"tipo": "ordenar", "enunciado": "Ordena el recorrido del dinero de un autónomo.", "pasos": ["Cobras de un cliente", "Emites la factura", "Pagas tu cuota y tus impuestos", "Lo que queda es tu ingreso real"], "explicacion": "Primero cobras, luego pagas y al final ves lo que queda."},
+        {"tipo": "texto", "md": "## Si tienes menos de 18\nSiendo menor, darte de alta como autónomo exige condiciones especiales. Aquí es teoría: **cuando cumplas 18** podrás valorarlo con los requisitos de un adulto. Antes, que tu presupuesto del módulo 2 te dé margen."},
+        {"tipo": "numero", "pregunta": "Un autónomo ingresa 1.200, 1.800 y 900 € en tres meses. ¿Cuál es la media mensual?", "respuesta": 1300, "tolerancia": 0, "unidad": "€", "explicacion": "(1.200 + 1.800 + 900) ÷ 3 = 1.300 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 17: ¿cuántos días cotizados hacen falta como mínimo para el paro contributivo?", "opciones": ["120", "360", "540", "720"], "correcta": 1, "explicacion": "Al menos 360 días cotizados por desempleo en los 6 años anteriores."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 17: base reguladora de 1.500 €. ¿Cuánto es el 70 %?", "respuesta": 1050, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 × 0,70 = 1.050 €."}
       ]
     },
     {
       "id": "m06-l19",
-      "titulo": "Errores en la nómina: qué revisar y qué hacer",
-      "minutos": 15,
+      "titulo": "Cuota de autónomos y tarifa plana",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Las nóminas también tienen errores\nRevisa cada mes, sobre todo los primeros, esta lista de comprobación:\n\n→ **Datos personales** y de la empresa correctos.\n→ **Días trabajados** y periodo de la nómina.\n→ **Salario base y complementos** según contrato y convenio.\n→ **Horas extra** o pluses que te correspondan.\n→ **Tipo de contrato** y por tanto el tipo de desempleo (1,55 % o 1,60 % en 2026).\n→ **Cotizaciones**: que cuadren con los porcentajes de las lecciones 6 y 7.\n→ **Retención de IRPF**: que sea razonable para tu caso.\n\n### Si ves un error\n1. Pregunta primero a la persona de administración o RR. HH., **por escrito** (correo).\n2. Guarda las nóminas y las respuestas.\n3. Si no lo resuelven, consulta a un sindicato, asesor laboral o la Inspección de Trabajo.\n\n### Plazos\nLas reclamaciones salariales tienen un plazo máximo para hacerse, de **un año** según el artículo 59.1 del Estatuto de los Trabajadores. No lo dejes pasar."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Detectas que te descuentan un porcentaje de desempleo que no corresponde a tu contrato. ¿Cuál es el primer paso razonable?",
-          "opciones": [
-            "Ignorarlo",
-            "Publicarlo en redes con tu nómina",
-            "Dejar el trabajo",
-            "Escribir a administración o RR. HH. explicando el error y guardando la respuesta"
-          ],
-          "correcta": 3,
-          "explicacion": "Lo habitual es un simple error de gestión. Pedir la corrección por escrito deja constancia. No publiques tu nómina: tiene datos personales."
-        }
+        {"tipo": "texto", "md": "## Cotizar por lo que ganas\nDesde 2023 los autónomos cotizan según sus **rendimientos netos reales**, en tramos. A más ingresos, más cuota; a menos, menos. Cada año se actualizan los tramos y la web de la Seguridad Social tiene la tabla vigente.\n\nEl tipo de contingencias comunes del régimen de autónomos es del **28,30 %** (tablas de 2026, consulta 9-12-2026), sobre una base que eliges dentro de tu tramo."},
+        {"tipo": "quiz", "pregunta": "¿Cómo se calcula hoy la cuota de un autónomo?", "opciones": ["Igual para todos", "Según su edad", "Según sus rendimientos netos reales, por tramos", "Según su ciudad"], "correcta": 2, "explicacion": "Se cotiza por tramos de rendimientos netos."},
+        {"tipo": "vf", "afirmacion": "Todos los autónomos pagan la misma cuota mensual.", "correcta": false, "explicacion": "Depende del tramo de rendimientos netos y de la base elegida."},
+        {"tipo": "huecos", "frase": "Los autónomos cotizan por contingencias comunes un ___ %.", "opciones": ["28,30", "4,70", "6,50"], "correcta": 0, "explicacion": "28,30 % en 2026 sobre la base elegida. Es mucho más que el 4,70 % del asalariado porque paga toda la cotización él solo."},
+        {"tipo": "texto", "md": "## Tarifa plana\nLos autónomos nuevos pueden acogerse a una **tarifa plana**: una cuota fija reducida durante el primer año, ampliable otro año si los ingresos son bajos. La cuantía vigente y sus requisitos están en seg-social.es: mira siempre la web de la Seguridad Social antes de contar con ella."},
+        {"tipo": "numero", "pregunta": "Base de 1.000 € y un 28,30 % de contingencias comunes. ¿Cuánto es?", "respuesta": 283, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 × 0,283 = 283 €."},
+        {"tipo": "numero", "pregunta": "Ejemplo ficticio: una cuota reducida de 100 € al mes durante 12 meses. ¿Cuánto es en total?", "respuesta": 1200, "tolerancia": 0, "unidad": "€", "explicacion": "100 × 12 = 1.200 €. Es una cifra inventada: la real está en seg-social.es."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Rendimientos netos", "Ingresos menos gastos"], ["Tramo", "Rango de ingresos que fija tu cuota"], ["Tarifa plana", "Cuota reducida al empezar"], ["28,30 %", "Tipo de contingencias comunes de autónomos"]], "explicacion": "Son las ideas clave de la cuota de autónomos."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la tarifa plana?", "opciones": ["Un impuesto sobre el IVA", "Una cuota reducida y fija para nuevos autónomos durante un tiempo", "Una prestación de paro", "Una retención de IRPF"], "correcta": 1, "explicacion": "Es una cuota reducida para quien empieza."},
+        {"tipo": "texto", "md": "## Qué cubre tu cuota\nCotizar como autónomo da derecho a pensión, baja por enfermedad y otras prestaciones, pero con una cuantía que depende de la base. Si cotizas por la base mínima, las prestaciones son más bajas. El paro del autónomo (cese de actividad) tiene condiciones propias."},
+        {"tipo": "vf", "afirmacion": "Cotizar por la base mínima da las mismas prestaciones, con la misma cuantía, que cotizar por una base alta.", "correcta": false, "explicacion": "Las prestaciones se calculan sobre la base de cotización."},
+        {"tipo": "quiz", "pregunta": "Un autónomo cotiza por la base más baja. ¿Qué es probable?", "opciones": ["Cobra más en una baja", "Cobra lo mismo", "No tiene derecho a nada", "Sus prestaciones serán más bajas"], "correcta": 3, "explicacion": "Pagas menos cuota, pero también calculan menos prestación."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo planificas tu cuota.", "pasos": ["Calculas tus rendimientos netos previstos", "Eliges el tramo y la base", "Pagas la cuota mensual", "Revisas y ajustas con los datos reales"], "explicacion": "Previsión, elección, pago y revisión."},
+        {"tipo": "texto", "md": "## Antes de emprender\nCalcula cuánto tendrás que facturar para que, tras gastos, cuota e impuestos, te quede el neto que necesitas. Y no empieces sin colchón de varios meses. Si eres menor, queda como teoría: lo valorarás con los requisitos de un adulto."},
+        {"tipo": "numero", "pregunta": "Quieres 1.400 € netos. Calculas 200 € de gastos, 300 € de cuota y 200 € de impuestos. ¿Cuánto debes facturar?", "respuesta": 2100, "tolerancia": 0, "unidad": "€", "explicacion": "1.400 + 200 + 300 + 200 = 2.100 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 18: ¿qué documento emite un autónomo para cobrar?", "opciones": ["Una factura", "Una nómina", "Un convenio", "Un finiquito"], "correcta": 0, "explicacion": "La factura es su documento de cobro."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 18: ingresos 2.000 €, gastos 200 € y cuota 300 €. ¿Cuánto queda antes de IRPF?", "respuesta": 1500, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 − 200 − 300 = 1.500 €."}
       ]
     },
     {
       "id": "m06-l20",
-      "titulo": "De la nómina al presupuesto",
-      "minutos": 15,
+      "titulo": "Retribución en especie y flexible",
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Presupuesta sobre el neto, no sobre el bruto\nEn el módulo 2 aprendiste a repartir tu ingreso. Con una nómina, la base es el **líquido a percibir**.\n\n**Ejemplo con 1.503 € netos (regla 50/30/20):**\n→ Necesidades (50 %): **751,50 €**.\n→ Deseos (30 %): **450,90 €**.\n→ Ahorro (20 %): **300,60 €**.\n\nEs una referencia: adáptala como viste en el módulo 2 (alquiler, vivir con tu familia…).\n\n### Con 14 pagas\nPresupuesta con las **12 mensualidades**. Las dos pagas extra, tómalas como un **extra** para gastos anuales, colchón u objetivos, no como dinero de gasto corriente.\n\n### Automatiza\nProgramar una transferencia de ahorro **el día que cobras** sigue siendo el truco que más pesa."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Cobras en 14 pagas. ¿Qué es lo más prudente con las dos pagas extra?",
-          "opciones": [
-            "Presupuestar con 12 mensualidades y destinar las extras a gastos anuales, colchón u objetivos",
-            "Ignorar que existen",
-            "Pedir un adelanto de ellas cada mes",
-            "Gastarlas íntegras en cuanto llegan"
-          ],
-          "correcta": 0,
-          "explicacion": "Presupuestar con las mensualidades regulares evita depender de dinero que llega dos veces al año. Las extras son un buen empujón para ahorro y objetivos."
-        }
+        {"tipo": "texto", "md": "## Cuando no te pagan solo en dinero\nLa **retribución en especie** es la parte de tu pago que recibes en bienes o servicios en vez de dinero: un seguro médico, tickets de comida, ayuda de transporte o de guardería. Para Hacienda sigue siendo parte de tu retribución."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la retribución en especie?", "opciones": ["Parte del pago recibida en bienes o servicios en lugar de dinero", "El pago en efectivo", "Un permiso retribuido", "Un impuesto"], "correcta": 0, "explicacion": "Son ventajas que recibes en lugar de dinero."},
+        {"tipo": "vf", "afirmacion": "La retribución en especie no cuenta como parte de tu pago.", "correcta": false, "explicacion": "Sí cuenta, aunque pueda tener un tratamiento fiscal distinto."},
+        {"tipo": "huecos", "frase": "Un ticket de comida es un ejemplo de retribución en ___.", "opciones": ["metálico", "dinero", "especie"], "correcta": 2, "explicacion": "Recibes un servicio, no dinero."},
+        {"tipo": "texto", "md": "## Retribución flexible\nAlgunas empresas dejan elegir parte del sueldo en forma de ventajas con **tratamiento fiscal favorable**: algunas están exentas hasta un límite que fija la ley. Así puedes ahorrar IRPF. Pero reduces el sueldo que recibes en dinero y puede afectar a lo que cotizas. Mira el límite de cada ventaja en la AEAT y compara con lo que usarás de verdad."},
+        {"tipo": "numero", "pregunta": "Cambias 100 € de sueldo por una ventaja exenta y tu retención era del 10 %. ¿Cuánto ahorras de IRPF?", "respuesta": 10, "tolerancia": 0, "unidad": "€", "explicacion": "100 × 0,10 = 10 €."},
+        {"tipo": "numero", "pregunta": "Ahorras 10 € al mes de IRPF. ¿Cuánto es en un año?", "respuesta": 120, "tolerancia": 0, "unidad": "€", "explicacion": "10 × 12 = 120 €."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["En especie", "Bienes o servicios en lugar de dinero"], ["Retribución flexible", "Eliges parte del sueldo en ventajas"], ["Exención", "Parte que no tributa hasta un límite"], ["Neto", "Lo que recibes en dinero tras descuentos"]], "explicacion": "Si cambias dinero por ventajas, baja tu neto en dinero."},
+        {"tipo": "quiz", "pregunta": "¿Qué debes comprobar antes de elegir una ventaja de retribución flexible?", "opciones": ["Que el nombre suene bien", "Nada", "Que sea la más cara", "Si la usarás de verdad y qué límite fiscal tiene"], "correcta": 3, "explicacion": "Solo compensa si la usas y respetas su límite."},
+        {"tipo": "texto", "md": "## La trampa\nSolo compensa si de verdad vas a usar la ventaja. Pagar 100 € por algo que no necesitas para «ahorrar» 10 € de impuestos es perder 90 €. Esto es educación, no una recomendación de ninguna ventaja concreta."},
+        {"tipo": "quiz", "pregunta": "Cambias 100 € de sueldo por una ventaja exenta que no vas a usar. ¿Qué pasa?", "opciones": ["Ganas 100 €", "Pierdes lo que no usas, aunque ahorres algo de impuesto", "Ahorras el 100 %", "Pagas más IRPF"], "correcta": 1, "explicacion": "Ahorras 10 € de impuesto, pero dejas de recibir 100 € en dinero."},
+        {"tipo": "vf", "afirmacion": "Una ventaja que no usas siempre te sale a cuenta si ahorra impuestos.", "correcta": false, "explicacion": "Si no la usas, pierdes más de lo que ahorras."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decides sobre una ventaja.", "pasos": ["Listas ventajas que usarías de verdad", "Compruebas su límite fiscal", "Calculas el ahorro en IRPF", "Decides si compensa"], "explicacion": "Uso, límite, ahorro y decisión."},
+        {"tipo": "texto", "md": "## Lo que ves en la nómina\nLa retribución en especie aparece como un devengo aparte y con su efecto fiscal. Si dudas, usa la calculadora del módulo y compara el neto con y sin la ventaja."},
+        {"tipo": "numero", "pregunta": "Pagas 100 € por una ventaja que no usas y ahorras 10 € de IRPF. ¿Cuánto pierdes en total?", "respuesta": 90, "tolerancia": 0, "unidad": "€", "explicacion": "100 − 10 = 90 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 19: ¿qué tipo de contingencias comunes aplica un autónomo en 2026?", "opciones": ["4,70 %", "6,50 %", "28,30 %", "1,55 %"], "correcta": 2, "explicacion": "28,30 % según las tablas de 2026."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 19: la tarifa plana es para autónomos nuevos.", "correcta": true, "explicacion": "Es una cuota reducida para quienes empiezan."}
       ]
     },
     {
       "id": "m06-l21",
-      "titulo": "Menores de 18 y primer trabajo",
-      "minutos": 15,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Negociar tu sueldo",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Trabajar con 16 o 17 años\nSi tienes 16 o 17 años y consigues un trabajo (de verano, por ejemplo), conviene saber que hay reglas específicas.\n\n→ La edad mínima general para trabajar es **16 años**.\n→ Entre 16 y 17 años puedes trabajar, pero si no estás emancipado necesitas el consentimiento o la autorización de tu madre, padre o tutor, o de quien te tenga a su cargo (art. 7.b ET).\n→ Además, antes de los 18 no puedes hacer trabajo nocturno ni horas extra (art. 6 ET).\n\nFuente: **Estatuto de los Trabajadores** (arts. 6 y 7.b), BOE.\n\n### Tu nómina es igual de real\nLa leerás igual que cualquier otra: devengos, cotizaciones, retención y líquido. Tu contrato y tu alta en la Seguridad Social deben existir **antes** de empezar.\n\n### Dónde cae tu dinero\nPara cobrar necesitarás una cuenta, y a tu edad eso se hace **con tu madre, padre o tutor**. Cuando cumplas 18 podrás gestionar la tuya. No necesitas ningún producto de inversión para esto.\n\n### Señal de alarma\nSi te piden trabajar sin contrato, sin alta o sin nómina, **no es buena idea**. Cuéntaselo a un adulto de confianza."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 17 años y te ofrecen un trabajo de verano sin contrato «para ir más rápido». ¿Qué haces?",
-          "opciones": [
-            "Pido contrato y alta en la Seguridad Social, y lo hablo con mi familia",
-            "Pido que me paguen en efectivo",
-            "Acepto, es más cómodo",
-            "Acepto y no se lo cuento a nadie"
-          ],
-          "correcta": 0,
-          "explicacion": "Un trabajo sin contrato ni alta te deja sin protección: sin cotización, sin cobertura ante un accidente y sin prueba de lo que cobras. Lo correcto es exigir el contrato."
-        }
+        {"tipo": "texto", "md": "## Negociar no es regatear\nNegociar es pedir con argumentos. Prepara tres cosas: **tu rango** (mínimo, objetivo e ideal), **los datos** (qué se paga por tu puesto, el convenio, el SMI) y **tus logros**. Lo acordado, por escrito."},
+        {"tipo": "quiz", "pregunta": "¿Qué es lo primero que conviene preparar para negociar?", "opciones": ["Una amenaza", "Tu rango y tus datos", "Una excusa", "Nada"], "correcta": 1, "explicacion": "Sin rango ni datos no sabes hasta dónde puedes pedir ni qué aceptar."},
+        {"tipo": "vf", "afirmacion": "Negociar es exigir sin dar argumentos.", "correcta": false, "explicacion": "Negociar es pedir con datos, logros y alternativas."},
+        {"tipo": "huecos", "frase": "Prepara un mínimo, un objetivo y un ___.", "opciones": ["límite legal", "ideal", "convenio"], "correcta": 1, "explicacion": "Tres cifras: lo mínimo que aceptas, lo que buscas y el mejor caso."},
+        {"tipo": "texto", "md": "## Más que el bruto\nCompara el paquete completo:\n\n→ Bruto anual y número de pagas.\n→ Parte fija y parte variable.\n→ Jornada y horario.\n→ Vacaciones y permisos.\n→ Teletrabajo y formación.\n→ Tipo de contrato y duración."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Rango", "Mínimo, objetivo e ideal"], ["Parte variable", "Depende de objetivos"], ["Paquete", "Sueldo más condiciones"], ["Por escrito", "Lo que queda acordado"]], "explicacion": "Un buen acuerdo es más que una cifra."},
+        {"tipo": "numero", "pregunta": "Pasas de una oferta de 22.000 € a una de 24.000 € brutos anuales. ¿Qué porcentaje sube?", "respuesta": 9.09, "tolerancia": 0.01, "unidad": "%", "explicacion": "2.000 ÷ 22.000 = 0,0909, es decir, un 9,09 %."},
+        {"tipo": "numero", "pregunta": "24.000 € brutos anuales en 14 pagas. ¿Cuánto es cada paga?", "respuesta": 1714.29, "tolerancia": 0.01, "unidad": "€", "explicacion": "24.000 ÷ 14 = 1.714,29 €."},
+        {"tipo": "quiz", "pregunta": "Dos ofertas: una de 24.000 € fijos y otra de 22.000 € más 3.000 € variables. ¿Cómo las comparas?", "opciones": ["Solo por el bruto máximo", "Por la primera siempre", "Separando fijo y variable y valorando cuánto es realista cobrar", "Por el nombre de la empresa"], "correcta": 2, "explicacion": "Lo variable puede no llegar. Compara lo seguro y lo probable."},
+        {"tipo": "texto", "md": "## Cómo decirlo\nFrases útiles:\n\n→ «Con estos datos, ¿podemos hablar de X € brutos al año?»\n→ «Valoro el paquete y me gustaría que la parte fija fuera X».\n→ «Si el sueldo no puede subir, ¿podemos mirar vacaciones o formación?»\n\nNo mientas sobre otras ofertas ni sobre tu sueldo. Si te dicen no, pregunta qué tendrías que cumplir para un sí."},
+        {"tipo": "vf", "afirmacion": "Mentir sobre otras ofertas mejora tu posición.", "correcta": false, "explicacion": "Puede romper la confianza. Negocia con datos reales."},
+        {"tipo": "quiz", "pregunta": "Te dicen que no pueden subir el sueldo. ¿Qué haces?", "opciones": ["Preguntas qué otras condiciones se pueden mejorar o qué tendrías que cumplir", "Te vas enfadado", "Aceptas sin leer", "Mientes sobre otra oferta"], "correcta": 0, "explicacion": "Un no al sueldo puede ser un sí a otras condiciones."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo preparas una negociación.", "pasos": ["Fijas tu rango", "Reúnes datos de apoyo", "Preparas tus logros", "Pides lo acordado por escrito"], "explicacion": "Rango, datos, logros y acuerdo por escrito."},
+        {"tipo": "texto", "md": "## Tu guion\nEsta práctica es para tu primera negociación real. Si aún no trabajas, hazla para un trabajo de verano ficticio. Recuerda los límites para menores de 18 años que vimos: sin horas extra ni trabajo nocturno."},
+        {"tipo": "reto", "enunciado": "Escribe tu guion de negociación en cinco líneas.", "accion": "Escribe: 1) tu rango en bruto anual (mínimo, objetivo, ideal); 2) dos datos que lo apoyen (convenio, SMI, referencias con fuente); 3) dos logros o cualidades; 4) una alternativa si no hay subida; 5) la frase con la que pedirás que lo acordado quede por escrito. Si aún no tienes empleo, hazlo para un trabajo de verano ficticio."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 20: ¿qué debes comprobar antes de elegir una ventaja en especie?", "opciones": ["Que sea cara", "Nada", "Que esté de moda", "Si la usarás de verdad y su límite fiscal"], "correcta": 3, "explicacion": "Solo compensa si la usas y cumple el límite."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 20: ahorras 10 € al mes de IRPF. ¿Cuánto es en un año?", "respuesta": 120, "tolerancia": 0, "unidad": "€", "explicacion": "10 × 12 = 120 €."}
       ]
     },
     {
       "id": "m06-l22",
-      "titulo": "Autónomos: cuando no hay nómina (introducción)",
-      "minutos": 15,
-      "tipo": "leccion",
-      "xp": 30,
+      "titulo": "Calcular el neto de una oferta",
+      "minutos": 10,
+      "tipo": "practica",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Trabajar por tu cuenta\nUn **autónomo** no cobra una nómina: emite **facturas** y gestiona sus propios impuestos y cotizaciones.\n\n### Qué cambia respecto a un empleado\n→ **Ingresos**: facturas, no nómina; pueden variar mucho de un mes a otro.\n→ **Seguridad Social**: paga una **cuota mensual** que depende de sus rendimientos netos (cuota y tramos vigentes: web de la Seguridad Social).\n→ **Impuestos**: declaraciones trimestrales de IRPF e IVA, y la renta anual.\n→ **Protección**: tiene algunas diferencias en prestaciones frente a un asalariado.\n\n### Dos ideas para llevarte\n→ Si piensas en trabajar de freelance, tu presupuesto debe contar con la **base más baja** (módulo 2) y con **apartar el dinero de los impuestos** de cada factura.\n→ Cuidado con el **falso autónomo**: quien trabaja como un empleado (horario, jefe, herramientas de la empresa) pero factura como autónomo.\n\nEs una introducción: si algún día te planteas serlo, apóyate en la información oficial de la Seguridad Social y de la AEAT."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué diferencia principal hay entre un asalariado y un autónomo respecto a los impuestos?",
-          "opciones": [
-            "No hay ninguna",
-            "El asalariado presenta todos los trimestres",
-            "El autónomo no paga IRPF",
-            "El autónomo gestiona y presenta sus propias declaraciones, además de la renta anual"
-          ],
-          "correcta": 3,
-          "explicacion": "El autónomo factura y presenta sus propias declaraciones trimestrales, además de la renta. En la nómina, la empresa retiene y adelanta el IRPF por ti."
-        }
+        {"tipo": "texto", "md": "## Tu calculadora de neto\nLa calculadora del módulo estima tu neto a partir del bruto anual y las pagas. Es una **aproximación**: usa un año fiscal y reglas generales. Tu nómina real puede diferir, porque tu retención depende de tu situación y de lo que comunicas a la empresa.\n\nSirve para comparar ofertas, no para predecir tu nómina al euro."},
+        {"tipo": "quiz", "pregunta": "¿Para qué sirve la calculadora de neto?", "opciones": ["Para predecir al euro tu nómina", "Para evitar pagar impuestos", "Para pedir un préstamo", "Para estimar y comparar el neto de distintas ofertas"], "correcta": 3, "explicacion": "Es una estimación útil para comparar. La nómina real puede variar."},
+        {"tipo": "vf", "afirmacion": "La calculadora siempre coincide exactamente con tu nómina.", "correcta": false, "explicacion": "Es una aproximación; tu retención y tus bases reales pueden ser distintas."},
+        {"tipo": "huecos", "frase": "El resultado de la calculadora es una ___.", "opciones": ["aproximación", "garantía", "promesa"], "correcta": 0, "explicacion": "Estima; no garantiza."},
+        {"tipo": "texto", "md": "## Cómo usarla\n1. Introduce el **bruto anual**.\n2. Indica **12 o 14 pagas**.\n3. Anota el neto mensual y el anual.\n4. Repite con la otra oferta y compara.\n\nDespués, contrasta con tu nómina real o con el simulador de retenciones de la AEAT.\n\nA mano, con un ejemplo ficticio: 24.000 € brutos y 12 pagas son 2.000 € al mes; Seguridad Social 6,50 % = 130 €; IRPF 12 % (inventado) = 240 €; neto **1.630 €**."},
+        {"tipo": "calculadora", "id": "nomina-neta"},
+        {"tipo": "numero", "pregunta": "Bruto mensual de 2.000 €. ¿Cuánto es la Seguridad Social del trabajador al 6,50 %?", "respuesta": 130, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 × 0,065 = 130 €."},
+        {"tipo": "numero", "pregunta": "Bruto 2.000 €, Seguridad Social 130 € e IRPF 240 €. ¿Cuál es el neto?", "respuesta": 1630, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 − 130 − 240 = 1.630 €."},
+        {"tipo": "parejas", "enunciado": "Une cada paso con su utilidad.", "pares": [["Bruto anual", "Dato de partida"], ["12 o 14 pagas", "Cambia el reparto mensual, no el total"], ["Neto mensual", "Resultado estimado de la calculadora"], ["Simulador de la AEAT", "Para contrastar la retención"]], "explicacion": "Calculadora para comparar y simulador oficial para contrastar."},
+        {"tipo": "quiz", "pregunta": "Metes 24.000 € y 12 pagas. ¿Qué debes recordar del resultado?", "opciones": ["Que es el neto exacto", "Que es una estimación y conviene contrastarla con tu nómina real", "Que no incluye IRPF", "Que la empresa paga tu Seguridad Social del trabajador"], "correcta": 1, "explicacion": "La estimación depende de supuestos generales."},
+        {"tipo": "texto", "md": "## Qué mirar al comparar\nCompara el **neto mensual y el anual**, no solo el bruto. Con 12 o 14 pagas el neto anual debería ser parecido; solo cambia el mes a mes. Si dos ofertas se diferencian poco en neto, pesa más lo que no es dinero: horario, estabilidad, formación."},
+        {"tipo": "vf", "afirmacion": "Con 12 y con 14 pagas, el neto mensual es siempre el mismo.", "correcta": false, "explicacion": "El anual es parecido, pero el mensual cambia según cuántas pagas te repartan."},
+        {"tipo": "quiz", "pregunta": "Dos ofertas casi iguales en neto. ¿Qué pesa más?", "opciones": ["Nada", "La que tiene más pagas", "Lo que no es dinero: horario, estabilidad, formación", "Lo que diga un amigo"], "correcta": 2, "explicacion": "Si el dinero es parecido, el resto marca la diferencia."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas una oferta.", "pasos": ["Introduces bruto y pagas", "Lees el neto estimado", "Lo comparas con otra oferta", "Contrastas con el simulador de la AEAT"], "explicacion": "Calcular, comparar y contrastar."},
+        {"tipo": "texto", "md": "## Neto y presupuesto\nUsa el neto anual ÷ 12 como base de tu presupuesto (módulo 2). Con 1.630 € al mes, la regla 50/30/20 da 815 € a necesidades, 489 € a deseos y 326 € a ahorro."},
+        {"tipo": "numero", "pregunta": "Con un neto de 1.630 € al mes, ¿cuánto es el 50 % para necesidades?", "respuesta": 815, "tolerancia": 0, "unidad": "€", "explicacion": "1.630 × 0,50 = 815 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 21: ¿qué es lo primero que preparas para negociar?", "opciones": ["Tu rango y tus datos", "Una amenaza", "Una excusa", "Nada"], "correcta": 0, "explicacion": "Rango y datos antes de hablar."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 21: ¿cuánto es un 5 % de subida sobre 20.000 €?", "respuesta": 1000, "tolerancia": 0, "unidad": "€", "explicacion": "20.000 × 0,05 = 1.000 €."}
       ]
     },
     {
       "id": "m06-l23",
-      "titulo": "Caso: Lucía, prácticas y becas",
-      "minutos": 30,
+      "titulo": "Caso: comparar dos ofertas de empleo",
+      "minutos": 11,
       "tipo": "caso",
-      "xp": 65,
+      "xp": 45,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres cosas que se llaman «prácticas»\n*Caso ilustrativo, personaje y cifras inventados.*\n\nLucía estudia ADE y le ofrecen unas prácticas en una empresa. Antes de decir que sí, se pregunta qué tipo de prácticas son, porque **no es lo mismo**:\n\n### 1. Prácticas académicas externas no remuneradas\nSon parte de tu formación, con **convenio** entre la universidad y la empresa y un tutor. No cobras, pero desde **2024** la Seguridad Social obliga a dar de alta a quien las hace; esa cotización la asume quien corresponda según el convenio, no tú.\n\n### 2. Prácticas con bolsa o ayuda al estudio\nIgual que las anteriores, pero con una cantidad mensual.\n\n### 3. Contrato formativo\nHay nómina y contrato laboral: para obtener práctica profesional tras acabar estudios, o en alternancia con ellos. La retribución se fija según convenio y no puede ser inferior al SMI proporcional a la jornada (art. 11.3.i ET, redacción vigente desde el 01/03/2023).\n\n### Preguntas que se hace Lucía\n→ ¿Hay **convenio** con mi universidad y un **tutor**?\n→ ¿Me dan de **alta en la Seguridad Social**?\n→ ¿Cuántas horas y qué tareas harán?\n→ ¿Cuánto cobro y cuándo?\n→ ¿Estoy aprendiendo o haciendo el trabajo de un empleado?\n\n### La señal de alarma: el falso becario\nSi haces **el trabajo de un empleado**, sin convenio, sin tutor ni formación y sin alta, no son prácticas: es trabajo sin contrato."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Te ofrecen «prácticas» en las que haces el trabajo de un empleado, sin convenio ni tutor ni alta en la Seguridad Social. ¿Qué es lo más probable?",
-          "opciones": [
-            "Un falso becario: debería ser un contrato laboral",
-            "Prácticas normales",
-            "Un trabajo de autónomo",
-            "Un contrato indefinido"
-          ],
-          "correcta": 0,
-          "explicacion": "Sin convenio, tutor, formación ni alta, y con tareas de empleado, es una situación irregular. Infórmate en tu universidad o con un sindicato antes de aceptar."
-        }
+        {"tipo": "texto", "md": "## El caso\nLeo (ficticio) tiene dos ofertas:\n\n→ **Oferta A**: 22.000 € brutos anuales, 14 pagas, contrato **indefinido**, 40 horas.\n→ **Oferta B**: 24.000 € brutos anuales, 12 pagas, contrato **temporal de 6 meses**, 40 horas.\n\nLa B parece mejor. Vamos a comprobarlo."},
+        {"tipo": "quiz", "pregunta": "Además del bruto, ¿qué dos datos de cada oferta debes comparar?", "opciones": ["Tipo de contrato y número de pagas", "El logo y el color", "La ciudad y el clima", "El nombre del jefe"], "correcta": 0, "explicacion": "El contrato y las pagas cambian tu neto y tu estabilidad."},
+        {"tipo": "vf", "afirmacion": "La oferta con más bruto anual siempre es la mejor.", "correcta": false, "explicacion": "Hay que mirar el neto, el contrato y las condiciones."},
+        {"tipo": "huecos", "frase": "Antes de decidir, compara el neto ___ de cada oferta.", "opciones": ["diario", "semanal", "anual"], "correcta": 2, "explicacion": "Con el neto anual comparas lo que cobras al año."},
+        {"tipo": "texto", "md": "## Los números (ejemplo ficticio)\nPasamos las dos a 12 pagas:\n\n→ **A**: 22.000 ÷ 12 = **1.833,33 €** brutos al mes. Seguridad Social (indefinido, 6,50 %): 119,17 €. IRPF (10 % inventado): 183,33 €. Neto: **1.530,83 €**.\n→ **B**: 2.000 € brutos al mes. Seguridad Social (temporal, 6,55 %): 131,00 €. IRPF (12 % inventado): 240,00 €. Neto: **1.629,00 €**.\n\nDiferencia: **98,17 €** al mes a favor de B."},
+        {"tipo": "numero", "pregunta": "22.000 € brutos anuales en 12 pagas. ¿Cuánto es el bruto mensual?", "respuesta": 1833.33, "tolerancia": 0.01, "unidad": "€", "explicacion": "22.000 ÷ 12 = 1.833,33 €."},
+        {"tipo": "numero", "pregunta": "Oferta B: 2.000 € de base y un 6,55 % de cotización al ser temporal. ¿Cuánto cotiza el trabajador?", "respuesta": 131, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 × 0,0655 = 131 €."},
+        {"tipo": "numero", "pregunta": "Neto de B: 1.629,00 €. Neto de A: 1.530,83 €. ¿Cuántos euros al mes más da B?", "respuesta": 98.17, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.629,00 − 1.530,83 = 98,17 €."},
+        {"tipo": "parejas", "enunciado": "Une cada oferta con su dato.", "pares": [["Oferta A", "Indefinida, 14 pagas, 22.000 € brutos"], ["Oferta B", "Temporal de 6 meses, 12 pagas, 24.000 € brutos"], ["Neto de A", "1.530,83 € al mes (ejemplo)"], ["Neto de B", "1.629,00 € al mes (ejemplo)"]], "explicacion": "Mismas hipótesis para las dos: 12 pagas y retenciones inventadas."},
+        {"tipo": "quiz", "pregunta": "En el ejemplo, ¿cuánto más de neto al mes da la oferta B?", "opciones": ["12,00 €", "200,00 €", "98,17 €", "300,00 €"], "correcta": 2, "explicacion": "1.629,00 − 1.530,83 = 98,17 €."},
+        {"tipo": "texto", "md": "## Lo que no sale en el neto\nLa oferta B es temporal y dura 6 meses. Si no se renueva, entras en paro (si cumples los requisitos) y cobrarías un 70 % de la base reguladora los primeros 180 días. La A es indefinida: más estable.\n\nTambién cuenta: ¿es el sector que quieres? ¿Hay formación? ¿Hay opción de renovar? No hay una respuesta única: depende de tus prioridades y de cómo cubres un posible tramo sin ingresos."},
+        {"tipo": "vf", "afirmacion": "La oferta B es siempre mejor porque paga más al mes.", "correcta": false, "explicacion": "Paga más al mes pero es temporal. La estabilidad también tiene valor."},
+        {"tipo": "quiz", "pregunta": "B paga 98,17 € más al mes pero es temporal de 6 meses. ¿Qué otra cuestión miras?", "opciones": ["Ninguna", "El logo de la empresa", "La edad de la empresa", "Qué pasa después de los 6 meses y cuánto ganarías en un año con cada oferta"], "correcta": 3, "explicacion": "Hay que mirar el año completo, no solo el mes."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas las dos ofertas.", "pasos": ["Pasas las dos ofertas a las mismas pagas", "Calculas el neto de cada una", "Valoras estabilidad y condiciones", "Decides según tus prioridades"], "explicacion": "Mismas hipótesis, luego neto, luego condiciones y decisión."},
+        {"tipo": "texto", "md": "## Ejercicio de cierre\nEn los primeros 6 meses: B da 1.629,00 × 6 = **9.774,00 €** netos. A da 1.530,83 × 6 = **9.184,98 €**. Diferencia: **589,02 €** a favor de B. Pero A sigue otros 6 meses y B, quizá no."},
+        {"tipo": "numero", "pregunta": "Neto de B de 1.629,00 € durante 6 meses. ¿Cuánto es en total?", "respuesta": 9774, "tolerancia": 0, "unidad": "€", "explicacion": "1.629 × 6 = 9.774 €."},
+        {"tipo": "numero", "pregunta": "Diferencia de neto de 98,17 € al mes durante 6 meses. ¿Cuánto es en total?", "respuesta": 589.02, "tolerancia": 0.01, "unidad": "€", "explicacion": "98,17 × 6 = 589,02 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 22: ¿qué ofrece la calculadora de neto?", "opciones": ["Un dato garantizado", "Una estimación", "Una nómina oficial", "Un consejo de producto"], "correcta": 1, "explicacion": "Es una estimación para comparar."}
       ]
     },
     {
       "id": "m06-l24",
-      "titulo": "Caso: Pablo y su primer empleo",
-      "minutos": 30,
+      "titulo": "Caso: tu primera nómina de verano o prácticas",
+      "minutos": 11,
       "tipo": "caso",
-      "xp": 65,
+      "xp": 45,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## La primera nómina\n*Caso ilustrativo, personaje y cifras inventados. Tipos de cotización del trabajador de 2026 según la Orden PJC/297/2026 (BOE, 31/03/2026).*\n\nPablo acaba el grado y firma su primer contrato: **21.600 € brutos al año**, pagas prorrateadas, es decir, **1.800 € brutos al mes**.\n\n### Opción A: contrato indefinido\n→ Seguridad Social: 84,60 + 27,90 + 1,80 + 2,70 = **117,00 €**.\n→ Retención IRPF (ejemplo): **180,00 €**.\n→ **Neto: 1.503,00 €.**\n\n### Opción B: contrato temporal de 6 meses\n→ Desempleo al 1,60 % = 28,80 €, así que la Seguridad Social suma **117,90 €**.\n→ Misma retención de ejemplo: 180,00 €.\n→ **Neto: 1.502,10 €.**\n\nLa diferencia mensual es de **0,90 €**. El dinero apenas cambia, pero la **estabilidad** sí.\n\n### Qué revisa Pablo en su primera nómina\n→ Que el **contrato** que figura es el que firmó.\n→ Que el **bruto anual** coincide con la oferta.\n→ Que las cotizaciones son las del tipo de contrato.\n→ Que su **alta en la Seguridad Social** existe (puede comprobarla después en su vida laboral).\n\n### Y con el neto\nPablo aplica lo del módulo 2: programa el ahorro el día de cobro y presupuesta sobre 1.503 €."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Pablo cobra 1.800 € brutos al mes. Con contrato temporal, ¿cuánto suma su Seguridad Social en 2026 (4,70 % + 1,60 % + 0,10 % + 0,15 %)?",
-          "opciones": [
-            "180,00 €",
-            "126,00 €",
-            "117,00 €",
-            "117,90 €"
-          ],
-          "correcta": 3,
-          "explicacion": "84,60 + 28,80 + 1,80 + 2,70 = 117,90 €. Con contrato indefinido serían 117,00 €."
-        }
+        {"tipo": "texto", "md": "## El caso\nNora (ficticia, 18 años) trabaja dos meses en verano con un contrato temporal: 1.500 € brutos al mes (pagas prorrateadas), jornada completa. Va a leer su primera nómina.\n\nSi tienes menos de 18, el caso te sirve igual: trabajarías con el consentimiento de tus padres o tutores, sin horas extra ni trabajo nocturno."},
+        {"tipo": "quiz", "pregunta": "¿Qué tipo de contrato tiene Nora?", "opciones": ["Indefinido", "Formativo", "Temporal, de duración determinada", "Fijo discontinuo"], "correcta": 2, "explicacion": "Dura dos meses: es de duración determinada."},
+        {"tipo": "vf", "afirmacion": "En el contrato de Nora, el desempleo del trabajador es el 1,55 %.", "correcta": false, "explicacion": "Al ser de duración determinada es el 1,60 %."},
+        {"tipo": "huecos", "frase": "Nora cotiza por desempleo al ___ % por ser temporal.", "opciones": ["1,55", "1,60", "4,70"], "correcta": 1, "explicacion": "En 2026, 1,60 % en duración determinada."},
+        {"tipo": "texto", "md": "## Su nómina\nBase de 1.500 €. Cotizaciones del trabajador (2026, contrato temporal):\n\n→ Contingencias comunes 4,70 %: **70,50 €**.\n→ Desempleo 1,60 %: **24,00 €**.\n→ Formación profesional 0,10 %: **1,50 €**.\n→ MEI 0,15 %: **2,25 €**.\n\nTotal Seguridad Social: **98,25 €** (6,55 %). Retención de IRPF (ficticia, 2 %): **30,00 €**. **Neto: 1.371,75 €**."},
+        {"tipo": "numero", "pregunta": "Base 1.500 €. ¿Cuánto son las contingencias comunes al 4,70 %?", "respuesta": 70.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.500 × 0,047 = 70,50 €."},
+        {"tipo": "numero", "pregunta": "Base 1.500 € y un 6,55 % total de Seguridad Social. ¿Cuánto es?", "respuesta": 98.25, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.500 × 0,0655 = 98,25 €."},
+        {"tipo": "parejas", "enunciado": "Une cada dato de Nora con su cifra.", "pares": [["Desempleo por ser temporal", "1,60 %"], ["Retención del ejemplo", "2 %"], ["Neto mensual", "1.371,75 €"], ["Vacaciones generadas en 2 meses", "5 días"]], "explicacion": "Son las cifras del caso."},
+        {"tipo": "quiz", "pregunta": "Bruto 1.500 €, Seguridad Social 98,25 € e IRPF 30,00 €. ¿Cuál es el neto de Nora?", "opciones": ["1.500,00 €", "1.398,00 €", "1.401,75 €", "1.371,75 €"], "correcta": 3, "explicacion": "1.500 − 98,25 − 30,00 = 1.371,75 €."},
+        {"tipo": "texto", "md": "## Cuando acaba el contrato\nAl terminar, recibe el finiquito. Su salario diario es 1.500 ÷ 30 = 50 €.\n\n→ Vacaciones generadas: 30 × 2 ÷ 12 = 5 días, es decir, **250 €**.\n→ Indemnización de fin de contrato temporal: 12 días × (2 ÷ 12) = 2 días, es decir, **100 €**.\n→ Además, los días trabajados que estén pendientes de cobro.\n\nCon unos 60 días cotizados no llega a los 360 del paro, pero esos días suman para el futuro."},
+        {"tipo": "numero", "pregunta": "Nora genera 5 días de vacaciones a 50 € por día. ¿Cuánto cobra por ellos?", "respuesta": 250, "tolerancia": 0, "unidad": "€", "explicacion": "5 × 50 = 250 €."},
+        {"tipo": "numero", "pregunta": "Indemnización de 2 días de salario a 50 € por día. ¿Cuánto es?", "respuesta": 100, "tolerancia": 0, "unidad": "€", "explicacion": "2 × 50 = 100 €."},
+        {"tipo": "vf", "afirmacion": "Con 2 meses cotizados, Nora cumple los 360 días que se piden para el paro.", "correcta": false, "explicacion": "Son unos 60 días; hacen falta al menos 360."},
+        {"tipo": "ordenar", "enunciado": "Ordena lo que hace Nora con su primera nómina.", "pasos": ["Lee su primera nómina", "Comprueba Seguridad Social, IRPF y neto", "Recibe el finiquito y lo revisa", "Guarda copia y la usa para su presupuesto"], "explicacion": "Leer, comprobar, revisar el finiquito y guardar."},
+        {"tipo": "texto", "md": "## Renta y presupuesto\nNora ha cobrado unos 2.743,50 € netos en el verano (1.371,75 × 2). Si ese fue su único ingreso, en el módulo 7 verás si tiene que declarar. Una primera nómina es buen momento para aplicar el 50/30/20 sobre el neto."},
+        {"tipo": "quiz", "pregunta": "Nora recibe su finiquito. ¿Qué hace bien?", "opciones": ["Revisa cada línea y guarda una copia", "Firma sin leer", "Rompe el documento", "Sube su nómina a un foro"], "correcta": 0, "explicacion": "Revisar y guardar copia protege tus derechos y tus datos."},
+        {"tipo": "numero", "pregunta": "Neto de 1.371,75 € durante 2 meses. ¿Cuánto es en total?", "respuesta": 2743.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "1.371,75 × 2 = 2.743,50 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 23: en el caso de Leo, ¿qué oferta daba más neto al mes?", "opciones": ["La A", "La B", "Igual", "No se puede saber"], "correcta": 1, "explicacion": "La B daba 98,17 € más al mes, pero era temporal."}
       ]
     },
     {
       "id": "m06-l25",
-      "titulo": "Caso: tres nóminas, tres situaciones",
-      "minutos": 30,
-      "tipo": "caso",
-      "xp": 65,
+      "titulo": "Repaso: tu nómina de un vistazo",
+      "minutos": 9,
+      "tipo": "reto",
+      "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Compara y entiende\n*Casos ilustrativos, personajes y cifras inventados. Cotizaciones del trabajador de 2026 (Orden PJC/297/2026, BOE 31/03/2026).*\n\n### Marta: indefinida, jornada completa, 1.400 € brutos al mes\n→ Contingencias comunes 65,80 · Desempleo 1,55 % 21,70 · FP 1,40 · MEI 2,10.\n→ **Seguridad Social: 91,00 € (6,50 %).**\n\n### Hugo: temporal, jornada completa, 1.400 € brutos al mes\n→ Contingencias comunes 65,80 · Desempleo 1,60 % 22,40 · FP 1,40 · MEI 2,10.\n→ **Seguridad Social: 91,70 € (6,55 %).**\n\n### Sara: indefinida a tiempo parcial, 800 € brutos al mes\n→ Contingencias comunes 37,60 · Desempleo 1,55 % 12,40 · FP 0,80 · MEI 1,20.\n→ **Seguridad Social: 52,00 € (6,50 %).**\n\n### Qué observar\n→ Hugo paga **0,70 €** más que Marta por el mismo sueldo, solo por el tipo de contrato.\n→ Sara paga menos euros, pero **el mismo porcentaje** que Marta: el contrato indefinido a tiempo parcial usa el 1,55 %.\n→ El **IRPF** de cada una saldrá de su caso personal: no se puede deducir solo del bruto.\n\nPor eso conviene comprobar tres cosas en cada nómina: bruto, tipo de contrato y porcentajes."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "De los tres casos, ¿quién tiene el mayor porcentaje de Seguridad Social del trabajador?",
-          "opciones": [
-            "Sara (6,50 %)",
-            "Los tres igual",
-            "Hugo (6,55 %)",
-            "Marta (6,50 %)"
-          ],
-          "correcta": 2,
-          "explicacion": "Hugo tiene contrato temporal, con desempleo del 1,60 %, así que su total es 6,55 %. Marta y Sara, con contrato indefinido, tienen 6,50 %."
-        }
+        {"tipo": "texto", "md": "## Resumen en una frase\nUna nómina es: **devengos − deducciones = líquido**. Las deducciones son la Seguridad Social (4,70 + 1,55 + 0,10 + 0,15 = 6,50 %, o 6,55 % en temporal) y el IRPF (un anticipo). Todo se calcula sobre bases."},
+        {"tipo": "quiz", "pregunta": "¿Qué suma un 6,50 % para un trabajador indefinido en 2026?", "opciones": ["La retención de IRPF", "Los cuatro conceptos de cotización", "El SMI", "El convenio"], "correcta": 1, "explicacion": "Contingencias comunes, desempleo, formación profesional y MEI."},
+        {"tipo": "vf", "afirmacion": "Las cifras de cotización son las mismas todos los años.", "correcta": false, "explicacion": "Cada año se publica una orden con las bases y los tipos."},
+        {"tipo": "huecos", "frase": "Devengos menos deducciones es igual al líquido a ___.", "opciones": ["percibir", "cotizar", "regularizar"], "correcta": 0, "explicacion": "El líquido es lo que ingresas."},
+        {"tipo": "texto", "md": "## Tabla de cifras (2026, consulta 9-12-2026)\n→ Contingencias comunes 4,70 %, desempleo 1,55 % o 1,60 %, formación 0,10 %, MEI 0,15 % (Orden PJC/297/2026).\n→ Base máxima 5.101,20 €/mes.\n→ SMI 1.221 €/mes en 14 pagas (RD 126/2026); en 2027, 1.286 € (RD 1013/2026).\n→ Vacaciones 30 días naturales, jornada de 40 horas semanales y máximo de 80 horas extra al año (Estatuto)."},
+        {"tipo": "numero", "pregunta": "Base de 2.500 €. ¿Cuánto cotiza un trabajador indefinido con el 6,50 %?", "respuesta": 162.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "2.500 × 0,065 = 162,50 €."},
+        {"tipo": "numero", "pregunta": "Base de 2.500 € en un contrato temporal (6,55 %). ¿Cuánto cotiza el trabajador?", "respuesta": 163.75, "tolerancia": 0.01, "unidad": "€", "explicacion": "2.500 × 0,0655 = 163,75 €."},
+        {"tipo": "parejas", "enunciado": "Une cada cifra con su significado.", "pares": [["1.221 €", "SMI 2026 al mes en 14 pagas"], ["5.101,20 €", "Base máxima mensual de 2026"], ["80", "Horas extra máximas al año"], ["30", "Días naturales de vacaciones como mínimo"]], "explicacion": "Son las cifras que más se usan al leer una nómina."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es la base máxima de cotización mensual en 2026?", "opciones": ["5.101,20 €", "1.989,30 €", "1.424,40 €", "1.221 €"], "correcta": 0, "explicacion": "5.101,20 € al mes, según la Orden PJC/297/2026."},
+        {"tipo": "texto", "md": "## Tu hoja de lectura\nCada mes, en este orden: 1) datos y periodo; 2) devengos; 3) bases; 4) cotizaciones y tipos; 5) IRPF; 6) líquido frente a lo ingresado. Si cuadra en los seis pasos, suele estar bien."},
+        {"tipo": "vf", "afirmacion": "Basta con mirar el líquido: no hace falta revisar nada más.", "correcta": false, "explicacion": "Un líquido correcto puede esconder un error en los devengos o en las cotizaciones."},
+        {"tipo": "quiz", "pregunta": "Devengos de 1.800 €, Seguridad Social de 117 € e IRPF de 180 €. ¿Cuál es el líquido?", "opciones": ["1.800 €", "1.620 €", "1.683 €", "1.503 €"], "correcta": 3, "explicacion": "1.800 − 117 − 180 = 1.503 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena la revisión mensual de tu nómina.", "pasos": ["Compruebas datos y periodo", "Revisas los devengos", "Revisas cotizaciones e IRPF", "Comparas el líquido con tu ingreso"], "explicacion": "De arriba abajo, como se lee una nómina."},
+        {"tipo": "texto", "md": "## Tu hoja de una página\nHaz una hoja con las cifras que te importan. Si aún no trabajas, usa el ejemplo. No subas tu nómina real a ningún sitio abierto."},
+        {"tipo": "reto", "enunciado": "Crea tu hoja de lectura de nómina.", "accion": "En una nota, copia los seis pasos de la lección (datos, devengos, bases, cotizaciones, IRPF, líquido) y añade tu cifra de referencia: tu neto, o el del ejemplo (1.503 €), y qué porcentaje es del bruto. Guárdala con tus nóminas. Si aún no trabajas, hazla con el ejemplo para cuando empieces a trabajar."},
+        {"tipo": "numero", "pregunta": "Neto de 1.503 € sobre un bruto de 1.800 €. ¿Qué porcentaje del bruto llega a tu cuenta?", "respuesta": 83.5, "tolerancia": 0.1, "unidad": "%", "explicacion": "1.503 ÷ 1.800 = 0,835, es decir, un 83,5 %."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 24: ¿qué tipo de desempleo paga Nora?", "opciones": ["1,55 %", "0,10 %", "1,60 %", "4,70 %"], "correcta": 2, "explicacion": "1,60 %, por ser un contrato de duración determinada."}
       ]
     },
     {
       "id": "m06-l26",
-      "titulo": "Reto: lee una nómina de verdad",
-      "minutos": 25,
-      "tipo": "reto",
-      "xp": 60,
-      "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Ahora tú\nUsa una nómina propia o de tu entorno **solo si tienes permiso** y tapando antes tus datos personales (nombre, DNI, número de afiliación, cuenta). Si no tienes ninguna, usa la nómina de ejemplo de la lección 13 o crea una con cifras inventadas.\n\n### Qué buscar\n→ **Bruto** mensual y anual.\n→ **Base de cotización**.\n→ Las **cuatro cotizaciones** (comunes, desempleo, FP, MEI).\n→ El **porcentaje de IRPF**.\n→ El **líquido a percibir**.\n\n### Comprueba\nCalcula a mano las cuatro cotizaciones con los porcentajes de 2026 y mira si coinciden con la nómina. Si tu nómina es de otro año, usa los tipos de ese año."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Identifica los siete datos clave de una nómina y comprueba a mano las cotizaciones.",
-          "accion": "Apunta bruto, base, las cuatro cotizaciones, porcentaje de IRPF y líquido. Calcula tú las cuatro cotizaciones y anota si coinciden. Si no coinciden, escribe la diferencia y una hipótesis (contrato, base, año)."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Antes de usar una nómina real en un ejercicio o compartirla, ¿qué debes hacer?",
-          "opciones": [
-            "Subirla a una web pública",
-            "Nada, es solo un papel",
-            "Tapar los datos personales y tener permiso de su titular",
-            "Enviarla por mensaje a desconocidos"
-          ],
-          "correcta": 2,
-          "explicacion": "Una nómina contiene datos personales y económicos. Se tapan y se usa solo con permiso, nunca se publica."
-        }
-      ]
-    },
-    {
-      "id": "m06-l27",
-      "titulo": "Repaso y compromiso del módulo 6",
-      "minutos": 15,
+      "titulo": "Repaso final: errores típicos",
+      "minutos": 10,
       "tipo": "reto",
       "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que ya sabes\n→ Nómina: devengos, base, deducciones y líquido.\n→ Bruto − Seguridad Social − IRPF = neto.\n→ Seguridad Social del trabajador en 2026 (Orden PJC/297/2026, BOE 31/03/2026): comunes 4,70 %, desempleo 1,55 % o 1,60 %, FP 0,10 %, MEI 0,15 %. Total: 6,50 % indefinido o 6,55 % temporal.\n→ La retención de IRPF es un adelanto; se ajusta en la renta.\n→ SMI 2026 (Real Decreto 126/2026, BOE 19/02/2026): 1.221 € al mes en 14 pagas.\n→ Compara ofertas en bruto anual y sobre el tipo de contrato.\n→ Prácticas, becas y contratos formativos no son lo mismo; desconfía del falso becario.\n\n## Lo que viene\nEn el módulo 7 verás la renta: cómo se ajusta esa retención y cómo presentar tu primera declaración."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Elige tu compromiso de esta semana.",
-          "accion": "Elige UNO: (a) calcular a mano las cotizaciones de tu próxima nómina o de una de ejemplo; (b) escribir las cinco preguntas que harás antes de aceptar unas prácticas o una oferta; (c) programar el ahorro sobre tu neto el día de cobro. Anótalo con fecha."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál de estas frases resume mejor el módulo?",
-          "opciones": [
-            "El bruto es lo que cobras",
-            "Entender tu nómina te permite comprobar lo que cobras, comparar ofertas y presupuestar sobre tu neto",
-            "Las prácticas nunca tienen reglas",
-            "El IRPF es siempre una multa"
-          ],
-          "correcta": 1,
-          "explicacion": "Leer la nómina te da control: compruebas lo que te pagan, comparas ofertas en bruto anual y presupuestas sobre lo que realmente llega."
-        }
+        {"tipo": "texto", "md": "## Errores típicos, y cómo evitarlos\n1. Confundir bruto y neto.\n2. No preguntar por las pagas.\n3. Fiarte de la calculadora como si fuera exacta.\n4. Gastarte las pagas extra antes de tiempo.\n5. No guardar nóminas.\n6. Aceptar prácticas sin papeles.\n7. Firmar un finiquito sin leerlo."},
+        {"tipo": "quiz", "pregunta": "¿Cuál es la forma correcta de comparar ofertas?", "opciones": ["Por el bruto, sin más", "Por el nombre de la empresa", "Por el sueldo que oyes en la entrevista", "Por el neto anual y las condiciones"], "correcta": 3, "explicacion": "Neto anual, contrato, jornada y condiciones."},
+        {"tipo": "vf", "afirmacion": "Gastarte las pagas extra en cuanto llegan puede descuadrar tu presupuesto.", "correcta": true, "explicacion": "Mejor presupuestar con el neto anual ÷ 12."},
+        {"tipo": "huecos", "frase": "Antes de firmar un finiquito, hay que ___ cada línea.", "opciones": ["ignorar", "firmar", "revisar"], "correcta": 2, "explicacion": "Revisar y guardar copia."},
+        {"tipo": "texto", "md": "## Más errores\n8. No comunicar un cambio familiar a la empresa.\n9. Pensar que retener de más es ahorrar.\n10. No apuntar tus horas si dudas.\n11. Creer que «temporal» no genera derechos.\n12. No mirar el convenio.\n\nCada uno tiene solución con lo que ya has visto."},
+        {"tipo": "parejas", "enunciado": "Une cada error con su solución.", "pares": [["Confundir bruto y neto", "Preguntar cuál es y cuántas pagas"], ["Creer que retener de más es ahorrar", "Recordar que es un anticipo que se regulariza"], ["Prácticas sin papeles", "Pedir convenio o contrato por escrito"], ["Finiquito sin leer", "Revisarlo y guardar copia"]], "explicacion": "Cada error tiene una acción sencilla."},
+        {"tipo": "numero", "pregunta": "Neto anual de 19.560 €. ¿Cuánto es neto anual ÷ 12?", "respuesta": 1630, "tolerancia": 0, "unidad": "€", "explicacion": "19.560 ÷ 12 = 1.630 €."},
+        {"tipo": "numero", "pregunta": "Te retuvieron 2.160 € y tu impuesto real fue 1.900 €. ¿Cuántos euros te devuelven?", "respuesta": 260, "tolerancia": 0, "unidad": "€", "explicacion": "2.160 − 1.900 = 260 €."},
+        {"tipo": "quiz", "pregunta": "Cobras en 14 pagas. ¿Qué cifra usas para tu presupuesto mensual?", "opciones": ["La del mes con extra", "La del mes normal", "El neto anual ÷ 12", "El bruto"], "correcta": 2, "explicacion": "Así no dependes del mes."},
+        {"tipo": "texto", "md": "## Derechos con fuente (Estatuto, BOE, consulta 9-12-2026)\nJornada de 40 horas semanales, descanso de 12 horas, 80 horas extra al año como máximo, vacaciones de 30 días naturales, 12 días por año al terminar un temporal y 33 por año en un despido improcedente. SMI 2026: 1.221 € en 14 pagas. Paro: 360 días cotizados, 70 % y 60 %."},
+        {"tipo": "quiz", "pregunta": "¿Cuántos días de salario por año prevé el Estatuto en un despido improcedente?", "opciones": ["20", "33", "12", "45"], "correcta": 1, "explicacion": "33 días por año, con un máximo de 24 mensualidades."},
+        {"tipo": "vf", "afirmacion": "El SMI de 2026 es de 1.286 € al mes en 14 pagas.", "correcta": false, "explicacion": "Los 1.286 € son de 2027. En 2026, 1.221 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo decides ante una oferta.", "pasos": ["Preguntas si es bruto o neto y cuántas pagas", "Calculas el neto con la calculadora", "Compruebas contrato y convenio", "Decides y pides lo acordado por escrito"], "explicacion": "Preguntar, calcular, comprobar y decidir."},
+        {"tipo": "texto", "md": "## Tu plan de tres acciones\nCierra el módulo con tres acciones pequeñas para tu próxima nómina o tu primer trabajo. Esto es educación, no consejo: para decisiones concretas, consulta con un asesor laboral o fiscal."},
+        {"tipo": "reto", "enunciado": "Escribe tres acciones para tu nómina.", "accion": "Escribe: 1) qué mirarás el día que recibas tu primera nómina (o la próxima); 2) qué preguntarás ante una oferta de trabajo; 3) qué guardarás y dónde. Si aún no trabajas, hazlo para cuando empieces a trabajar."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 25: ¿qué restas de los devengos para llegar al líquido?", "opciones": ["Las deducciones", "El convenio", "Las vacaciones", "El SMI"], "correcta": 0, "explicacion": "Devengos menos deducciones es igual al líquido."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 25: base de 2.500 € y 6,50 %. ¿Cuánto cotiza el trabajador?", "respuesta": 162.5, "tolerancia": 0.01, "unidad": "€", "explicacion": "2.500 × 0,065 = 162,50 €."}
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "finanzas-para-empezar",
   "titulo": "Finanzas para Empezar",
-  "horas_totales": 96.4,
+  "horas_totales": 99.7,
   "modulos": [
     {
       "id": "m01",
@@ -48,7 +48,7 @@
       "n": 6,
       "titulo": "Leer tu nómina",
       "nivel": "intermedio",
-      "horas": 8,
+      "horas": 4,
       "archivo": "modulo-06.json"
     },
     {
@@ -106,6 +106,22 @@
       "nivel": "avanzado",
       "horas": 3.75,
       "archivo": "modulo-16.json"
+    },
+    {
+      "id": "m17",
+      "n": 14,
+      "titulo": "Renta fija y bonos",
+      "nivel": "avanzado",
+      "horas": 3.75,
+      "archivo": "modulo-17.json"
+    },
+    {
+      "id": "m18",
+      "n": 15,
+      "titulo": "Fiscalidad de las inversiones",
+      "nivel": "avanzado",
+      "horas": 3.6,
+      "archivo": "modulo-18.json"
     },
     {
       "id": "m12",
