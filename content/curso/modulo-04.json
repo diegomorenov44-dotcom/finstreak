@@ -3,11 +3,11 @@
   "n": 4,
   "titulo": "Fondo de emergencia y hábito de ahorro",
   "nivel": "basico",
-  "horas": 6,
+  "horas": 3.2,
   "objetivos": [
     "Explicar para qué sirve un fondo de emergencia y distinguir una emergencia real de un gasto previsible o un capricho",
-    "Calcular tu fondo objetivo (3 a 6 meses de gastos esenciales) con la calculadora y fijar tu primer tramo",
-    "Elegir dónde guardarlo con criterios (separado, disponible, sin riesgo de pérdida, con cobertura del Fondo de Garantía de Depósitos), sin depender de un producto concreto",
+    "Calcular tu fondo objetivo (referencia habitual de 3 a 6 meses de gastos esenciales, que ajustas a tu situación) con la calculadora y fijar tu primer tramo",
+    "Elegir dónde guardarlo con criterios (separado, disponible, sin riesgo de pérdida, sin comisiones y con cobertura del Fondo de Garantía de Depósitos), sin depender de un producto concreto",
     "Montar un plan de aportación automático con una cifra realista, aunque sean 20 o 50 € al mes",
     "Distinguir fondo de emergencia, ahorro por objetivos y seguros, y saber cómo reponer el fondo después de usarlo",
     "Si tienes menos de 18 años, montar tu primer colchón con hucha o con una cuenta con tutor y saber qué cambia cuando cumplas 18"
@@ -16,13 +16,19 @@
     {
       "id": "m04-l01",
       "titulo": "Para qué sirve un fondo de emergencia",
-      "minutos": 15,
+      "minutos": 8,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El colchón que te deja decidir con calma\nUn **fondo de emergencia** es dinero apartado para lo que no esperabas: una avería, un gasto médico, quedarte sin ingresos unas semanas.\n\n### Misma situación, dos hábitos\nSara y Dani ganan lo mismo. A los dos se les rompe el portátil que usan para estudiar: **700 €**.\n\n→ **Sara** tiene un colchón. Paga, se enfada un rato y sigue con su mes.\n→ **Dani** no tiene nada. Lo paga a plazos con la tarjeta, o pide dinero, o sale con deuda y la cuota del mes siguiente le aprieta.\n\nEl imprevisto es el mismo. Lo que cambia es **si te obliga a endeudarte**.\n\n### Qué te da\n→ **Tranquilidad**: dejas de vivir con el «y si pasa algo».\n→ **Margen**: puedes decir que no a un trabajo malo o a un préstamo caro.\n→ **Protege lo demás**: sin colchón, el día que el coche falla acabas vendiendo cosas o dejando de ahorrar.\n\nEl fondo no te hace ganar dinero: **te evita perderlo por el camino**. Por eso va antes de cualquier inversión (módulo 11)."
+          "md": "## El colchón que te deja decidir con calma\nUn **fondo de emergencia** es dinero apartado para lo que no esperabas: una avería, un gasto médico, unas semanas sin ingresos.\n\nSara y Dani ganan lo mismo. A los dos se les rompe el portátil de estudiar: **700 €**. Sara tiene colchón: paga y sigue con su mes. Dani no tiene nada: lo paga a plazos con la tarjeta."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un fondo de emergencia sirve sobre todo para ganar rentabilidad.",
+          "correcta": false,
+          "explicacion": "El fondo es un escudo, no una inversión. Su función es que un imprevisto no te cueste deuda."
         },
         {
           "tipo": "quiz",
@@ -34,74 +40,421 @@
             "Tener dinero para aprovechar ofertas"
           ],
           "correcta": 2,
-          "explicacion": "El fondo es un escudo, no una inversión. Su valor está en que un imprevisto no te cuesta deuda ni decisiones con prisa."
+          "explicacion": "El valor del fondo está en que un imprevisto no te cuesta deuda ni decisiones con prisa."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El imprevisto es el mismo para Sara y Dani; lo que cambia es si te obliga a ___.",
+          "opciones": [
+            "cobrar",
+            "endeudarte",
+            "ahorrar"
+          ],
+          "correcta": 1,
+          "explicacion": "Con colchón pagas el imprevisto; sin él, acabas pidiendo dinero o financiando."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué te da\n→ **Tranquilidad**: dejas de vivir con el «¿y si pasa algo?».\n→ **Margen**: puedes decir que no a un trabajo malo o a un préstamo caro.\n→ **Protección del resto**: el día que falla la moto no tienes que dejar de ahorrar ni vender tus cosas con prisa."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada beneficio del fondo con lo que significa.",
+          "pares": [
+            ["Tranquilidad", "Dejas de vivir con el «y si pasa algo»"],
+            ["Margen", "Puedes rechazar un trabajo malo o un préstamo caro"],
+            ["Protección del resto", "No tienes que parar tus ahorros ni vender cosas con prisa"]
+          ],
+          "explicacion": "Tres beneficios distintos: calma mental, libertad para elegir y que un imprevisto no se lleve lo demás."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Dani paga los 700 € del portátil en 10 cuotas iguales, sin intereses. ¿Cuánto paga cada mes?",
+          "respuesta": 70,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "700 dividido entre 10 son 70 € al mes. Y eso sin intereses; con ellos, sería más."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "A Pau le cancelan un trabajo y pasa dos meses sin ingresos. ¿Qué le evita tener colchón?",
+          "opciones": [
+            "Tener que pedir un préstamo para pagar el alquiler",
+            "Tener que pagar impuestos",
+            "Cobrar menos al volver a trabajar",
+            "Tener gastos esenciales"
+          ],
+          "correcta": 0,
+          "explicacion": "El colchón cubre el hueco de ingresos y evita endeudarte para pagar lo básico. Los gastos siguen ahí; la deuda es lo que se evita."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Escudo, no inversión\nEl fondo no te hace ganar dinero: **te evita perderlo por el camino**. Por eso va antes de cualquier inversión (módulo 11).\n\nImagina que a tu moto le toca una reparación de **350 €**. Si tienes colchón, es un mal rato. Si no, es una cuota más, intereses incluidos, y un mes que empieza ya con el agua al cuello."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El fondo de emergencia va antes de empezar a invertir.",
+          "correcta": true,
+          "explicacion": "Sin colchón, un imprevisto te puede obligar a vender inversiones en mal momento. Primero el escudo."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena lo que le pasa a Dani, que no tiene fondo.",
+          "pasos": [
+            "Se rompe el portátil: 700 €",
+            "No tiene dinero apartado",
+            "Lo paga a plazos con la tarjeta",
+            "La cuota del mes siguiente le aprieta"
+          ],
+          "explicacion": "Cada paso viene del anterior: el imprevisto, la falta de colchón, la deuda y el apuro del mes siguiente."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El fondo no te hace ganar dinero: te evita ___ por el camino.",
+          "opciones": [
+            "perderlo",
+            "gastarlo",
+            "contarlo"
+          ],
+          "correcta": 0,
+          "explicacion": "Evita pérdidas como los intereses de una deuda o vender cosas con prisa."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Lo que hace y lo que no\nEl fondo no te da rentabilidad ni te blinda de todo. Lo que hace es **comprarte tiempo**. Si Lucía paga la moto con su colchón, luego tiene unos meses para reponerlo con calma. Sin colchón, tendría que decidir con la cuota encima. Con fondo, un imprevisto es un trámite; sin fondo, un problema."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "A Lucía se le avería la moto (350 €) y paga con su colchón. ¿Qué ha ocurrido?",
+          "opciones": [
+            "Ha perdido una oportunidad de invertir",
+            "Ha usado el fondo para lo que existe",
+            "Ha fallado en su plan de ahorro",
+            "Ha tenido suerte"
+          ],
+          "correcta": 1,
+          "explicacion": "Usar el fondo para un imprevisto real es justo su función. Ahora toca reponerlo, pero no ha fallado nada."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con un fondo de emergencia ya no te puede pasar ningún imprevisto.",
+          "correcta": false,
+          "explicacion": "Los imprevistos pasan igual. Lo que cambia es cómo los vives: sin deuda y sin prisas."
         }
       ]
     },
     {
       "id": "m04-l02",
       "titulo": "Qué es una emergencia (y qué no)",
-      "minutos": 15,
+      "minutos": 8,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El fondo se abre pocas veces. Y con motivo\nSi cada capricho es una «emergencia», el fondo se vacía y deja de protegerte.\n\n### Sí es una emergencia\n→ Una reparación sin la que no puedes estudiar o trabajar (portátil, moto, bici de reparto).\n→ Un gasto médico o dental urgente que no cubre la sanidad pública.\n→ Quedarte sin ingresos: fin de contrato, beca que se retrasa.\n→ Un viaje urgente por un problema familiar.\n\n### No es una emergencia\n→ Las rebajas, un concierto, el móvil nuevo «porque el viejo va lento».\n→ Un gasto **previsible**: el seguro anual, la matrícula, un regalo de cumpleaños. Se sabe que viene: se ahorra por objetivos (lección 13).\n\n### El test de las 3 preguntas\n1. ¿Era **imprevisto**?\n2. ¿Es **necesario**?\n3. ¿Es **urgente**?\n\nTres síes: fondo. Un solo no: sale de otra parte (tu 30 % de deseos del módulo 2, o ahorro por objetivos)."
+          "md": "## El fondo se abre pocas veces. Y con motivo\nSi cada capricho es una «emergencia», el fondo se vacía y deja de protegerte.\n\n**Sí es emergencia:** una reparación sin la que no puedes estudiar o trabajar (portátil, moto, bici de reparto), un gasto médico o dental urgente, quedarte sin ingresos o un viaje urgente por un problema familiar."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Se acerca tu cumpleaños y quieres regalar algo a un amigo. ¿Sale del fondo de emergencia?",
+          "pregunta": "¿Cuál de estos gastos es una emergencia?",
           "opciones": [
-            "Sí, es un gasto importante",
-            "Sí, si no llegas a fin de mes",
-            "No: es previsible, se ahorra con antelación",
-            "Solo si el regalo cuesta más de 100 €"
+            "Las rebajas de enero",
+            "Una entrada de concierto",
+            "La bici con la que repartes pedidos se rompe y no puedes trabajar",
+            "Un móvil nuevo porque el viejo va lento"
           ],
           "correcta": 2,
-          "explicacion": "Un cumpleaños se sabe con meses de antelación. No supera el test de las tres preguntas (no es imprevisto), así que va en tu presupuesto o en un ahorro por objetivos."
+          "explicacion": "Es imprevisto, necesario (es tu herramienta de trabajo) y urgente. Los otros tres son deseos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un seguro anual de 180 € que vence en marzo es una emergencia.",
+          "correcta": false,
+          "explicacion": "Se sabe cuándo llega: es un gasto previsible. Se ahorra con antelación, no sale del fondo."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un gasto que sabes que llegará, como la matrícula, se ahorra por ___.",
+          "opciones": [
+            "objetivos",
+            "sorpresa",
+            "emergencia"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo previsible va al ahorro por objetivos (lección 13), no al fondo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El test de las 3 preguntas\nAntes de tocar el fondo, pregúntate:\n1. ¿Era **imprevisto**?\n2. ¿Es **necesario**?\n3. ¿Es **urgente**?\n\nTres síes: fondo. Un solo no: sale de otra parte, como tu 30 % de deseos del módulo 2 o un ahorro por objetivos. Un concierto de 70 €, por ejemplo, no pasa el test."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada pregunta del test con lo que comprueba.",
+          "pares": [
+            ["Imprevisto", "No lo veías venir"],
+            ["Necesario", "Sin ello no puedes estudiar o trabajar"],
+            ["Urgente", "No puede esperar a que lo ahorres"]
+          ],
+          "explicacion": "Las tres tienen que cumplirse a la vez para abrir el fondo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "La entrada del concierto de tu grupo favorito sale a la venta (80 €). ¿Sale del fondo?",
+          "opciones": [
+            "Sí, es una oportunidad única",
+            "Sí, si te queda dinero en el fondo",
+            "Solo si tienes el fondo completo",
+            "No: no es necesario ni urgente, falla el test"
+          ],
+          "correcta": 3,
+          "explicacion": "Es un deseo, no una necesidad. Sale de tu 30 % de deseos o de un ahorro por objetivos."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena lo que haces cuando aparece un gasto inesperado.",
+          "pasos": [
+            "Aparece un gasto inesperado",
+            "Pasas el test de las tres preguntas",
+            "Sacas del fondo solo lo necesario",
+            "Apuntas qué has sacado y por qué"
+          ],
+          "explicacion": "Primero el test; solo si lo pasa abres el fondo, y después lo anotas para poder reponerlo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Casos grises\nHay gastos que parecen emergencia y no lo son. Ejemplo: el regalo de cumpleaños de un amigo. Sabes la fecha con meses de antelación, así que falla la primera pregunta.\n\nOtro: se te estropea la tele, pero tienes un móvil o un portátil para ver series. Es molesto, no necesario ni urgente. Lo repones con tu ahorro por objetivos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un gasto es imprevisto y necesario, pero puede esperar un mes. ¿Qué haces?",
+          "opciones": [
+            "Lo sacas del fondo ya mismo",
+            "Falla el test: lo ahorras o lo pagas de otra parte",
+            "Pides un préstamo",
+            "Lo ignoras"
+          ],
+          "correcta": 1,
+          "explicacion": "Si no es urgente, falla la tercera pregunta. Tienes tiempo de ahorrar o pagar con otra partida."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un gasto que supera el test de las tres preguntas sale del ___.",
+          "opciones": [
+            "30 % de deseos",
+            "ahorro por objetivos",
+            "fondo de emergencia"
+          ],
+          "correcta": 2,
+          "explicacion": "Solo con tres síes se abre el fondo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Dos casos rápidos\nAlba se queda sin contrato en junio: sin ingresos y con alquiler que pagar. Tres síes: fondo. Ese mismo mes quiere unas zapatillas de 90 € en rebajas: no es imprevisto ni urgente, sale de su 30 % de deseos. Mismo mes, dos gastos, dos decisiones distintas. El test está para eso."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Alba se queda sin contrato y tiene un alquiler que pagar: es una emergencia.",
+          "correcta": true,
+          "explicacion": "Es imprevisto, necesario (la vivienda) y urgente. Pasa el test de las tres preguntas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso del módulo 2: cobras 1.000 € netos y aplicas la regla 50/30/20. ¿Cuánto va a ahorro?",
+          "respuesta": 200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "El 20 % de 1.000 € son 200 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso del módulo 2: en la regla 50/30/20, ¿en qué bloque entra un concierto?",
+          "opciones": [
+            "Necesidades",
+            "Ahorro",
+            "Deudas",
+            "Deseos"
+          ],
+          "correcta": 3,
+          "explicacion": "Los conciertos, el ocio y los caprichos van en el 30 % de deseos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso del módulo 1: pagarte a ti primero es ahorrar lo que sobra a fin de mes.",
+          "correcta": false,
+          "explicacion": "Es al revés: te transfieres tu porcentaje en cuanto cobras y vives con lo que queda."
         }
       ]
     },
     {
       "id": "m04-l03",
       "titulo": "Cuánto: de 3 a 6 meses de gastos esenciales",
-      "minutos": 15,
+      "minutos": 8,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Una cifra, no un «ya veremos»\nLa referencia más usada: **entre 3 y 6 meses de tus gastos esenciales**.\n\n### Qué cuenta como esencial\n→ Vivienda (alquiler o tu parte en casa) y suministros.\n→ Comida.\n→ Transporte para estudiar o trabajar.\n→ Seguros y cuotas de deuda mínimas.\n\nNo cuenta el ocio, las suscripciones prescindibles ni los caprichos: en una emergencia los recortas.\n\n### Ejemplo con cifras\nGastos esenciales: **800 € al mes**.\n→ 3 meses: 800 x 3 = **2.400 €**.\n→ 6 meses: 800 x 6 = **4.800 €**.\n\n### ¿3 o 6?\n→ **3 meses** si tu ingreso es estable (contrato fijo, beca segura, vives con la familia).\n→ **6 meses** si tu ingreso es irregular (trabajos sueltos, autónomo, contrato temporal) o tienes personas a tu cargo.\n\n### Y si todo esto te parece enorme\nEmpieza por **un mes**. Un primer tramo pequeño ya cambia cómo vives un imprevisto. Lo ampliarás poco a poco.\n\nTus gastos esenciales los sacaste en el módulo 2. Si no los tienes a mano, mira el último mes de extracto."
+          "md": "## Una cifra, no un «ya veremos»\nLa referencia habitual es **de 3 a 6 meses de tus gastos esenciales**. No es una norma: cada persona la ajusta según su estabilidad.\n\n**Esenciales:** vivienda y suministros, comida, transporte para estudiar o trabajar, seguros y cuotas mínimas de deuda. El ocio y los caprichos no cuentan: en una emergencia los recortas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tus gastos esenciales son 800 € al mes. ¿Cuánto es un fondo de 3 meses?",
+          "respuesta": 2400,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "800 x 3 = 2.400 €. Con 6 meses serían 4.800 €."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Tus gastos esenciales son 900 € al mes y quieres un fondo de 4 meses. ¿Qué cifra necesitas?",
+          "pregunta": "¿Cuál de estos gastos NO cuenta como esencial?",
           "opciones": [
-            "4.500 €",
-            "3.600 €",
-            "900 €",
-            "2.700 €"
+            "El alquiler de tu habitación",
+            "La comida del mes",
+            "Las entradas de conciertos",
+            "El abono de transporte para ir a clase"
+          ],
+          "correcta": 2,
+          "explicacion": "El ocio se recorta en una emergencia. Vivienda, comida y transporte para estudiar o trabajar sí cuentan."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "La regla de 3 a 6 meses es una norma oficial que hay que cumplir.",
+          "correcta": false,
+          "explicacion": "Es una referencia habitual, no una obligación. Tú la ajustas a tu situación."
+        },
+        {
+          "tipo": "texto",
+          "md": "## ¿3 o 6?\n→ **Cerca de 3 meses** si tu ingreso es estable: contrato fijo, beca segura o vives con tu familia.\n→ **Cerca de 6 meses** si es irregular (trabajos sueltos, autónomo, contrato temporal) o tienes a alguien a tu cargo.\n\nY si todo esto te parece enorme, empieza por **un mes**. Un primer tramo pequeño ya cambia cómo vives un imprevisto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes contrato fijo y vives con tus padres. ¿Qué referencia te encaja mejor?",
+          "opciones": [
+            "Más de un año de gastos",
+            "Ningún fondo, porque no pagas casi nada",
+            "El doble de tu sueldo",
+            "Una cifra más cercana a los 3 meses"
+          ],
+          "correcta": 3,
+          "explicacion": "Con ingreso estable y pocos gastos propios, la parte baja de la referencia suele bastar."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Con ingresos irregulares conviene apuntar a la parte más ___ de la referencia.",
+          "opciones": [
+            "baja",
+            "exacta",
+            "alta"
+          ],
+          "correcta": 2,
+          "explicacion": "Si tu ingreso fluctúa, el fondo tiene que durar más: cerca de los 6 meses."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tus gastos esenciales son 900 € al mes y quieres un fondo de 4 meses. ¿Cuánto necesitas?",
+          "respuesta": 3600,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "900 x 4 = 3.600 €. Se calcula sobre gastos esenciales, no sobre todo lo que gastas."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Con cifras\nLucía vive sola, es freelance y gasta **1.000 €** en esenciales. Su ingreso es irregular, así que apunta a 6 meses: **6.000 €**.\n\nMario vive con sus padres y sus gastos propios son de **300 €** (transporte, móvil, comida fuera). Con contrato fijo, 3 meses son **900 €**.\n\nLos gastos esenciales los sacaste en el módulo 2; si no los tienes, mira el último extracto."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena los pasos para calcular tu fondo objetivo.",
+          "pasos": [
+            "Suma tus gastos esenciales de un mes",
+            "Elige 3 o 6 meses según tu estabilidad",
+            "Multiplica los gastos por los meses",
+            "Fija tu primer tramo: un mes de esenciales"
+          ],
+          "explicacion": "Sin la suma no puedes multiplicar, y sin el objetivo total no sabes qué parte es tu primer tramo."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada término con su significado.",
+          "pares": [
+            ["Esenciales", "Vivienda, comida y transporte para estudiar o trabajar"],
+            ["Prescindibles", "Ocio y suscripciones que recortas en una emergencia"],
+            ["Primer tramo", "Un mes de gastos esenciales"],
+            ["Fondo objetivo", "Gastos esenciales por el número de meses elegido"]
+          ],
+          "explicacion": "Primero defines qué es esencial, luego multiplicas por meses y empiezas por un tramo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Lucía gasta 1.000 € en esenciales y apunta a 6 meses. ¿Cuál es su fondo objetivo?",
+          "opciones": [
+            "3.000 €",
+            "6.000 €",
+            "1.000 €",
+            "12.000 €"
           ],
           "correcta": 1,
-          "explicacion": "900 x 4 = 3.600 €. Se calcula sobre gastos esenciales, no sobre todo lo que gastas."
+          "explicacion": "1.000 x 6 = 6.000 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Ajusta a tu vida\nLa referencia es un punto de partida. Si vives con tus padres y tu gasto propio es de 300 €, tu fondo de 3 meses son 900 €. Si compartes piso y gastas 700 €, son 2.100 €. Y si dependes de una beca que a veces se retrasa, quizá quieras subir a 4 o 5 meses. Tú decides el punto dentro del rango."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con gastos esenciales de 700 €, un fondo de 3 meses son 2.100 €.",
+          "correcta": true,
+          "explicacion": "700 x 3 = 2.100 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 2: un viaje de ocio es una emergencia si tienes el fondo lleno.",
+          "correcta": false,
+          "explicacion": "Tener dinero no convierte un deseo en emergencia. El viaje falla el test: no es imprevisto ni urgente."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 1: ¿qué evita sobre todo un fondo de emergencia?",
+          "opciones": [
+            "Pagar impuestos",
+            "Gastar en ocio",
+            "Endeudarte por un imprevisto",
+            "Cobrar menos"
+          ],
+          "correcta": 2,
+          "explicacion": "Su función es que un imprevisto no te cueste deuda."
         }
       ]
     },
     {
       "id": "m04-l04",
       "titulo": "Práctica: calcula tu cifra",
-      "minutos": 20,
+      "minutos": 9,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Tu fondo, en euros\nVamos a pasar de la teoría a **tu número**.\n\n1. Suma tus gastos esenciales de un mes: vivienda, suministros, comida, transporte, seguros y cuotas mínimas.\n2. Elige tus meses objetivo (3 si tu ingreso es estable, 6 si no).\n3. Multiplica.\n4. Fija tu **primer tramo**: un mes de gastos esenciales.\n\nUsa la calculadora. Prueba con 3 y con 6 meses para ver el rango.\n\n**Si no tienes gastos propios** (vives con tu familia y apenas pagas nada), calcula con lo que **gastarías si vivieras solo**: es una referencia para cuando te independices, y tu fondo actual puede ser más pequeño."
+          "md": "## Tu fondo, en euros\nVamos a pasar de la teoría a **tu número**.\n1. Suma tus gastos esenciales de un mes.\n2. Elige tus meses objetivo (3 si tu ingreso es estable, 6 si no).\n3. Multiplica.\n4. Fija tu **primer tramo**: un mes de esenciales.\n\nUsa la calculadora y prueba con 3 y con 6 meses para ver el rango."
         },
         {
           "tipo": "calculadora",
           "id": "fondo-emergencia"
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Carla paga 400 € de alquiler, 60 € de suministros, 220 € de comida, 40 € de transporte y 20 € de seguro. ¿Cuánto suman sus gastos esenciales?",
+          "respuesta": 740,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "400 + 60 + 220 + 40 + 20 = 740 € al mes."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Con esos 740 € de esenciales, ¿cuánto es el fondo de Carla a 3 meses?",
+          "respuesta": 2220,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "740 x 3 = 2.220 €. A 6 meses serían 4.440 €."
         },
         {
           "tipo": "reto",
@@ -109,54 +462,287 @@
           "accion": "Apunta tus gastos esenciales del último mes, calcula tu fondo a 3 y a 6 meses con la calculadora y escribe tu primer tramo (1 mes). Si eres menor de 18 y no tienes gastos propios, hazlo con los gastos que tendrías si vivieras solo, o con un ejemplo inventado."
         },
         {
+          "tipo": "vf",
+          "afirmacion": "Si vives con tu familia y apenas pagas nada, no necesitas calcular ningún fondo.",
+          "correcta": false,
+          "explicacion": "Calcula con lo que gastarías si vivieras solo: es tu referencia para cuando te independices. Tu fondo actual puede ser más pequeño."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo sacas tus gastos esenciales de un extracto.",
+          "pasos": [
+            "Abres el extracto del último mes",
+            "Marcas los gastos esenciales",
+            "Sumas lo marcado",
+            "Multiplicas por tus meses objetivo"
+          ],
+          "explicacion": "No puedes marcar sin ver el extracto, ni sumar sin marcar, ni multiplicar sin el total mensual."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué cuentas y qué no\nAl sumar, no metas lo que puedes recortar. El alquiler (400 €) es esencial; la suscripción de series (9 €) y las salidas del finde (60 €) no. Una pista: si mañana te quedaras sin ingresos, ¿lo seguirías pagando? Si la respuesta es no, fuera de la suma."
+        },
+        {
           "tipo": "quiz",
-          "pregunta": "Gastos esenciales de 1.100 € al mes y un fondo de 6 meses. ¿Cuánto es?",
+          "pregunta": "Pablo tiene ingresos irregulares y gastos esenciales de 900 €. ¿Qué rango de fondo tiene sentido como referencia?",
           "opciones": [
-            "3.300 €",
-            "7.700 €",
-            "6.600 €",
-            "5.500 €"
+            "Entre 2.700 € y 5.400 €",
+            "Solo 900 €, que es un mes",
+            "Entre 9.000 € y 18.000 €",
+            "Ninguno, porque ingresa poco"
+          ],
+          "correcta": 0,
+          "explicacion": "900 x 3 = 2.700 € y 900 x 6 = 5.400 €. Con ingreso irregular, apuntaría a la parte alta, empezando por un primer tramo."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tu primer tramo\nEl primer tramo es **un mes de gastos esenciales**. Para Carla son 740 €. Si aporta 74 € al mes, llega en 10 meses.\n\nNo hace falta tenerlo todo ya. Un mes de colchón convierte un imprevisto de 300 € en un mal rato, no en una deuda."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Carla quiere reunir su primer tramo de 740 € aportando 74 € al mes. ¿En cuántos meses lo logra?",
+          "respuesta": 10,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "740 dividido entre 74 son 10 meses."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué conviene empezar por un solo mes de gastos?",
+          "opciones": [
+            "Porque la norma obliga a ello",
+            "Porque tres meses no sirven para nada",
+            "Porque los bancos lo exigen",
+            "Porque es una meta alcanzable que ya te protege de imprevistos pequeños"
+          ],
+          "correcta": 3,
+          "explicacion": "Un tramo pequeño ya cambia cómo vives un imprevisto, y te da impulso para ir a por el siguiente."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Tu primer tramo es de un mes de gastos ___.",
+          "opciones": [
+            "totales",
+            "de ocio",
+            "esenciales"
           ],
           "correcta": 2,
-          "explicacion": "1.100 x 6 = 6.600 €. Con 3 meses serían 3.300 €."
+          "explicacion": "Se calcula sobre lo esencial, no sobre todo lo que gastas."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Revisa tu cifra\nTu cifra no es para siempre. Si cambias de piso, empiezas a trabajar o se acaba un contrato, tus gastos esenciales cambian y el fondo también. Revísala cada seis meses o cuando cambie algo importante. Es un minuto con la calculadora y evita que tu colchón se quede corto sin que te des cuenta."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Basta con calcular tu fondo una vez y no volver a revisarlo nunca.",
+          "correcta": false,
+          "explicacion": "Tus gastos esenciales cambian con tu vida: conviene revisar la cifra cada seis meses o cuando cambie algo importante."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Repaso del módulo 2: une cada bloque de la regla 50/30/20 con su porcentaje.",
+          "pares": [
+            ["Necesidades", "50 %"],
+            ["Deseos", "30 %"],
+            ["Ahorro y deuda", "20 %"]
+          ],
+          "explicacion": "La regla 50/30/20 reparte tus ingresos netos entre necesidades, deseos y ahorro o deuda."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 3: el ocio entra en tus gastos esenciales.",
+          "correcta": false,
+          "explicacion": "El ocio es prescindible: en una emergencia lo recortas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 2: ¿qué pregunta NO forma parte del test de emergencia?",
+          "opciones": [
+            "¿Es imprevisto?",
+            "¿Es necesario?",
+            "¿Es barato?",
+            "¿Es urgente?"
+          ],
+          "correcta": 2,
+          "explicacion": "Las tres preguntas son: imprevisto, necesario y urgente. El precio no decide si es emergencia."
         }
       ]
     },
     {
       "id": "m04-l05",
       "titulo": "Dónde guardarlo: cuatro criterios",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El mejor sitio es el que cumple cuatro cosas\nNo te diremos un banco ni un producto. Te damos **criterios** para elegir tú.\n\n→ **Separado**: fuera de la cuenta donde pagas el día a día, para no gastarlo sin darte cuenta.\n→ **Disponible**: lo recuperas en 24-48 horas como mucho, sin penalización.\n→ **Sin riesgo de pérdida**: dinero en el que no te importe que el mercado se mueva. Acciones, fondos de inversión o cripto pueden estar bajos justo el día que lo necesitas.\n→ **Con coste cero**: sin comisiones de mantenimiento que se lo coman.\n\n### Opciones habituales\n→ Una **cuenta corriente aparte**.\n→ Una **cuenta remunerada** sin permanencia (la viste en el módulo 3): paga algo de interés mientras espera. Mira la TAE, las condiciones y la fecha.\n→ **Efectivo en casa**: solo una parte pequeña. Se puede perder o robar y no está protegido.\n\n### Cuidado con\n→ Un depósito a plazo con penalización por sacar antes: bloquea tu dinero.\n→ Cuentas con condiciones raras para cobrar la TAE.\n\n### Cobertura\nEl **Fondo de Garantía de Depósitos** protege hasta **100.000 € por titular y entidad** (Fondo de Garantía de Depósitos, fgd.es, consultado el 9-12-2026). Cubre depósitos, no pérdidas de inversiones.\n\n**Ejemplo inventado:** 2.400 € a una TAE del 2 % dan unos 48 € al año antes de impuestos. Poco, pero mejor que cero. Esos intereses tributan en la renta (módulo 7)."
+          "md": "## El mejor sitio cumple cuatro cosas\nNo te diremos un banco ni un producto: te damos **criterios**.\n→ **Separado**: fuera de la cuenta del día a día.\n→ **Disponible**: lo recuperas en 24-48 horas, sin penalización.\n→ **Sin riesgo de pérdida**: el mercado no puede dejarlo bajo justo cuando lo necesitas.\n→ **Sin comisiones** que se lo coman."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada criterio con su significado.",
+          "pares": [
+            ["Separado", "Fuera de la cuenta donde pagas el día a día"],
+            ["Disponible", "Lo recuperas en 24-48 horas sin penalización"],
+            ["Sin riesgo de pérdida", "El mercado no puede dejarlo bajo cuando lo necesitas"],
+            ["Sin comisiones", "Nada de cuotas que se coman el saldo"]
+          ],
+          "explicacion": "Los cuatro criterios juntos definen un buen sitio para el fondo."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Cuál de estos sitios cumple mejor los criterios para un fondo de emergencia?",
           "opciones": [
             "Un depósito a 3 años con penalización por retirar",
+            "Una cuenta separada, sin permanencia y sin comisiones",
             "Una moneda cripto que ha subido mucho",
-            "Un fondo de inversión de renta variable",
-            "Una cuenta separada, sin permanencia y sin comisiones"
+            "Un fondo de inversión de renta variable"
+          ],
+          "correcta": 1,
+          "explicacion": "Los otros pueden bloquearse o caer justo cuando lo necesitas. La cuenta aparte cumple los cuatro criterios."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un fondo de renta variable es buen sitio para el fondo de emergencia porque suele subir.",
+          "correcta": false,
+          "explicacion": "Puede estar a la baja justo el día que lo necesitas. Y las rentabilidades pasadas no garantizan resultados futuros."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Opciones habituales\n→ Una **cuenta corriente aparte**.\n→ Una **cuenta remunerada** sin permanencia (módulo 3): mira la TAE, las condiciones y la fecha.\n→ **Efectivo en casa**: solo una parte pequeña; se puede perder o robar.\n\n**Cuidado** con un depósito que penaliza si sacas antes y con cuentas con condiciones raras para cobrar la TAE."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Un depósito con penalización por sacar antes incumple el criterio de estar ___.",
+          "opciones": [
+            "separado",
+            "disponible",
+            "remunerado"
+          ],
+          "correcta": 1,
+          "explicacion": "Si sacarlo te cuesta dinero, no está realmente disponible cuando llega la emergencia."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Guardas todo tu fondo en efectivo en casa. ¿Cuál es el problema principal?",
+          "opciones": [
+            "Que genera demasiado interés",
+            "Que se lo come el banco",
+            "Que no se puede gastar",
+            "Que se puede perder o robar y no está protegido"
           ],
           "correcta": 3,
-          "explicacion": "El fondo debe estar separado, disponible y sin riesgo de pérdida. Una cuenta aparte sin permanencia ni comisiones lo cumple; los otros pueden bloquearse o caer justo cuando lo necesitas."
+          "explicacion": "El efectivo es útil solo en una parte pequeña: no tiene ninguna protección si se pierde."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Una cuenta remunerada sin permanencia puede encajar, si miras TAE, condiciones y fecha.",
+          "correcta": true,
+          "explicacion": "Cumple separado y disponible. Eso sí, las condiciones cambian: comprueba siempre la fecha del dato."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cobertura\nEl **Fondo de Garantía de Depósitos** cubre hasta **100.000 € por titular y entidad** (Banco de España, clientebancario.bde.es, y Fondo de Garantía de Depósitos, fgd.es; consultado el 9-12-2026). Cubre depósitos, no pérdidas por inversiones.\n\n**Ejemplo inventado:** 2.400 € a una TAE del 2 % dan unos 48 € al año antes de impuestos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 3.000 € en una cuenta de una entidad. ¿Qué cubre el Fondo de Garantía de Depósitos?",
+          "opciones": [
+            "Los 3.000 €, porque están por debajo de 100.000 € por titular y entidad",
+            "Solo 1.000 €",
+            "Nada, porque es una cuenta aparte",
+            "Las pérdidas si inviertes ese dinero"
+          ],
+          "correcta": 0,
+          "explicacion": "Cubre depósitos hasta 100.000 € por titular y entidad. No cubre pérdidas de inversiones."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ejemplo inventado: 2.400 € a una TAE del 2 %. ¿Cuántos euros de intereses dan al año, antes de impuestos?",
+          "respuesta": 48,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "2.400 x 0,02 = 48 €. Esos intereses tributan en la renta (módulo 7)."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El Fondo de Garantía de Depósitos cubre las pérdidas de un fondo de inversión.",
+          "correcta": false,
+          "explicacion": "Cubre depósitos, no pérdidas de mercado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Comparar con cabeza\nEjemplo inventado: la cuenta A paga una TAE del 2,5 % pero bloquea el dinero 12 meses. La cuenta B paga el 1,8 %, sin permanencia y sin comisiones.\n\nA paga más, pero no cumple el criterio de disponibilidad. Para un fondo de emergencia importa más **poder sacarlo** que ganar unos euros más."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ejemplo inventado: 2.400 € en la cuenta B con TAE del 1,8 %. ¿Cuántos euros de intereses al año, antes de impuestos?",
+          "respuesta": 43.2,
+          "tolerancia": 0.1,
+          "unidad": "€",
+          "explicacion": "2.400 x 0,018 = 43,2 €. Cuatro euros y pico menos que con el 2 %, a cambio de poder sacarlo cuando quieras."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Entre la cuenta A (2,5 % con 12 meses de permanencia) y la B (1,8 % sin permanencia), ¿cuál encaja mejor con un fondo de emergencia?",
+          "opciones": [
+            "La A, porque paga más",
+            "Ninguna de las dos puede ser",
+            "La B, porque cumple el criterio de disponibilidad",
+            "Las dos, da igual"
+          ],
+          "correcta": 2,
+          "explicacion": "El fondo debe estar disponible. Unos euros más de interés no compensan quedarte sin acceso en una emergencia."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo eliges dónde guardar tu fondo.",
+          "pasos": [
+            "Defines cuánto fondo necesitas",
+            "Listas opciones que cumplan los cuatro criterios",
+            "Comparas TAE y condiciones, con fecha",
+            "Abres la cuenta y le pones un nombre claro"
+          ],
+          "explicacion": "Primero la cifra, luego los candidatos, después la comparación y por último la elección."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 3: gastos esenciales de 850 € al mes y un fondo de 3 meses. ¿Cuánto es?",
+          "respuesta": 2550,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "850 x 3 = 2.550 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 3: la cifra de 3 a 6 meses se ajusta según lo estable que sea tu ingreso.",
+          "correcta": true,
+          "explicacion": "Es una referencia habitual: con ingreso estable, más cerca de 3; con ingreso irregular, más cerca de 6."
         }
       ]
     },
     {
       "id": "m04-l06",
       "titulo": "Los tres escalones: 1.000, 10.000 y 100.000 €",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Una escalera con peldaños que se pueden pisar\nPensar en 100.000 € agobia. Un marco útil es dividir el ahorro en **tres escalones**, cada uno con un objetivo distinto.\n\n→ **Escalón 1: los primeros 1.000 €.** Suelen ser los más difíciles de reunir, porque aún no hay hábito. Aquí construyes tu primer colchón. También es la etapa en la que invertir **en ti** (un curso, una formación, una herramienta de trabajo) puede darte más que cualquier cartera: un dinero a los 20 años se transforma en capacidad de ganar más.\n→ **Escalón 2: hacia los 10.000 €.** Aquí el colchón ya es serio: tranquilidad y margen para elegir. Todavía no hablamos de cartera.\n→ **Escalón 3: hacia los 100.000 €.** Aquí sí cobra sentido una cartera diversificada, que verás en el módulo 11.\n\n### Cómo lo usamos en el curso\nLos escalones son una **escala de progreso**, no una meta que cumplir en un plazo. Tu primer escalón puede ser de 300 € si tus gastos esenciales son bajos. Lo importante es **empezar y no saltarte peldaños**.\n\nEs un marco didáctico, no un consejo personalizado: tu situación decide cuándo pasar al siguiente."
+          "md": "## Una escalera con peldaños que se pueden pisar\nPensar en 100.000 € agobia. Un marco didáctico es dividir el ahorro en **tres escalones**.\n→ **Escalón 1**: los primeros 1.000 €. Suelen ser los más difíciles porque aún no hay hábito.\n→ **Escalón 2**: hacia 10.000 €. El colchón ya es serio.\n→ **Escalón 3**: hacia 100.000 €. Aquí cobra sentido una cartera diversificada (módulo 11)."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada escalón con su objetivo.",
+          "pares": [
+            ["Escalón 1", "Primer colchón y hábito de ahorro"],
+            ["Escalón 2", "Colchón serio, con margen para elegir"],
+            ["Escalón 3", "Cartera diversificada a largo plazo"]
+          ],
+          "explicacion": "Cada escalón tiene un propósito distinto, y no conviene saltarse ninguno."
         },
         {
           "tipo": "quiz",
@@ -168,99 +754,551 @@
             "El primer colchón y el hábito de ahorrar"
           ],
           "correcta": 3,
-          "explicacion": "El primer escalón es construir el hábito y el primer colchón. La cartera diversificada llega mucho después, con un fondo ya hecho."
+          "explicacion": "El primer escalón es el hábito y el primer colchón. La cartera llega mucho después."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Los tres escalones son una meta con plazo obligatorio.",
+          "correcta": false,
+          "explicacion": "Son una escala de progreso, no un calendario. Tu situación decide cuándo pasas al siguiente."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tu escalón 1 puede ser más pequeño\nSi tus gastos esenciales son bajos, tu primer escalón puede ser de **300 €**. Lo importante es empezar y no saltarte peldaños.\n\nEjemplo: con **50 € al mes**, llegar a 1.000 € lleva **20 meses**. Parece mucho, pero cada mes de hábito suma más que cada euro."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ahorras 50 € al mes sin intereses. ¿Cuántos meses necesitas para llegar a 1.000 €?",
+          "respuesta": 20,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "1.000 dividido entre 50 son 20 meses."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El primer escalón puede ser de 300 € si tus gastos esenciales son ___.",
+          "opciones": [
+            "altos",
+            "variables",
+            "bajos"
+          ],
+          "correcta": 2,
+          "explicacion": "El tamaño del primer colchón depende de tus gastos esenciales, no de una cifra mágica."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué suelen ser los primeros 1.000 € los más difíciles?",
+          "opciones": [
+            "Porque se cobran más impuestos",
+            "Porque aún no hay hábito de ahorrar",
+            "Porque el banco los bloquea",
+            "Porque hay que invertirlos"
+          ],
+          "correcta": 1,
+          "explicacion": "Al principio el hábito aún no existe y cada euro cuesta decidirlo. Después se vuelve automático."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Invertir en ti\nEn el escalón 1 también puedes pensar en **invertir en ti**: un curso, una formación o una herramienta de trabajo. A los 20 años, un dinero así puede convertirse en más capacidad de ganar.\n\nEs una idea, no una promesa: nada garantiza que un curso te suba el sueldo. Compara y decide con tu presupuesto."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Invertir en formación garantiza que ganarás más dinero.",
+          "correcta": false,
+          "explicacion": "Puede ayudarte, pero no hay garantías. Decide con criterio y con tu presupuesto."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena la escalera de ahorro de menos a más.",
+          "pasos": [
+            "Escalón 1: primer colchón y hábito, hacia 1.000 €",
+            "Escalón 2: colchón serio, hacia 10.000 €",
+            "Escalón 3: cartera diversificada, hacia 100.000 €"
+          ],
+          "explicacion": "Cada peldaño se apoya en el anterior: sin hábito no hay colchón y sin colchón no tiene sentido una cartera."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un amigo tiene 100 € ahorrados y quiere montar una cartera. ¿En qué escalón está en realidad?",
+          "opciones": [
+            "En el primero, toca crear el hábito y el primer colchón",
+            "En el tercero",
+            "En el segundo",
+            "En ninguno, aún no ahorra"
+          ],
+          "correcta": 0,
+          "explicacion": "Con 100 € se está empezando el primer escalón. La cartera llega cuando el colchón ya está hecho."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Del escalón 1 al 2\nCuando llegas al primer escalón no hace falta correr. Con 250 € al mes, ir de 1.000 a 10.000 € son 36 meses más: tres años de constancia, sin intereses. Con intereses serían algo menos, pero el motor sigue siendo tu aportación. Por eso el hábito del escalón 1 es la base de todo lo demás."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportando 250 € al mes sin intereses, ¿cuántos meses tardas en llegar a 10.000 €?",
+          "respuesta": 40,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "10.000 dividido entre 250 son 40 meses."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 5: ¿qué criterio incumple un depósito que penaliza si sacas el dinero antes?",
+          "opciones": [
+            "Que esté separado",
+            "Que esté asegurado",
+            "Que se llame depósito",
+            "Que esté disponible"
+          ],
+          "correcta": 3,
+          "explicacion": "Un depósito con penalización incumple la disponibilidad: sacarlo te cuesta dinero."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 4: tu primer tramo es un mes de gastos esenciales.",
+          "correcta": true,
+          "explicacion": "Un mes de esenciales es un primer objetivo alcanzable y ya te protege de imprevistos pequeños."
         }
       ]
     },
     {
       "id": "m04-l07",
       "titulo": "Págate a ti primero",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Ahorra primero, gasta con lo que queda\nSi ahorras «lo que sobra» a fin de mes, casi siempre no sobra nada. Dale la vuelta.\n\n### El día que cobras\n1. Pagas tus gastos fijos (alquiler, facturas).\n2. **Te transfieres a ti primero**: un porcentaje de tu ingreso.\n3. Vives con lo que queda.\n\n### Cuánto\n→ **Mínimo**: 10 % de tus ingresos netos.\n→ **Objetivo**: 20 %.\n→ **Si estás empezando**: lo que puedas, aunque sean **50 €**.\n\n**Ejemplo:** con 1.200 € netos, el 20 % son **240 € el día de cobro**.\n\n### Por qué funciona\nCambia una decisión mensual («¿ahorro este mes?») por una decisión única («ahorro siempre»). Es el mismo 20 % de la regla 50/30/20 del módulo 2.\n\n**Con 50 € al mes ya cuenta.** Lo que importa es la racha."
+          "md": "## Ahorra primero, gasta con lo que queda\nSi ahorras «lo que sobra» a fin de mes, casi siempre no sobra nada. Dale la vuelta:\n1. Cobras.\n2. Pagas tus gastos fijos.\n3. **Te transfieres a ti primero**: un porcentaje de tu ingreso.\n4. Vives con lo que queda.\n\nCon 1.200 € netos, el 20 % son **240 € el día de cobro**."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el sistema de pagarte a ti primero.",
+          "pasos": [
+            "Cobras tu ingreso",
+            "Pagas tus gastos fijos",
+            "Te transfieres tu porcentaje de ahorro",
+            "Vives con lo que queda"
+          ],
+          "explicacion": "Cada paso depende del anterior: primero hay dinero, luego lo fijo, después tu ahorro y al final lo libre."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Cobras 1.000 € netos y quieres ahorrar el 20 %. ¿Cuánto te transfieres el día de cobro?",
+          "respuesta": 200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.000 x 0,20 = 200 €, antes de gastar."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Págate a ti primero consiste en ahorrar ___ de gastar.",
+          "opciones": [
+            "después",
+            "mientras",
+            "antes"
+          ],
+          "correcta": 2,
+          "explicacion": "El ahorro va primero; lo que queda es lo que puedes gastar."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cuánto\n→ **Mínimo**: el 10 % de tus ingresos netos.\n→ **Objetivo**: el 20 %.\n→ **Si estás empezando**: lo que puedas, aunque sean **50 €**.\n\nEs el mismo 20 % de la regla 50/30/20 del módulo 2. No son normas: son referencias que ajustas a tu situación."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Cobras 1.500 € netos. ¿Cuánto es el 10 % mínimo?",
+          "respuesta": 150,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.500 x 0,10 = 150 €."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Cobras 1.000 € netos y quieres ahorrar el 20 %. ¿Cuánto te transfieres el día de cobro?",
+          "pregunta": "Cobras 700 € netos y quieres ahorrar el 20 %. ¿Cuánto apartas?",
           "opciones": [
-            "20 €",
-            "100 €",
-            "200 €",
-            "500 €"
+            "70 €",
+            "140 €",
+            "350 €",
+            "200 €"
           ],
-          "correcta": 2,
-          "explicacion": "1.000 x 0,20 = 200 €. Y se transfiere el día de cobro, antes de gastar."
+          "correcta": 1,
+          "explicacion": "700 x 0,20 = 140 €."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada nivel de ahorro con su referencia.",
+          "pares": [
+            ["Mínimo", "El 10 % de tus ingresos netos"],
+            ["Objetivo", "El 20 % de tus ingresos netos"],
+            ["Si empiezas", "Lo que puedas, aunque sean 50 €"]
+          ],
+          "explicacion": "Tres niveles para que haya una versión posible para cualquier situación."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Por qué funciona\nCambia una decisión mensual («¿ahorro este mes?») por una **decisión única** («ahorro siempre»). Ya no dependes de cómo te sientas el día 30.\n\nCon **50 € al mes** ya cuenta. Lo que importa es la racha: ahorrar cada mes pesa más que un gran mes suelto."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con 50 € al mes no merece la pena ahorrar.",
+          "correcta": false,
+          "explicacion": "Con 50 € al mes ya cuenta: son 600 € al año y, sobre todo, un hábito."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Pagarte a ti primero convierte una decisión mensual en una decisión ___.",
+          "opciones": [
+            "única",
+            "difícil",
+            "aleatoria"
+          ],
+          "correcta": 0,
+          "explicacion": "Decides una vez («ahorro siempre») y dejas de renegociarlo cada mes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un ejemplo con tu primera nómina\nSofía cobra 1.400 € netos y, el día de cobro, se transfiere el 15 %. El resto lo reparte entre alquiler, comida y transporte. Al principio le cuesta, pero a los dos meses ya no echa de menos esos euros, porque nunca llegan a su cuenta de gasto. Lo que no ves, no lo gastas."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El dinero que nunca llega a tu cuenta de gasto es más difícil de gastar sin darte cuenta.",
+          "correcta": true,
+          "explicacion": "Esa es la idea de pagarte a ti primero: el ahorro sale antes de que puedas gastarlo."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Sofía cobra 1.400 € netos y se transfiere el 15 %. ¿Cuánto es?",
+          "respuesta": 210,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.400 x 0,15 = 210 €, entre el mínimo del 10 % y el objetivo del 20 %."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 6: ¿qué es el escalón 1 de la escalera de ahorro?",
+          "opciones": [
+            "Una cartera diversificada",
+            "Pedir un préstamo",
+            "Un depósito a largo plazo",
+            "El primer colchón y el hábito de ahorro"
+          ],
+          "correcta": 3,
+          "explicacion": "El primer escalón es construir el hábito y el primer colchón."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso del módulo 2: el 20 % de la regla 50/30/20 va a ahorro y deuda.",
+          "correcta": true,
+          "explicacion": "El 20 % es el bloque de ahorro y deuda, el mismo que aquí se paga primero."
         }
       ]
     },
     {
       "id": "m04-l08",
       "titulo": "Automatiza: que no dependa de tu fuerza de voluntad",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Si tienes que acordarte, algún mes no lo harás\nLa voluntad se agota. Un **sistema automático** no.\n\n### Cómo montarlo\n→ **Transferencia periódica**: programa en tu banca online una transferencia mensual desde tu cuenta de uso diario hacia la cuenta del fondo.\n→ **El día después de cobrar**, para que ya haya entrado el dinero.\n→ **Cuenta sin tarjeta**: la cuenta del fondo no lleva tarjeta asociada. Un pequeño freno que ayuda.\n→ **Nombre claro**: ponle un nombre que te recuerde para qué es («colchón»).\n\n### La regla de los aumentos\nCada vez que suban tus ingresos (beca nueva, primer sueldo, subida), **sube un poco la transferencia**, aunque sea un 1 %. Tu nivel de vida no se nota; tu colchón, sí.\n\n### Si te cuesta empezar\nProgramar una transferencia de **5 € un solo mes** ya es empezar. Lo importante es crear el hábito; luego subes la cantidad.\n\n*Si eres menor de 18 años, la transferencia la configuras con tu tutor, desde su banca o desde la cuenta de la que sois titulares.*"
+          "md": "## Si tienes que acordarte, algún mes no lo harás\nLa voluntad se agota; un **sistema automático**, no.\n\nProgramas en tu banca online una transferencia mensual desde tu cuenta de uso diario a la cuenta del fondo, **el día después de cobrar**. Así el dinero ya ha entrado y aún no lo has gastado."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Cuándo es mejor programar la transferencia al fondo?",
           "opciones": [
             "A final de mes, con lo que sobre",
+            "El día después de cobrar",
             "Solo en meses buenos",
-            "Cuando te acuerdes",
-            "El día después de cobrar"
+            "Cuando te acuerdes"
+          ],
+          "correcta": 1,
+          "explicacion": "El día después de cobrar el dinero ya ha entrado y aún no lo has gastado."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si tienes que acordarte de ahorrar cada mes, algún mes no lo harás.",
+          "correcta": true,
+          "explicacion": "Por eso conviene un sistema automático que no dependa de tu memoria ni de tu voluntad."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Una cuenta del fondo sin ___ asociada pone un pequeño freno a gastarlo.",
+          "opciones": [
+            "tarjeta",
+            "comisión",
+            "interés"
+          ],
+          "correcta": 0,
+          "explicacion": "Sin tarjeta, no puedes pagar un capricho sin darte cuenta."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Detalles que ayudan\n→ **Cuenta sin tarjeta**: pequeño freno contra el gasto impulsivo.\n→ **Nombre claro**: ponle «colchón» o algo que te recuerde para qué es.\n→ **Regla de los aumentos**: cada vez que suban tus ingresos, sube un poco la transferencia, aunque sea un 1 %.\n\nTu nivel de vida no se nota; tu colchón, sí."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo montas tu ahorro automático.",
+          "pasos": [
+            "Abres una cuenta separada sin tarjeta",
+            "Le pones un nombre claro, como «colchón»",
+            "Programas una transferencia mensual el día después de cobrar",
+            "Subes la transferencia cuando suben tus ingresos"
+          ],
+          "explicacion": "Primero el sitio, luego el nombre, después el automatismo y al final el ajuste con el tiempo."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Aportas 100 € al mes y, al subirte los ingresos, subes la transferencia un 10 %. ¿Cuánto aportas ahora?",
+          "respuesta": 110,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "100 + 10 % de 100 = 110 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te suben la beca 80 € al mes. ¿Qué haces con tu transferencia de ahorro?",
+          "opciones": [
+            "Nada, ya ahorras suficiente",
+            "La cancelas",
+            "La subes un poco, por ejemplo una parte de esos 80 €",
+            "Gastas los 80 € en algo especial"
+          ],
+          "correcta": 2,
+          "explicacion": "Subirla un poco cuando suben tus ingresos casi no se nota en tu día a día y refuerza el colchón."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada herramienta con su función.",
+          "pares": [
+            ["Transferencia periódica", "Aportación automática mensual desde tu cuenta de uso diario"],
+            ["Cuenta sin tarjeta", "Freno para no gastarlo sin darte cuenta"],
+            ["Nombre claro", "Te recuerda para qué es el dinero"],
+            ["Regla de los aumentos", "Subir la transferencia cuando suben tus ingresos"]
+          ],
+          "explicacion": "Cuatro piezas pequeñas que juntas hacen que ahorrar sea casi automático."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Si te cuesta empezar\nProgramar una transferencia de **5 € un solo mes** ya es empezar. Lo importante es crear el hábito; luego subes la cantidad.\n\n*Si eres menor de 18 años, la transferencia la configuras con tu tutor, desde su banca o desde una cuenta de la que sois titulares.*"
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Empezar con 5 € al mes ya cuenta, porque lo importante es crear el hábito.",
+          "correcta": true,
+          "explicacion": "Primero el hábito, después la cantidad."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Programas 40 € al mes durante un año. ¿Cuánto has ahorrado, sin contar intereses?",
+          "respuesta": 480,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "40 x 12 = 480 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cobras el día 1 de cada mes. ¿Cuándo programas la transferencia al fondo?",
+          "opciones": [
+            "El día 30",
+            "El día 15, por si acaso",
+            "Cuando tengas ganas",
+            "El día 2"
           ],
           "correcta": 3,
-          "explicacion": "El día después de cobrar el dinero ya ha entrado y aún no lo has gastado. Automático y antes de gastar."
+          "explicacion": "El día después de cobrar: el dinero ya ha entrado y aún no se ha gastado."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un sistema que no falla\nMartín tiene tres cosas montadas: una transferencia de 60 € el día después de cobrar, una cuenta de colchón sin tarjeta y una nota en el móvil que dice «solo para imprevistos». Lleva ocho meses sin tocarlo y sin acordarse de ahorrar. Funciona porque ha dejado de ser una decisión: es una rutina."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 7: cobras 1.800 € netos y ahorras el 10 %. ¿Cuánto transfieres?",
+          "respuesta": 180,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.800 x 0,10 = 180 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 5: ¿qué rasgo debería tener la cuenta de tu fondo?",
+          "opciones": [
+            "Separada de la del día a día, sin permanencia y sin comisiones",
+            "Con tarjeta para pagar a diario",
+            "Con una permanencia larga",
+            "En criptomonedas"
+          ],
+          "correcta": 0,
+          "explicacion": "Separado, disponible, sin riesgo de pérdida y sin comisiones."
         }
       ]
     },
     {
       "id": "m04-l09",
       "titulo": "Construirlo con poco",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Poco y constante le gana a mucho y nunca\nNo necesitas un sueldo grande para empezar. Mira lo que hacen unas cantidades pequeñas **sin intereses**, solo ahorro:\n\n→ **20 € al mes** → 240 € al año.\n→ **50 € al mes** → 600 € al año.\n→ **100 € al mes** → 1.200 € al año.\n\n### Para llegar a un fondo de 2.400 €\n→ Con 50 € al mes: 48 meses (4 años).\n→ Con 100 € al mes: 24 meses (2 años).\n→ Con 240 € al mes (20 % de 1.200 €): **10 meses**.\n\n### Formas de acelerar sin ahogarte\n→ **Aportaciones extra**: una paga extra, un regalo en dinero, un trabajo suelto.\n→ **Un recorte puntual**: una suscripción que no usas, un gasto hormiga de los del módulo 1.\n→ **Tramos**: no esperes a los 2.400 €. Celebra el primer mes de gastos esenciales, luego el segundo.\n→ **Racha**: ahorrar cada mes, aunque sea poco, pesa más que un gran mes suelto.\n\nTodas estas cifras son ejemplos. La tuya sale de tu presupuesto."
+          "md": "## Poco y constante le gana a mucho y nunca\nNo necesitas un sueldo grande para empezar. Mira lo que hacen unas cantidades pequeñas, **sin intereses**:\n→ **20 € al mes** → 240 € al año.\n→ **50 € al mes** → 600 € al año.\n→ **100 € al mes** → 1.200 € al año.\n\nTodas son ejemplos: la tuya sale de tu presupuesto."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ahorras 35 € al mes sin intereses. ¿Cuánto tienes al cabo de un año?",
+          "respuesta": 420,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "35 x 12 = 420 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ahorras 40 € al mes sin intereses. ¿Cuántos meses necesitas para reunir 1.200 €?",
+          "respuesta": 30,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "1.200 dividido entre 40 son 30 meses. Con 60 € serían 20 meses."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Un gran mes suelto de ahorro pesa más que ahorrar un poco cada mes.",
+          "correcta": false,
+          "explicacion": "Ahorrar cada mes, aunque sea poco, pesa más: crea el hábito y mantiene la racha."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Para un fondo de 2.400 €\n→ Con 50 € al mes: 48 meses (4 años).\n→ Con 100 € al mes: 24 meses (2 años).\n→ Con 240 € al mes (el 20 % de 1.200 €): **10 meses**.\n\nNo esperes a los 2.400 €. Celebra el primer mes de gastos esenciales, luego el segundo."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Ahorras 40 € al mes sin intereses. ¿Cuántos meses necesitas para reunir 1.200 €?",
+          "pregunta": "Aportando 100 € al mes sin intereses, ¿cuántos meses tardas en reunir 2.400 €?",
           "opciones": [
-            "20",
-            "36",
-            "30",
-            "24"
+            "24",
+            "12",
+            "48",
+            "10"
+          ],
+          "correcta": 0,
+          "explicacion": "2.400 dividido entre 100 son 24 meses, dos años."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "No esperes al total: celebra cada ___ del fondo.",
+          "opciones": [
+            "interés",
+            "tramo",
+            "impuesto"
+          ],
+          "correcta": 1,
+          "explicacion": "Dividir en tramos mantiene la motivación: primero un mes de esenciales, luego otro."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada forma de acelerar tu ahorro con un ejemplo.",
+          "pares": [
+            ["Aportación extra", "Una paga extra o un regalo en dinero"],
+            ["Recorte puntual", "Cancelar una suscripción que no usas"],
+            ["Tramos", "Celebrar el primer mes de gastos esenciales"],
+            ["Racha", "Ahorrar cada mes, aunque sea poco"]
+          ],
+          "explicacion": "Cuatro formas de acelerar sin ahogarte."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Acelerar sin ahogarte\nHugo ahorra **60 € al mes**. En seis meses, **360 €**. Además le dan **300 €** de regalo por su cumpleaños y los mete al fondo.\n\nTambién recorta un gasto hormiga del módulo 1: un café de **3 €** al día durante 30 días son **90 €** al mes. No hace falta eliminarlos todos; con uno, ya se nota."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Hugo ahorra 60 € al mes durante 6 meses y añade 300 € de regalo. ¿Cuánto lleva?",
+          "respuesta": 660,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "60 x 6 = 360 y 360 + 300 = 660 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Un café de 3 € cada día durante 30 días. ¿Cuánto gastas al mes?",
+          "respuesta": 90,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "3 x 30 = 90 €. Un gasto hormiga pequeño suma una cantidad que sí se nota."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo planificas llegar a 2.400 €.",
+          "pasos": [
+            "Fijas tu meta: 2.400 €",
+            "Eliges una aportación que puedas mantener: 80 €",
+            "Divides 2.400 entre 80: salen 30 meses",
+            "Si llega dinero extra, lo sumas y recalculas"
+          ],
+          "explicacion": "Cada paso usa el resultado del anterior; el dinero extra solo se puede recalcular al final."
+        },
+        {
+          "tipo": "texto",
+          "md": "## La suma de los pequeños gestos\nLaura junta 40 € al mes con su ahorro automático, 15 € al mes por dejar una suscripción y 100 € de una paga extra. En un año: 480 € más 180 € más 100 €. Total: **760 €** sin sacrificar nada grande. Cada gesto pequeño suma."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Dejar una suscripción de 15 € al mes supone 180 € más al año.",
+          "correcta": true,
+          "explicacion": "15 x 12 = 180 €. Un recorte pequeño suma bastante."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 8: ¿qué ayuda a que el ahorro sobreviva a un mes complicado?",
+          "opciones": [
+            "Prometerte que lo harás cuando puedas",
+            "Esperar a un sueldo más alto",
+            "Una transferencia automática, aunque sea pequeña",
+            "Guardarlo en la cuenta del día a día"
           ],
           "correcta": 2,
-          "explicacion": "1.200 dividido entre 40 son 30 meses. Si subes la aportación a 60 €, serían 20 meses."
+          "explicacion": "La automatización mantiene la racha sin depender de la voluntad."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 6: los tres escalones son un calendario que hay que cumplir en un plazo fijo.",
+          "correcta": false,
+          "explicacion": "Son una escala de progreso, no una meta con plazo obligatorio."
         }
       ]
     },
     {
       "id": "m04-l10",
       "titulo": "Práctica: tu plan de aportación",
-      "minutos": 20,
+      "minutos": 10,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Del reparto de tu dinero a tu aportación mensual\nVuelve a la regla del módulo 2. Con la calculadora 50/30/20, mira cuánto sale del **20 %** de tu ingreso neto.\n\n**Ejemplo:** ingreso neto de 1.200 €.\n→ 20 % = **240 €** al mes.\n→ Tu meta del fondo: 2.400 €.\n→ **10 meses**.\n\nSi el 20 % te parece mucho:\n→ Con el 10 % (120 €): 20 meses.\n→ Con 60 €: 40 meses.\n\nNo hay una respuesta correcta: hay una **que puedes mantener**. Es preferible una cantidad menor cada mes que una grande que dejas a los dos meses.\n\nSi tu ingreso es irregular, calcula con el **promedio de los últimos 6 meses** (lección 11)."
+          "md": "## De tu reparto a tu aportación mensual\nVuelve a la regla del módulo 2. Con la calculadora 50/30/20, mira cuánto sale del **20 %** de tu ingreso neto.\n\nEjemplo con 1.200 € netos: el 20 % son **240 €** al mes. Con una meta de 2.400 €, llegas en **10 meses**. Si te parece mucho, con el 10 % (120 €) son 20 meses."
         },
         {
           "tipo": "calculadora",
           "id": "50-30-20"
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ingreso neto de 1.300 €. ¿Cuánto es el 20 % para ahorro?",
+          "respuesta": 260,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.300 x 0,20 = 260 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Meta de fondo de 3.600 € y una aportación de 120 € al mes. ¿Cuántos meses tardas?",
+          "respuesta": 30,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "3.600 dividido entre 120 son 30 meses."
         },
         {
           "tipo": "reto",
@@ -268,104 +1306,540 @@
           "accion": "Con tu ingreso neto, saca el 20 % y el 10 % con la calculadora. Elige una aportación mensual que puedas mantener y divide tu meta del fondo entre esa cantidad. Anota la fecha aproximada. Si aún no tienes ingresos propios, usa tu paga o un ejemplo inventado."
         },
         {
+          "tipo": "texto",
+          "md": "## Empieza pequeño y sube\nSi el 20 % te agobia, empieza con el 5 %. Con 1.000 € netos, apartas 50 € el primer mes. Cuando te acostumbras, subes a 80 € y luego a 120 €. Cada subida no se nota porque ya forma parte del sistema. Lo peor es ponerte una cifra tan alta que abandones en el segundo mes."
+        },
+        {
           "tipo": "quiz",
-          "pregunta": "Meta de fondo de 3.000 € y una aportación de 150 € al mes. ¿Cuántos meses tardas?",
+          "pregunta": "Tu 20 % te parece demasiado y dejas de ahorrar a los dos meses. ¿Qué habría sido mejor?",
           "opciones": [
-            "20",
-            "15",
-            "25",
-            "30"
+            "Seguir con el 20 % a toda costa",
+            "No ahorrar nunca",
+            "Gastar primero y ahorrar después",
+            "Una cantidad menor que sí puedas mantener cada mes"
+          ],
+          "correcta": 3,
+          "explicacion": "No hay una respuesta correcta: hay una que puedes mantener."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "No hay una aportación perfecta: hay una que puedes ___.",
+          "opciones": [
+            "gastar",
+            "mantener",
+            "olvidar"
+          ],
+          "correcta": 1,
+          "explicacion": "La constancia importa más que la cifra."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Es mejor una cantidad grande que dejas a los dos meses que una pequeña que mantienes un año.",
+          "correcta": false,
+          "explicacion": "Una cantidad menor cada mes le gana a una grande que abandonas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ingresas 1.200 € y aportas el 10 % para una meta de 2.400 €. ¿Cuántos meses tardas?",
+          "respuesta": 20,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "El 10 % de 1.200 son 120 €. 2.400 dividido entre 120 son 20 meses."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Si tus ingresos son irregulares\nCalcula con el **promedio de los últimos 6 meses** (lección 11) y aporta un porcentaje de cada cobro.\n\nEjemplo: en seis meses entraron 700, 500, 600, 800, 400 y 600 €. Suman 3.600 € y la media es **600 € al mes**. El 10 % serían 60 € al mes de media."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Entraron 700, 500, 600, 800, 400 y 600 € en seis meses. ¿Cuál es el ingreso medio mensual?",
+          "respuesta": 600,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "3.600 dividido entre 6 son 600 € al mes."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo diseñas tu plan de aportación.",
+          "pasos": [
+            "Calculas tu ingreso neto mensual",
+            "Sacas tu porcentaje con la calculadora",
+            "Eliges una aportación que puedas mantener",
+            "Divides tu meta entre la aportación para saber los meses"
+          ],
+          "explicacion": "Cada paso usa el anterior: del ingreso al porcentaje, del porcentaje a la aportación y de ahí al plazo."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada plan con el plazo que sale para una meta de 2.400 €.",
+          "pares": [
+            ["20 % de 1.200 €", "10 meses"],
+            ["10 % de 1.200 €", "20 meses"],
+            ["60 € al mes", "40 meses"],
+            ["100 € al mes", "24 meses"]
+          ],
+          "explicacion": "A menor aportación, más meses: por eso conviene elegir una que puedas mantener."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Pon fecha\nUna aportación sin fecha es un deseo. Si tu meta es 2.400 € y aportas 120 € al mes, dices «en 20 meses» y lo apuntas en el calendario. Si a los seis meses llevas 720 €, vas en ruta. Si no, ajustas la cantidad o el plazo, sin dramatizar. La fecha es tu brújula."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 9: ahorras 80 € al mes durante 15 meses. ¿Cuánto tienes, sin intereses?",
+          "respuesta": 1200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "80 x 15 = 1.200 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 7: ¿qué significa pagarte a ti primero?",
+          "opciones": [
+            "Apartar tu ahorro nada más cobrar y vivir con lo que queda",
+            "Gastar y ahorrar lo que sobre",
+            "Pagarte un capricho antes de las facturas",
+            "Pedir un préstamo para ahorrar"
           ],
           "correcta": 0,
-          "explicacion": "3.000 dividido entre 150 son 20 meses."
+          "explicacion": "Te transfieres tu porcentaje en cuanto cobras, antes de gastar."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 8: la transferencia automática se programa el día antes de cobrar.",
+          "correcta": false,
+          "explicacion": "Se programa el día después de cobrar, cuando el dinero ya ha entrado."
         }
       ]
     },
     {
       "id": "m04-l11",
       "titulo": "Si tus ingresos son irregulares",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Beca, trabajos sueltos, temporadas\nCuando un mes entran 900 € y otro 300 €, ahorrar «una cantidad fija» no siempre se puede. Tres ajustes:\n\n### 1. Apunta a 6 meses, no a 3\nSi el ingreso es irregular, el fondo tiene que durar más. Empieza por un mes y ve subiendo.\n\n### 2. Ahorra un porcentaje cuando entra el dinero\nCada vez que cobras algo, **aparta un porcentaje** (por ejemplo, el 10 o el 20 %) antes de gastar. Un mes malo ahorras poco; uno bueno, más. El hábito es el mismo.\n\n### 3. Cobra un «sueldo» de ti mismo\nCalcula tu **ingreso medio de los últimos 6 meses** y vive con esa cifra. Los meses buenos llenan una cuenta de «colchón de meses flojos» y los malos tiran de ella.\n\n**Ejemplo con cifras inventadas:** entradas de 900, 300, 600, 700, 500 y 400 €. Suma 3.400 €, promedio 3.400 / 6 = **566 € al mes**.\n\nEsto enlaza con el presupuesto irregular del módulo 2."
+          "md": "## Beca, trabajos sueltos, temporadas\nCuando un mes entran 900 € y otro 300 €, ahorrar «una cantidad fija» no siempre se puede. Tres ajustes:\n1. Apunta a una parte más alta de la referencia (cerca de 6 meses).\n2. Aparta un **porcentaje** cada vez que cobras.\n3. Cobra un «sueldo» de ti mismo: tu **ingreso medio** de los últimos 6 meses."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "En seis meses entraron 900, 300, 600, 700, 500 y 400 €. ¿Cuál es tu ingreso medio mensual, redondeado al euro?",
+          "respuesta": 567,
+          "tolerancia": 1,
+          "unidad": "€",
+          "explicacion": "Suman 3.400 € y 3.400 dividido entre 6 son 566,67 €, unos 567 € al mes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Con ingresos irregulares, ¿cómo conviene ajustar el tamaño del fondo?",
+          "opciones": [
+            "Apuntar más bajo, porque ingresas poco",
+            "Apuntar a una parte más alta de la referencia",
+            "No tener fondo",
+            "Hacerlo igual que con un sueldo fijo"
+          ],
+          "correcta": 1,
+          "explicacion": "Si tu ingreso fluctúa, el fondo tiene que durar más. Empieza por un mes y ve subiendo."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada ajuste con en qué consiste.",
+          "pares": [
+            ["Fondo más largo", "Apuntar cerca de 6 meses de gastos esenciales"],
+            ["Porcentaje al cobrar", "Apartar el 10 o el 20 % de cada cobro"],
+            ["Sueldo de ti mismo", "Vivir con tu ingreso medio de 6 meses"]
+          ],
+          "explicacion": "Tres ajustes que se combinan para que un mes flojo no te rompa el plan."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Porcentaje, no cantidad fija\nCada vez que cobras algo, **aparta un porcentaje** antes de gastar. Un trabajo suelto te paga **450 €**: el 20 % son **90 €** al fondo.\n\nUn mes malo ahorras poco; uno bueno, más. El hábito es el mismo. Esto enlaza con el presupuesto irregular del módulo 2."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Un trabajo suelto te paga 450 € y apartas el 20 %. ¿Cuánto va al fondo?",
+          "respuesta": 90,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "450 x 0,20 = 90 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si un mes ingresas poco, lo mejor es no apartar nada para no romper tu presupuesto.",
+          "correcta": false,
+          "explicacion": "Aparta menos, pero aparta algo: el hábito importa más que la cantidad."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Los meses buenos llenan la cuenta de «colchón de meses ___».",
+          "opciones": [
+            "largos",
+            "flojos",
+            "caros"
+          ],
+          "correcta": 1,
+          "explicacion": "En los meses buenos guardas el exceso para sostener los meses flojos."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un sueldo de ti mismo\nSi tu ingreso medio es de **600 €** y un mes entran **900 €**, vives con 600 y los **300 €** restantes van a la cuenta de meses flojos. Cuando entran 300, sacas 300 de esa cuenta y vives con 600 igualmente.\n\nAsí dejas de vivir al ritmo de la montaña rusa."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tu ingreso medio es de 600 € y este mes entran 900 €. ¿Cuánto va a la cuenta de meses flojos?",
+          "respuesta": 300,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "900 - 600 = 300 €."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo te pagas un sueldo de ti mismo.",
+          "pasos": [
+            "Sumas lo ingresado en los últimos 6 meses",
+            "Divides entre 6 para sacar tu media",
+            "Vives cada mes con esa cifra",
+            "Guardas lo que sobra de los meses buenos"
+          ],
+          "explicacion": "Sin la suma no hay media, sin la media no hay sueldo fijo y sin él no sabes qué te sobra."
         },
         {
           "tipo": "quiz",
           "pregunta": "En 6 meses has ingresado 3.000 € en total, de forma irregular. ¿Cuál es tu ingreso medio mensual?",
           "opciones": [
             "600 €",
-            "500 €",
             "1.000 €",
-            "300 €"
+            "300 €",
+            "500 €"
           ],
-          "correcta": 1,
-          "explicacion": "3.000 dividido entre 6 son 500 € al mes. Es una buena base para planificar cuando los ingresos varían."
+          "correcta": 3,
+          "explicacion": "3.000 dividido entre 6 son 500 € al mes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un colchón para los meses flojos\nIrene da clases particulares en época de exámenes: en junio gana 800 € y en agosto 150 €. Si gasta 400 € de media, junio le sobra y agosto le falta. Con una cuenta de meses flojos, lo que sobra en junio cubre agosto. Su gasto es estable aunque su ingreso no lo sea."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 3: gastos esenciales de 700 € y un fondo de 6 meses porque tus ingresos son irregulares. ¿Cuánto es?",
+          "respuesta": 4200,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "700 x 6 = 4.200 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 3: con ingresos irregulares suele convenir apuntar a la parte alta de la referencia.",
+          "correcta": true,
+          "explicacion": "Cuanto más irregular es tu ingreso, más meses necesita cubrir el fondo."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 10: ¿cuánto es el 20 % de un ingreso medio de 600 €?",
+          "opciones": [
+            "60 €",
+            "200 €",
+            "300 €",
+            "120 €"
+          ],
+          "correcta": 3,
+          "explicacion": "600 x 0,20 = 120 €."
         }
       ]
     },
     {
       "id": "m04-l12",
       "titulo": "Seguros básicos: el otro escudo",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El fondo paga lo pequeño. El seguro, lo grande y raro\nTu fondo cubre imprevistos de cientos o pocos miles de euros. Para lo que podría arruinarte (un accidente, un daño a terceros, un incendio), existen los **seguros**.\n\n### Los más habituales\n→ **Hogar o alquiler**: daños en la vivienda y en tus cosas, y **responsabilidad civil** (si dañas algo de otros).\n→ **Responsabilidad civil**: cubre daños que causes a terceros.\n→ **Salud privada**: opcional; en España ya hay sanidad pública.\n→ **Viaje**: si sales al extranjero o hay gastos médicos o cancelaciones.\n→ **Vehículo**: si tienes coche o moto, el seguro de responsabilidad civil es obligatorio.\n\n### Criterios para comparar (sin recomendar nada)\n→ **Qué cubre y qué excluye**: lee las exclusiones.\n→ **Franquicia**: la parte que pagas tú en cada siniestro.\n→ **Prima anual en euros**, no solo mensual.\n→ **Límite de cobertura**: cuánto paga como máximo.\n→ **Carencias y plazos** para reclamar.\n\nNo contrates por miedo ni por presión del vendedor. Primero decide **qué riesgo no puedes asumir con tu fondo**."
+          "md": "## El fondo paga lo pequeño. El seguro, lo grande y raro\nTu fondo cubre imprevistos de cientos o pocos miles de euros. Para lo que podría arruinarte (un accidente, un daño a terceros, un incendio) existen los **seguros**.\n\nLos más habituales: hogar o alquiler, responsabilidad civil, salud privada (opcional), viaje y, si tienes coche o moto, el seguro obligatorio de responsabilidad civil (lo exige la ley: RDL 8/2004)."
         },
         {
           "tipo": "quiz",
-          "pregunta": "¿Qué es la franquicia de un seguro?",
+          "pregunta": "¿Para qué tipo de riesgo está pensado un seguro, más que el fondo?",
           "opciones": [
-            "La parte del daño que pagas tú antes de que pague el seguro",
-            "El descuento por contratar online",
-            "El máximo que cubre el seguro",
-            "El precio total de la póliza"
+            "Para un gasto de ocio",
+            "Para un gasto pequeño y frecuente",
+            "Para el alquiler del mes",
+            "Para un daño grande y poco frecuente que podría arruinarte"
+          ],
+          "correcta": 3,
+          "explicacion": "El seguro cubre lo grande y raro; el fondo, los imprevistos pequeños."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada término de un seguro con su significado.",
+          "pares": [
+            ["Franquicia", "Parte que pagas tú en cada siniestro"],
+            ["Prima", "Precio que pagas por la póliza"],
+            ["Límite de cobertura", "Máximo que paga el seguro"],
+            ["Exclusiones", "Situaciones que la póliza no cubre"]
+          ],
+          "explicacion": "Estos cuatro términos son los que más conviene leer antes de contratar."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si tienes un fondo de emergencia, no necesitas ningún seguro.",
+          "correcta": false,
+          "explicacion": "El fondo no cubre un daño grande, como un incendio o un accidente con daños a terceros."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Criterios para comparar\n→ **Qué cubre y qué excluye**: lee las exclusiones.\n→ **Franquicia**: lo que pagas tú en cada siniestro.\n→ **Prima anual** en euros, no solo la mensual.\n→ **Límite de cobertura**: cuánto paga como máximo.\n→ **Carencias y plazos** para reclamar.\n\nNo te decimos qué seguro contratar: te damos criterios."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Un daño de 400 € con una franquicia de 150 €. ¿Cuánto paga el seguro?",
+          "respuesta": 250,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "400 - 150 = 250 €. Los 150 € de franquicia los pagas tú."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Una póliza cuesta 12 € al mes. ¿Cuánto es la prima anual?",
+          "respuesta": 144,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "12 x 12 = 144 € al año. Compara siempre la prima anual."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Mira la prima ___ en euros, no solo la mensual.",
+          "opciones": [
+            "anual",
+            "semanal",
+            "diaria"
           ],
           "correcta": 0,
-          "explicacion": "La franquicia es lo que corre por tu cuenta en cada siniestro. A mayor franquicia, la prima suele ser menor, pero tu fondo tiene que poder pagarla."
+          "explicacion": "La cifra anual te deja comparar pólizas y ver el coste real."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Decide por riesgo, no por miedo\nNo contrates por miedo ni por presión de un vendedor. Primero decide **qué riesgo no podrías pagar con tu fondo**.\n\nUna franquicia alta suele bajar la prima, pero tu fondo tiene que poder pagarla. Ejemplo inventado: franquicia de 500 € y fondo de 300 € = un problema."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué cubre un seguro de responsabilidad civil?",
+          "opciones": [
+            "Un viaje cancelado",
+            "Los daños que causes a terceros",
+            "Tu móvil roto",
+            "El alquiler del mes"
+          ],
+          "correcta": 1,
+          "explicacion": "Cubre los daños que causes a otras personas o a sus cosas."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Antes de contratar un seguro, conviene decidir qué riesgo no podrías pagar con tu fondo.",
+          "correcta": true,
+          "explicacion": "Así contratas por necesidad, no por miedo ni por presión."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Eliges una póliza con franquicia alta para pagar menos prima. ¿Qué tienes que comprobar?",
+          "opciones": [
+            "Que el vendedor sea simpático",
+            "Que la prima mensual sea redonda",
+            "Que tu fondo pueda pagar esa franquicia si hay un siniestro",
+            "Que tenga muchas exclusiones"
+          ],
+          "correcta": 2,
+          "explicacion": "A mayor franquicia, menor prima, pero necesitas poder pagarla. El fondo es el que lo respalda."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "A Iván le entra agua en casa y pierde 1.200 € de cosas. Su seguro tiene una franquicia de 100 €. ¿Cuánto paga el seguro?",
+          "respuesta": 1100,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.200 - 100 = 1.100 €. Iván paga solo la franquicia."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Elige con una lista\nAntes de contratar, haz tres pasos: apunta el riesgo que te preocupa, mira dos pólizas con la misma cobertura y compara franquicia y prima anual. Ejemplo inventado: un seguro de hogar de 120 € al año con 100 € de franquicia puede convenirte más que uno de 90 € con 600 € de franquicia, si tu fondo no llega a 600 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 2: el seguro anual de tu coche vence en abril. ¿Es una emergencia?",
+          "opciones": [
+            "Sí, es un gasto importante",
+            "Sí, si no llegas",
+            "Solo si cuesta mucho",
+            "No: es previsible y se ahorra por objetivos"
+          ],
+          "correcta": 3,
+          "explicacion": "Se sabe cuándo llega, así que se ahorra por objetivos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 5: el Fondo de Garantía de Depósitos cubre hasta 100.000 € por titular y entidad (Banco de España, consultado el 9-12-2026).",
+          "correcta": true,
+          "explicacion": "Cubre depósitos hasta ese límite por titular y entidad; no cubre pérdidas de inversiones."
         }
       ]
     },
     {
       "id": "m04-l13",
       "titulo": "Ahorro por objetivos: no mezcles bolsillos",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Tres bolsillos, tres usos\nLa trampa más común: tener un único montón de ahorro. Cuando llega el viaje, lo gastas y el colchón desaparece. Separa:\n\n→ **Fondo de emergencia**: solo para imprevistos reales.\n→ **Objetivos con fecha**: un viaje, un portátil, la matrícula, el carné de conducir.\n→ **Gastos previsibles del año**: seguros, matrícula, regalos. Sabes que llegan.\n\n### La fórmula de un objetivo\n**Coste ÷ meses = aportación mensual.**\n\n**Ejemplo:** portátil de 600 € en 10 meses → 600 / 10 = **60 € al mes**.\n\n### Cómo separarlos\n→ Usa **cuentas separadas** o las funciones de «huchas» o «metas» de tu banca, si las tiene.\n→ Si no, un **sobre** o una hoja de cálculo que los separe (método de sobres del módulo 2).\n\n### Orden de prioridad\nPrimero el primer mes de fondo. Después, repartes entre fondo y objetivos. Sin un colchón mínimo, cualquier imprevisto te quita el objetivo."
+          "md": "## Tres bolsillos, tres usos\nLa trampa más común: un único montón de ahorro. Cuando llega el viaje, lo gastas y el colchón desaparece. Separa:\n→ **Fondo de emergencia**: solo imprevistos reales.\n→ **Objetivos con fecha**: un viaje, un portátil, el carné de conducir.\n→ **Gastos previsibles del año**: seguros, matrícula, regalos."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada bolsillo con su uso.",
+          "pares": [
+            ["Fondo de emergencia", "Solo para imprevistos reales"],
+            ["Objetivo con fecha", "Un viaje o un portátil que quieres comprar"],
+            ["Gasto previsible del año", "Seguros, matrícula o regalos que sabes que llegan"]
+          ],
+          "explicacion": "Mezclarlos es la forma más rápida de vaciar el colchón sin darte cuenta."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres un portátil de 600 € en 10 meses. ¿Cuánto ahorras al mes?",
+          "respuesta": 60,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "600 dividido entre 10 son 60 € al mes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Tener un solo montón de ahorro para todo es más seguro que separar bolsillos.",
+          "correcta": false,
+          "explicacion": "Con un solo montón, el primer objetivo se come el colchón."
+        },
+        {
+          "tipo": "texto",
+          "md": "## La fórmula\n**Coste ÷ meses = aportación mensual.**\n\nPortátil de 600 € en 10 meses: 600 / 10 = **60 € al mes**. Viaje de 450 € en 9 meses: **50 € al mes**.\n\nPara separar los bolsillos usa cuentas distintas, las «huchas» o «metas» de tu banca o un sobre (método de sobres del módulo 2)."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres ahorrar 450 € para un viaje en 9 meses. ¿Cuánto aportas al mes?",
+          "respuesta": 50,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "450 dividido entre 9 son 50 € al mes."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Quieres ahorrar 450 € para un viaje en 9 meses. ¿Cuánto aportas al mes?",
+          "pregunta": "Quieres el carné de conducir por 900 € en 15 meses. ¿Cuánto ahorras al mes?",
           "opciones": [
+            "60 €",
+            "45 €",
             "90 €",
-            "30 €",
-            "50 €",
-            "45 €"
+            "150 €"
+          ],
+          "correcta": 0,
+          "explicacion": "900 dividido entre 15 son 60 € al mes."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Para calcular tu aportación mensual, divides el coste ___ el número de meses.",
+          "opciones": [
+            "más",
+            "por",
+            "entre"
           ],
           "correcta": 2,
-          "explicacion": "450 dividido entre 9 son 50 € al mes. Coste dividido entre meses."
+          "explicacion": "Coste ÷ meses = aportación mensual."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Orden de prioridad\nPrimero, el primer mes de fondo. Después, repartes entre fondo y objetivos.\n\nSin un colchón mínimo, cualquier imprevisto te quita el objetivo: si el portátil de 600 € lo has ido guardando y se te rompe la moto, el dinero se va a la moto. Con colchón, el objetivo sigue en su sitio."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena tu prioridad de ahorro.",
+          "pasos": [
+            "Reúnes el primer mes de gastos esenciales",
+            "Repartes lo que ahorras entre fondo y objetivos",
+            "Si usas el fondo, lo repones antes de ampliar objetivos"
+          ],
+          "explicacion": "Primero el escudo, luego el reparto, y si el escudo se usa, se repone primero."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué un imprevisto sin colchón mínimo puede quitarte un objetivo?",
+          "opciones": [
+            "Porque los objetivos caducan",
+            "Porque el dinero del objetivo acaba pagando el imprevisto",
+            "Porque el banco los bloquea",
+            "Porque no se pueden separar"
+          ],
+          "correcta": 1,
+          "explicacion": "Sin fondo, el imprevisto se paga con el dinero del objetivo, y los planes se retrasan."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ahorras para un viaje de 360 € en 12 meses y para un portátil de 600 € en 10 meses. ¿Cuánto aportas en total al mes?",
+          "respuesta": 90,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "360 / 12 = 30 € y 600 / 10 = 60 €. En total 90 € al mes."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Un seguro de 240 € vence dentro de 12 meses. ¿Cuánto apartas al mes para pagarlo sin sustos?",
+          "respuesta": 20,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "240 dividido entre 12 son 20 € al mes."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un caso con tres bolsillos\nCarlos ahorra 150 € al mes y los reparte: 70 € al fondo hasta tener un mes de esenciales, 60 € al portátil que quiere en 10 meses (600 €) y 20 € al seguro anual. Cuando el fondo llegue a su primer mes, reparte de nuevo. Con tres bolsillos nunca mezcla y siempre sabe qué hay para qué."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 12: ¿qué es la franquicia de un seguro?",
+          "opciones": [
+            "El descuento por contratar online",
+            "El máximo que cubre el seguro",
+            "El precio total de la póliza",
+            "La parte del daño que pagas tú antes de que pague el seguro"
+          ],
+          "correcta": 3,
+          "explicacion": "La franquicia es lo que corre por tu cuenta en cada siniestro."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 11: si tus ingresos son irregulares, ahorrar un porcentaje de cada cobro no sirve.",
+          "correcta": false,
+          "explicacion": "Sí sirve: un mes malo ahorras poco y uno bueno, más. El hábito es el mismo."
         }
       ]
     },
     {
       "id": "m04-l14",
       "titulo": "Menores: tu colchón con hucha o cuenta con tutor",
-      "minutos": 15,
+      "minutos": 8,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Si tienes 16 o 17 años\nTodo lo que has visto sirve para ti, con otra forma. Aún no tienes gastos de casa, pero ya tienes **tus gastos**: transporte, móvil, ropa, salidas. Y un imprevisto también te puede pasar: se te rompe el móvil.\n\n### Tu primer colchón\n→ **Tramo 1**: un mes de lo que gastas tú (transporte, móvil, comida fuera, lo básico). Es una cifra pequeña.\n→ Cuando empieces a trabajar en verano o a tener ingresos propios, aplica el «págate a ti primero» con tu porcentaje.\n\n### Dónde guardarlo (sin brókers)\n→ **Hucha o sobre en casa**: lo más sencillo. Solo una cantidad pequeña.\n→ **Una cuenta a tu nombre con tus padres o tutores como representantes**: ellos conocen la cuenta y firman lo necesario. Cada entidad fija sus condiciones.\n\n### Lo que todavía no\nAbrir un bróker o invertir por tu cuenta requiere ser mayor de edad o hacerlo con tutor, y no es lo que toca ahora. **Primero el colchón.** Invertir lo verás en el módulo 11, y lo tendrás listo para cuando cumplas 18.\n\n### Una señal de alarma\nSi alguien (una app, un conocido, un perfil de redes) te dice que puedes **multiplicar tu paga** invirtiendo siendo menor sin que lo sepan tus padres, desconfía. En el módulo 5 verás por qué."
+          "md": "## Si tienes 16 o 17 años\nTodo esto sirve para ti, con otra forma. Aún no tienes gastos de casa, pero sí **tus gastos**: transporte, móvil, ropa, salidas. Y un imprevisto también te puede pasar: se te rompe el móvil.\n\n**Tramo 1**: un mes de lo que gastas tú. Es una cifra pequeña."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Gastas 20 € en transporte, 10 € en móvil y 30 € en salidas al mes. ¿Cuánto es tu primer tramo (un mes de tus gastos)?",
+          "respuesta": 60,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "20 + 10 + 30 = 60 €."
         },
         {
           "tipo": "quiz",
@@ -377,120 +1851,696 @@
             "Prestarlo a un amigo a cambio de intereses"
           ],
           "correcta": 0,
-          "explicacion": "A tu edad lo correcto es una hucha o una cuenta con tus tutores. Un bróker no se puede abrir como menor, y el colchón no se arriesga."
+          "explicacion": "A tu edad lo correcto es una hucha o una cuenta con tus tutores. El colchón no se arriesga."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "A los 16 años puedes abrir un bróker por tu cuenta.",
+          "correcta": false,
+          "explicacion": "Por regla general un bróker exige 18 años: a los 16 no lo abres por tu cuenta. Primero el colchón."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Dónde guardarlo\n→ **Hucha o sobre en casa**: lo más sencillo, solo una cantidad pequeña.\n→ **Una cuenta a tu nombre con tus padres o tutores como representantes**: ellos la conocen y firman lo necesario. Cada entidad fija sus condiciones.\n\nEl bróker, las inversiones y las criptomonedas, para cuando cumplas 18."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Si eres menor, la cuenta se gestiona con tus padres o tutores como ___.",
+          "opciones": [
+            "avalistas",
+            "socios",
+            "representantes"
+          ],
+          "correcta": 2,
+          "explicacion": "Ellos conocen la cuenta y firman lo necesario; cada entidad fija sus condiciones."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tienes 17 años y 150 € guardados. ¿Qué te conviene más ahora?",
+          "opciones": [
+            "Un bróker a tu nombre",
+            "Una web que promete duplicarlo",
+            "Prestarlo con intereses",
+            "Hucha o cuenta con tus tutores, y empezar por un mes de tus gastos"
+          ],
+          "correcta": 3,
+          "explicacion": "Primero el colchón y con tutores. Invertir llegará cuando cumplas 18."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada opción con lo que significa para un menor.",
+          "pares": [
+            ["Hucha", "Sencillo, solo para una cantidad pequeña"],
+            ["Cuenta con tutores", "Ellos firman lo necesario"],
+            ["Bróker", "Para cuando cumplas 18"],
+            ["Primer tramo", "Un mes de lo que gastas tú"]
+          ],
+          "explicacion": "Primero lo sencillo y supervisado; lo demás llega con la mayoría de edad."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Una señal de alarma\nSi alguien (una app, un conocido, un perfil de redes) te dice que puedes **multiplicar tu paga** invirtiendo, siendo menor y sin que lo sepan tus padres, desconfía. Ninguna inversión legítima te asegura ganar, y menos a tu edad.\n\nEn el módulo 5 verás cómo se montan estas estafas."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Un perfil de redes te dice que puedes multiplicar tu paga sin que lo sepan tus padres. ¿Qué es esto?",
+          "opciones": [
+            "Una oportunidad que no puedes dejar pasar",
+            "Una señal de alarma: desconfía",
+            "Un consejo personalizado",
+            "Una inversión normal"
+          ],
+          "correcta": 1,
+          "explicacion": "Prometer ganancias seguras y pedir secretismo son señales típicas de estafa."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Prometer multiplicar tu dinero sin riesgo y a escondidas es una señal de alarma.",
+          "correcta": true,
+          "explicacion": "Ninguna inversión legítima asegura ganancias, y pedir secretismo a un menor es una señal clara."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Invertir lo verás con calma cuando cumplas ___ años.",
+          "opciones": [
+            "18",
+            "16",
+            "25"
+          ],
+          "correcta": 0,
+          "explicacion": "A los 18 ya puedes abrir tus propios productos y decidir tú."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ganas 150 € en un trabajo de verano y apartas el 20 %. ¿Cuánto guardas?",
+          "respuesta": 30,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "150 x 0,20 = 30 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué cambia a los 18\nCuando cumplas 18, podrás abrir tu propia cuenta, firmar tú mismo y, si quieres, empezar a aprender a invertir. Hasta entonces, el colchón de un mes y el hábito de apartar un porcentaje ya son un gran punto de partida. Lo que hagas ahora marca cómo manejarás tu dinero de adulto."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 13: quieres 120 € para un regalo en 6 meses. ¿Cuánto ahorras al mes?",
+          "opciones": [
+            "10 €",
+            "30 €",
+            "20 €",
+            "60 €"
+          ],
+          "correcta": 2,
+          "explicacion": "120 dividido entre 6 son 20 € al mes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 2: un móvil nuevo porque el viejo va lento es una emergencia.",
+          "correcta": false,
+          "explicacion": "No es imprevisto ni urgente: es un deseo. Sale de tu paga o de tu ahorro por objetivos."
         }
       ]
     },
     {
       "id": "m04-l15",
       "titulo": "Menores: de la hucha a tu primera cuenta",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Un camino en cuatro pasos\n**Paso 1. Apunta lo que entra y sale** durante un mes: la paga, lo que ganas de vez en cuando, tus gastos. Con una nota del móvil vale.\n\n**Paso 2. Aparta un porcentaje cada vez que entra dinero.** El 10 % ya es un hábito.\n\n**Paso 3. Habla con tus padres o tutores.** Pregúntales si podéis abrir una cuenta a tu nombre o un apartado para ti. Usad la ficha del módulo 3 para comparar condiciones: comisiones, tarjeta, límites, permisos.\n\n**Paso 4. Cuando cumplas 18.** Podrás abrir tu propia cuenta y gestionarla solo. Es el momento de ampliar el fondo de 1 mes a 3 y de aprender a invertir con calma.\n\n### Primer trabajo de verano\nSi trabajas en verano, **aparta primero el 20 % del primer cobro** y deja el resto para disfrutarlo sin culpa. Sobre impuestos o cotización, recuerda que dependen de tu caso: lo verás en los módulos 6 y 7.\n\n### Para tus padres\nEl objetivo es que aprendas a decidir con poco dinero, antes de que haya mucho. Si quieres, comparte este módulo con ellos."
+          "md": "## Un camino en cuatro pasos\n**Paso 1.** Apunta lo que entra y sale durante un mes. Con una nota del móvil vale.\n**Paso 2.** Aparta un porcentaje cada vez que entra dinero. El 10 % ya es un hábito.\n**Paso 3.** Habla con tus padres o tutores sobre abrir una cuenta a tu nombre.\n**Paso 4.** Cuando cumplas 18, abre tu propia cuenta y amplía el fondo."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena el camino de la hucha a tu primera cuenta.",
+          "pasos": [
+            "Apuntas lo que entra y sale durante un mes",
+            "Apartas un porcentaje cada vez que entra dinero",
+            "Hablas con tus padres o tutores sobre una cuenta",
+            "Al cumplir 18, abres tu propia cuenta y amplías el fondo"
+          ],
+          "explicacion": "Cada paso se apoya en el anterior: conocer tu dinero, ahorrar, hacerlo con ayuda y luego dar el salto."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Tienes 17 años y has ganado 400 € en verano. ¿Qué haces primero?",
+          "pregunta": "Para comparar con tus padres las condiciones de una cuenta, ¿qué ficha usas?",
           "opciones": [
-            "Guardarlo debajo del colchón sin hablar con nadie",
-            "Apartar un porcentaje en tu hucha o cuenta con tutor y disfrutar del resto",
-            "Gastarlo todo, porque son vacaciones",
-            "Invertirlo todo en algo que prometa mucho"
+            "La ficha de bróker",
+            "La ficha del módulo 3 sobre cuentas",
+            "La ficha del módulo 12",
+            "Ninguna, da igual"
           ],
           "correcta": 1,
-          "explicacion": "Primero aparta un porcentaje y disfruta del resto sin culpa. Es el «págate a ti primero» a pequeña escala."
+          "explicacion": "La ficha del módulo 3 te ayuda a mirar comisiones, tarjeta, límites y permisos."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Ganas 400 € en verano y apartas el 20 %. ¿Cuánto es?",
+          "respuesta": 80,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "400 x 0,20 = 80 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Tu primer trabajo de verano\nSi trabajas en verano, **aparta primero el 20 % del primer cobro** y disfruta el resto sin culpa. Por ejemplo, con 600 € de cobro, aparta 120 € y quedan 480 €.\n\nSobre impuestos o cotización, depende de tu caso: lo verás en los módulos 6 y 7."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Cobras 600 € en verano, apartas el 20 % y el resto lo disfrutas. ¿Cuánto te queda para disfrutar?",
+          "respuesta": 480,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "El 20 % de 600 son 120 € y 600 - 120 = 480 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Al cumplir 18 amplías el fondo de 1 mes a ___ meses de gastos.",
+          "opciones": [
+            "12",
+            "3",
+            "24"
+          ],
+          "correcta": 1,
+          "explicacion": "Al independizarte y tener gastos propios, la referencia habitual sube a unos 3 meses."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Hasta cumplir 18 años no tiene sentido apuntar tus gastos ni apartar nada.",
+          "correcta": false,
+          "explicacion": "Apuntar y apartar un porcentaje ya crea el hábito, aunque las cifras sean pequeñas."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada paso con lo que haces.",
+          "pares": [
+            ["Paso 1", "Apuntar lo que entra y sale"],
+            ["Paso 2", "Apartar un porcentaje"],
+            ["Paso 3", "Hablar con tus padres o tutores"],
+            ["Paso 4", "Abrir tu propia cuenta a los 18"]
+          ],
+          "explicacion": "Cuatro pasos para pasar de la hucha a tu propia cuenta."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Para tus padres\nEl objetivo es que aprendas a decidir con poco dinero, antes de que haya mucho. Si quieres, comparte este módulo con ellos: que sepan lo que haces y por qué te ayuda a ti.\n\nEllos conocen la cuenta, firman lo necesario y te acompañan. Contárselo no es pedir permiso: es tener un aliado que te evita errores."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Cómo hablarlo en casa\nNo hace falta un discurso. Prueba con una frase: «Quiero ahorrar un poco cada mes y me gustaría tener una cuenta para ello, ¿lo miramos juntos?». Lleva apuntadas tu paga, tus gastos y tu objetivo. Si ven que lo has pensado, será una conversación corta y útil, no un sermón."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Contarles a tus padres que quieres ahorrar es pedirles permiso para hacerlo.",
+          "correcta": false,
+          "explicacion": "Es buscar un aliado: firman lo necesario y te ayudan a evitar errores."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 14: ¿cuál es tu primer tramo siendo menor?",
+          "opciones": [
+            "Seis meses de gastos de un adulto",
+            "Un mes de lo que gastas tú",
+            "Lo que tengas ahorrado",
+            "Un bróker con tutor"
+          ],
+          "correcta": 1,
+          "explicacion": "Un mes de lo que gastas tú: transporte, móvil, salidas y lo básico."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 7: te pagan 250 € por un trabajo suelto y apartas el 10 %. ¿Cuánto es?",
+          "respuesta": 25,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "250 x 0,10 = 25 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 13: un regalo de cumpleaños se paga con el fondo de emergencia.",
+          "correcta": false,
+          "explicacion": "Es un gasto previsible: se ahorra por objetivos."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 14: ¿qué haces con una oferta que promete duplicar tu paga a escondidas?",
+          "opciones": [
+            "La pruebas con poco dinero",
+            "La compartes con tus amigos",
+            "La ignoras y se lo cuentas a tus tutores",
+            "Pides un préstamo para entrar"
+          ],
+          "correcta": 2,
+          "explicacion": "Es una señal de alarma. Contárselo a tus tutores es la mejor defensa."
         }
       ]
     },
     {
       "id": "m04-l16",
       "titulo": "Caso: el imprevisto de Álex",
-      "minutos": 25,
+      "minutos": 10,
       "tipo": "caso",
       "xp": 55,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Álex, 22 años, prácticas remuneradas\nÁlex cobra **900 € netos** al mes. Sus gastos esenciales son **750 €**. Lleva un año ahorrando 100 € al mes. Tiene **1.500 €** en su cuenta de colchón, dos meses de gastos esenciales.\n\nUn día, el portátil que usa para las prácticas deja de funcionar. Reparar sale por casi lo mismo que uno nuevo: **480 €**. Sin él no puede trabajar.\n\n### Opciones\n→ **A.** Pagarlo con la tarjeta de crédito y devolverlo en 12 meses con intereses.\n→ **B.** Pedir 480 € a su familia.\n→ **C.** Usar el fondo: 1.500 − 480 = **1.020 €**.\n\n### Qué hace Álex\nPasa el test de las tres preguntas: es imprevisto, es necesario y es urgente. Usa el fondo. No es un fallo: es **para eso** que lo montó.\n\nPero el fondo ha bajado de dos meses a algo más de uno. Ahora toca **reponerlo**: si sigue aportando **60 €** al mes durante un tiempo para recuperar los 480 €, tarda **8 meses**. Mientras tanto, retoma los 100 € si puede.\n\n### La lección\nSin colchón, Álex habría pagado intereses por un portátil. Con colchón, solo ha tenido que **volver a llenarlo**."
+          "md": "## Álex, 22 años, prácticas remuneradas\nÁlex cobra **900 € netos** al mes. Sus gastos esenciales son **750 €**. Lleva un año ahorrando 100 € al mes y tiene **1.500 €** en su cuenta de colchón.\n\nUn día, el portátil de las prácticas deja de funcionar. Reparar sale por casi lo mismo que uno nuevo: **480 €**. Sin él, no puede trabajar."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Álex tiene 1.500 € en el colchón y gastos esenciales de 750 €. ¿A cuántos meses de gastos esenciales equivale?",
+          "respuesta": 2,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "1.500 dividido entre 750 son 2 meses."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Álex usa 480 € del fondo y quiere reponerlos aportando 60 € al mes. ¿Cuántos meses tarda?",
+          "pregunta": "Álex tiene tres opciones: tarjeta a 12 meses con intereses, pedir dinero a la familia o usar el fondo. ¿Cuál tiene más sentido?",
           "opciones": [
-            "8",
-            "6",
-            "12",
-            "10"
+            "Usar el fondo, que existe para esto",
+            "Pagar a plazos con intereses",
+            "Pedir 480 € a su familia",
+            "No arreglar el portátil"
           ],
           "correcta": 0,
-          "explicacion": "480 dividido entre 60 son 8 meses. Reponer el fondo es la prioridad antes de volver a destinar dinero a otros objetivos."
+          "explicacion": "Es imprevisto, necesario y urgente. Para eso montó el fondo, y evita pagar intereses."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Álex usa 480 € del fondo. ¿Cuánto le queda de los 1.500 €?",
+          "respuesta": 1020,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.500 - 480 = 1.020 €."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El test de las 3 preguntas\nÁlex lo pasa: es **imprevisto**, es **necesario** (sin portátil no trabaja) y es **urgente**. Usa el fondo.\n\nNo es un fallo: es **para eso** que lo montó. Pero ahora el fondo ha bajado de dos meses de gastos esenciales a algo más de uno. Toca **reponerlo**."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Álex pasa el test de las tres preguntas con el portátil roto.",
+          "correcta": true,
+          "explicacion": "Es imprevisto, necesario (sin él no trabaja) y urgente. Usar el fondo está justificado."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Por qué no es buena idea que Álex pague el portátil a 12 plazos con intereses?",
+          "opciones": [
+            "Porque no hay tarjetas",
+            "Porque tardaría un año",
+            "Porque el portátil es caro",
+            "Pagaría intereses teniendo un fondo creado justo para esto"
+          ],
+          "correcta": 3,
+          "explicacion": "Si el dinero ya está apartado, endeudarse suma coste sin necesidad."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena lo que hace Álex.",
+          "pasos": [
+            "Se rompe el portátil de las prácticas",
+            "Pasa el test de las tres preguntas",
+            "Paga 480 € con el fondo",
+            "Fija una aportación para reponerlo"
+          ],
+          "explicacion": "Primero el imprevisto, luego el test, después el pago y al final el plan para reponer."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Reponer el fondo\nSi Álex aporta **60 €** al mes para recuperar los 480 €, tarda **8 meses**. Si retoma sus 100 € al mes, bajan a unos **5 meses**.\n\nNo corre prisa por llegar rápido: lo importante es fijar una cantidad y un plazo, y mantener el hábito. Primero se repone, después se amplían objetivos."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Álex repone los 480 € aportando 60 € al mes. ¿Cuántos meses tarda?",
+          "respuesta": 8,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "480 dividido entre 60 son 8 meses."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Tras pagar el portátil, el fondo de Álex tiene 1.020 € y sus esenciales son 750 €. ¿Cuántos meses cubre?",
+          "opciones": [
+            "Más de dos meses",
+            "Más de uno pero menos de dos",
+            "Menos de un mes",
+            "Cero"
+          ],
+          "correcta": 1,
+          "explicacion": "1.020 dividido entre 750 son 1,36 meses. Por eso toca reponer."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Reponer el fondo es la ___ antes de volver a otros objetivos.",
+          "opciones": [
+            "opción",
+            "prioridad",
+            "sorpresa"
+          ],
+          "correcta": 1,
+          "explicacion": "Sin colchón, el siguiente imprevisto sí te obliga a endeudarte."
+        },
+        {
+          "tipo": "texto",
+          "md": "## La lección\nSin colchón, Álex habría pagado intereses por un portátil. Con colchón, solo tiene que **volver a llenarlo**.\n\nSus 100 € al mes de aportación son el 11 % de sus 900 € netos, por encima del 10 % de referencia. Ese hábito es lo que le permitió afrontar el imprevisto con calma. Y todo con cifras de ejemplo, no una receta."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Si Álex repone los 480 € aportando 120 € al mes, ¿cuántos meses tarda?",
+          "respuesta": 4,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "480 dividido entre 120 son 4 meses."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Repaso de las lecciones 12 y 13: une cada herramienta con su función en el caso de Álex.",
+          "pares": [
+            ["Fondo de emergencia", "Paga el portátil roto"],
+            ["Objetivo con fecha", "Ahorrar para unas vacaciones"],
+            ["Seguro", "Cubre un daño grande y raro"]
+          ],
+          "explicacion": "Cada bolsillo o escudo tiene su sitio: el fondo para imprevistos, los objetivos para lo previsto y el seguro para lo grande."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 7: los 100 € mensuales de Álex superan el 10 % mínimo de sus 900 € netos.",
+          "correcta": true,
+          "explicacion": "El 10 % de 900 son 90 €. Álex aporta 100 €, algo más de la referencia mínima."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 9: ahorrando 100 € al mes, ¿cuántos meses se necesitan para 1.500 €?",
+          "opciones": [
+            "10",
+            "20",
+            "12",
+            "15"
+          ],
+          "correcta": 3,
+          "explicacion": "1.500 dividido entre 100 son 15 meses."
         }
       ]
     },
     {
       "id": "m04-l17",
       "titulo": "Caso: Marta, 17 años y un trabajo de verano",
-      "minutos": 20,
+      "minutos": 9,
       "tipo": "caso",
       "xp": 45,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Marta, 17 años, camarera dos meses\nMarta ha ganado **600 €** en su primer trabajo de verano. Vive con su familia y su gasto mensual propio es de unos **60 €** (transporte y móvil).\n\nSe plantea tres usos:\n→ **Colchón**: un mes de sus gastos son 60 €. Tres meses, 180 €.\n→ **Objetivo con fecha**: un curso de inglés de 240 € para octubre.\n→ **Disfrutar**: un fin de semana con sus amigas.\n\n### El reparto de Marta (con sus tutores)\n→ **180 €** al colchón: tres meses de sus gastos. Lo guarda en una cuenta con sus padres como representantes.\n→ **240 €** al curso de inglés.\n→ **180 €** para disfrutar, sin culpa.\n\nSuma: 180 + 240 + 180 = **600 €**.\n\n### Qué NO hace Marta\nNo acepta el consejo de un conocido que le dice que meta los 600 € en una web que «dobla el dinero». Sabe que siendo menor no puede abrir un bróker y que **prometer dobles** es una señal de alarma (módulo 5).\n\n### Y cuando cumpla 18\nPodrá abrir su propia cuenta, ampliar su colchón y empezar a aprender a invertir con calma."
+          "md": "## Marta, 17 años, camarera dos meses\nMarta ha ganado **600 €** en su primer trabajo de verano. Vive con su familia y su gasto mensual propio es de unos **60 €** (transporte y móvil).\n\nSe plantea tres usos: un **colchón** de tres meses de sus gastos, un **curso de inglés** de 240 € para octubre y un **fin de semana** con sus amigas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "El gasto mensual propio de Marta es 60 €. ¿Cuánto es un colchón de tres meses?",
+          "respuesta": 180,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "60 x 3 = 180 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Marta reserva 180 € para el colchón y 240 € para el curso. ¿Cuánto le queda de los 600 € para disfrutar?",
+          "respuesta": 180,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "600 - 180 - 240 = 180 €."
         },
         {
           "tipo": "quiz",
           "pregunta": "¿Por qué Marta no mete sus 600 € en una web que promete duplicarlos?",
           "opciones": [
             "Porque no le gusta Internet",
-            "Porque prefiere gastar en el fin de semana",
+            "Porque duplicar el dinero sin riesgo es una promesa que no puede cumplirse y como menor no puede abrir un bróker",
             "Porque su banco se lo prohíbe siempre",
-            "Porque duplicar el dinero sin riesgo es una promesa que no puede cumplirse y como menor no puede abrir un bróker"
+            "Porque prefiere gastar en el fin de semana"
           ],
-          "correcta": 3,
-          "explicacion": "Ninguna inversión puede asegurar duplicar tu dinero. Y como menor, no puede abrir un bróker por su cuenta. Es una señal de alarma clara."
+          "correcta": 1,
+          "explicacion": "Ninguna inversión puede asegurar duplicar tu dinero, y como menor no puede abrir un bróker por su cuenta."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El reparto de Marta, con sus tutores\n→ **180 €** al colchón, en una cuenta con sus padres como representantes.\n→ **240 €** al curso de inglés.\n→ **180 €** para disfrutar sin culpa.\n\nSuman 600 €. Marta no hace nada raro: apunta su cifra, separa los bolsillos y pasa el test cuando algo parece urgente."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Marta puede abrir un bróker por su cuenta si lo hace a escondidas de sus padres.",
+          "correcta": false,
+          "explicacion": "Siendo menor no puede abrir un bróker por su cuenta. Y hacerlo a escondidas es justo la señal de alarma."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Duplicar el dinero sin riesgo es una promesa que nadie puede ___.",
+          "opciones": [
+            "cumplir",
+            "ahorrar",
+            "cobrar"
+          ],
+          "correcta": 0,
+          "explicacion": "Ninguna inversión asegura duplicar tu dinero."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo Marta calcula su colchón.",
+          "pasos": [
+            "Calcula su gasto mensual propio: 60 €",
+            "Multiplica por 3 meses: 180 €",
+            "Aparta esos 180 € en la cuenta con sus padres",
+            "Reparte el resto entre curso y disfrute"
+          ],
+          "explicacion": "Primero la cifra mensual, luego el colchón, después se aparta y solo entonces se reparte lo que queda."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un objetivo con fecha\nEl curso de 240 € es en octubre. Si Marta lo pagara ahorrando cuatro meses, necesitaría **60 € al mes**. Esta vez ya lo tiene, pero la fórmula es la de siempre: coste ÷ meses.\n\nSu colchón de 180 € es pequeño, pero a su edad y con sus gastos ya cubre tres meses de imprevistos."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Marta quisiera pagar el curso de 240 € ahorrando durante 4 meses. ¿Cuánto aportaría al mes?",
+          "respuesta": 60,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "240 dividido entre 4 son 60 € al mes."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Cuando Marta cumpla 18, ¿qué puede hacer?",
+          "opciones": [
+            "Nada diferente",
+            "Gastar todo el colchón",
+            "Abrir su propia cuenta, ampliar el colchón y aprender a invertir con calma",
+            "Invertir todo en lo que prometa más"
+          ],
+          "correcta": 2,
+          "explicacion": "A los 18 podrá gestionar su propia cuenta, ampliar el colchón y aprender a invertir con calma."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada uso del dinero de Marta con su descripción.",
+          "pares": [
+            ["Colchón", "Tres meses de su gasto propio"],
+            ["Objetivo con fecha", "Curso de inglés de octubre"],
+            ["Disfrutar", "Fin de semana con amigas"]
+          ],
+          "explicacion": "Tres usos distintos, cada uno con su cantidad."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Lo que Marta aprende\nMarta no ha invertido ni un euro y, sin embargo, ha hecho lo más difícil: repartir con un plan antes de gastar. Si cada verano repite el reparto, a los 18 tendrá un colchón mayor y un hábito sólido. Y cuando cumpla 18 habrá un siguiente paso, sin prisas y con calma."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 14: ¿dónde guarda Marta su colchón siendo menor?",
+          "opciones": [
+            "En una cuenta con sus padres como representantes",
+            "En criptomonedas",
+            "En un bróker a su nombre",
+            "En una web que promete duplicar"
+          ],
+          "correcta": 0,
+          "explicacion": "Hucha o cuenta con tutores; lo demás llega con los 18."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 15: si Marta apartara el 20 % de sus 600 €, ¿cuánto sería?",
+          "respuesta": 120,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "600 x 0,20 = 120 €."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 16: tras usar el fondo, lo primero es subir tus gastos opcionales.",
+          "correcta": false,
+          "explicacion": "Lo primero es reponer el fondo con una aportación y un plazo."
         }
       ]
     },
     {
       "id": "m04-l18",
       "titulo": "Usar el fondo y reponerlo",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Un fondo que se usa está funcionando\nUsar el fondo no es fallar. Es el motivo de que exista. Lo importante es **qué haces después**.\n\n### Antes de usarlo\n→ Pasa el test de las tres preguntas.\n→ Saca **solo lo necesario**, no el fondo entero.\n→ Apunta qué has sacado y por qué.\n\n### Después de usarlo\n→ **Reponer es la prioridad**: antes de aumentar objetivos o gastos opcionales.\n→ Fija una cantidad y un plazo: **cuánto sacaste ÷ cuánto puedes aportar = meses**.\n→ Mantén el hábito, aunque sea con una aportación más pequeña.\n\n### Si pierdes ingresos\nSi te quedas sin trabajo, el fondo cubre el hueco hasta que cobres de nuevo. Si has cotizado lo suficiente, puede haber una **prestación por desempleo**: su cuantía y requisitos dependen de tu caso y se consultan en el **SEPE** (sepe.es). Revisa tus gastos y recorta lo no esencial para que el fondo dure más.\n\n### Sin vergüenza\nNadie planea las emergencias. Tener un fondo no te evita los problemas, pero **cambia cómo los vives**."
+          "md": "## Un fondo que se usa está funcionando\nUsar el fondo no es fallar: es el motivo de que exista. Importa **qué haces después**.\n\nAntes de usarlo: pasa el test de las tres preguntas, saca **solo lo necesario** (no el fondo entero) y apunta qué has sacado y por qué."
         },
         {
           "tipo": "quiz",
-          "pregunta": "Has usado 300 € del fondo para una reparación. ¿Qué toca ahora?",
+          "pregunta": "Necesitas 300 € del fondo para una reparación. ¿Cuánto sacas?",
           "opciones": [
-            "Reponerlo con una aportación y un plazo, antes de aumentar otros gastos opcionales",
-            "Pedir un préstamo para rellenarlo de golpe",
-            "Cerrar la cuenta del fondo",
-            "Olvidarlo, ya está hecho"
+            "Todo el fondo, por si acaso",
+            "Los 300 € necesarios",
+            "La mitad del fondo",
+            "Nada, y lo pagas con deuda"
+          ],
+          "correcta": 1,
+          "explicacion": "Solo lo necesario. Así el resto del fondo sigue protegiéndote."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Usar el fondo de emergencia significa que has fallado con tu plan de ahorro.",
+          "correcta": false,
+          "explicacion": "Usarlo para un imprevisto real es justo su función. Lo importante es reponerlo."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Saca solo lo ___, no el fondo entero.",
+          "opciones": [
+            "cómodo",
+            "posible",
+            "necesario"
+          ],
+          "correcta": 2,
+          "explicacion": "Sacar solo lo necesario mantiene el resto del colchón."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Después de usarlo\n**Reponer es la prioridad**, antes de aumentar objetivos o gastos opcionales.\n\nFija una cantidad y un plazo: **cuánto sacaste ÷ cuánto puedes aportar = meses**. Si sacaste 300 € y aportas 50 € al mes, son 6 meses. Mantén el hábito, aunque la aportación sea más pequeña."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Sacaste 300 € del fondo y aportas 50 € al mes para reponerlos. ¿Cuántos meses tardas?",
+          "respuesta": 6,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "300 dividido entre 50 son 6 meses."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Sacaste 600 € del fondo y aportas 40 € al mes. ¿Cuántos meses tardas en reponerlos?",
+          "respuesta": 15,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "600 dividido entre 40 son 15 meses."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo usas y repones el fondo.",
+          "pasos": [
+            "Pasas el test de las tres preguntas",
+            "Sacas solo lo necesario",
+            "Apuntas qué has sacado y por qué",
+            "Fijas aportación y plazo para reponerlo"
+          ],
+          "explicacion": "Sin el test no sacas, sin sacar no apuntas y sin apuntar no sabes cuánto reponer."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Si pierdes ingresos\nSi te quedas sin trabajo, el fondo cubre el hueco hasta que vuelvas a cobrar. Si has cotizado lo suficiente, puede haber **prestación por desempleo**; su cuantía y requisitos dependen de tu caso y se consultan en el **SEPE** (sepe.es).\n\nRecorta lo no esencial para que el fondo dure más."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Te quedas sin trabajo. ¿Qué es lo más sensato?",
+          "opciones": [
+            "Gastar el fondo como si nada",
+            "Pedir un préstamo para el ocio",
+            "No mirar tus cuentas",
+            "Recortar lo no esencial para que el fondo dure más y consultar tu caso en el SEPE"
+          ],
+          "correcta": 3,
+          "explicacion": "Recortar prolonga el fondo, y el SEPE te dice si tienes derecho a prestación."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "La prestación por desempleo es igual para todo el mundo, sin necesidad de consultar.",
+          "correcta": false,
+          "explicacion": "Su cuantía y requisitos dependen de cada caso. Se consultan en el SEPE (sepe.es)."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tienes 3.000 € de fondo. Si recortas tus gastos de 750 € a 600 € al mes, ¿cuántos meses te dura?",
+          "respuesta": 5,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "3.000 dividido entre 600 son 5 meses; con 750 € serían 4."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Sin vergüenza\nNadie planea las emergencias. Usar el fondo no es una derrota, es lo que has estado construyendo. Si Nerea saca 600 € para el dentista, no ha fallado: ha cumplido el plan. Lo que cuenta es lo que hace después: apuntar, reponer y seguir. Tener un fondo no evita los problemas, pero cambia cómo los vives."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 16: Álex usó 480 € y repone 60 € al mes. ¿Cuántos meses tarda?",
+          "opciones": [
+            "8",
+            "6",
+            "10",
+            "12"
           ],
           "correcta": 0,
-          "explicacion": "Reponer el fondo es la prioridad: se hace con una aportación y un plazo realistas, sin endeudarte para ello."
+          "explicacion": "480 dividido entre 60 son 8 meses."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 13: un viaje de ocio se paga del fondo si tienes saldo suficiente.",
+          "correcta": false,
+          "explicacion": "Un viaje de ocio es un objetivo con fecha. Se ahorra aparte."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Repaso de la lección 8: la transferencia automática se programa el día ___ de cobrar.",
+          "opciones": [
+            "antes",
+            "mismo",
+            "después"
+          ],
+          "correcta": 2,
+          "explicacion": "El día después de cobrar, cuando el dinero ya ha entrado."
         }
       ]
     },
     {
       "id": "m04-l19",
       "titulo": "Fondo primero, inversión después",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## El orden que protege\nHay una secuencia que se repite en cualquier plan financiero sensato:\n\n1. **Presupuesto** (módulo 2): saber cuánto entra y sale.\n2. **Fondo de emergencia mínimo**: al menos un primer tramo, idealmente 3 meses.\n3. **Deudas caras**: las de interés alto (verás cuáles en el módulo 8).\n4. **Invertir**: con dinero que no necesitas a corto plazo (módulo 11).\n\n### Por qué no al revés\nImagina que inviertes **todos** tus ahorros y, justo cuando el mercado cae, tienes que pagar una reparación de 2.000 €. Tendrías que vender **con pérdidas**, no por elección sino por necesidad.\n\nLas bolsas suben y bajan; el momento en que necesitas dinero **no lo eliges tú**. Por eso el fondo vive en un sitio sin riesgo de pérdida. *Las rentabilidades pasadas son solo un ejemplo y no garantizan resultados futuros.*\n\n### Lo que sí puedes hacer ya\nTu fondo no compite con tus planes de invertir: **los hace posibles**. Cuando tengas el primer colchón, la inversión será un paso tranquilo en vez de una apuesta.\n\n*Si eres menor de 18 años, esto lo verás cuando cumplas 18 o con tus tutores. Ahora toca el colchón.*"
+          "md": "## El orden que protege\nHay una secuencia que se repite en cualquier plan financiero sensato:\n1. **Presupuesto** (módulo 2).\n2. **Fondo de emergencia mínimo**: al menos un primer tramo, idealmente 3 meses.\n3. **Deudas caras** (módulo 8).\n4. **Invertir**, con dinero que no necesitas a corto plazo (módulo 11)."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena la secuencia que protege tu dinero.",
+          "pasos": [
+            "Presupuesto",
+            "Fondo de emergencia mínimo",
+            "Deudas caras",
+            "Invertir con dinero que no necesitas a corto plazo"
+          ],
+          "explicacion": "Cada paso protege al siguiente: sin presupuesto no hay fondo, y sin fondo ni deudas limpias invertir es una apuesta."
         },
         {
           "tipo": "quiz",
@@ -502,25 +2552,153 @@
             "Porque invertir está prohibido sin fondo"
           ],
           "correcta": 2,
-          "explicacion": "Sin colchón, un imprevisto te puede obligar a vender justo cuando el mercado está bajo. El fondo evita decidir por necesidad."
+          "explicacion": "Sin colchón, un imprevisto te puede obligar a vender justo cuando el mercado está bajo."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si inviertes todos tus ahorros, un imprevisto puede obligarte a vender con pérdidas.",
+          "correcta": true,
+          "explicacion": "Las bolsas suben y bajan, y el momento en que necesitas el dinero no lo eliges tú."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Un ejemplo\nImagina que inviertes **5.000 €** y justo cuando el mercado cae un 20 %, tienes que pagar una reparación de **2.000 €**. Tu inversión vale 4.000 € y vendes con pérdidas, no por elección sino por necesidad.\n\n*Ejemplo inventado: las rentabilidades pasadas no garantizan resultados futuros.*"
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Inviertes 5.000 € y el mercado cae un 20 %. ¿Cuánto vale tu inversión?",
+          "respuesta": 4000,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "5.000 x 0,80 = 4.000 €. Una caída del 20 % te quita 1.000 €."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "El momento en que necesitas dinero no lo eliges ___.",
+          "opciones": [
+            "el mercado",
+            "el banco",
+            "tú"
+          ],
+          "correcta": 2,
+          "explicacion": "Por eso el fondo vive en un sitio sin riesgo de pérdida."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué se dice siempre de las rentabilidades pasadas?",
+          "opciones": [
+            "Que no garantizan resultados futuros",
+            "Que se repiten cada año",
+            "Que son una promesa",
+            "Que no importan nunca"
+          ],
+          "correcta": 0,
+          "explicacion": "Son solo un ejemplo, y no garantizan resultados futuros."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El fondo hace posible la inversión\nTu fondo no compite con tus planes de invertir: **los hace posibles**. Cuando tengas el primer colchón, la inversión será un paso tranquilo en vez de una apuesta.\n\n*Si eres menor de 18 años, esto lo verás cuando cumplas 18. Ahora toca el colchón.*"
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada paso de la secuencia con su función.",
+          "pares": [
+            ["Presupuesto", "Saber cuánto entra y cuánto sale"],
+            ["Fondo", "Colchón antes de invertir"],
+            ["Deudas caras", "Las de interés alto se limpian antes"],
+            ["Invertir", "Con dinero que no necesitas a corto plazo"]
+          ],
+          "explicacion": "Cada paso protege al siguiente."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con un fondo de emergencia, la inversión tiene la rentabilidad asegurada.",
+          "correcta": false,
+          "explicacion": "El fondo no asegura nada de la inversión: solo evita que un imprevisto te obligue a vender en mal momento."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Bruno tiene todos sus ahorros invertidos. Se le avería el coche y tiene que vender tras una caída. ¿Qué le ha faltado?",
+          "opciones": [
+            "Más rentabilidad",
+            "Menos gastos",
+            "Un seguro de vida",
+            "Un fondo de emergencia aparte de sus inversiones"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin fondo, el imprevisto lo obliga a vender cuando no quiere."
+        },
+        {
+          "tipo": "texto",
+          "md": "## El orden depende de tu caso\nEl orden presupuesto, fondo, deudas caras, inversión es una referencia, no una ley. Si tuvieras una deuda con un interés muy alto, quizá priorizarías pagarla manteniendo un primer tramo de fondo. Cada situación es distinta: los criterios te ayudan a elegir, pero esto no es una recomendación personalizada."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 3: gastos esenciales de 800 € y un fondo de 3 meses. ¿Cuánto es?",
+          "respuesta": 2400,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "800 x 3 = 2.400 €."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 5: ¿dónde guardas el fondo de emergencia?",
+          "opciones": [
+            "En una moneda cripto",
+            "En una cuenta separada, disponible y sin riesgo de pérdida",
+            "En un fondo de renta variable",
+            "En un depósito a 5 años con penalización"
+          ],
+          "correcta": 1,
+          "explicacion": "Separado, disponible, sin riesgo de pérdida y sin comisiones."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 18: reponer el fondo es la prioridad antes de aumentar objetivos.",
+          "correcta": true,
+          "explicacion": "Primero se repone el escudo; luego se amplían otros objetivos."
         }
       ]
     },
     {
       "id": "m04-l20",
       "titulo": "Reto: monta tu fondo en 30 días",
-      "minutos": 35,
+      "minutos": 9,
       "tipo": "reto",
       "xp": 80,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Un mes, cinco acciones\nNo vas a tener tu fondo completo en 30 días. Sí puedes tener **el sistema montado** y **tu primera aportación hecha**.\n\n**Acción 1. Tu cifra.** Calcula tu fondo a 3 y a 6 meses (lección 4) y tu primer tramo.\n**Acción 2. Tu sitio.** Elige dónde lo guardas con los 4 criterios (separado, disponible, sin riesgo, coste cero). Si eres menor: hucha o cuenta con tutor.\n**Acción 3. Tu aportación.** Decide el porcentaje o la cantidad que puedes mantener (lección 10).\n**Acción 4. Tu automatismo.** Programa la transferencia el día después de cobrar y haz la primera.\n**Acción 5. Tu regla de uso.** Escribe en una línea cuándo se usa el fondo (el test de las tres preguntas) y cómo lo repondrás.\n\n### Qué guardar\nApunta en una nota: cifra objetivo, tramo 1, aportación mensual, fecha estimada y la regla de uso. Revísala a final de mes junto con tu revisión de presupuesto del módulo 2."
+          "md": "## Un mes, cinco acciones\nNo vas a tener tu fondo completo en 30 días. Sí puedes tener **el sistema montado** y **tu primera aportación hecha**.\n\n**1. Tu cifra** (lección 4). **2. Tu sitio** (4 criterios; si eres menor, hucha o cuenta con tutor). **3. Tu aportación** (lección 10). **4. Tu automatismo**: transferencia el día después de cobrar. **5. Tu regla de uso**: el test de las tres preguntas y cómo repondrás."
         },
         {
-          "tipo": "reto",
-          "enunciado": "Completa las cinco acciones del fondo de emergencia en 30 días.",
-          "accion": "Calcula tu cifra, elige el sitio, decide la aportación, programa la primera transferencia (o mete tu primera aportación en la hucha) y escribe tu regla de uso. Si eres menor de 18, hazlo con tus padres o tutores y con un ejemplo si aún no tienes ingresos. Anota las cinco cifras en una nota."
+          "tipo": "ordenar",
+          "enunciado": "Ordena el montaje de tu fondo.",
+          "pasos": [
+            "Calculas tu cifra objetivo",
+            "Decides tu aportación y plazo",
+            "Programas la transferencia automática",
+            "Revisas a final de mes si ha salido bien"
+          ],
+          "explicacion": "La cifra define la aportación, la aportación define la transferencia y la revisión cierra el ciclo."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Tu cifra objetivo es 2.400 € y aportas 80 € al mes. ¿Cuántos meses tardas?",
+          "respuesta": 30,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "2.400 dividido entre 80 son 30 meses."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Si te atascas\nLo más común es quedarse en la acción 4. Si te pasa, programa solo 5 € y listo. Mejor una transferencia pequeña funcionando que una grande en la lista de pendientes. Y si algún mes no puedes, no pasa nada: retomas al siguiente. Lo importante es no abandonar el sistema."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Si un mes no puedes ahorrar, lo mejor es abandonar el sistema.",
+          "correcta": false,
+          "explicacion": "Retomas al mes siguiente, aunque sea con una cantidad pequeña. Lo importante es no abandonar el sistema."
         },
         {
           "tipo": "quiz",
@@ -532,32 +2710,233 @@
             "Guardar el dinero en tu cuenta de uso diario"
           ],
           "correcta": 2,
-          "explicacion": "La automatización evita depender de la fuerza de voluntad. Aunque la cantidad sea pequeña, mantiene la racha."
+          "explicacion": "La automatización evita depender de la fuerza de voluntad."
+        },
+        {
+          "tipo": "reto",
+          "enunciado": "Completa las cinco acciones del fondo de emergencia en 30 días.",
+          "accion": "Calcula tu cifra, elige el sitio, decide la aportación, programa la primera transferencia (o mete tu primera aportación en la hucha) y escribe tu regla de uso. Si eres menor de 18, hazlo con tus padres o tutores y con un ejemplo si aún no tienes ingresos. Anota las cinco cifras en una nota."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "En 30 días tendrás el fondo completo.",
+          "correcta": false,
+          "explicacion": "En 30 días montas el sistema y haces tu primera aportación. El fondo se llena con el tiempo."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "En 30 días montas el ___ y haces tu primera aportación.",
+          "opciones": [
+            "sistema",
+            "fondo completo",
+            "préstamo"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo difícil es empezar; la cantidad llega con el hábito."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Qué debe incluir tu regla de uso del fondo (acción 5)?",
+          "opciones": [
+            "Que lo usarás para cualquier capricho",
+            "Que nunca lo usarás",
+            "Que lo usarás cuando te apetezca",
+            "El test de las tres preguntas y cómo lo repondrás"
+          ],
+          "correcta": 3,
+          "explicacion": "Una regla clara evita decidir bajo presión: test primero y plan de reposición después."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Qué guardar\nApunta en una nota: **cifra objetivo, tramo 1, aportación mensual, fecha estimada y regla de uso**. Por ejemplo: 2.400 €, primer tramo 800 €, 80 € al mes, fecha del fondo completo dentro de 30 meses y del primer tramo dentro de 10.\n\nRevísala a final de mes junto con tu revisión de presupuesto del módulo 2."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada acción del reto con su contenido.",
+          "pares": [
+            ["Acción 1", "Calcular el fondo a 3 y a 6 meses"],
+            ["Acción 2", "Elegir dónde guardarlo con cuatro criterios"],
+            ["Acción 3", "Decidir cuánto aportas al mes"],
+            ["Acción 4", "Programar la transferencia automática"],
+            ["Acción 5", "Escribir cuándo se usa y cómo se repone"]
+          ],
+          "explicacion": "Cinco acciones, cada una con un entregable concreto."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "En tu nota: primer tramo de 700 € y aportación de 70 € al mes. ¿Cuántos meses tardas en tu primer tramo?",
+          "respuesta": 10,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "700 dividido entre 70 son 10 meses."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Ejemplo de nota completa\nCifra objetivo: 2.400 €. Tramo 1: 800 €. Aportación: 80 € al mes. Fecha del tramo 1: dentro de 10 meses. Regla de uso: solo si es imprevisto, necesario y urgente; si lo uso, repongo antes de gastar en objetivos. Una nota así cabe en el móvil y vale más que cien propósitos."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Repaso de la lección 14: si eres menor, tu sitio para la acción 2 es una hucha o una cuenta con tutor.",
+          "correcta": true,
+          "explicacion": "Un bróker o una cuenta solo a tu nombre no es lo que toca siendo menor."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "Repaso de la lección 18: ¿qué haces después de usar el fondo?",
+          "opciones": [
+            "Reponerlo con una aportación y un plazo",
+            "Ampliar tus gastos opcionales",
+            "Cerrar la cuenta",
+            "Pedir un préstamo para rellenarlo de golpe"
+          ],
+          "correcta": 0,
+          "explicacion": "Reponerlo es la prioridad, con una aportación y un plazo realistas."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Repaso de la lección 11: en 6 meses ingresas 4.800 € en total. ¿Cuál es tu ingreso medio mensual?",
+          "respuesta": 800,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "4.800 dividido entre 6 son 800 € al mes."
         }
       ]
     },
     {
       "id": "m04-l21",
       "titulo": "Repaso del módulo",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
         {
           "tipo": "texto",
-          "md": "## Lo esencial del módulo 4\n→ **Para qué**: el fondo evita que un imprevisto te endeude. Es un escudo, no una inversión.\n→ **Qué es emergencia**: imprevisto, necesario y urgente. Lo previsible se ahorra por objetivos.\n→ **Cuánto**: 3 a 6 meses de gastos esenciales. Empieza por un mes.\n→ **Dónde**: separado, disponible, sin riesgo de pérdida y sin comisiones. El Fondo de Garantía de Depósitos cubre hasta 100.000 € por titular y entidad (Fondo de Garantía de Depósitos, fgd.es, consultado el 9-12-2026).\n→ **Cómo**: págate a ti primero y automatiza. Con 50 € al mes ya cuenta.\n→ **Irregular**: apunta a 6 meses y ahorra un porcentaje cada vez que entra dinero.\n→ **Seguros**: cubren lo grande y raro. Compara coberturas, franquicia y prima anual.\n→ **Objetivos**: coste ÷ meses. No mezcles bolsillos.\n→ **Usarlo**: sin culpa, y repónlo con aportación y plazo.\n→ **Orden**: presupuesto, fondo, deudas caras, inversión.\n→ **Menores**: hucha o cuenta con tutor, y a los 18 amplías.\n\n### Siguiente módulo\nAhora que tienes tu dinero protegido, toca **protegerlo de quien quiere quitártelo**: el módulo 5 va de fraudes y estafas."
+          "md": "## Lo esencial del módulo 4\n→ **Para qué**: el fondo evita que un imprevisto te endeude. Escudo, no inversión.\n→ **Qué es emergencia**: imprevisto, necesario y urgente.\n→ **Cuánto**: referencia habitual de 3 a 6 meses de gastos esenciales; empieza por un mes.\n→ **Dónde**: separado, disponible, sin riesgo de pérdida, sin comisiones.\n→ **Cómo**: págate a ti primero y automatiza."
+        },
+        {
+          "tipo": "parejas",
+          "enunciado": "Une cada idea del módulo con su resumen.",
+          "pares": [
+            ["Para qué", "Evitar que un imprevisto te endeude"],
+            ["Cuánto", "Referencia de 3 a 6 meses de gastos esenciales"],
+            ["Dónde", "Separado, disponible, sin riesgo de pérdida y sin comisiones"],
+            ["Cómo", "Págate a ti primero y automatiza"]
+          ],
+          "explicacion": "Estas cuatro ideas son el corazón del fondo de emergencia."
         },
         {
           "tipo": "quiz",
           "pregunta": "Resume el orden correcto para empezar a ordenar tu dinero.",
           "opciones": [
-            "Presupuesto, fondo de emergencia, deudas caras, invertir",
             "Deudas caras, invertir, fondo, presupuesto",
+            "Presupuesto, fondo de emergencia, deudas caras, invertir",
             "Fondo, invertir, presupuesto, deudas",
             "Invertir, fondo, presupuesto, deudas"
           ],
-          "correcta": 0,
-          "explicacion": "Primero sabes cuánto entra y sale, luego proteges con un fondo, después limpias deudas caras y por último inviertes con dinero que no necesitas a corto plazo."
+          "correcta": 1,
+          "explicacion": "Primero sabes cuánto entra y sale, luego proteges con un fondo, después limpias deudas caras y por último inviertes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "El Fondo de Garantía de Depósitos cubre hasta 100.000 € por titular y entidad (Banco de España, clientebancario.bde.es; consultado el 9-12-2026).",
+          "correcta": true,
+          "explicacion": "Cubre depósitos hasta ese límite, no pérdidas de inversiones."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Más ideas del módulo\n→ **Irregular**: apunta a la parte alta de la referencia y ahorra un porcentaje cada vez que entra dinero.\n→ **Seguros**: cubren lo grande y raro; compara coberturas, franquicia y prima anual.\n→ **Objetivos**: coste ÷ meses, sin mezclar bolsillos.\n→ **Usarlo**: sin culpa, y repónlo con aportación y plazo."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Gastos esenciales de 1.000 € y un fondo de 4 meses. ¿Cuánto es?",
+          "respuesta": 4000,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.000 x 4 = 4.000 €."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Cobras 1.500 € netos y apartas el 20 %. ¿Cuánto es?",
+          "respuesta": 300,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "1.500 x 0,20 = 300 €."
+        },
+        {
+          "tipo": "ordenar",
+          "enunciado": "Ordena cómo afrontas un imprevisto con fondo.",
+          "pasos": [
+            "Surge un imprevisto",
+            "Pasas el test de las tres preguntas",
+            "Usas el fondo para pagarlo",
+            "Repones con aportación y plazo"
+          ],
+          "explicacion": "El imprevisto lleva al test, el test al uso del fondo y el uso al plan de reposición."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Menores y siguiente paso\n→ **Menores**: hucha o cuenta con tutor, y a los 18 amplías el fondo.\n\n### Siguiente módulo\nAhora que tienes tu dinero protegido, toca **protegerlo de quien quiere quitártelo**: el módulo 5 va de fraudes y estafas. Y recuerda: cifras de ejemplo, ninguna es recomendación personalizada."
+        },
+        {
+          "tipo": "huecos",
+          "frase": "Siendo menor, tu primer colchón va en una hucha o en una cuenta con ___.",
+          "opciones": [
+            "bróker",
+            "tutores",
+            "criptomonedas"
+          ],
+          "correcta": 1,
+          "explicacion": "Con tutores, y sin brókers ni cripto hasta los 18."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Quieres ahorrar 600 € para un portátil en 8 meses. ¿Cuánto aportas al mes?",
+          "respuesta": 75,
+          "tolerancia": 0,
+          "unidad": "€",
+          "explicacion": "600 dividido entre 8 son 75 € al mes."
+        },
+        {
+          "tipo": "vf",
+          "afirmacion": "Con ingresos irregulares conviene apuntar a la parte baja de la referencia del fondo.",
+          "correcta": false,
+          "explicacion": "Al revés: con ingresos irregulares el fondo tiene que durar más, cerca de los 6 meses."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "¿Cuál de estos gastos NO es una emergencia?",
+          "opciones": [
+            "El portátil con el que estudias se rompe",
+            "Un gasto médico urgente",
+            "Las entradas de un concierto",
+            "Te quedas sin ingresos tras acabar un contrato"
+          ],
+          "correcta": 2,
+          "explicacion": "Un concierto es un deseo: ni imprevisto ni urgente."
+        },
+        {
+          "tipo": "texto",
+          "md": "## Antes de seguir\nSi has llegado hasta aquí, ya has hecho algo que muchos no hacen: pensar en tu dinero con cifras. Tu siguiente paso es sencillo: abre la nota del reto, mira tu cifra y tu fecha, y comprueba que la transferencia de este mes está programada. Con eso, el módulo ya está funcionando."
+        },
+        {
+          "tipo": "quiz",
+          "pregunta": "En un seguro, ¿qué es la franquicia?",
+          "opciones": [
+            "El precio total de la póliza",
+            "El descuento por contratar online",
+            "El máximo que cubre el seguro",
+            "La parte del daño que pagas tú"
+          ],
+          "correcta": 3,
+          "explicacion": "Es lo que corre por tu cuenta en cada siniestro."
+        },
+        {
+          "tipo": "numero",
+          "pregunta": "Sacaste 360 € del fondo y aportas 45 € al mes. ¿Cuántos meses tardas en reponerlos?",
+          "respuesta": 8,
+          "tolerancia": 0,
+          "unidad": "meses",
+          "explicacion": "360 dividido entre 45 son 8 meses."
         }
       ]
     }

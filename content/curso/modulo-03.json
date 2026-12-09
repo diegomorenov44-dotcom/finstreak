@@ -3,7 +3,7 @@
   "n": 3,
   "titulo": "Cuentas, bancos y medios de pago",
   "nivel": "basico",
-  "horas": 6,
+  "horas": 3.3,
   "objetivos": [
     "Leer una cuenta corriente: titulares, comisiones, interés y condiciones para que sea gratis",
     "Distinguir TIN y TAE y calcular el coste o ingreso anual de una cuenta con tu saldo medio",
@@ -16,535 +16,529 @@
     {
       "id": "m03-l01",
       "titulo": "Para qué sirve una cuenta corriente",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tu dinero necesita un sitio donde estar\nUna **cuenta corriente** es donde recibes dinero (nómina, beca, paga) y desde donde pagas (tarjeta, recibos, transferencias).\n\n→ **Guarda** tu dinero de forma segura.\n→ **Cobra**: la nómina o la beca se ingresan por IBAN.\n→ **Paga**: tarjeta, domiciliaciones, Bizum, transferencias.\n\n### Lo que ves en ella\n→ **IBAN**: el número de cuenta. Es seguro compartirlo para que te ingresen dinero; no es una contraseña.\n→ **Titular**: quién es el dueño. Puede haber uno o varios (cuenta conjunta).\n→ **Extracto**: la lista de movimientos. Revísalo una vez al mes (lo hacías en la revisión del módulo 2).\n\n### Qué NO es una cuenta\nNo es una inversión. Sirve para el dinero que usas o que no puede perder valor por una caída del mercado. Invertir es otro tema (módulo 11).\n\n**Tu IBAN y tu DNI sí; tus claves, nunca.** Ni el PIN, ni el código del SMS, ni la contraseña de la app se dan a nadie."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué dato de tu cuenta puedes dar con tranquilidad para que te ingresen dinero?",
-          "opciones": [
-            "La contraseña de la app del banco",
-            "El IBAN",
-            "El PIN de la tarjeta",
-            "El código que te llega por SMS"
-          ],
-          "correcta": 1,
-          "explicacion": "El IBAN sirve para recibir dinero. PIN, códigos por SMS y contraseñas no se comparten nunca con nadie, ni con quien dice ser del banco."
-        }
+        {"tipo": "texto", "md": "## Tu dinero necesita un sitio\nUna **cuenta corriente** es el sitio donde recibes dinero (nómina, beca, paga) y desde el que pagas (tarjeta, recibos, transferencias). Marta cobra 300 € de su beca de prácticas por transferencia y paga el abono de transporte con la tarjeta. Sin cuenta, todo iría en efectivo: se pierde, se olvida y no deja rastro de en qué lo gastas."},
+        {"tipo": "quiz", "pregunta": "¿Para qué sirve sobre todo una cuenta corriente?", "opciones": ["Para que tu dinero suba con la bolsa", "Para pedir préstamos sin devolverlos", "Para recibir dinero y pagar con él", "Para que nadie sepa cuánto tienes"], "correcta": 2, "explicacion": "La cuenta es el punto de entrada y de salida de tu dinero: cobras y pagas desde ella. No es una inversión ni un préstamo."},
+        {"tipo": "vf", "afirmacion": "Revisar el extracto una vez al mes te ayuda a ver cargos que no esperabas.", "correcta": true, "explicacion": "El extracto lista todos los movimientos. Mirarlo cada mes es la forma más sencilla de detectar un cargo raro a tiempo."},
+        {"tipo": "huecos", "frase": "Para que te ingresen la nómina das tu ___.", "opciones": ["IBAN", "PIN", "contraseña"], "correcta": 0, "explicacion": "El IBAN es el número de cuenta y sirve para recibir dinero. El PIN y la contraseña son claves personales que no se dan a nadie."},
+        {"tipo": "texto", "md": "## Lo que ves en ella\n→ **IBAN**: el número de cuenta. Se comparte para que te ingresen dinero; no es una contraseña.\n→ **Titular**: el dueño de la cuenta. Puede haber uno o varios (cuenta conjunta).\n→ **Extracto**: la lista de movimientos. Revísalo una vez al mes, como hacías en la revisión del módulo 2."},
+        {"tipo": "parejas", "enunciado": "Une cada palabra con su significado.", "pares": [["IBAN", "Número de cuenta que puedes compartir para cobrar"], ["Titular", "Dueño de la cuenta"], ["Extracto", "Lista de movimientos de la cuenta"], ["Cuenta conjunta", "Cuenta con más de un titular"]], "explicacion": "Son las cuatro palabras básicas para leer cualquier cuenta. El IBAN se comparte; las claves, nunca."},
+        {"tipo": "quiz", "pregunta": "Ana y su pareja usan una misma cuenta para pagar el alquiler. ¿Cómo se llama?", "opciones": ["Cuenta conjunta", "Cuenta prepago", "Cuenta de ahorro obligatoria", "Cuenta anónima"], "correcta": 0, "explicacion": "Una cuenta con varios titulares es una cuenta conjunta. Cada titular responde ante el banco."},
+        {"tipo": "numero", "pregunta": "Empiezas el mes con 200 €, ingresas 900 € y gastas 840 €. ¿Cuánto tienes al final?", "respuesta": 260, "tolerancia": 0, "unidad": "€", "explicacion": "200 + 900 − 840 = 260 €. Así se lee un extracto: saldo inicial, más ingresos, menos gastos."},
+        {"tipo": "texto", "md": "## Lo que nunca compartes\nTu **IBAN** sirve para que te paguen. Tu **PIN**, la contraseña de la app y los códigos por SMS son solo tuyos: ningún banco real te los pide por teléfono ni por mensaje. Si alguien dice llamar «del banco» y te los pide, cuelga y llama tú al número oficial. Lo verás con detalle en el módulo 5."},
+        {"tipo": "vf", "afirmacion": "Para que un amigo te devuelva 20 €, necesitas darle tu PIN.", "correcta": false, "explicacion": "Para recibir dinero basta el IBAN o el Bizum. El PIN no se comparte con nadie, ni con amigos."},
+        {"tipo": "quiz", "pregunta": "Te llama alguien «del banco» y te pide el código del SMS. ¿Qué haces?", "opciones": ["Se lo das, es del banco", "Se lo das si suena amable", "Le das solo las dos primeras cifras", "Cuelgas y llamas tú al teléfono oficial de tu banco"], "correcta": 3, "explicacion": "Ningún banco pide códigos por teléfono. Cuelga y llama tú al número oficial que aparece en tu tarjeta o en su web."},
+        {"tipo": "texto", "md": "## Una cuenta no es una inversión\nEl dinero de una cuenta está para usarlo o para que no pierda valor por una bajada del mercado. Si necesitas 600 € dentro de tres meses para un viaje, van en la cuenta. Invertir es otra cosa: tiene riesgo y se estudia en el módulo 11. Primero toca saber moverse con las cuentas."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo cobras y controlas tu nómina.", "pasos": ["Das tu IBAN a la empresa", "La empresa te ingresa la nómina", "Pagas con la tarjeta durante el mes", "Revisas el extracto a final de mes"], "explicacion": "Primero la empresa necesita tu IBAN, después ingresa, luego gastas y al final compruebas que todo cuadra."},
+        {"tipo": "quiz", "pregunta": "¿Dónde guardas 600 € que necesitarás dentro de tres meses?", "opciones": ["En una acción", "En una cuenta, porque no puede perder valor por una caída del mercado", "En criptomonedas", "En un préstamo a un amigo"], "correcta": 1, "explicacion": "El dinero con fecha cercana va a un sitio sin riesgo de mercado. Invertirlo podría dejarte con menos de lo que necesitas."},
+        {"tipo": "texto", "md": "## Cómo encaja con lo que ya sabes\nEn el módulo 2 repartiste tu ingreso en sobres. La cuenta es el sitio físico donde cobras, y más adelante verás cómo montar esos sobres dentro de tu banco. Si tienes menos de 18 años, la cuenta a tu nombre siempre se abre con tu madre, padre o tutor: lo verás en las lecciones 15 y 16."},
+        {"tipo": "numero", "pregunta": "Repaso del módulo 2. Cobras 1.000 € netos. Con la regla 50/30/20, ¿cuántos euros van a ahorro?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "El ahorro es el 20 %: 1.000 x 0,20 = 200 €."},
+        {"tipo": "quiz", "pregunta": "Repaso del módulo 1. «Pagarte a ti primero» consiste en...", "opciones": ["Gastar primero y ahorrar lo que sobre", "Apartar tu ahorro nada más cobrar", "Pagar primero las deudas de tus amigos", "Ahorrar solo en vacaciones"], "correcta": 1, "explicacion": "Se aparta el ahorro al cobrar, antes de gastar. Si esperas a ver qué sobra, casi nunca sobra."}
       ]
     },
     {
       "id": "m03-l02",
       "titulo": "Comisiones: lo que cuesta tener una cuenta",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Que no te cobren por no enterarte\nAlgunas cuentas cobran por existir. Otras son gratis si cumples condiciones. Las comisiones más habituales:\n\n→ **Mantenimiento o administración**: una cuota fija al mes, al trimestre o al año.\n→ **Tarjeta**: emisión o renovación.\n→ **Transferencias**: algunas cobran las inmediatas o las que van fuera del euro.\n→ **Cajeros**: sacar dinero en cajeros de otra entidad.\n→ **Descubierto**: gastar más de lo que hay en la cuenta. Es la más cara: se cobra un interés alto más una comisión.\n\n### Cómo lo ves en euros\nAhora multiplica por 12. **3 € al mes son 36 € al año**, y 36 € al año por 10 años son 360 € que no vuelven.\n\n### Dónde está la información\nEl banco debe darte un documento de **comisiones** antes de contratar. Pídelo y léelo con calma. Si una condición para que sea gratis es «domiciliar nómina», pregúntate: ¿puedo cumplirla?\n\n*Importes de ejemplo, no de ninguna entidad real.*"
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Una cuenta cobra 2,50 € al mes de mantenimiento. ¿Cuánto cuesta al año?",
-          "opciones": [
-            "2,50 €",
-            "35 €",
-            "30 €",
-            "25 €"
-          ],
-          "correcta": 2,
-          "explicacion": "2,50 x 12 = 30 € al año. Pasar la comisión a euros anuales ayuda a decidir si merece la pena."
-        }
+        {"tipo": "texto", "md": "## Que no te cobren por no enterarte\nAlgunas cuentas cobran por existir y otras son gratis si cumples condiciones. Las comisiones más habituales:\n→ **Mantenimiento**: cuota fija al mes, trimestre o año.\n→ **Tarjeta**: emisión o renovación.\n→ **Cajeros**: sacar en otra entidad.\n→ **Transferencias**: algunas, según tipo o destino.\n→ **Descubierto**: gastar más de lo que hay."},
+        {"tipo": "quiz", "pregunta": "¿Qué es la comisión de mantenimiento?", "opciones": ["Lo que te cobran por sacar dinero del cajero", "Un premio por tener la cuenta", "Lo que pagas por gastar más de lo que tienes", "Una cuota fija por tener la cuenta abierta"], "correcta": 3, "explicacion": "El mantenimiento es una cuota periódica por tener la cuenta. Las de cajero y descubierto son otras comisiones distintas."},
+        {"tipo": "numero", "pregunta": "Una cuenta cobra 2,50 € al mes de mantenimiento. ¿Cuántos euros cuesta al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "2,50 x 12 = 30 € al año. Pasar la comisión a euros anuales ayuda a decidir si merece la pena."},
+        {"tipo": "vf", "afirmacion": "Una cuenta sin comisión de mantenimiento no puede cobrar ninguna otra comisión.", "correcta": false, "explicacion": "Puede cobrar por tarjeta, cajeros, ciertas transferencias o descubierto. Hay que mirar todas las casillas."},
+        {"tipo": "texto", "md": "## Pásalo a euros al año\nUna comisión pequeña engaña. Multiplica por 12: **3 € al mes son 36 € al año**, y en 10 años son 360 € que no vuelven. Si es trimestral, multiplica por 4. Es el mismo truco que usaste en el módulo 1 con los gastos hormiga: lo pequeño y repetido pesa."},
+        {"tipo": "parejas", "enunciado": "Une cada comisión con lo que cobra.", "pares": [["Mantenimiento", "Cuota fija por tener la cuenta"], ["Descubierto", "Gastar más de lo que hay en la cuenta"], ["Cajero ajeno", "Sacar efectivo en otra entidad"], ["Renovación de tarjeta", "Pago por emitir o renovar el plástico"]], "explicacion": "Cada comisión tiene su causa. Saberlas distinguir te dice dónde puedes ahorrar."},
+        {"tipo": "numero", "pregunta": "Una cuenta te cobra 3 € al mes. ¿Cuántos euros pagas en 10 años?", "respuesta": 360, "tolerancia": 0, "unidad": "€", "explicacion": "3 x 12 = 36 € al año, y 36 x 10 = 360 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo valoras una comisión.", "pasos": ["Apuntas la comisión mensual", "La multiplicas por 12", "La comparas con lo que ganarías de intereses", "Decides si te compensa la cuenta"], "explicacion": "Primero el dato, luego el coste anual, después la comparación y al final la decisión."},
+        {"tipo": "texto", "md": "## El descubierto, la más cara\nSi gastas más de lo que tienes, el banco te cobra un interés alto y casi siempre una comisión extra. Es la forma más cara de pedir dinero prestado. Con tarjeta de débito y mirando tu saldo, casi nunca llegarás ahí. Si te pasa, avisa a tu banco cuanto antes: el coste crece cada día."},
+        {"tipo": "huecos", "frase": "La comisión más cara, que se suma a un interés alto, es la de ___.", "opciones": ["mantenimiento", "emisión de tarjeta", "descubierto"], "correcta": 2, "explicacion": "El descubierto combina interés alto y comisión extra. Es la que más hay que evitar."},
+        {"tipo": "texto", "md": "## Dónde está la información\nEl banco debe darte, antes de contratar, un documento informativo con las comisiones de los servicios más representativos (Real Decreto-ley 19/2017, BOE 25-11-2017; consultado el 9-12-2026). Pídelo y léelo con calma. Si la condición para que sea gratis es «domiciliar la nómina», pregúntate si puedes cumplirla."},
+        {"tipo": "quiz", "pregunta": "¿Qué documento debe darte el banco antes de contratar para que veas las comisiones?", "opciones": ["El documento informativo de comisiones", "Tu extracto del mes siguiente", "El contrato de otra entidad", "Una factura de la luz"], "correcta": 0, "explicacion": "El documento informativo de comisiones te deja comparar costes antes de firmar. Pídelo siempre."},
+        {"tipo": "texto", "md": "## Cuenta de pago básica\nLa ley obliga a las entidades a ofrecer una **cuenta de pago básica**, con una lista limitada de servicios esenciales y comisiones reguladas (Real Decreto-ley 19/2017, BOE 25-11-2017; consultado el 9-12-2026). Las comisiones máximas de la cuenta básica las fija el Ministerio por norma (Real Decreto-ley 19/2017, art. 9.2, BOE 25-11-2017). El Banco de España tiene un comparador de comisiones: consulta ahí lo vigente, no un anuncio. Los importes de esta lección son inventados."},
+        {"tipo": "vf", "afirmacion": "Existe por ley una cuenta de pago básica con servicios esenciales y comisiones reguladas.", "correcta": true, "explicacion": "Está regulada en el Real Decreto-ley 19/2017 (BOE). El importe máximo vigente se consulta en el Banco de España."},
+        {"tipo": "quiz", "pregunta": "Repaso. ¿Cuál de estos datos puedes dar para que te ingresen dinero?", "opciones": ["Tu PIN", "El código del SMS", "Tu IBAN", "La contraseña de la app"], "correcta": 2, "explicacion": "El IBAN sirve para recibir dinero. PIN, códigos y contraseñas no se comparten nunca."},
+        {"tipo": "numero", "pregunta": "Repaso del módulo 2. Cobras 1.200 €. Con la regla 50/30/20, ¿cuántos euros van a deseos (30 %)?", "respuesta": 360, "tolerancia": 0, "unidad": "€", "explicacion": "1.200 x 0,30 = 360 €."},
+        {"tipo": "quiz", "pregunta": "Repaso. Ana y Leo tienen una cuenta a nombre de los dos. ¿Qué es cada uno?", "opciones": ["Un representante", "Un cliente anónimo", "Un avalista", "Un titular"], "correcta": 3, "explicacion": "Cada persona que figura en la cuenta es titular. Una cuenta con varios titulares es una cuenta conjunta."}
       ]
     },
     {
       "id": "m03-l03",
       "titulo": "TIN y TAE: dos siglas, una diferencia",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## El porcentaje que ves y el que de verdad cuenta\nCuando una cuenta o un depósito te dice que paga un interés, lo hace con dos siglas.\n\n→ **TIN** (tipo de interés nominal): el interés «base» que se anuncia.\n→ **TAE** (tasa anual equivalente): el interés anual **efectivo**. Incluye cada cuánto se abonan los intereses (mensual, trimestral, anual), porque cobrar intereses más a menudo te hace ganar algo más.\n\n### Qué usar para comparar\n**La TAE.** Es la que permite poner dos productos en la misma escala. Un TIN de 2 % con abono mensual da una TAE un poco superior a 2 %.\n\n### Dos avisos\n→ La TAE de una cuenta **no suele incluir** todas las comisiones. Resta tú lo que te cobren.\n→ Fíjate en la **fecha y las condiciones**: una TAE puede ser temporal, solo para un tramo de saldo o para quien cumpla requisitos.\n\n**Los datos de TAE caducan.** Cualquier cifra que veas aquí es un ejemplo: la vigente la ves en la web de la entidad y en su ficha oficial el día que compares."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Vas a comparar dos cuentas remuneradas. ¿Qué dato usas como referencia principal?",
-          "opciones": [
-            "El TIN, porque es el más alto",
-            "La TAE, que incluye el efecto de cada cuánto se abonan los intereses",
-            "El color de la app",
-            "El nombre del banco"
-          ],
-          "correcta": 1,
-          "explicacion": "La TAE pone los productos en la misma escala. Después restas comisiones y revisas condiciones y fechas."
-        }
+        {"tipo": "texto", "md": "## Dos siglas, dos cosas\nCuando una cuenta o un depósito anuncia interés usa dos siglas.\n→ **TIN** (tipo de interés nominal): el interés «base» que se anuncia.\n→ **TAE** (tasa anual equivalente): el interés anual **efectivo**; incluye cada cuánto se abonan los intereses. Cobrar más a menudo te hace ganar algo más."},
+        {"tipo": "quiz", "pregunta": "Comparas dos cuentas remuneradas. ¿Qué dato usas como referencia?", "opciones": ["El TIN, porque suena más alto", "La TAE, que incluye cada cuánto se abonan los intereses", "El nombre del banco", "El color de la app"], "correcta": 1, "explicacion": "La TAE pone los productos en la misma escala. Después restas comisiones y revisas condiciones y fechas."},
+        {"tipo": "vf", "afirmacion": "Un TIN del 3 % con abono mensual da una TAE inferior al 3 %.", "correcta": false, "explicacion": "Con abono mensual, los intereses ya generan intereses, así que la TAE sale algo superior al TIN."},
+        {"tipo": "huecos", "frase": "La ___ incluye cada cuánto se abonan los intereses.", "opciones": ["TIN", "TAE", "IBAN"], "correcta": 1, "explicacion": "La TAE es el interés anual efectivo y por eso permite comparar. El TIN es solo el tipo base."},
+        {"tipo": "texto", "md": "## Un ejemplo\nUn TIN del 2 % con abono mensual da una TAE de aproximadamente 2,02 %: un poco más, porque los intereses de cada mes ya generan intereses. Con 1.000 € la diferencia es de unos 20 céntimos al año. Por eso importa más fijarse en condiciones y comisiones que en esa décima."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["TIN", "Interés base que se anuncia"], ["TAE", "Interés anual efectivo"], ["Abono mensual", "Los intereses se pagan cada mes"], ["Saldo medio", "Promedio de dinero que tienes en la cuenta"]], "explicacion": "TIN y TAE no son lo mismo: la TAE incluye la frecuencia de abono y sirve para comparar."},
+        {"tipo": "numero", "pregunta": "Tienes 2.000 € de saldo medio y una cuenta con TAE del 2 %. ¿Cuántos euros de intereses ganas al año, antes de impuestos?", "respuesta": 40, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 x 0,02 = 40 €."},
+        {"tipo": "texto", "md": "## Qué usar para comparar\n**La TAE.** Pone dos productos en la misma escala aunque abonen intereses con distinta frecuencia. Si una cuenta tiene TIN 2 % y otra TAE 2,1 %, no compares esos números: busca la TAE de las dos. Un producto sin TAE clara, o que solo presume de TIN, merece una pregunta más."},
+        {"tipo": "quiz", "pregunta": "Cuenta A: TAE 1,8 %. Cuenta B: TAE 2,1 %. Ambas sin comisiones ni condiciones. ¿Cuál da más?", "opciones": ["La A, porque el número es más bajo", "Dan lo mismo", "La B, porque a igualdad de condiciones tiene mayor TAE", "Depende del color de la app"], "correcta": 2, "explicacion": "Con las mismas condiciones y sin comisiones, la TAE más alta da más intereses."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas dos cuentas.", "pasos": ["Anotas la TAE de cada cuenta con su fecha", "Calculas los intereses en euros con tu saldo medio", "Restas las comisiones anuales", "Eliges la de mayor resultado"], "explicacion": "Cada paso usa el resultado del anterior: sin TAE no hay intereses, sin intereses no hay resultado neto."},
+        {"tipo": "texto", "md": "## Dos avisos\n→ La TAE de una cuenta **no suele incluir** todas las comisiones. Réstalas tú, en euros.\n→ Mira la **fecha y las condiciones**: una TAE puede ser temporal, valer solo para un tramo de saldo o exigir requisitos.\nUna TAE alta durante tres meses y luego casi nula no es lo que parece."},
+        {"tipo": "numero", "pregunta": "Saldo medio de 3.000 € y TAE del 2,5 %. ¿Cuántos euros de intereses al año, antes de impuestos?", "respuesta": 75, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,025 = 75 €."},
+        {"tipo": "vf", "afirmacion": "Una TAE anunciada hoy sigue valiendo igual dentro de un año.", "correcta": false, "explicacion": "Las TAE cambian y pueden ser temporales. Fecha siempre el dato que apuntes."},
+        {"tipo": "texto", "md": "## Los datos caducan\nLas cifras de TAE de esta lección son ejemplos. La vigente la ves en la web de la entidad y en su documento oficial el día que compares. Y recuerda: los intereses que cobras tributan en tu declaración de la renta (módulo 7), así que hablamos de importes antes de impuestos."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección anterior. ¿Qué comisión se cobra por gastar más de lo que hay en la cuenta?", "opciones": ["Descubierto", "Mantenimiento", "Emisión de tarjeta", "Cajero ajeno"], "correcta": 0, "explicacion": "Es el descubierto: interés alto más comisión. Es la más cara de las habituales."},
+        {"tipo": "numero", "pregunta": "Repaso. Una cuenta cobra 4 € por trimestre. ¿Cuántos euros al año?", "respuesta": 16, "tolerancia": 0, "unidad": "€", "explicacion": "4 x 4 trimestres = 16 € al año."},
+        {"tipo": "vf", "afirmacion": "Repaso. Revisar el extracto cada mes te ayuda a detectar cargos que no reconoces.", "correcta": true, "explicacion": "El extracto es tu mejor herramienta para ver comisiones y cargos raros a tiempo."}
       ]
     },
     {
       "id": "m03-l04",
       "titulo": "Práctica: cuánto te cuesta o te da una cuenta al año",
-      "minutos": 20,
+      "minutos": 11,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Del porcentaje a los euros\nVamos a convertir la TAE y las comisiones en una sola cifra: **euros al año**.\n\n**Fórmula simple:** saldo medio x TAE − comisiones anuales (antes de impuestos).\n\n**Ejemplo (cifras inventadas), saldo medio 3.000 €:**\n→ **Cuenta A**: TAE 2 %, sin comisiones → 60 € − 0 = **60 €**.\n→ **Cuenta B**: TAE 1 %, comisión de 30 € al año → 30 € − 30 € = **0 €**.\n\nLa B parecía «pagar algo» y en la práctica no te da nada. Con la calculadora de interés compuesto puedes ver cómo crece un saldo con una TAE durante varios años: pon el mismo saldo y dos TAE distintas.\n\nLos intereses de una cuenta tributan en tu declaración de la renta (lo verás en el módulo 7). Por eso hablamos de importes antes de impuestos."
-        },
-        {
-          "tipo": "calculadora",
-          "id": "interes-compuesto"
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Calcula en euros al año qué te cuesta o qué te da la cuenta donde tienes tu dinero.",
-          "accion": "Apunta tu saldo medio de los últimos 3 meses, la TAE (si tiene) y las comisiones anuales que pagas. Calcula saldo medio x TAE − comisiones. Si no tienes cuenta propia, hazlo con los datos de la cuenta de tu familia o con un ejemplo inventado."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Saldo medio de 4.000 €, TAE del 1,5 % y comisiones de 24 € al año. ¿Cuál es el resultado anual antes de impuestos?",
-          "opciones": [
-            "60 €",
-            "84 €",
-            "24 €",
-            "36 €"
-          ],
-          "correcta": 3,
-          "explicacion": "4.000 x 0,015 = 60 € de intereses. 60 − 24 de comisiones = 36 €."
-        }
+        {"tipo": "texto", "md": "## Del porcentaje a los euros\nVamos a convertir TAE y comisiones en una sola cifra: **euros al año**.\n**Fórmula:** saldo medio x TAE − comisiones anuales, antes de impuestos.\nEl saldo medio es el promedio de lo que tienes en la cuenta durante el año; míralo en los últimos 3 meses de tu extracto."},
+        {"tipo": "parejas", "enunciado": "Une cada pieza de la fórmula con su significado.", "pares": [["Saldo medio x TAE", "Intereses anuales"], ["Comisiones anuales", "Lo que pagas por tener la cuenta"], ["Resultado anual", "Lo que de verdad ganas o pagas"], ["Antes de impuestos", "Sin descontar lo que tributarás en la renta"]], "explicacion": "El resultado anual es intereses menos comisiones. Los impuestos se ven en el módulo 7."},
+        {"tipo": "huecos", "frase": "Resultado anual = saldo medio x TAE ___ comisiones anuales.", "opciones": ["más", "menos", "entre"], "correcta": 1, "explicacion": "Las comisiones se restan: son un coste que se come los intereses."},
+        {"tipo": "ordenar", "enunciado": "Ordena el cálculo.", "pasos": ["Apuntas tu saldo medio", "Lo multiplicas por la TAE", "Restas las comisiones anuales", "Comparas el resultado con el de otra cuenta"], "explicacion": "Sin saldo no hay intereses; sin intereses no hay nada que restar; sin resultado no hay comparación."},
+        {"tipo": "texto", "md": "## Ejemplo con 3.000 €\n*Cifras inventadas, saldo medio 3.000 €.*\n→ **Cuenta A**: TAE 2 %, sin comisiones → 60 € − 0 = **60 €**.\n→ **Cuenta B**: TAE 1 %, comisión 30 € al año → 30 € − 30 € = **0 €**.\nLa B parecía «pagar algo» y no te da nada."},
+        {"tipo": "numero", "pregunta": "Cuenta A: saldo medio de 3.000 € y TAE del 2 %, sin comisiones. ¿Cuántos euros al año?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,02 = 60 € menos 0 de comisiones."},
+        {"tipo": "numero", "pregunta": "Cuenta B: saldo medio de 3.000 €, TAE del 1 % y comisión de 30 € al año. ¿Cuántos euros al año?", "respuesta": 0, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,01 = 30 € de intereses menos 30 € de comisión = 0 €."},
+        {"tipo": "quiz", "pregunta": "Saldo medio de 4.000 €, TAE del 1,5 % y comisiones de 24 € al año. ¿Cuál es el resultado anual antes de impuestos?", "opciones": ["36 €", "60 €", "84 €", "24 €"], "correcta": 0, "explicacion": "4.000 x 0,015 = 60 € de intereses. 60 − 24 = 36 €."},
+        {"tipo": "texto", "md": "## Pruébalo con la calculadora\nCon la calculadora de interés compuesto puedes ver cómo crece un saldo con una TAE durante varios años. Pon el mismo saldo y dos TAE distintas, y compara. Verás que una décima casi no se nota, pero una comisión de 30 € al año se come buena parte de los intereses de un saldo pequeño."},
+        {"tipo": "calculadora", "id": "interes-compuesto"},
+        {"tipo": "numero", "pregunta": "Saldo medio de 1.000 €, TAE del 3 % y comisión de 12 € al año. ¿Cuántos euros al año?", "respuesta": 18, "tolerancia": 0, "unidad": "€", "explicacion": "1.000 x 0,03 = 30 € menos 12 € = 18 €."},
+        {"tipo": "vf", "afirmacion": "Una cuenta con TAE del 1 % y comisión de 30 € al año siempre te da beneficio.", "correcta": false, "explicacion": "Depende del saldo. Con 3.000 € los intereses son 30 € y la comisión los anula; con menos saldo darías pérdidas."},
+        {"tipo": "texto", "md": "## Antes de impuestos\nLos intereses de una cuenta tributan en tu declaración de la renta (módulo 7). Por eso hablamos de importes antes de impuestos. Con saldos pequeños, los intereses son poca cosa; lo que más pesa suele ser **no pagar comisiones** y cuidar el hábito de ahorrar, no perseguir un décimo más de TAE."},
+        {"tipo": "numero", "pregunta": "Una cuenta sin comisiones tiene TAE del 1 %. ¿Con qué saldo medio da 20 € al año?", "respuesta": 2000, "tolerancia": 0, "unidad": "€", "explicacion": "20 ÷ 0,01 = 2.000 €. Con un 1 %, cada 1.000 € dan 10 €."},
+        {"tipo": "texto", "md": "## Tu turno\nCon tus datos reales, o con un ejemplo inventado, hazlo ahora. Un resultado negativo es una buena noticia: significa que has encontrado una fuga que puedes cerrar. Y uno positivo pequeño también: te dice qué esperar de una cuenta antes de mover nada."},
+        {"tipo": "reto", "enunciado": "Calcula en euros al año qué te cuesta o qué te da la cuenta donde tienes tu dinero.", "accion": "Apunta tu saldo medio de los últimos 3 meses, la TAE (si tiene) y las comisiones anuales que pagas. Calcula saldo medio x TAE − comisiones. Si no tienes cuenta propia, hazlo con los datos de la cuenta de tu familia o con un ejemplo inventado."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección anterior. ¿Qué sigla te permite comparar productos en la misma escala?", "opciones": ["TIN", "IBAN", "TAE", "FGD"], "correcta": 2, "explicacion": "La TAE incluye la frecuencia de abono de los intereses y por eso permite comparar."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 2. Una cuenta cobra 2 € al mes de mantenimiento y 12 € al año por la tarjeta. ¿Cuántos euros al año en comisiones?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "2 x 12 = 24 € de mantenimiento, más 12 € de tarjeta, suman 36 €."},
+        {"tipo": "vf", "afirmacion": "Repaso. La TAE sirve para comparar productos aunque abonen intereses con distinta frecuencia.", "correcta": true, "explicacion": "Es justo su función: expresa el interés anual efectivo incluyendo la frecuencia de abono."}
       ]
     },
     {
       "id": "m03-l05",
       "titulo": "Cuentas remuneradas y la letra pequeña",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Una cuenta que paga intereses… con condiciones\nUna **cuenta remunerada** paga intereses por el saldo. Son útiles para el dinero que quieres tener disponible, como tu colchón (módulo 4). Pero cada una tiene su fórmula.\n\n### Qué mirar antes de contratar\n→ **¿Hasta cuánto saldo remunera?** Muchas pagan solo hasta un límite y lo que sobra, nada o casi nada.\n→ **¿Es temporal?** Una TAE de promoción puede durar unos meses y bajar después.\n→ **¿Hay requisitos?** Domiciliar nómina, hacer pagos con tarjeta, tener otros productos.\n→ **¿Cobran comisiones?** Y qué haces si dejas de cumplir las condiciones.\n→ **¿Cómo sacas el dinero?** Si es inmediato o tarda.\n\n### Cómo decidir sin que nadie te empuje\nSi una condición te obliga a **comprar algo que no necesitas** para ganar 20 € al año, no te sale a cuenta. Pregúntate siempre: ¿cuánto gano de verdad, en euros, cumpliendo solo lo que ya hago?\n\nNo es una recomendación de ninguna entidad: es una lista de preguntas para que decidas tú."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Una cuenta anuncia una TAE alta pero solo para los primeros 5.000 € y durante 6 meses. ¿Qué es lo más prudente?",
-          "opciones": [
-            "Mover todo el dinero sin leer las condiciones",
-            "Calcular cuánto ganarías en euros con tu saldo y tras el periodo promocional",
-            "Ignorar la TAE y mirar el logo",
-            "Dar por hecho que esa TAE dura siempre"
-          ],
-          "correcta": 1,
-          "explicacion": "El límite de saldo y la duración cambian el resultado. Calcula en euros tu caso real y qué pasa cuando acaba la promoción."
-        }
+        {"tipo": "texto", "md": "## Una cuenta que paga intereses\nUna **cuenta remunerada** paga intereses por el saldo. Sirve para el dinero que quieres tener disponible, como tu colchón (módulo 4). Pero cada una tiene su fórmula, y la TAE de la publicidad no cuenta toda la historia."},
+        {"tipo": "numero", "pregunta": "Una cuenta paga TAE del 3 % solo hasta 5.000 € y 0 % por el resto. Tienes 8.000 €. ¿Cuántos euros cobras al año?", "respuesta": 150, "tolerancia": 0, "unidad": "€", "explicacion": "Solo cuentan los primeros 5.000 €: 5.000 x 0,03 = 150 €. Los otros 3.000 € no pagan nada."},
+        {"tipo": "vf", "afirmacion": "Una TAE de promoción dura siempre.", "correcta": false, "explicacion": "Las promociones suelen durar meses y bajar después. Calcula también el periodo posterior."},
+        {"tipo": "texto", "md": "## Qué mirar antes de contratar\n→ **¿Hasta cuánto saldo remunera?** Lo que sobra puede no pagar nada.\n→ **¿Es temporal?** Una promoción puede durar meses y bajar después.\n→ **¿Hay requisitos?** Nómina, pagos con tarjeta, otros productos.\n→ **¿Hay comisiones** si dejas de cumplirlos?"},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Límite de saldo", "Tope hasta el que se pagan intereses"], ["Promoción", "Tipo alto durante un tiempo limitado"], ["Requisito", "Condición para cobrar el interés o evitar comisión"], ["Disponibilidad", "Rapidez con la que puedes sacar tu dinero"]], "explicacion": "Son las cuatro preguntas de la letra pequeña. Con ellas leerás cualquier oferta."},
+        {"tipo": "quiz", "pregunta": "Una cuenta exige domiciliar nómina para dar su TAE y tú no cobras nómina. ¿Qué haces?", "opciones": ["Dar por hecha la TAE anunciada", "Calcular tu caso con lo que pagaría sin cumplir la condición", "Pedirle a un amigo que te pase su nómina", "Ignorar la letra pequeña"], "correcta": 1, "explicacion": "Tu cálculo debe partir de lo que de verdad cumples. Si no cumples el requisito, lo que ganas es lo que paga sin condición."},
+        {"tipo": "texto", "md": "## Cuando el requisito cuesta más que el premio\nSi para ganar 20 € al año te piden contratar un seguro de 60 €, no te sale a cuenta. Pregúntate siempre: ¿cuánto gano de verdad, en euros, cumpliendo **solo lo que ya hago**? Ese es el único cálculo que cuenta."},
+        {"tipo": "huecos", "frase": "Si para ganar 20 € te obligan a contratar algo de 60 €, la cuenta no te ___.", "opciones": ["regala", "compensa", "cierra"], "correcta": 1, "explicacion": "El coste del requisito supera lo que ganas: no te compensa."},
+        {"tipo": "numero", "pregunta": "Una cuenta te da 60 € de intereses al año, pero exige contratar un producto que te cuesta 45 €. ¿Cuántos euros ganas de verdad?", "respuesta": 15, "tolerancia": 0, "unidad": "€", "explicacion": "60 − 45 = 15 €. Sin esa resta, el requisito te engaña."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo valoras una oferta con condiciones.", "pasos": ["Lees las condiciones de la TAE", "Calculas los euros con tu saldo real", "Restas lo que te costaría cumplir los requisitos", "Decides si mueves el dinero"], "explicacion": "Primero entiendes la oferta, luego calculas, después descuentas costes y solo entonces decides."},
+        {"tipo": "texto", "md": "## Disponibilidad\nUna cuenta remunerada normalmente te deja sacar el dinero cuando quieras; un depósito a plazo lo bloquea hasta una fecha. Para un colchón de emergencia importa poder sacarlo rápido. Antes de contratar, comprueba cómo y cuándo puedes retirar, y si hay penalización."},
+        {"tipo": "numero", "pregunta": "Una cuenta remunerada sin condiciones tiene TAE del 2 %. Con 6.000 € de saldo, ¿cuántos euros al año?", "respuesta": 120, "tolerancia": 0, "unidad": "€", "explicacion": "6.000 x 0,02 = 120 € antes de impuestos."},
+        {"tipo": "vf", "afirmacion": "Una cuenta remunerada puede cobrar comisiones si dejas de cumplir sus condiciones.", "correcta": true, "explicacion": "Por eso hay que preguntar qué pasa si dejas de cumplir el requisito."},
+        {"tipo": "texto", "md": "## Protección y límites de esta lección\nLos depósitos en cuentas remuneradas entran en el FGD (lo ves en la siguiente lección). Y esto no es una recomendación de ninguna entidad: es una lista de preguntas. Las cifras son inventadas; la TAE real la miras tú el día que compares."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 4. Saldo medio de 5.000 €, TAE del 2 % y comisiones de 40 € al año. ¿Cuántos euros al año?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "5.000 x 0,02 = 100 € menos 40 € = 60 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 2. Antes de contratar una cuenta, ¿qué pides al banco?", "opciones": ["Un regalo de bienvenida", "Su logo en alta resolución", "El número de su director", "El documento informativo de comisiones"], "correcta": 3, "explicacion": "Ese documento te permite ver y comparar los costes antes de firmar."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 3. La TAE incluye siempre todas las comisiones de la cuenta.", "correcta": false, "explicacion": "No suele incluirlas todas. Las restas tú, en euros."}
       ]
     },
     {
       "id": "m03-l06",
       "titulo": "El Fondo de Garantía de Depósitos",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Si un banco quiebra, ¿qué pasa con tu dinero?\nEn España, los depósitos están protegidos por el **Fondo de Garantía de Depósitos (FGD)**. Es una red de seguridad para que, si una entidad no puede devolver el dinero, recuperes hasta un límite.\n\n### La cifra clave\n→ **100.000 € por titular y por entidad.**\n\nFuente: RD 2606/1996 (BOE). El límite se fija por ley y puede cambiar: compruébalo antes de decidir.\n\n### Qué significa cada palabra\n→ **Por titular**: cuenta cada persona. Una cuenta conjunta se reparte entre sus titulares según lo que fije el contrato y, si no dice nada, a partes iguales (RD 2606/1996, art. 7).\n→ **Por entidad**: se suman **todos** tus depósitos en la misma entidad (cuentas, depósitos). Dos «marcas» pueden ser la misma entidad; mira su nombre legal.\n\n### Qué cubre y qué no\n→ Cubre **depósitos** (cuentas, depósitos a plazo).\n→ **No cubre** pérdidas por la bajada de un fondo, una acción o una cripto: eso es riesgo de mercado, no de quiebra del banco.\n\nPara casi todos los jóvenes, 100.000 € están muy lejos. Pero es bueno saber que existe y cómo funciona."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 70.000 € en una cuenta y 50.000 € en un depósito de la misma entidad, a tu nombre. ¿Cuánto cubre el FGD de esos 120.000 €?",
-          "opciones": [
-            "100.000 €",
-            "50.000 €",
-            "70.000 €",
-            "120.000 €"
-          ],
-          "correcta": 0,
-          "explicacion": "El límite es por titular y entidad: se suman tus depósitos en la misma entidad y se cubren hasta 100.000 €. Quedarían 20.000 € fuera."
-        }
+        {"tipo": "texto", "md": "## Si un banco quiebra, ¿qué pasa con tu dinero?\nEn España los depósitos están protegidos por el **Fondo de Garantía de Depósitos (FGD)**. Es una red de seguridad: si una entidad no puede devolver el dinero, recuperas hasta un límite."},
+        {"tipo": "vf", "afirmacion": "El FGD es una red de seguridad para recuperar tus depósitos, hasta un límite, si una entidad no puede devolverlos.", "correcta": true, "explicacion": "Esa es su función: proteger los depósitos ante la quiebra de la entidad, hasta un máximo."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su significado.", "pares": [["Por titular", "Cuenta cada persona por separado"], ["Por entidad", "Se suman tus depósitos en la misma entidad"], ["Depósito", "Cuenta o depósito a plazo en un banco"], ["Riesgo de mercado", "Pérdida por bajada de un fondo o una acción"]], "explicacion": "Los dos primeros definen el límite del FGD. Los dos últimos separan lo que cubre de lo que no."},
+        {"tipo": "texto", "md": "## La cifra clave\n→ **100.000 € por titular y por entidad.**\nFuente: Real Decreto-ley 16/2011, art. 10.1 (BOE) y Real Decreto 2606/1996, art. 7 (BOE); consultado el 9-12-2026. Es un límite fijado por norma y puede cambiar: compruébalo en el Banco de España o en la web del FGD antes de decidir."},
+        {"tipo": "quiz", "pregunta": "El límite de 100.000 € del FGD se aplica por...", "opciones": ["Producto contratado", "Año natural", "Titular y entidad", "Tarjeta emitida"], "correcta": 2, "explicacion": "El límite es por titular y por entidad: se suman tus depósitos en la misma entidad."},
+        {"tipo": "huecos", "frase": "El límite del FGD se aplica por titular y por ___.", "opciones": ["entidad", "tarjeta", "año"], "correcta": 0, "explicacion": "Se suman todos tus depósitos en la misma entidad, no por producto."},
+        {"tipo": "texto", "md": "## Qué significa cada palabra\n→ **Por titular**: cuenta cada persona. En una cuenta conjunta, el reparto es el que fije el contrato y, si no dice nada, a partes iguales (RD 2606/1996, art. 7).\n→ **Por entidad**: se suman **todos** tus depósitos en la misma entidad. Dos marcas pueden ser la misma entidad: mira el nombre legal."},
+        {"tipo": "numero", "pregunta": "Dos titulares tienen 150.000 € en una cuenta conjunta y el contrato no dice nada sobre el reparto. ¿Cuántos euros corresponden a cada uno?", "respuesta": 75000, "tolerancia": 0, "unidad": "€", "explicacion": "A partes iguales: 150.000 ÷ 2 = 75.000 €, por debajo del límite de cada titular."},
+        {"tipo": "vf", "afirmacion": "Dos marcas con nombres distintos pueden ser la misma entidad legal.", "correcta": true, "explicacion": "Por eso hay que mirar el nombre legal en el contrato o en el pie de la web."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo compruebas tu cobertura.", "pasos": ["Listas tus depósitos por entidad (nombre legal)", "Sumas lo que tienes en cada entidad", "Comparas cada suma con 100.000 €", "Anotas lo que quede por encima, si lo hay"], "explicacion": "Sin lista no hay suma, sin suma no hay comparación y sin comparación no sabes qué queda fuera."},
+        {"tipo": "texto", "md": "## Qué cubre y qué no\n→ Cubre **depósitos**: cuentas y depósitos a plazo.\n→ **No cubre** pérdidas por bajada de un fondo, una acción o una cripto: eso es riesgo de mercado, no quiebra del banco.\nEjemplo: 70.000 € en cuenta y 50.000 € en depósito de la misma entidad, a tu nombre. Se suman: 120.000 €, cubiertos 100.000 €."},
+        {"tipo": "quiz", "pregunta": "Tus acciones bajan un 30 %. ¿Te cubre el FGD?", "opciones": ["No: es riesgo de mercado, no la quiebra de un banco", "Sí, todo", "Sí, hasta 100.000 €", "Sí, si avisas en 30 días"], "correcta": 0, "explicacion": "El FGD protege depósitos ante la quiebra de la entidad, no las pérdidas de inversiones."},
+        {"tipo": "numero", "pregunta": "Tienes 70.000 € en una cuenta y 50.000 € en un depósito de la misma entidad, a tu nombre. ¿Cuántos euros cubre el FGD?", "respuesta": 100000, "tolerancia": 0, "unidad": "€", "explicacion": "Se suman (120.000 €) y se cubren hasta 100.000 €. Quedarían 20.000 € fuera."},
+        {"tipo": "texto", "md": "## Perspectiva\nPara casi todos los jóvenes, 100.000 € están lejos. Pero conviene saber que el FGD existe y cómo se aplica, porque el día que tengas más ahorro, el criterio es el mismo. No es una invitación a repartir tu dinero: es información para decidir con calma."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 5. Una TAE de promoción...", "opciones": ["Dura siempre", "Es la misma que la ordinaria", "No se puede comparar", "Puede bajar cuando acabe el periodo"], "correcta": 3, "explicacion": "Las promociones son temporales. Calcula también lo que pagará después."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 4. Saldo medio de 2.500 €, TAE del 2 % y comisión de 20 € al año. ¿Cuántos euros al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "2.500 x 0,02 = 50 € menos 20 € = 30 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 3. Para comparar intereses de dos cuentas usas...", "opciones": ["Solo el TIN", "La TAE y las condiciones", "El eslogan", "La edad del banco"], "correcta": 1, "explicacion": "La TAE pone los productos en la misma escala, y las condiciones te dicen si la cobrarás de verdad."}
       ]
     },
     {
       "id": "m03-l07",
       "titulo": "Práctica: comprueba tu cobertura",
-      "minutos": 20,
+      "minutos": 10,
       "tipo": "practica",
       "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres ejemplos con cifras\n*Cifras inventadas, solo para practicar.*\n\n→ **Caso 1**: 12.000 € en una cuenta de una entidad. Cubierto: **todo**.\n→ **Caso 2**: 130.000 € en una sola entidad. Cubiertos **100.000 €**; 30.000 € sin garantía del FGD.\n→ **Caso 3**: 130.000 € repartidos en dos entidades legalmente distintas (65.000 € en cada una). Cubierto: **todo**.\n\nNo es una invitación a repartir tu dinero: es un criterio. Si algún día tienes más de 100.000 € en depósitos, mirarás cuántas entidades distintas intervienen.\n\n### Cómo saber si dos marcas son la misma entidad\nBusca en la web de la entidad el **nombre legal** (aparece en el pie de página y en el contrato) y comprueba si pertenece al FGD en el Banco de España."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Haz tu mapa de cobertura.",
-          "accion": "Apunta en una lista: entidad (nombre legal), tipo de producto y saldo. Suma por entidad y compara con 100.000 €. Si tienes menos de 18, hazlo con un ejemplo inventado o con la cuenta de tu familia con su permiso, sin copiar ningún dato personal."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 85.000 € en la entidad X y 30.000 € en la entidad Y (legalmente distintas). ¿Cuánto queda cubierto en total?",
-          "opciones": [
-            "115.000 €",
-            "85.000 €",
-            "100.000 €",
-            "30.000 €"
-          ],
-          "correcta": 0,
-          "explicacion": "El límite es por entidad: 85.000 € en X están cubiertos y 30.000 € en Y también. Total, 115.000 €."
-        }
+        {"tipo": "texto", "md": "## Tres casos con cifras\n*Cifras inventadas, solo para practicar.*\n→ **Caso 1**: 12.000 € en una entidad. Cubierto: **todo**.\n→ **Caso 2**: 130.000 € en una sola entidad. Cubiertos **100.000 €**; 30.000 € sin garantía del FGD.\n→ **Caso 3**: 130.000 € repartidos en dos entidades legalmente distintas (65.000 € cada una). Cubierto: **todo**."},
+        {"tipo": "numero", "pregunta": "Tienes 130.000 € en una sola entidad, a tu nombre. ¿Cuántos euros cubre el FGD?", "respuesta": 100000, "tolerancia": 0, "unidad": "€", "explicacion": "El límite es de 100.000 € por titular y entidad."},
+        {"tipo": "numero", "pregunta": "Con esos 130.000 € en una sola entidad, ¿cuántos euros quedan sin cubrir?", "respuesta": 30000, "tolerancia": 0, "unidad": "€", "explicacion": "130.000 − 100.000 = 30.000 €."},
+        {"tipo": "numero", "pregunta": "Tienes 65.000 € en una entidad y 65.000 € en otra distinta. ¿Cuántos euros quedan cubiertos en total?", "respuesta": 130000, "tolerancia": 0, "unidad": "€", "explicacion": "El límite se aplica por entidad: 65.000 € están bajo 100.000 € en cada una. Todo cubierto."},
+        {"tipo": "texto", "md": "## Es un criterio, no un consejo\nNo es una invitación a repartir tu dinero. Si algún día tienes más de 100.000 € en depósitos, mirarás cuántas entidades distintas intervienen. Mientras tanto, saber hacer la suma te quita miedo y te evita decisiones por pánico cuando oigas una noticia de banca."},
+        {"tipo": "vf", "afirmacion": "Para estar protegido por el FGD es obligatorio repartir tu dinero en varias entidades.", "correcta": false, "explicacion": "Tus depósitos hasta 100.000 € por titular y entidad ya están cubiertos. Repartir solo importa si superas ese límite."},
+        {"tipo": "quiz", "pregunta": "Tienes 85.000 € en la entidad X y 30.000 € en la entidad Y (legalmente distintas). ¿Cuánto queda cubierto en total?", "opciones": ["85.000 €", "115.000 €", "100.000 €", "30.000 €"], "correcta": 1, "explicacion": "El límite es por entidad: 85.000 € en X y 30.000 € en Y están cubiertos. Total, 115.000 €."},
+        {"tipo": "texto", "md": "## Misma entidad o no\nBusca el **nombre legal** en el pie de la web y en el contrato, y comprueba en el Banco de España si pertenece al FGD. Dos apps con nombres distintos pueden ser la misma entidad; entonces se suman. Y dos entidades de nombres parecidos pueden ser distintas."},
+        {"tipo": "huecos", "frase": "Para saber si dos marcas son una misma entidad miras su nombre ___.", "opciones": ["comercial", "legal", "de usuario"], "correcta": 1, "explicacion": "El nombre legal identifica a la entidad. El nombre comercial es solo la marca."},
+        {"tipo": "parejas", "enunciado": "Une cada situación con su resultado.", "pares": [["Saldo bajo el límite", "Se cubre entero"], ["Saldo sobre el límite en una entidad", "Se cubre solo el tope"], ["Nombre legal", "Identifica a qué entidad pertenece una marca"], ["Entidad adherida", "Participa en el FGD según el Banco de España"]], "explicacion": "Son las cuatro ideas para calcular tu cobertura sin errores."},
+        {"tipo": "texto", "md": "## Cuentas conjuntas\nSi tienes una cuenta con otra persona, la cobertura se calcula por titular. Con 160.000 € en una cuenta conjunta de dos, sin reparto indicado en el contrato, cada uno tiene 80.000 €, por debajo del límite. Todo queda cubierto (RD 2606/1996, art. 7; consultado el 9-12-2026)."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo calculas la cobertura de una cuenta conjunta.", "pasos": ["Miras cuántos titulares hay", "Miras si el contrato fija un reparto", "Si no dice nada, divides a partes iguales", "Comparas la parte de cada uno con 100.000 €"], "explicacion": "Necesitas saber los titulares, luego el reparto, calcular la parte de cada uno y solo entonces comparar con el límite."},
+        {"tipo": "numero", "pregunta": "Tienes 160.000 € en una sola entidad, a tu nombre. ¿Cuántos euros quedan sin cubrir?", "respuesta": 60000, "tolerancia": 0, "unidad": "€", "explicacion": "160.000 − 100.000 = 60.000 €."},
+        {"tipo": "texto", "md": "## Tu mapa\nEn el reto haces tu lista: entidad, producto y saldo. Suma por entidad y compara con 100.000 €. Si tienes menos de 18 años, hazlo con un ejemplo inventado o con la cuenta de tu familia, con su permiso y sin copiar ningún dato personal."},
+        {"tipo": "reto", "enunciado": "Haz tu mapa de cobertura.", "accion": "Apunta en una lista: entidad (nombre legal), tipo de producto y saldo. Suma por entidad y compara con 100.000 €. Si tienes menos de 18, hazlo con un ejemplo inventado o con la cuenta de tu familia con su permiso, sin copiar ningún dato personal."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 5. Cuenta con TAE del 3 % solo hasta 4.000 € (0 % el resto). Tienes 6.000 €. ¿Cuántos euros al año?", "respuesta": 120, "tolerancia": 0, "unidad": "€", "explicacion": "Solo cuentan 4.000 €: 4.000 x 0,03 = 120 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 6. ¿Qué cubre el FGD?", "opciones": ["Pérdidas de acciones", "Bajadas de un fondo", "Cripto perdida", "Depósitos como cuentas y depósitos a plazo"], "correcta": 3, "explicacion": "Cubre depósitos hasta el límite. Las pérdidas de mercado no entran."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 4. Resultado anual = saldo medio x TAE − comisiones anuales.", "correcta": true, "explicacion": "Es la fórmula para pasar a euros al año, antes de impuestos."}
       ]
     },
     {
       "id": "m03-l08",
       "titulo": "Tarjetas: débito, crédito y prepago",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Tres tarjetas, tres formas de pagar\n→ **Débito**: el pago sale **ya** de tu cuenta. Gastas lo que tienes.\n→ **Crédito**: el banco te presta hasta un límite y te cobra **después** (normalmente a final de mes). Si aplazas, paga intereses altos.\n→ **Prepago**: recargas un saldo y solo puedes gastar eso. Útil para empezar o para compras online con control.\n\n### Cuál usar para qué\n→ **Día a día**: débito. Sabes lo que gastas, no te endeudas.\n→ **Crédito**: solo si pagas el total cada mes. Si no, deja de ser una comodidad.\n→ **Prepago**: gastos online o para menores con un límite claro.\n\n### Qué mirar en las condiciones\nCuota de emisión o anual, comisión por pagar fuera del euro, límite diario y cuánto cuesta sacar efectivo.\n\n**Regla de oro:** la tarjeta de crédito no es dinero tuyo. Es dinero del banco que prometes devolver."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Cuál es la ventaja de la tarjeta de débito frente a la de crédito para empezar?",
-          "opciones": [
-            "Siempre da más puntos",
-            "No necesita PIN",
-            "Te da un préstamo gratis",
-            "El pago sale de tu saldo y no puedes endeudarte"
-          ],
-          "correcta": 3,
-          "explicacion": "Con débito gastas lo que tienes. La tarjeta de crédito puede ser útil, pero solo si la pagas entera cada mes."
-        }
+        {"tipo": "texto", "md": "## Tres tarjetas, tres formas de pagar\n→ **Débito**: el pago sale **ya** de tu cuenta. Gastas lo que tienes.\n→ **Crédito**: el banco te presta hasta un límite y te cobra **después**, normalmente a final de mes.\n→ **Prepago**: recargas un saldo y solo puedes gastar eso."},
+        {"tipo": "parejas", "enunciado": "Une cada tarjeta o concepto con su descripción.", "pares": [["Débito", "El pago sale ya de tu cuenta"], ["Crédito", "El banco te presta y te cobra después"], ["Prepago", "Solo gastas el saldo que has recargado"], ["Límite diario", "Tope de pago o de retirada en un día"]], "explicacion": "Saber cuándo sale el dinero es lo que distingue cada tarjeta."},
+        {"tipo": "vf", "afirmacion": "Con una tarjeta de crédito gastas dinero tuyo.", "correcta": false, "explicacion": "Gastas dinero del banco, que prometes devolver. Si no lo devuelves entero a tiempo, pagas intereses."},
+        {"tipo": "texto", "md": "## Cuál para qué\n→ **Día a día**: débito. Sabes lo que gastas y no te endeudas.\n→ **Crédito**: solo si pagas el total cada mes. Si aplazas, los intereses son altos.\n→ **Prepago**: compras online con tope claro, o primeras tarjetas de menores con su tutor."},
+        {"tipo": "quiz", "pregunta": "¿Qué tarjeta usas mejor para el día a día si quieres gastar solo lo que tienes?", "opciones": ["Débito", "Crédito", "Aplazar siempre", "Ninguna"], "correcta": 0, "explicacion": "Con débito el pago sale de tu saldo y no te endeudas."},
+        {"tipo": "huecos", "frase": "La tarjeta de crédito solo es cómoda si pagas el total ___.", "opciones": ["cada año", "cada mes", "al cumplir 18"], "correcta": 1, "explicacion": "Pagando el total cada mes no hay intereses. Si aplazas, el coste se dispara."},
+        {"tipo": "texto", "md": "## La tarjeta de crédito no es dinero tuyo\nCompras 80 € con crédito el día 5 y 45 € con débito el día 6. El día 6 ya se han ido 45 € de tu cuenta; los 80 € salen a final de mes. Si ese día no tienes saldo, empiezan los problemas. **Regla de oro:** es dinero del banco que prometes devolver."},
+        {"tipo": "numero", "pregunta": "Hoy compras 80 € con crédito (se cobra a final de mes) y 45 € con débito. ¿Cuántos euros salen hoy de tu cuenta?", "respuesta": 45, "tolerancia": 0, "unidad": "€", "explicacion": "Solo el débito sale al momento: 45 €. Los 80 € de crédito se cobran más tarde."},
+        {"tipo": "ordenar", "enunciado": "Ordena lo que pasa al pagar con crédito.", "pasos": ["Compras con la tarjeta", "El banco paga al comercio", "A final de mes te cargan el total", "Si no pagas todo, empiezan los intereses"], "explicacion": "El banco adelanta el dinero, luego te lo reclama, y solo si no lo devuelves entero cobra intereses."},
+        {"tipo": "texto", "md": "## Qué mirar en las condiciones\n→ Cuota de emisión o anual.\n→ Comisión por pagar o sacar efectivo fuera de la zona euro.\n→ Límite diario de pago y de cajero.\n→ Cómo la bloqueas si la pierdes.\nUna cuota anual de 24 € son 2 € al mes: pásalo siempre a euros al año, como las comisiones de la cuenta."},
+        {"tipo": "quiz", "pregunta": "¿Para qué es útil una tarjeta prepago?", "opciones": ["Para endeudarte sin límite", "Para ganar intereses", "Para gastos online con un tope claro", "Para no tener cuenta"], "correcta": 2, "explicacion": "Solo puedes gastar lo recargado, así que limita el riesgo en compras online."},
+        {"tipo": "numero", "pregunta": "Una tarjeta cobra 24 € de cuota anual. ¿Cuántos euros son al mes?", "respuesta": 2, "tolerancia": 0, "unidad": "€", "explicacion": "24 ÷ 12 = 2 € al mes."},
+        {"tipo": "texto", "md": "## Tarjetas y seguridad\nAl pagar online, tu banco te pedirá una segunda confirmación. Es una protección obligatoria por la normativa de servicios de pago (PSD2, Real Decreto-ley 19/2018, BOE 24-11-2018; consultado el 9-12-2026). Nunca des ese código a nadie, aunque llame «tu banco». Lo verás en la lección 9 y en el módulo 5."},
+        {"tipo": "vf", "afirmacion": "Una tarjeta prepago te permite gastar más de lo que has recargado.", "correcta": false, "explicacion": "Solo puedes gastar el saldo recargado. Por eso se usa para tener control."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 2. ¿Qué comisión puedes pagar al sacar efectivo en un cajero de otra entidad?", "opciones": ["La de mantenimiento", "La de descubierto", "La de apertura", "La de cajero ajeno"], "correcta": 3, "explicacion": "Se llama comisión de cajero ajeno. Pagar con tarjeta en vez de sacar efectivo la evita."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 2. Sacas efectivo 2 veces al mes en cajeros ajenos a 1,50 € cada vez. ¿Cuántos euros al año?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "2 x 1,50 = 3 € al mes; 3 x 12 = 36 € al año."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 6. El FGD cubre depósitos hasta 100.000 € por titular y entidad.", "correcta": true, "explicacion": "Es el límite del art. 10.1 del Real Decreto-ley 16/2011 (BOE)."}
       ]
     },
     {
       "id": "m03-l09",
       "titulo": "Pagar a plazos y pagar online sin sustos",
-      "minutos": 15,
+      "minutos": 10,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos hábitos que te ahorran disgustos\n### 1. Aplazar un pago cuesta\nMuchos comercios y tarjetas ofrecen «paga en cómodas cuotas». Lo que no dicen en grande es el **coste**.\n\n**Ejemplo (cifras inventadas):** compras unas zapatillas de 120 € y aplazas en 6 cuotas de 21 €. Pagas **126 €**. Los 6 € de más son el coste del aplazamiento. Ahora imagina que es un móvil de 900 €.\n\n→ Mira el **importe total** que acabas pagando.\n→ Desconfía de «interés 0 %» sin leer comisiones.\n→ Con tarjeta de crédito, aplazar al final de mes suele ser muy caro. Lo veremos en el módulo 8.\n\n### 2. Pagar online con cabeza\n→ Tu banco te pedirá una **segunda confirmación** (app o código). Es una protección: **nunca** la des a quien te escribe o llama.\n→ Usa una **tarjeta virtual** o prepago para sitios que no conoces, si tu entidad lo ofrece.\n→ Comprueba que la web empieza por *https* y el nombre es el correcto.\n→ Si algo no te cuadra, para. En el módulo 5 verás los fraudes con detalle."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Aplazas una compra de 300 € en 5 cuotas de 62 €. ¿Cuánto pagas en total y cuál es el sobrecoste?",
-          "opciones": [
-            "310 € y 62 €",
-            "320 € y 20 €",
-            "300 € y 0 €",
-            "310 € y 10 €"
-          ],
-          "correcta": 3,
-          "explicacion": "5 x 62 = 310 €. El sobrecoste es 310 − 300 = 10 €. Comparar el total pagado con el precio es la forma más rápida de ver el coste."
-        }
+        {"tipo": "texto", "md": "## Aplazar un pago cuesta\nMuchos comercios dicen «paga en cómodas cuotas» sin destacar el **coste**. Ejemplo (cifras inventadas): unas zapatillas de 120 € en 6 cuotas de 21 € suponen 126 €. Los 6 € de más son el precio de aplazar. Con un móvil de 900 €, la diferencia crece."},
+        {"tipo": "numero", "pregunta": "Unas zapatillas de 120 € se aplazan en 6 cuotas de 21 €. ¿Cuántos euros pagas en total?", "respuesta": 126, "tolerancia": 0, "unidad": "€", "explicacion": "6 x 21 = 126 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros de sobrecoste tiene aplazar esas zapatillas?", "respuesta": 6, "tolerancia": 0, "unidad": "€", "explicacion": "126 − 120 = 6 €. Es el precio de aplazar."},
+        {"tipo": "quiz", "pregunta": "Aplazas 300 € en 5 cuotas de 62 €. ¿Cuánto pagas en total y cuál es el sobrecoste?", "opciones": ["300 € y 0 €", "310 € y 10 €", "320 € y 20 €", "310 € y 62 €"], "correcta": 1, "explicacion": "5 x 62 = 310 €. Sobrecoste: 310 − 300 = 10 €."},
+        {"tipo": "texto", "md": "## Cómo comprobarlo\n→ Calcula el **importe total**: cuotas x número de cuotas.\n→ Réstale el precio de contado: eso es el sobrecoste.\n→ Desconfía de «interés 0 %» sin leer comisiones.\n→ Aplazar con tarjeta de crédito suele ser muy caro: lo verás en el módulo 8."},
+        {"tipo": "vf", "afirmacion": "«Interés 0 %» significa que nunca pagas nada extra.", "correcta": false, "explicacion": "Puede haber comisiones de apertura o gestión. Compara siempre el total pagado con el precio de contado."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo valoras un pago aplazado.", "pasos": ["Ves el precio de contado", "Calculas el total de las cuotas", "Restas para ver el sobrecoste", "Decides si compensa aplazar"], "explicacion": "Necesitas el precio, el total aplazado, la diferencia y, solo con ella, puedes decidir."},
+        {"tipo": "texto", "md": "## Pagar online: la doble confirmación\nPara pagar online tu banco te pide dos factores de tres posibles: algo que sabes, algo que tienes o algo que eres (clave, móvil, huella). Es la autenticación reforzada de la PSD2 (Real Decreto-ley 19/2018, BOE 24-11-2018; Banco de España). Nunca des ese código a quien te escribe o llama."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Autenticación reforzada", "Doble verificación al pagar online"], ["Tarjeta virtual", "Número de tarjeta para compras online sin exponer la física"], ["Aplazamiento", "Pagar en cuotas, con posible coste extra"], ["https", "Conexión cifrada con la web"]], "explicacion": "Cada pieza protege o encarece tus compras online."},
+        {"tipo": "huecos", "frase": "Si alguien te pide por teléfono el código de confirmación de un pago, es un intento de ___.", "opciones": ["fraude", "reembolso", "aplazamiento"], "correcta": 0, "explicacion": "Ningún banco pide ese código por teléfono. Cuelga y avisa a tu banco."},
+        {"tipo": "texto", "md": "## Hábitos online\n→ Usa tarjeta **virtual** o prepago en webs que no conoces, si tu entidad lo ofrece.\n→ Comprueba que la dirección empieza por *https* y el nombre está bien escrito.\n→ Guarda la tarjeta en pocos sitios.\n→ Revisa el extracto cada mes: un cargo que no reconoces se avisa ya."},
+        {"tipo": "quiz", "pregunta": "Vas a pagar en una web que no conoces. ¿Qué haces?", "opciones": ["Das el PIN si lo pide", "Pagas sin mirar", "Compruebas la web y usas tarjeta virtual o prepago si puedes", "Mandas un Bizum por adelantado"], "correcta": 2, "explicacion": "Compruebas la web y limitas el riesgo con una tarjeta virtual o prepago. El PIN nunca se da."},
+        {"tipo": "numero", "pregunta": "Un móvil de 900 € se aplaza en 12 cuotas de 80 €. ¿Cuántos euros de sobrecoste?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "12 x 80 = 960 €. Sobrecoste: 960 − 900 = 60 €."},
+        {"tipo": "texto", "md": "## Si algo no cuadra, para\nUna prisa artificial («solo hoy», «último artículo») es una señal de alarma. Respira, cierra la ventana y comprueba por otro camino. En el módulo 5 practicarás los fraudes con detalle; aquí te quedas con el hábito: antes de pagar, 10 segundos de sospecha sana."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 8. ¿Cuándo es cómoda la tarjeta de crédito?", "opciones": ["Cuando pagas el total cada mes", "Cuando aplazas siempre", "Cuando no miras el extracto", "Cuando llegas a fin de mes sin saldo"], "correcta": 0, "explicacion": "Pagando el total cada mes no pagas intereses y ganas comodidad."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 2. Una cuenta cobra 1,25 € al mes. ¿Cuántos euros al año?", "respuesta": 15, "tolerancia": 0, "unidad": "€", "explicacion": "1,25 x 12 = 15 €."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 8. Con una tarjeta de débito el pago sale de tu cuenta en el momento.", "correcta": true, "explicacion": "Por eso el débito es la opción más sencilla para controlar lo que gastas."}
       ]
     },
     {
       "id": "m03-l10",
       "titulo": "Bizum y transferencias",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Mover dinero en segundos\n### Transferencia\nLe envías dinero a un **IBAN**. Dentro de España, el euro suele llegar el mismo día o inmediato si tu entidad ofrece transferencias inmediatas. Mira si tiene coste o límite.\n\n### Bizum\nEs un servicio que usa el **número de móvil** para enviar dinero entre personas en segundos y para pagar en comercios y online. Cada entidad fija sus límites de importe.\n\n→ **Útil** para dividir una cena o pagar a un amigo.\n→ **Irreversible en la práctica**: si lo mandas a quien no debías, recuperarlo depende de que el otro lo devuelva.\n\n### Trampas frecuentes\n→ «Te he hecho un Bizum por error, devuélvemelo.»\n→ Compraventa entre particulares donde alguien te pide pagar por adelantado.\n→ Pedir un Bizum para «cobrar» algo: **cobrar no exige que tú envíes nada**.\n\n### Antes de enviar\nRevisa el nombre que sale, la cantidad y el concepto. Si es una compra a un desconocido, piensa si puedes pagar de otra forma con protección.\n\nHaremos prácticas de fraudes en el módulo 5."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Alguien te dice que te ha hecho un Bizum por error y te pide que se lo devuelvas. ¿Qué haces primero?",
-          "opciones": [
-            "Compruebo en mi app si realmente me ha llegado dinero y contacto con mi banco antes de mover nada",
-            "Le doy mi PIN para que lo gestione",
-            "Le envío el doble para compensar",
-            "Devuelvo ya para que no se enfade"
-          ],
-          "correcta": 0,
-          "explicacion": "Verifica en tu cuenta si ha llegado algo y habla con tu entidad. Si no, es un intento de estafa. Nunca des claves ni envíes dinero a ciegas."
-        }
+        {"tipo": "texto", "md": "## Transferencia\nLe envías dinero a un **IBAN**. Una transferencia SEPA ordinaria en euros tarda como máximo un día hábil; si tu entidad ofrece transferencia inmediata, llega en segundos. Mira si tiene coste y límite. Revisa siempre el IBAN y el nombre del destinatario antes de confirmar."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su descripción.", "pares": [["Transferencia", "Envío de dinero a un IBAN"], ["Bizum", "Envío entre personas usando el número de móvil"], ["Concepto", "Texto que describe el motivo del pago"], ["Pago por adelantado a un desconocido", "Riesgo típico de estafa"]], "explicacion": "Son las piezas básicas para mover dinero con seguridad."},
+        {"tipo": "huecos", "frase": "Antes de enviar dinero compruebas el nombre, la cantidad y el ___.", "opciones": ["concepto", "PIN", "código del SMS"], "correcta": 0, "explicacion": "El concepto es parte de lo que ves al confirmar. El PIN y el código nunca se comparten."},
+        {"tipo": "texto", "md": "## Bizum\nBizum usa el **número de móvil** para enviar dinero entre personas en segundos y para pagar en comercios y online. Cada entidad fija sus propios límites de importe. Es muy útil para dividir una cena: si pagas 60 € entre 4, cada amigo te manda 15 €."},
+        {"tipo": "quiz", "pregunta": "¿Qué dato usa Bizum para enviarte dinero?", "opciones": ["Tu número de móvil", "Tu DNI", "Tu PIN", "Tu dirección"], "correcta": 0, "explicacion": "Bizum se basa en el número de móvil asociado a tu cuenta."},
+        {"tipo": "numero", "pregunta": "Pagas una cena de 60 € entre 4 personas, incluida tú. ¿Cuántos euros te manda cada amigo?", "respuesta": 15, "tolerancia": 0, "unidad": "€", "explicacion": "60 ÷ 4 = 15 € por persona."},
+        {"tipo": "texto", "md": "## Difícil de deshacer\nUn Bizum o una transferencia enviados a quien no debías se recuperan solo si el otro los devuelve o si tu entidad logra gestionarlo; no cuentes con ello. Por eso se comprueba el nombre, la cantidad y el concepto **antes** de enviar, igual que antes de firmar algo."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo respondes si alguien dice «te he hecho un Bizum por error».", "pasos": ["Abres tu app y miras si ha llegado dinero", "Si ha llegado, avisas a tu banco", "Sigues el procedimiento que te indique tu banco", "Solo devuelves por la vía que te confirme"], "explicacion": "Primero compruebas, luego avisas, después sigues el procedimiento y solo así devuelves."},
+        {"tipo": "vf", "afirmacion": "Antes de enviar un Bizum conviene comprobar el nombre, la cantidad y el concepto.", "correcta": true, "explicacion": "Una vez enviado es difícil de deshacer. La comprobación previa es tu protección."},
+        {"tipo": "texto", "md": "## Trampas frecuentes\n→ «Te he hecho un Bizum por error, devuélvemelo.»\n→ Compraventa entre particulares donde te piden pagar por adelantado.\n→ Pedirte un Bizum para «cobrar» algo: **cobrar nunca exige que tú envíes nada**.\nSi una prisa te empuja a pagar, es la señal para parar."},
+        {"tipo": "quiz", "pregunta": "Un desconocido te vende un móvil y pide Bizum por adelantado. ¿Qué es lo prudente?", "opciones": ["Pagar ya, que no se escape", "Desconfiar y buscar una forma de pago con protección o quedar en persona", "Enviar la mitad", "Pedirle su PIN"], "correcta": 1, "explicacion": "El pago por adelantado a un desconocido es una trampa habitual. Busca una forma de pago con protección o hazlo en persona."},
+        {"tipo": "numero", "pregunta": "Envías 3 Bizums de 18 € cada mes. ¿Cuántos euros envías en un año?", "respuesta": 648, "tolerancia": 0, "unidad": "€", "explicacion": "3 x 18 = 54 € al mes; 54 x 12 = 648 €. Lo pequeño y repetido suma."},
+        {"tipo": "vf", "afirmacion": "Para cobrar un Bizum tienes que enviar tú dinero antes.", "correcta": false, "explicacion": "Cobrar nunca exige enviar nada. Quien te lo pida es un estafador."},
+        {"tipo": "texto", "md": "## Qué haces si te pasa\nSi alguien dice que se equivocó: abre tu app y comprueba si ha llegado dinero. Si ha llegado, avisa a tu banco antes de devolver nada y sigue el camino que él te indique. Si no ha llegado nada, es un intento de estafa. Nunca des PIN ni códigos. Más en el módulo 5."},
+        {"tipo": "quiz", "pregunta": "Alguien te dice que te ha hecho un Bizum por error y te pide devolverlo. ¿Qué haces primero?", "opciones": ["Devuelvo ya", "Le doy mi PIN", "Compruebo en mi app si me ha llegado y hablo con mi banco antes de mover nada", "Le envío el doble"], "correcta": 2, "explicacion": "Verifica en tu cuenta si ha llegado algo y habla con tu entidad. Nunca des claves ni envíes dinero a ciegas."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 9. Aplazas 200 € en 4 cuotas de 52 €. ¿Cuántos euros de sobrecoste?", "respuesta": 8, "tolerancia": 0, "unidad": "€", "explicacion": "4 x 52 = 208 €. Sobrecoste: 208 − 200 = 8 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 8. ¿Qué tarjeta limita el gasto al saldo que recargas?", "opciones": ["Crédito", "Débito siempre", "Aplazada", "Prepago"], "correcta": 3, "explicacion": "La prepago solo permite gastar lo recargado."}
       ]
     },
     {
       "id": "m03-l11",
       "titulo": "Banca online o tradicional: cómo decidir",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## No hay una mejor, hay una que encaja contigo\nLos dos tipos de entidad están sujetos a las mismas reglas de protección (FGD incluido, si pertenecen a él). Lo que cambia es la experiencia y el coste.\n\n→ **Banca online / app**: suele tener menos comisiones y mejor app. Menos atención presencial.\n→ **Banca tradicional**: oficina, cajeros por todas partes, persona que te atiende. A veces con más comisiones o condiciones.\n\n### Preguntas para decidir\n→ ¿Necesito sacar efectivo a menudo? ¿Cuánto me cuesta?\n→ ¿Prefiero resolver dudas hablando con alguien?\n→ ¿La app me resulta clara y rápida?\n→ ¿Qué pasa si pierdo la tarjeta un domingo? ¿Cómo la bloqueo?\n→ ¿Es una entidad adherida al FGD?\n\n### Tener dos cuentas no es raro\nMucha gente usa una cuenta para el día a día y otra para el ahorro (tus «sobres» del módulo 2). Lo importante es saber qué cuesta cada una."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué criterio NO deberías usar para elegir una cuenta?",
-          "opciones": [
-            "Las comisiones y sus condiciones",
-            "Que sea la que usa tu amigo, sin comparar",
-            "Que la app sea fácil de usar",
-            "Que esté adherida al FGD"
-          ],
-          "correcta": 1,
-          "explicacion": "Que la use un amigo no dice nada de tus necesidades. Comparas condiciones objetivas: comisiones, TAE, FGD, app y atención."
-        }
+        {"tipo": "texto", "md": "## No hay una mejor, hay una que encaja\nBanca online y tradicional están sujetas a las mismas reglas de protección: el FGD incluido, si la entidad está adherida. Lo que cambia es la experiencia y el coste. Elegir bien es cuestión de cómo vas a usar la cuenta."},
+        {"tipo": "quiz", "pregunta": "¿Qué pasa con la protección del FGD en la banca online y en la tradicional?", "opciones": ["Solo la tradicional lo tiene", "Solo la online lo tiene", "Lo tienen las entidades adheridas, sean online o tradicionales", "Ninguna lo tiene"], "correcta": 2, "explicacion": "Lo importante es que la entidad esté adherida al FGD, no que sea online o de oficina."},
+        {"tipo": "vf", "afirmacion": "Una entidad online no puede estar adherida al FGD.", "correcta": false, "explicacion": "Puede estarlo igual que una tradicional. Compruébalo por el nombre legal."},
+        {"tipo": "texto", "md": "## Dos estilos\n→ **Online / app**: suele tener menos comisiones y una app más cuidada; menos atención presencial.\n→ **Tradicional**: oficina, cajeros por todas partes y una persona que te atiende; a veces más comisiones o condiciones."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su descripción.", "pares": [["Banca online", "App y menos oficinas"], ["Banca tradicional", "Oficina y atención presencial"], ["Cuenta de día a día", "Donde cobras y de donde sale la tarjeta"], ["Cuenta de ahorro", "Sitio aparte para tu colchón"]], "explicacion": "Los dos primeros son estilos de banco; los dos últimos, usos de la cuenta."},
+        {"tipo": "huecos", "frase": "Si sacas efectivo a menudo, te interesa mirar la comisión de ___.", "opciones": ["renovación", "cajeros", "descubierto"], "correcta": 1, "explicacion": "Sacar efectivo en cajeros de otra entidad puede costar cada vez. Revísalo si lo haces a menudo."},
+        {"tipo": "texto", "md": "## Preguntas para decidir\n→ ¿Saco efectivo a menudo? ¿Cuánto me cuesta?\n→ ¿Prefiero resolver dudas hablando con alguien?\n→ ¿La app me resulta clara?\n→ ¿Cómo bloqueo la tarjeta si la pierdo un domingo?\n→ ¿La entidad está adherida al FGD?"},
+        {"tipo": "quiz", "pregunta": "Pierdes la tarjeta un domingo. ¿Qué miras de la entidad?", "opciones": ["Cómo la bloqueas desde la app o por teléfono", "El color del logo", "Cuántos regalos da", "Su eslogan"], "correcta": 0, "explicacion": "Poder bloquear la tarjeta rápido es una pregunta de seguridad, no de marketing."},
+        {"tipo": "numero", "pregunta": "La cuenta A es gratis pero cobra 1,50 € por retirada en cajero y haces 3 al mes. ¿Cuántos euros cuesta al año?", "respuesta": 54, "tolerancia": 0, "unidad": "€", "explicacion": "3 x 1,50 = 4,50 € al mes; 4,50 x 12 = 54 €."},
+        {"tipo": "numero", "pregunta": "La cuenta B cobra 2 € al mes y tiene cajeros gratis. Frente a los 54 € de la A, ¿cuántos euros más barata sale la B al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "B cuesta 2 x 12 = 24 € al año. 54 − 24 = 30 €."},
+        {"tipo": "texto", "md": "## Dos cuentas no es raro\nMucha gente usa una cuenta para el día a día y otra para el ahorro: tus «sobres» del módulo 2. Lo importante es saber qué cuesta cada una, en euros al año. Dos cuentas gratis valen más que una de pago, siempre que no te líes con los movimientos."},
+        {"tipo": "vf", "afirmacion": "Tener una cuenta para el día a día y otra para el ahorro es una práctica habitual.", "correcta": true, "explicacion": "Separa el dinero de gastar del de guardar, como los sobres del módulo 2."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo eliges una cuenta.", "pasos": ["Defines para qué usarás la cuenta", "Haces la lista de preguntas clave", "Rellenas la misma lista con cada entidad", "Eliges la que mejor encaja"], "explicacion": "Sin uso definido no sabes qué preguntar; sin preguntas no hay comparación posible."},
+        {"tipo": "texto", "md": "## La cuenta de pago básica\nLa ley prevé una **cuenta de pago básica** que las entidades deben ofrecer, con servicios esenciales y comisiones reguladas (Real Decreto-ley 19/2017, BOE 25-11-2017; consultado el 9-12-2026). Si algún día la necesitas, pídela por su nombre. Para menores, la cuenta siempre se abre con tutor."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 10. ¿Qué hace que un Bizum sea arriesgado con desconocidos?", "opciones": ["Que es muy lento", "Que cobra siempre comisión", "Que no sirve en España", "Que en la práctica es difícil de revertir"], "correcta": 3, "explicacion": "Una vez enviado, recuperarlo depende de que el otro devuelva el dinero."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 7. Dos marcas distintas del mismo grupo: ¿cómo sabes si son la misma entidad para el FGD?", "opciones": ["Por el color", "Mirando el nombre legal", "Por el eslogan", "Por la app"], "correcta": 1, "explicacion": "El nombre legal te dice si son una sola entidad o dos."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 7. Tienes 90.000 € y 20.000 € en la misma entidad, a tu nombre. ¿Cuántos euros quedan sin cubrir?", "respuesta": 10000, "tolerancia": 0, "unidad": "€", "explicacion": "Se suman (110.000 €) y se cubren 100.000 €. Quedan 10.000 € fuera."}
       ]
     },
     {
       "id": "m03-l12",
       "titulo": "Tu ficha para comparar cuentas",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Compara siempre las mismas casillas\nPara no perderte entre anuncios, usa una **ficha** con los mismos criterios para todas las cuentas.\n\n1. **Entidad (nombre legal)** y si pertenece al FGD.\n2. **Comisiones anuales**: mantenimiento, tarjeta, transferencias, cajeros.\n3. **TAE** y **condiciones** para obtenerla (límite de saldo, duración, requisitos).\n4. **Para qué la quiero**: día a día o ahorro.\n5. **Tarjeta** incluida y coste.\n6. **Bizum y transferencias**: ¿gratis? ¿límites?\n7. **App y atención**: ¿puedo hacerlo todo desde el móvil? ¿hay ayuda si falla?\n8. **Cómo se cierra**: ¿tiene penalización o es gratis darse de baja?\n\n### Dónde buscar\nEn la **web oficial** de cada entidad y en su documento de comisiones. Fecha cada dato que apuntes.\n\n### Desconfía de\n→ Regalos por abrir cuenta sin leer lo que te piden a cambio.\n→ Comparadores que no explican cómo ganan dinero.\n→ Cualquier «el mejor banco» sin criterios."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué conviene apuntar la fecha de cada dato que recoges para comparar?",
-          "opciones": [
-            "Porque TAE y comisiones cambian y un dato viejo puede engañarte",
-            "No hace falta",
-            "Porque queda más profesional",
-            "Porque el banco lo exige"
-          ],
-          "correcta": 0,
-          "explicacion": "Las TAE y comisiones se modifican. Con la fecha sabes qué tan fiable es el dato cuando decidas."
-        }
+        {"tipo": "texto", "md": "## Compara siempre las mismas casillas\nPara no perderte entre anuncios, usa una **ficha** con los mismos criterios para todas las cuentas. Así comparas lo comparable y no te dejas llevar por la que mejor se anuncia. Son ocho casillas."},
+        {"tipo": "parejas", "enunciado": "Une cada casilla de la ficha con lo que recoge.", "pares": [["Entidad", "Nombre legal y si pertenece al FGD"], ["Comisiones anuales", "Coste en euros al año"], ["TAE y condiciones", "Lo que de verdad ganas"], ["Cómo se cierra", "Si hay penalización por darte de baja"]], "explicacion": "Cada casilla responde a una pregunta distinta. Juntas te dan la foto completa."},
+        {"tipo": "vf", "afirmacion": "Un regalo de bienvenida pesa más que las comisiones de cada año.", "correcta": false, "explicacion": "El regalo es puntual; las comisiones se repiten todos los años."},
+        {"tipo": "texto", "md": "## Casillas 1 a 4\n1. **Entidad** (nombre legal) y si pertenece al FGD.\n2. **Comisiones anuales** en euros.\n3. **TAE** y **condiciones** (límite de saldo, duración, requisitos).\n4. **Para qué la quiero**: día a día o ahorro.\nRellénalas con datos oficiales."},
+        {"tipo": "numero", "pregunta": "Una cuenta cobra 24 € de mantenimiento, 12 € de tarjeta y 18 € de cajeros al año. ¿Cuántos euros de comisiones anuales?", "respuesta": 54, "tolerancia": 0, "unidad": "€", "explicacion": "24 + 12 + 18 = 54 €."},
+        {"tipo": "vf", "afirmacion": "La ficha te vale igual para una cuenta online que para una de oficina.", "correcta": true, "explicacion": "Son los mismos criterios para cualquier cuenta. Por eso permite comparar."},
+        {"tipo": "texto", "md": "## Casillas 5 a 8\n5. **Tarjeta** incluida y coste.\n6. **Bizum y transferencias**: ¿gratis? ¿límites?\n7. **App y atención**: ¿puedo hacerlo todo desde el móvil? ¿hay ayuda si falla?\n8. **Cómo se cierra**: ¿penalización o baja gratis?\nPesan menos que el dinero, pero deciden si la usarás."},
+        {"tipo": "quiz", "pregunta": "¿Qué mide la casilla «cómo se cierra» de la ficha?", "opciones": ["Si hay penalización o es gratis darte de baja", "Cuántas oficinas tiene", "Si tiene Bizum", "La TAE"], "correcta": 0, "explicacion": "Saber si puedes irte sin coste es parte de la decisión."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo rellenas la ficha.", "pasos": ["Eliges las cuentas a comparar", "Buscas sus datos en la web oficial y en el documento de comisiones", "Anotas cada dato con su fecha", "Calculas el resultado anual en euros"], "explicacion": "Sin cuentas no hay datos, sin datos no hay fechas y sin ambos no hay cálculo fiable."},
+        {"tipo": "texto", "md": "## Dónde buscar y fechar\nEn la **web oficial** de cada entidad y en su documento informativo de comisiones. Apunta la **fecha** de cada dato: TAE y comisiones cambian, y un dato de hace un año puede no valer hoy."},
+        {"tipo": "quiz", "pregunta": "¿Por qué apuntas la fecha de cada dato de la ficha?", "opciones": ["Porque el banco lo exige", "Porque TAE y comisiones cambian y un dato viejo te puede engañar", "Porque queda más profesional", "No hace falta"], "correcta": 1, "explicacion": "Las TAE y comisiones se modifican. Con la fecha sabes qué fiable es el dato."},
+        {"tipo": "quiz", "pregunta": "¿Dónde buscas las comisiones de una cuenta?", "opciones": ["En un comentario de redes", "En un anuncio", "En lo que dice un amigo", "En la web oficial y el documento informativo de comisiones de la entidad"], "correcta": 3, "explicacion": "La fuente fiable es la propia entidad y su documento oficial, con fecha."},
+        {"tipo": "texto", "md": "## Desconfía de\n→ Regalos por abrir cuenta sin leer qué piden a cambio.\n→ Comparadores que no explican cómo ganan dinero.\n→ Cualquier «el mejor banco» sin criterios.\nUn buen dato siempre viene con fuente y fecha. Si no puedes comprobarlo, no cuenta."},
+        {"tipo": "huecos", "frase": "Un comparador que no explica cómo gana dinero merece ___.", "opciones": ["un regalo", "desconfianza", "tu PIN"], "correcta": 1, "explicacion": "Si no sabes cómo cobra, no sabes a quién favorece."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 5. TAE del 2,5 % sobre 4.000 €, sin límite ni comisiones. ¿Cuántos euros al año?", "respuesta": 100, "tolerancia": 0, "unidad": "€", "explicacion": "4.000 x 0,025 = 100 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 9. Aplazas 200 € en 4 cuotas de 52 €. ¿Qué miras?", "opciones": ["Solo la cuota", "El color de la tarjeta", "El importe total frente al precio", "El número de cuotas"], "correcta": 2, "explicacion": "El importe total comparado con el precio de contado te da el sobrecoste."},
+        {"tipo": "quiz", "pregunta": "Repaso del módulo 2. Cobras 1.500 € y apartas el 20 % para ahorro. ¿Qué regla estás usando?", "opciones": ["Regla de tres", "Regla del 72", "Regla 100 menos tu edad", "Parte de la regla 50/30/20"], "correcta": 3, "explicacion": "El 20 % para ahorro es el tercer número de la regla 50/30/20."}
       ]
     },
     {
       "id": "m03-l13",
       "titulo": "Práctica: tabla comparativa con tres cuentas de ejemplo",
-      "minutos": 25,
+      "minutos": 11,
       "tipo": "practica",
       "xp": 50,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Aplica la ficha\n*Tres cuentas inventadas, saldo medio 2.000 €.*\n\n→ **Cuenta A**: sin comisiones, TAE 0 %.\n→ **Cuenta B**: comisión de 24 € al año, TAE 2,5 %.\n→ **Cuenta C**: sin comisiones, TAE 3 % **solo si** domicilias nómina y haces 3 pagos con tarjeta al trimestre; si no, 0 %.\n\n### Resultado anual antes de impuestos\n→ **A**: 0 €.\n→ **B**: 2.000 x 0,025 = 50 €; 50 − 24 = **26 €**.\n→ **C**: si cumples, 2.000 x 0,03 = **60 €**; si no, **0 €**.\n\n### Qué te dice esto\nLa C parece la mejor, pero solo si ya cobras nómina en ella y usas la tarjeta. La B da menos, pero sin condiciones. La diferencia entre C y B son **34 € al año**: una buena razón para leer antes de moverlo todo."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Rellena tu ficha con una cuenta real o con las tres de ejemplo.",
-          "accion": "Copia los 8 criterios de la ficha y rellénalos para una cuenta. Calcula el resultado anual en euros con tu saldo medio. Anota la fecha de los datos."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con la Cuenta B del ejemplo (comisión de 24 €, TAE 2,5 %, saldo medio de 2.000 €), ¿cuál es el resultado anual?",
-          "opciones": [
-            "50 €",
-            "26 €",
-            "74 €",
-            "24 €"
-          ],
-          "correcta": 1,
-          "explicacion": "Intereses: 2.000 x 0,025 = 50 €. Menos comisión de 24 €, quedan 26 €."
-        }
+        {"tipo": "texto", "md": "## Aplica la ficha\n*Tres cuentas inventadas, saldo medio 2.000 €.*\n→ **A**: sin comisiones, TAE 0 %.\n→ **B**: comisión de 24 € al año, TAE 2,5 %.\n→ **C**: sin comisiones, TAE 3 % **solo si** domicilias nómina y haces 3 pagos con tarjeta al trimestre; si no, 0 %."},
+        {"tipo": "numero", "pregunta": "Cuenta B: saldo medio de 2.000 €, TAE del 2,5 % y comisión de 24 €. ¿Cuántos euros al año?", "respuesta": 26, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 x 0,025 = 50 € de intereses; 50 − 24 = 26 €."},
+        {"tipo": "numero", "pregunta": "Cuenta C, si cumples las condiciones: saldo medio de 2.000 € y TAE del 3 %. ¿Cuántos euros al año?", "respuesta": 60, "tolerancia": 0, "unidad": "€", "explicacion": "2.000 x 0,03 = 60 € sin comisiones."},
+        {"tipo": "parejas", "enunciado": "Une cada cuenta con su descripción.", "pares": [["Cuenta A", "Sin comisiones y sin interés"], ["Cuenta B", "50 € de intereses menos 24 € de comisión"], ["Cuenta C", "Depende de domiciliar nómina y pagar con tarjeta"], ["Saldo medio", "2.000 € en el ejemplo"]], "explicacion": "Cada cuenta tiene su característica. La C es la única que depende de requisitos."},
+        {"tipo": "texto", "md": "## Resultado anual antes de impuestos\n→ **A**: 0 €.\n→ **B**: 2.000 x 0,025 = 50 €; 50 − 24 = **26 €**.\n→ **C**: si cumples, 2.000 x 0,03 = **60 €**; si no, **0 €**.\nLa diferencia entre C y B, si cumples, es de **34 € al año**."},
+        {"tipo": "numero", "pregunta": "Si cumples las condiciones de la C, ¿cuántos euros más al año da frente a la B?", "respuesta": 34, "tolerancia": 0, "unidad": "€", "explicacion": "60 − 26 = 34 €."},
+        {"tipo": "quiz", "pregunta": "Con la Cuenta C, si no cumples las condiciones, ¿cuánto ganas?", "opciones": ["60 €", "0 €", "26 €", "34 €"], "correcta": 1, "explicacion": "Sin cumplir los requisitos, la TAE es 0 % y no ganas nada."},
+        {"tipo": "texto", "md": "## Qué te dice esto\nLa C parece la mejor, pero solo si ya cobras nómina en ella y usas la tarjeta. La B da menos, pero sin condiciones. Antes de moverlo todo por 34 € al año, pregúntate si cumplirás los requisitos todos los meses."},
+        {"tipo": "vf", "afirmacion": "La cuenta con la TAE más alta siempre es la mejor.", "correcta": false, "explicacion": "Depende de comisiones y condiciones. La C tiene la TAE más alta, pero solo paga si cumples requisitos."},
+        {"tipo": "huecos", "frase": "La cuenta C solo da 60 € si ___ los requisitos.", "opciones": ["ignoras", "cumples", "aplazas"], "correcta": 1, "explicacion": "El interés depende de cumplirlos todos los meses."},
+        {"tipo": "texto", "md": "## Y si cambia el saldo\nCon 3.000 € de saldo medio la C daría 90 € si cumples, y la B 75 − 24 = 51 €. Cuanto más saldo, más pesa la TAE y menos la comisión fija. Con poco saldo, ocurre al revés: la comisión se come casi todo."},
+        {"tipo": "numero", "pregunta": "Con 3.000 € de saldo medio, ¿cuántos euros al año da la C si cumples sus condiciones (TAE 3 %)?", "respuesta": 90, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,03 = 90 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo comparas cuentas con condiciones.", "pasos": ["Calculas los intereses de cada cuenta si cumples todo", "Restas las comisiones de cada una", "Rehaces el cálculo con 0 % en las que exigen lo que no cumples", "Comparas los resultados que te quedan"], "explicacion": "Primero el escenario ideal, luego el neto, después el escenario real y al final la comparación."},
+        {"tipo": "texto", "md": "## Tu ficha\nEn el reto rellenas los 8 criterios para una cuenta, con tus datos o con las de ejemplo, y calculas el resultado en euros. No recomiendas nada a nadie: construyes tu criterio y lo fechas para que no caduque."},
+        {"tipo": "reto", "enunciado": "Rellena tu ficha con una cuenta real o con las tres de ejemplo.", "accion": "Copia los 8 criterios de la ficha y rellénalos para una cuenta. Calcula el resultado anual en euros con tu saldo medio. Anota la fecha de los datos."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 6. Tienes 120.000 € en una sola entidad. ¿Cuántos euros cubre el FGD?", "respuesta": 100000, "tolerancia": 0, "unidad": "€", "explicacion": "El límite es de 100.000 € por titular y entidad."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 11. Dudas entre banca online y tradicional. ¿Qué haces?", "opciones": ["Eliges la que usa tu amigo", "Eliges la más cara", "Respondes preguntas sobre cómo vas a usarla y comparas", "Abres las dos sin mirar"], "correcta": 2, "explicacion": "Decides según tu uso y condiciones objetivas, no por lo que usan otros."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12. ¿Qué casilla de la ficha te dice a qué destinas la cuenta?", "opciones": ["Para qué la quiero", "Eslogan", "Regalo", "Logo"], "correcta": 0, "explicacion": "«Para qué la quiero» separa día a día de ahorro y condiciona qué comisiones te importan."}
       ]
     },
     {
       "id": "m03-l14",
       "titulo": "Reto: compara 3 cuentas",
-      "minutos": 35,
+      "minutos": 10,
       "tipo": "reto",
       "xp": 75,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un reto con datos reales\nHoy haces tu comparativa de verdad. Elige **tres cuentas** (o productos de cuenta) distintas. No hace falta contratar nada: toda la información está en las webs oficiales de las entidades y en el documento de comisiones.\n\n### Pasos\n1. Elige tres entidades y apunta su nombre legal y si están adheridas al FGD.\n2. Rellena la ficha de 8 criterios para cada una.\n3. Calcula el resultado anual en euros con tu saldo medio.\n4. Escribe qué elegirías **para qué uso** (día a día, ahorro) y por qué.\n5. Fecha todos los datos.\n\n**Si tienes menos de 18:** haz el reto igual, pero con productos que podría contratar tu madre, padre o tutor, y comenta el resultado con ellos. Aprender a comparar no requiere contratar."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Compara tres cuentas con tu ficha de 8 criterios y escribe tu conclusión.",
-          "accion": "Entrega por escrito: la tabla de las tres cuentas con la fecha de cada dato, el resultado anual en euros de cada una con tu saldo medio y una frase de conclusión (qué cuenta para qué uso y por qué). Sin recomendaciones a nadie: es tu análisis."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué parte de tu comparativa es más importante revisar antes de decidir?",
-          "opciones": [
-            "Las condiciones para que la TAE o la gratuidad se mantengan",
-            "El eslogan",
-            "El regalo de bienvenida",
-            "El número de oficinas en tu ciudad, siempre"
-          ],
-          "correcta": 0,
-          "explicacion": "Las condiciones determinan lo que realmente ganas o pagas. Un regalo puntual pesa poco frente a lo que pasa cada mes."
-        }
+        {"tipo": "texto", "md": "## Un reto con datos reales\nHoy haces tu comparativa de verdad. Elige **tres cuentas** distintas. No hace falta contratar nada: toda la información está en las webs oficiales de las entidades y en su documento informativo de comisiones. Es tu análisis, no una recomendación."},
+        {"tipo": "ordenar", "enunciado": "Ordena los pasos del reto.", "pasos": ["Eliges tres entidades", "Rellenas la ficha de cada una", "Calculas el resultado anual en euros", "Escribes qué elegirías y para qué uso"], "explicacion": "Sin entidades no hay ficha, sin ficha no hay cálculo y sin cálculo no hay conclusión."},
+        {"tipo": "vf", "afirmacion": "Para este reto hace falta contratar las tres cuentas.", "correcta": false, "explicacion": "Solo comparas con información oficial. Aprender a comparar no requiere contratar nada."},
+        {"tipo": "texto", "md": "## Pasos\n1. Elige tres entidades; apunta su nombre legal y si están adheridas al FGD.\n2. Rellena la ficha de 8 criterios para cada una.\n3. Calcula el resultado anual en euros con tu saldo medio.\n4. Escribe qué elegirías **para qué uso** y por qué.\n5. Fecha todos los datos."},
+        {"tipo": "parejas", "enunciado": "Une cada pieza del reto con su función.", "pares": [["Nombre legal", "Identifica la entidad"], ["Resultado anual", "Saldo medio x TAE − comisiones"], ["Conclusión", "Qué cuenta para qué uso"], ["Fecha", "Cuándo apuntaste el dato"]], "explicacion": "Son las cuatro piezas que dan valor a tu comparativa."},
+        {"tipo": "quiz", "pregunta": "¿Qué parte de tu comparativa es más importante revisar antes de decidir?", "opciones": ["Las condiciones para que la TAE o la gratuidad se mantengan", "El eslogan", "El regalo de bienvenida", "El número de oficinas en tu ciudad, siempre"], "correcta": 0, "explicacion": "Las condiciones determinan lo que realmente ganas o pagas."},
+        {"tipo": "texto", "md": "## Si tienes menos de 18\nHaz el reto igual, pero con productos que podría contratar tu madre, padre o tutor, y comenta el resultado con ellos. Aprender a comparar no requiere contratar nada. Cuando cumplas 18, ya tendrás tu método."},
+        {"tipo": "reto", "enunciado": "Compara tres cuentas con tu ficha de 8 criterios y escribe tu conclusión.", "accion": "Entrega por escrito: la tabla de las tres cuentas con la fecha de cada dato, el resultado anual en euros de cada una con tu saldo medio y una frase de conclusión (qué cuenta para qué uso y por qué). Sin recomendaciones a nadie: es tu análisis."},
+        {"tipo": "quiz", "pregunta": "Tienes 17 años y haces el reto. ¿Qué haces?", "opciones": ["No lo haces", "Abres tres cuentas por tu cuenta", "Pides un broker", "Comparas productos que podría contratar tu tutor y lo comentas con él"], "correcta": 3, "explicacion": "Comparar no requiere contratar. Tu tutor es quien firmaría la cuenta de un menor."},
+        {"tipo": "huecos", "frase": "Cada dato de tu comparativa lleva su ___.", "opciones": ["logo", "fecha", "regalo"], "correcta": 1, "explicacion": "La fecha te dice si el dato sigue vigente."},
+        {"tipo": "texto", "md": "## Cómo redactar la conclusión\nUna frase vale: «Para el día a día, la cuenta A, porque no cobra comisiones y no exige condiciones que no cumplo; para el colchón, la B, con 30 € al año según mi saldo». Con euros, con uso y con fecha. Sin nombres obligatorios: puedes llamarlas A, B y C."},
+        {"tipo": "vf", "afirmacion": "Tu conclusión puede ser distinta según el uso: día a día o ahorro.", "correcta": true, "explicacion": "Una cuenta puede ser buena para el día a día y mala para el ahorro, y al revés."},
+        {"tipo": "numero", "pregunta": "Resultados anuales: A = −12 €, B = 18 €, C = 45 €. ¿Cuántos euros hay entre la mejor y la peor?", "respuesta": 57, "tolerancia": 0, "unidad": "€", "explicacion": "45 − (−12) = 57 €."},
+        {"tipo": "numero", "pregunta": "Saldo medio de 2.500 €, TAE del 2 % y comisión de 18 € al año. ¿Cuántos euros al año?", "respuesta": 32, "tolerancia": 0, "unidad": "€", "explicacion": "2.500 x 0,02 = 50 € menos 18 € = 32 €."},
+        {"tipo": "texto", "md": "## Última revisión\nAntes de entregarlo, comprueba tres cosas: ¿todas las cifras tienen fecha? ¿has restado las comisiones? ¿has mirado qué condiciones debes cumplir? Si algo no lo puedes comprobar, anótalo como pendiente en vez de inventarlo. Es mejor un dato pendiente que uno falso."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 13. Cuenta C: 3 % solo con nómina y 3 pagos al trimestre. Cobras la nómina en otra entidad. ¿Cómo la tratas?", "opciones": ["Como si diera el 3 %", "Como si diera 0 % hasta cumplir", "Como si fuera gratis siempre", "Como la mejor"], "correcta": 1, "explicacion": "Si no cumples el requisito, calculas con 0 %."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 7. Dos titulares tienen 160.000 € en una cuenta conjunta, a partes iguales. ¿Cuántos euros quedan cubiertos por el FGD?", "respuesta": 160000, "tolerancia": 0, "unidad": "€", "explicacion": "Cada uno tiene 80.000 €, por debajo de 100.000 €. Todo queda cubierto."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12. ¿Qué casilla de la ficha recoge cuánto te cuesta la cuenta en euros al año?", "opciones": ["Cómo se cierra", "App y atención", "Para qué la quiero", "Comisiones anuales"], "correcta": 3, "explicacion": "La casilla de comisiones anuales reúne todo lo que pagas al año."}
       ]
     },
     {
       "id": "m03-l15",
       "titulo": "Menores de 18: cuenta joven con tutor",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Si tienes 16 o 17 años\nEl titular de una cuenta normal debe ser mayor de edad. Pero se pueden abrir cuentas **a nombre de un menor**, con su madre, padre o tutor como **representante legal**.\n\n### Cómo funciona (la idea general)\n→ Tu tutor firma y es quien responde ante el banco.\n→ Muchas entidades ofrecen **cuentas joven** con tarjeta con límites y app con control parental.\n→ Las condiciones (edad mínima, límites, comisiones) las fija cada entidad: pregunta y lee.\n\n### Qué puedes hacer ya\n→ Hablar con tu familia sobre qué cuenta usáis y cuánto cuesta.\n→ Practicar con tu tabla comparativa, sin contratar nada.\n→ Usar una hucha o subcuenta si la cuenta familiar lo permite.\n\n### Cuando cumplas 18\nPodrás abrir una cuenta **a tu nombre**, sin representante. Entonces ya sabrás qué mirar.\n\nNo hay prisa: lo importante es entender cómo funciona antes de decidir."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Tienes 16 años. ¿Cómo se suele abrir una cuenta a tu nombre?",
-          "opciones": [
-            "No se puede abrir ninguna nunca",
-            "Sola o solo con el DNI, sin más",
-            "Con tu madre, padre o tutor como representante legal",
-            "Con una cuenta falsa"
-          ],
-          "correcta": 2,
-          "explicacion": "Un menor puede tener cuenta con su representante legal. Cuando cumplas 18 podrás abrir una propia. Cada entidad fija sus condiciones."
-        }
+        {"tipo": "texto", "md": "## Si tienes 16 o 17 años\nEl titular de una cuenta normal debe ser mayor de edad. Los menores pueden tener cuenta **a su nombre**, con su madre, padre o tutor como **representante legal** que firma y responde ante el banco."},
+        {"tipo": "quiz", "pregunta": "Tienes 16 años. ¿Cómo se abre una cuenta a tu nombre?", "opciones": ["Sola o solo con el DNI", "Con una cuenta falsa", "Con tu madre, padre o tutor como representante legal", "No se puede nunca"], "correcta": 2, "explicacion": "Un menor puede tener cuenta con su representante legal. Cuando cumplas 18 podrás abrir una propia."},
+        {"tipo": "vf", "afirmacion": "A los 16 años puedes abrir una cuenta a tu nombre sin que nadie más firme.", "correcta": false, "explicacion": "Se abre con tu madre, padre o tutor como representante legal. Si algo no lo puedes contratar, no lo necesitas todavía."},
+        {"tipo": "huecos", "frase": "Un menor abre cuenta con su madre, padre o tutor como representante ___.", "opciones": ["fiscal", "legal", "comercial"], "correcta": 1, "explicacion": "El representante legal firma y responde ante el banco."},
+        {"tipo": "texto", "md": "## Cómo funciona, a grandes rasgos\n→ Tu tutor firma y gestiona la apertura.\n→ Muchas entidades ofrecen **cuentas joven**, con tarjeta limitada y app con control parental.\n→ Edad mínima, límites y comisiones las fija cada entidad: pregunta y lee."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Representante legal", "Madre, padre o tutor que firma"], ["Cuenta joven", "Cuenta para menores con límites"], ["Control parental", "Ver y limitar movimientos desde la app"], ["Mayoría de edad", "A los 18 podrás abrir cuenta a tu nombre sin representante"]], "explicacion": "Los tres primeros describen cómo funciona hoy; el último, qué cambia a los 18."},
+        {"tipo": "quiz", "pregunta": "¿Quién fija la edad mínima, los límites y las comisiones de una cuenta joven?", "opciones": ["El Estado igual para todas", "El tutor", "Tu instituto", "Cada entidad"], "correcta": 3, "explicacion": "Cada entidad define sus condiciones. Por eso se pregunta y se lee."},
+        {"tipo": "texto", "md": "## Qué puedes hacer ya\n→ Hablar con tu familia de qué cuenta usáis y cuánto cuesta.\n→ Practicar con tu ficha comparativa, sin contratar nada.\n→ Pedir una hucha o subcuenta si la cuenta familiar lo permite.\nSi te dan 40 € al mes de paga, son 480 € al año: ya vale la pena ordenarlos."},
+        {"tipo": "quiz", "pregunta": "¿Qué puedes hacer ya con 16 años sin contratar nada?", "opciones": ["Practicar con una ficha comparativa y hablar en casa", "Abrir un broker", "Pedir una hipoteca", "Contratar un depósito sola o solo"], "correcta": 0, "explicacion": "Aprender a comparar no requiere contratar nada. Broker, hipoteca o depósitos propios son para cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "Recibes 40 € al mes de paga. ¿Cuántos euros son en 12 meses?", "respuesta": 480, "tolerancia": 0, "unidad": "€", "explicacion": "40 x 12 = 480 €."},
+        {"tipo": "texto", "md": "## Cuando cumplas 18\nPodrás abrir una cuenta **a tu nombre**, sin representante. Entonces ya sabrás qué mirar: comisiones en euros al año, TAE con condiciones, FGD y cómo se cierra. Hasta entonces, no hay prisa: lo importante es entender cómo funciona antes de decidir."},
+        {"tipo": "vf", "afirmacion": "Cuando cumplas 18 podrás abrir una cuenta a tu nombre sin representante.", "correcta": true, "explicacion": "Con la mayoría de edad ya eres titular de pleno derecho."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo abres una cuenta joven.", "pasos": ["Hablas con tu familia de qué cuenta usar", "Comparáis condiciones de varias entidades con la ficha", "Tu tutor firma y abre la cuenta joven", "Configuráis tarjeta y límites"], "explicacion": "Primero se acuerda, luego se compara, después se firma y por último se configura."},
+        {"tipo": "texto", "md": "## Qué no necesitas todavía\nBroker, productos de inversión e hipotecas son para mayores de edad. No te dejes empujar por ninguna publicidad: si algo no puedes contratar, no lo necesitas ahora. Vuelve a este módulo cuando cumplas 18."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 11. Una cuenta cobra 3 € al mes de mantenimiento y 36 € al año por cajeros. ¿Cuántos euros al año en total?", "respuesta": 72, "tolerancia": 0, "unidad": "€", "explicacion": "3 x 12 = 36 € de mantenimiento, más 36 € de cajeros, suman 72 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12. ¿Para qué sirve fechar los datos de la ficha?", "opciones": ["Para presumir", "Para saber si siguen vigentes", "Para pagar menos", "Para cobrar más TAE"], "correcta": 1, "explicacion": "Los datos de TAE y comisiones caducan. La fecha te dice cuánto fiarte."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 8. La tarjeta de crédito es dinero tuyo.", "correcta": false, "explicacion": "Es dinero del banco que prometes devolver."}
       ]
     },
     {
       "id": "m03-l16",
       "titulo": "Menores: tarjeta prepago, Bizum y límites",
-      "minutos": 15,
+      "minutos": 9,
       "tipo": "leccion",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Medios de pago antes de los 18\n### Tarjeta prepago o monedero\nSe recarga con un saldo y solo puedes gastar eso. Para menores, necesita la intervención de padres o representantes, que gestionan el dinero disponible.\n\n### Bizum\nCada entidad decide si lo permite a menores y con qué límites. Pregunta antes.\n\n### Hábitos que valen a cualquier edad\n→ **PIN y códigos**: solo tuyos. Ni a amigos ni a nadie que escriba «del banco».\n→ **Límites bajos** al principio. Subirlos es fácil; recuperar un pago, no.\n→ **Avisa** si ves un cargo que no reconoces.\n\n### Qué NO necesitas ahora\nBroker, productos de inversión ni hipotecas. Si tienes dudas, vuelve a este módulo cuando cumplas 18.\n\nHablarlo en casa también es parte de aprender dinero."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Con 17 años quieres usar Bizum. ¿Qué es lo habitual?",
-          "opciones": [
-            "Lo usas solo, sin permiso de nadie",
-            "Lo usas con el móvil de un amigo",
-            "Lo activan tu madre, padre o tutor, y fijan los límites",
-            "No existe para nadie menor de edad"
-          ],
-          "correcta": 2,
-          "explicacion": "Cada entidad decide si lo permite a menores y con qué límites; donde lo permiten, lo habitual es que el representante lo active y fije los límites. Pregunta antes."
-        }
+        {"tipo": "texto", "md": "## Tarjeta prepago o monedero\nSe recarga con un saldo y solo puedes gastar eso. Para menores, necesita a su madre, padre o tutor, que controlan el dinero disponible. Si recargas 25 € y gastas 18 €, te quedan 7 €: sin sorpresas ni deudas."},
+        {"tipo": "numero", "pregunta": "Recargas 25 € en tu tarjeta prepago y gastas 18 €. ¿Cuántos euros te quedan?", "respuesta": 7, "tolerancia": 0, "unidad": "€", "explicacion": "25 − 18 = 7 €."},
+        {"tipo": "huecos", "frase": "Con una tarjeta prepago solo puedes gastar el saldo que has ___.", "opciones": ["recargado", "ahorrado en bolsa", "pedido prestado"], "correcta": 0, "explicacion": "La prepago funciona con saldo previo, por eso no genera deudas."},
+        {"tipo": "parejas", "enunciado": "Une cada término con su significado.", "pares": [["Prepago", "Gastas solo el saldo recargado"], ["Límite", "Tope por pago o por día"], ["PIN", "Clave personal que no se comparte"], ["Cargo no reconocido", "Movimiento que debes avisar"]], "explicacion": "Son las cuatro ideas para usar tu tarjeta con seguridad siendo menor."},
+        {"tipo": "texto", "md": "## Bizum antes de los 18\nCada entidad decide si lo permite a menores y con qué límites. Donde se permite, lo habitual es que el representante lo active y fije los límites. Pregunta antes de contar con él. No instales ni actives nada sin permiso de tu tutor."},
+        {"tipo": "quiz", "pregunta": "Con 17 años quieres usar Bizum. ¿Qué es lo habitual?", "opciones": ["Lo usas sin permiso", "Lo activan tu madre, padre o tutor, si la entidad lo permite, y fijan los límites", "Lo usas con el móvil de un amigo", "Se lo pides a un desconocido"], "correcta": 1, "explicacion": "Cada entidad decide si lo permite a menores; donde sí, lo habitual es que el representante lo active y fije límites."},
+        {"tipo": "numero", "pregunta": "Recargas 20 € al mes en tu monedero durante 6 meses. ¿Cuántos euros has puesto en total?", "respuesta": 120, "tolerancia": 0, "unidad": "€", "explicacion": "20 x 6 = 120 €."},
+        {"tipo": "texto", "md": "## Hábitos que valen a cualquier edad\n→ **PIN y códigos**: solo tuyos. Ni a amigos, ni a nadie que escriba «del banco».\n→ **Límites bajos** al principio: subirlos es fácil; recuperar un pago enviado, no.\n→ **Avisa** si ves un cargo que no reconoces."},
+        {"tipo": "vf", "afirmacion": "Subir un límite es fácil; recuperar un pago enviado, no.", "correcta": true, "explicacion": "Por eso empiezas con límites bajos y los subes cuando lo necesites."},
+        {"tipo": "texto", "md": "## Si ves un cargo extraño\nNo esperes a que desaparezca. Cuéntaselo a tu madre, padre o tutor, y que contacten con el banco para bloquear la tarjeta si hace falta. Cuanto antes se avise, más opciones hay. No te culpes: les pasa a adultos con años de experiencia."},
+        {"tipo": "quiz", "pregunta": "Ves un cargo de 40 € que no reconoces. ¿Qué haces?", "opciones": ["Esperas a ver si desaparece", "Lo ignoras", "Das tu PIN a quien te escribe", "Avisas a tu tutor y a tu banco"], "correcta": 3, "explicacion": "Avisar pronto da más opciones. Nunca des el PIN a quien te escribe."},
+        {"tipo": "ordenar", "enunciado": "Ordena qué haces ante un cargo que no reconoces.", "pasos": ["Notas el cargo extraño en tu app", "Se lo cuentas a tu madre, padre o tutor", "Contactáis con el banco para bloquear la tarjeta", "Seguís el proceso que indique el banco"], "explicacion": "Detectar, avisar a tu tutor, contactar con el banco y seguir su procedimiento."},
+        {"tipo": "texto", "md": "## Qué NO necesitas ahora\nBroker, productos de inversión ni hipotecas: no son para ti con 16 o 17 años. Si dudas, vuelve a este módulo cuando cumplas 18. Hablarlo en casa también es parte de aprender dinero. Preguntar es de listos."},
+        {"tipo": "vf", "afirmacion": "Con 17 años, abrir una cuenta en un broker es el siguiente paso lógico.", "correcta": false, "explicacion": "Un broker es para cuando cumplas 18. Ahora lo útil es aprender y comparar."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 15. ¿Quién firma la cuenta de un menor?", "opciones": ["Su representante legal", "El menor solo", "Un amigo", "Nadie"], "correcta": 0, "explicacion": "El representante legal (madre, padre o tutor) firma y responde ante el banco."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 9. Aplazas 150 € en 5 cuotas de 31 €. ¿Cuántos euros de sobrecoste?", "respuesta": 5, "tolerancia": 0, "unidad": "€", "explicacion": "5 x 31 = 155 €. Sobrecoste: 155 − 150 = 5 €."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 10. Con un Bizum a un desconocido, recuperar el dinero depende de que el otro lo devuelva.", "correcta": true, "explicacion": "Por eso conviene desconfiar de los pagos por adelantado a desconocidos."}
       ]
     },
     {
       "id": "m03-l17",
       "titulo": "Caso: Lucía revisa su cuenta",
-      "minutos": 25,
+      "minutos": 10,
       "tipo": "caso",
       "xp": 55,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Dos fugas pequeñas, un ahorro fácil\n*Caso ilustrativo, personaje y cifras inventados.*\n\nLucía tiene 22 años y está en prácticas. Mira su cuenta y descubre:\n\n→ Paga **3 € al mes** de mantenimiento (36 € al año).\n→ Tiene **1.500 €** de colchón en esa misma cuenta, con **0 %** de interés.\n→ Hace 2 retiradas al mes en cajeros de otra entidad con comisión de 1,50 € cada una.\n\n### Qué calcula\n→ Mantenimiento: **36 €** al año.\n→ Cajeros: 2 x 1,50 x 12 = **36 €** al año.\n→ Total en comisiones: **72 €** al año.\n\n### Qué decide (tras comparar con su ficha)\n→ Abrir una cuenta sin comisiones para el día a día.\n→ Mover el colchón a una cuenta remunerada **sin condiciones raras**, con una TAE de ejemplo del 2 %: 1.500 x 0,02 = **30 €** al año.\n→ Pagar con tarjeta en vez de sacar efectivo, y reducir cajeros.\n\n**Mejora anual:** 72 € de comisiones menos + 30 € de intereses = **102 € al año**, sin cambiar su forma de vivir.\n\nLo importante: antes de mover nada, comprobó entidad, FGD y condiciones."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Lucía paga 36 € de mantenimiento y 36 € de cajeros al año, y ganaría 30 € con su colchón en una cuenta remunerada de ejemplo. ¿Cuál es la mejora anual total?",
-          "opciones": [
-            "102 €",
-            "66 €",
-            "72 €",
-            "30 €"
-          ],
-          "correcta": 0,
-          "explicacion": "36 + 36 = 72 € de comisiones que deja de pagar, más 30 € de intereses. Total, 102 € al año."
-        }
+        {"tipo": "texto", "md": "## Dos fugas pequeñas, un ahorro fácil\n*Caso ilustrativo, personaje y cifras inventados.*\nLucía tiene 22 años y está en prácticas. Mira su cuenta y descubre: paga **3 € al mes** de mantenimiento, tiene **1.500 €** de colchón con **0 %** de interés y hace **2 retiradas al mes** en cajeros de otra entidad, con comisión de 1,50 € cada una."},
+        {"tipo": "parejas", "enunciado": "Une cada dato de Lucía con su descripción.", "pares": [["Mantenimiento", "3 € al mes"], ["Cajeros", "2 retiradas al mes a 1,50 € cada una"], ["Colchón", "1.500 € sin interés"], ["Mejora total", "102 € al año"]], "explicacion": "Estos son los cuatro datos del caso. La mejora total se calcula al final."},
+        {"tipo": "texto", "md": "## Lo que calcula\n→ Mantenimiento: 3 x 12 = **36 €** al año.\n→ Cajeros: 2 x 1,50 x 12 = **36 €** al año.\n→ Total en comisiones: **72 €** al año.\nSon 72 € al año por cosas que podría evitar."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros al año paga Lucía de mantenimiento?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "3 x 12 = 36 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros al año paga Lucía en comisiones de cajero?", "respuesta": 36, "tolerancia": 0, "unidad": "€", "explicacion": "2 retiradas x 1,50 € x 12 meses = 36 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros al año paga Lucía en comisiones en total?", "respuesta": 72, "tolerancia": 0, "unidad": "€", "explicacion": "36 + 36 = 72 €."},
+        {"tipo": "texto", "md": "## Lo que decide\nTras comparar con su ficha: abre una cuenta sin comisiones para el día a día; mueve el colchón a una cuenta remunerada **sin condiciones raras**, con una TAE de ejemplo del 2 %: 1.500 x 0,02 = **30 €** al año; y paga con tarjeta en vez de sacar efectivo."},
+        {"tipo": "numero", "pregunta": "Con una TAE de ejemplo del 2 %, ¿cuántos euros al año ganarían los 1.500 € de Lucía?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 x 0,02 = 30 €."},
+        {"tipo": "vf", "afirmacion": "Lucía debería meter su colchón en bolsa para ganar más.", "correcta": false, "explicacion": "Es dinero de emergencia: debe estar disponible y sin riesgo de mercado. La bolsa es otro tema (módulo 11)."},
+        {"tipo": "texto", "md": "## Antes de mover nada\nLucía comprueba el nombre legal de la entidad, que esté en el FGD y qué condiciones pone. Nada de empujones por un regalo de bienvenida. Con 1.500 € está muy por debajo de los 100.000 € de cobertura, pero el hábito de comprobar es el mismo."},
+        {"tipo": "huecos", "frase": "Antes de mover su colchón, Lucía comprobó entidad, FGD y ___.", "opciones": ["regalos", "condiciones", "oficinas"], "correcta": 1, "explicacion": "Las condiciones determinan lo que gana de verdad."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo revisa Lucía su cuenta.", "pasos": ["Revisa su extracto del último año", "Pasa cada comisión a euros anuales", "Suma las comisiones y ve cuánto pierde", "Decide qué cuenta o hábito cambia"], "explicacion": "Primero los datos, luego el cálculo, después la suma y al final la decisión."},
+        {"tipo": "texto", "md": "## El resultado\n**Mejora anual:** 72 € de comisiones menos + 30 € de intereses = **102 € al año**, sin cambiar su forma de vivir. No es un golpe de suerte ni una promesa de nada: es revisar tres cifras y actuar."},
+        {"tipo": "quiz", "pregunta": "Lucía paga 36 € de mantenimiento y 36 € de cajeros al año, y ganaría 30 € con su colchón. ¿Cuál es la mejora anual?", "opciones": ["72 €", "66 €", "102 €", "30 €"], "correcta": 2, "explicacion": "36 + 36 = 72 € que deja de pagar, más 30 € de intereses. Total, 102 € al año."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 16. Recargas 30 € en tu monedero y gastas 22 €. ¿Cuántos euros te quedan?", "respuesta": 8, "tolerancia": 0, "unidad": "€", "explicacion": "30 − 22 = 8 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 13. Con la cuenta C del ejemplo (TAE 3 %, saldo de 2.000 €), ¿cuánto das si cumples todo?", "opciones": ["26 €", "50 €", "34 €", "60 €"], "correcta": 3, "explicacion": "2.000 x 0,03 = 60 € sin comisiones."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 11. Lucía duda entre online y oficina. ¿Qué pregunta le ayuda más?", "opciones": ["¿Cuál tiene mejor anuncio?", "¿Cuántas veces saco efectivo y cuánto me cuesta?", "¿Cuál usa mi vecino?", "¿Cuál tiene más sucursales en el mundo?"], "correcta": 1, "explicacion": "Su forma de usar la cuenta decide qué comisiones le importan."}
       ]
     },
     {
       "id": "m03-l18",
       "titulo": "Caso: Hugo, 17 años, y su carnet de conducir",
-      "minutos": 20,
+      "minutos": 11,
       "tipo": "caso",
       "xp": 40,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Un objetivo, un tutor y un plan\n*Caso ilustrativo, personaje y cifras inventados.*\n\nHugo tiene 17 años. Recibe **50 € al mes** de paga y ha ganado **400 €** en un trabajo de verano. Quiere pagarse el carnet de conducir cuando cumpla 18: calcula **900 €**.\n\n### Su plan\n→ Total que tiene o tendrá en 10 meses: 400 € + (50 € x 10) = **900 €**.\n→ Si ahorra **toda** la paga no le queda nada para él. Ajusta: ahorra **30 €** al mes y usa 20 € para sus gastos. Con eso llega a 400 + 300 = **700 €**.\n→ Cubre los 200 € que faltan con otro trabajillo de verano.\n\n### Dónde lo guarda\nHabla con su madre. Acuerdan una **cuenta joven** a su nombre con ella como representante, con tarjeta limitada. Antes de decidir, Hugo compara con su ficha las condiciones públicas de tres entidades.\n\n### Qué NO hace\nNo busca un broker ni quiere «invertir» los 900 €: es un dinero con una fecha, y esa fecha es corta.\n\n**Cuando cumpla 18**, tendrá el hábito y la cuenta. Sabrá elegir mejor."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "Hugo ahorra 30 € al mes durante 10 meses y ya tiene 400 €. ¿Cuánto tendrá para el carnet?",
-          "opciones": [
-            "900 €",
-            "700 €",
-            "430 €",
-            "300 €"
-          ],
-          "correcta": 1,
-          "explicacion": "30 x 10 = 300 €. Más los 400 € de partida, 700 €. Le faltarían 200 € para llegar a 900 €."
-        }
+        {"tipo": "texto", "md": "## Un objetivo, un tutor y un plan\n*Caso ilustrativo, personaje y cifras inventados.*\nHugo tiene 17 años. Recibe **50 € al mes** de paga y ha ganado **400 €** en un trabajo de verano. Quiere pagarse el carnet de conducir cuando cumpla 18: calcula que costará **900 €**."},
+        {"tipo": "numero", "pregunta": "Si Hugo ahorrara toda su paga durante 10 meses, ¿cuántos euros tendría con los 400 € de partida?", "respuesta": 900, "tolerancia": 0, "unidad": "€", "explicacion": "400 + 50 x 10 = 900 €."},
+        {"tipo": "texto", "md": "## Su plan\nEn 10 meses tendría 400 + 50 x 10 = **900 €**, pero si ahorra toda la paga no le queda nada para él. Decide ahorrar **30 €** al mes y usar 20 € para sus gastos. Así llega a 400 + 300 = **700 €**. Los 200 € que faltan los cubrirá con otro trabajillo de verano."},
+        {"tipo": "numero", "pregunta": "Hugo ahorra 30 € al mes durante 10 meses. ¿Cuántos euros ahorra?", "respuesta": 300, "tolerancia": 0, "unidad": "€", "explicacion": "30 x 10 = 300 €."},
+        {"tipo": "numero", "pregunta": "Con esos 300 € y los 400 € de partida, ¿cuántos euros tendrá Hugo para el carnet?", "respuesta": 700, "tolerancia": 0, "unidad": "€", "explicacion": "400 + 300 = 700 €."},
+        {"tipo": "numero", "pregunta": "¿Cuántos euros le faltan a Hugo para llegar a los 900 €?", "respuesta": 200, "tolerancia": 0, "unidad": "€", "explicacion": "900 − 700 = 200 €."},
+        {"tipo": "texto", "md": "## Dónde lo guarda\nHabla con su madre y acuerdan una **cuenta joven** a su nombre con ella como representante legal, con tarjeta limitada. Antes de decidir, Hugo compara con su ficha las condiciones públicas de tres entidades. Contratar lo hace su madre con él; la comparación la hace él."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo organiza Hugo su plan.", "pasos": ["Suma lo que tiene y lo que recibirá", "Compara el total con el coste del carnet", "Calcula cuánto ahorrar al mes", "Acuerda con su madre una cuenta joven"], "explicacion": "Primero sabe cuánto tiene, luego cuánto le falta, después cuánto ahorrar y por último dónde guardarlo."},
+        {"tipo": "vf", "afirmacion": "Hugo abre la cuenta joven con su madre como representante legal.", "correcta": true, "explicacion": "Un menor abre cuenta con su representante legal. Es la forma habitual."},
+        {"tipo": "texto", "md": "## Qué NO hace\nNo busca un broker ni quiere «invertir» los 900 €: es dinero con una fecha, y esa fecha está cerca. Invertir implica poder perder parte, y no puede permitirse llegar a su fecha con menos de lo que necesita. Un broker es cosa para cuando cumpla 18."},
+        {"tipo": "quiz", "pregunta": "¿Por qué Hugo no invierte los 900 €?", "opciones": ["Porque la bolsa siempre baja", "Porque no sabe usar el móvil", "Porque es dinero con una fecha corta y no debe arriesgarlo", "Porque su madre lo prohíbe siempre"], "correcta": 2, "explicacion": "Con una fecha cercana, perder parte del dinero le dejaría sin el carnet. Se guarda disponible y seguro."},
+        {"tipo": "huecos", "frase": "Para dinero con una fecha corta, Hugo prioriza que esté ___.", "opciones": ["disponible y seguro", "en bolsa", "en cripto"], "correcta": 0, "explicacion": "Un objetivo cercano pide disponibilidad y ausencia de riesgo de mercado."},
+        {"tipo": "texto", "md": "## Cuando cumpla 18\nTendrá el hábito, el dinero y una cuenta. Sabrá elegir mejor porque ya habrá comparado, y tendrá su carnet pagado sin deudas. Es lo bueno de planificar: el objetivo lo cumple el calendario, no la suerte."},
+        {"tipo": "numero", "pregunta": "Si Hugo ahorrara solo 20 € al mes durante 10 meses, ¿cuántos euros tendría con los 400 € de partida?", "respuesta": 600, "tolerancia": 0, "unidad": "€", "explicacion": "20 x 10 = 200 €; 400 + 200 = 600 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 15. ¿Quién abre la cuenta joven de un menor?", "opciones": ["Su madre, padre o tutor como representante legal, junto con él", "El menor solo", "Un amigo", "Nadie"], "correcta": 0, "explicacion": "El representante legal firma y gestiona la apertura."},
+        {"tipo": "vf", "afirmacion": "Repaso de la lección 16. Un menor puede usar Bizum siempre y sin límites.", "correcta": false, "explicacion": "Cada entidad decide si lo permite y con qué límites; lo habitual es que el representante lo active."},
+        {"tipo": "numero", "pregunta": "Repaso de la lección 17. Los 1.500 € de Lucía con una TAE de ejemplo del 2 %: ¿cuántos euros al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "1.500 x 0,02 = 30 €."}
       ]
     },
     {
       "id": "m03-l19",
       "titulo": "Reto: ordena tus sobres en tu banco",
-      "minutos": 20,
+      "minutos": 10,
       "tipo": "reto",
       "xp": 45,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Del presupuesto a la cuenta\nEn el módulo 2 aprendiste los sobres: día a día, ahorro y gastos anuales. Ahora los montas de verdad.\n\n→ **Día a día**: la cuenta donde cobras y de la que sale la tarjeta.\n→ **Ahorro**: un sitio aparte, al que se transfiere el día de cobro.\n→ **Gastos anuales**: una subcuenta o hucha para tu cuota mensual de ocasionales.\n\nMira qué te permite tu banco: subcuentas, huchas, objetivos o una segunda cuenta."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Organiza tu dinero en al menos dos «sobres» dentro de tu banco.",
-          "accion": "Crea una subcuenta o hucha (o una segunda cuenta) para tu ahorro y programa una transferencia automática el día de cobro, aunque sea pequeña. Si tienes menos de 18, hazlo con tu madre, padre o tutor en su cuenta o con un sobre en efectivo en casa. Anota fecha e importe."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Por qué ayuda programar la transferencia al ahorro el mismo día de cobro?",
-          "opciones": [
-            "Porque el ahorro siempre rinde más",
-            "Porque el banco lo exige",
-            "Porque ahorras antes de que el dinero se gaste, sin depender de la fuerza de voluntad",
-            "Porque se paga menos en comisiones"
-          ],
-          "correcta": 2,
-          "explicacion": "Automatizar el ahorro lo convierte en el primer gasto del mes. Es el «págate a ti primero» del módulo 1."
-        }
+        {"tipo": "texto", "md": "## Del presupuesto a la cuenta\nEn el módulo 2 aprendiste los sobres: día a día, ahorro y gastos anuales. Ahora los montas de verdad en tu banco, aunque sea con cifras pequeñas. Lo importante es que el dinero esté separado antes de que lo veas disponible."},
+        {"tipo": "parejas", "enunciado": "Une cada sobre con su función.", "pares": [["Día a día", "Cuenta de cobro y de la tarjeta"], ["Ahorro", "Sitio aparte con transferencia automática"], ["Gastos anuales", "Hucha para la cuota mensual de ocasionales"], ["Págate a ti primero", "Ahorrar nada más cobrar"]], "explicacion": "Los tres sobres separan el dinero; el cuarto concepto es el hábito que los alimenta."},
+        {"tipo": "vf", "afirmacion": "Programar la transferencia al ahorro el día de cobro depende de tu fuerza de voluntad.", "correcta": false, "explicacion": "Al ser automática, no depende de tu fuerza de voluntad: el ahorro sale antes de que lo gastes."},
+        {"tipo": "texto", "md": "## Tus tres sobres\n→ **Día a día**: la cuenta donde cobras y de la que sale la tarjeta.\n→ **Ahorro**: un sitio aparte, al que se transfiere el día de cobro.\n→ **Gastos anuales**: una subcuenta o hucha para tu cuota mensual de ocasionales (600 € al año son 50 € al mes)."},
+        {"tipo": "numero", "pregunta": "Tus gastos anuales ocasionales suman 600 €. ¿Cuántos euros apartas al mes?", "respuesta": 50, "tolerancia": 0, "unidad": "€", "explicacion": "600 ÷ 12 = 50 € al mes."},
+        {"tipo": "texto", "md": "## Automatiza\nProgramar una transferencia el mismo día de cobro convierte el ahorro en el primer gasto del mes. No depende de tu fuerza de voluntad. Es el «págate a ti primero» del módulo 1. Si cobras 1.200 € y apartas el 20 %, son 240 € cada mes sin pensarlo."},
+        {"tipo": "huecos", "frase": "Si el ahorro sale el día de cobro, es el primer ___ del mes.", "opciones": ["extracto", "gasto", "IBAN"], "correcta": 1, "explicacion": "Se aparta antes que cualquier otro gasto, y por eso funciona."},
+        {"tipo": "quiz", "pregunta": "¿Por qué ayuda programar la transferencia al ahorro el mismo día de cobro?", "opciones": ["Porque ahorras antes de que el dinero se gaste, sin depender de la fuerza de voluntad", "Porque el ahorro siempre rinde más", "Porque el banco lo exige", "Porque se pagan menos comisiones"], "correcta": 0, "explicacion": "Automatizar convierte el ahorro en el primer gasto del mes."},
+        {"tipo": "numero", "pregunta": "Cobras 1.200 € y apartas el 20 % el día de cobro. ¿Cuántos euros son?", "respuesta": 240, "tolerancia": 0, "unidad": "€", "explicacion": "1.200 x 0,20 = 240 €."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo montas tu ahorro automático.", "pasos": ["Apuntas tu ingreso mensual y tus gastos fijos", "Calculas cuánto puedes apartar", "Programas esa transferencia el día de cobro", "Revisas a final de mes que se ejecutó"], "explicacion": "Primero sabes lo que tienes, luego lo que puedes apartar, después lo automatizas y al final compruebas."},
+        {"tipo": "texto", "md": "## Si tienes menos de 18\nHazlo con tu madre, padre o tutor, en su cuenta, con un sobre en efectivo en casa o con una hucha. No abras nada a tu nombre sin tutor. Lo que importa es el hábito: separar y automatizar, aunque sean 5 € a la semana."},
+        {"tipo": "quiz", "pregunta": "Tienes 16 años. ¿Cómo montas un sobre de ahorro?", "opciones": ["Abres un broker", "Abres cuenta sola", "Con tu tutor en su cuenta o con un sobre en efectivo en casa", "No puedes ahorrar"], "correcta": 2, "explicacion": "Se hace con tu tutor, o con un sobre físico. El hábito importa más que el producto."},
+        {"tipo": "vf", "afirmacion": "Si eres menor, un sobre en efectivo en casa también sirve para empezar a separar tu dinero.", "correcta": true, "explicacion": "Lo importante es el hábito de separar. El producto bancario lo montas cuando puedas, con tutor o a los 18."},
+        {"tipo": "texto", "md": "## Mira qué ofrece tu banco\nMuchos bancos permiten subcuentas, huchas, objetivos o una segunda cuenta. Si el tuyo no, una segunda cuenta gratis también vale. Comprueba las comisiones antes de abrir nada y apunta fecha e importe de cada transferencia."},
+        {"tipo": "reto", "enunciado": "Organiza tu dinero en al menos dos «sobres» dentro de tu banco.", "accion": "Crea una subcuenta o hucha (o una segunda cuenta) para tu ahorro y programa una transferencia automática el día de cobro, aunque sea pequeña. Si tienes menos de 18 años, hazlo con tu madre, padre o tutor en su cuenta o con un sobre en efectivo en casa. Anota fecha e importe."},
+        {"tipo": "numero", "pregunta": "Repaso del módulo 2. Cobras 900 € netos. Con la regla 50/30/20, ¿cuántos euros van a necesidades (50 %)?", "respuesta": 450, "tolerancia": 0, "unidad": "€", "explicacion": "900 x 0,50 = 450 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 18. Hugo ahorra 30 € al mes durante 10 meses y ya tiene 400 €. ¿Cuánto tendrá?", "opciones": ["900 €", "700 €", "430 €", "300 €"], "correcta": 1, "explicacion": "30 x 10 = 300 €, más 400 € de partida, 700 €."},
+        {"tipo": "quiz", "pregunta": "Repaso de la lección 12. ¿Qué criterio NO usarías para elegir una cuenta?", "opciones": ["Comisiones y condiciones", "Que la app sea clara", "Que pertenezca al FGD", "Que la use tu amigo, sin comparar"], "correcta": 3, "explicacion": "Lo que usa otra persona no dice nada de tus necesidades."}
       ]
     },
     {
       "id": "m03-l20",
       "titulo": "Repaso y compromiso del módulo 3",
-      "minutos": 15,
+      "minutos": 12,
       "tipo": "reto",
       "xp": 30,
       "bloques": [
-        {
-          "tipo": "texto",
-          "md": "## Lo que ya sabes\n→ Una cuenta sirve para cobrar y pagar; el **IBAN** se comparte, las claves, nunca.\n→ Las comisiones se pasan a **euros al año**.\n→ **TAE** para comparar; resta comisiones y mira las condiciones.\n→ **FGD**: 100.000 € por titular y entidad (RD 2606/1996, BOE). Cubre depósitos, no pérdidas de mercado.\n→ Débito para el día a día; crédito solo si pagas todo cada mes; prepago para controlar.\n→ **Bizum** y transferencias son rápidos y difíciles de revertir.\n→ Comparas con una ficha y fechas.\n→ Si eres menor, cuenta con tutor y, a los 18, la tuya.\n\n## Lo que viene\nEn el módulo 4 construirás tu **fondo de emergencia** y decidirás dónde guardarlo con lo que has aprendido aquí."
-        },
-        {
-          "tipo": "reto",
-          "enunciado": "Elige tu próxima acción con fecha.",
-          "accion": "Escribe una frase con fecha: qué comisión revisarás, qué cuenta comparas o qué sobre creas, y cuándo lo haces. Mírala de nuevo en 30 días."
-        },
-        {
-          "tipo": "quiz",
-          "pregunta": "¿Qué resume mejor el módulo?",
-          "opciones": [
-            "Hay que tener muchas cuentas siempre",
-            "El mejor banco es el que más regala",
-            "Comparar con criterios objetivos y fechas, y entender comisiones, TAE y FGD, te ahorra dinero y sustos",
-            "Las tarjetas de crédito son dinero propio"
-          ],
-          "correcta": 2,
-          "explicacion": "Conocer comisiones, TAE, FGD y condiciones te permite decidir con criterio y no por publicidad."
-        }
+        {"tipo": "texto", "md": "## Lo que ya sabes (1)\n→ Una cuenta sirve para cobrar y pagar; el **IBAN** se comparte, las claves nunca.\n→ Las comisiones se pasan a **euros al año**.\n→ **TAE** para comparar; resta comisiones y mira condiciones.\n→ **FGD**: 100.000 € por titular y entidad (RDL 16/2011, art. 10.1, BOE; consultado el 9-12-2026)."},
+        {"tipo": "quiz", "pregunta": "¿Qué dato puedes compartir para que te ingresen dinero?", "opciones": ["PIN", "Código del SMS", "IBAN", "Contraseña de la app"], "correcta": 2, "explicacion": "El IBAN sirve para recibir dinero. Lo demás son claves personales."},
+        {"tipo": "numero", "pregunta": "Una cuenta cobra 2,50 € al mes. ¿Cuántos euros al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "2,50 x 12 = 30 €."},
+        {"tipo": "numero", "pregunta": "Saldo medio de 3.000 €, TAE del 2 % y comisión de 30 € al año. ¿Cuántos euros al año?", "respuesta": 30, "tolerancia": 0, "unidad": "€", "explicacion": "3.000 x 0,02 = 60 € menos 30 € = 30 €."},
+        {"tipo": "vf", "afirmacion": "El FGD cubre las pérdidas de un fondo de inversión.", "correcta": false, "explicacion": "Cubre depósitos, no pérdidas de mercado."},
+        {"tipo": "texto", "md": "## Lo que ya sabes (2)\n→ Débito para el día a día; crédito solo si pagas todo cada mes; prepago para controlar.\n→ **Bizum** y transferencias son rápidos y difíciles de revertir.\n→ Comparas con una ficha y fechas.\n→ Si eres menor, cuenta con tutor; a los 18, la tuya."},
+        {"tipo": "numero", "pregunta": "Tienes 130.000 € en una sola entidad. ¿Cuántos euros cubre el FGD?", "respuesta": 100000, "tolerancia": 0, "unidad": "€", "explicacion": "100.000 € por titular y entidad."},
+        {"tipo": "parejas", "enunciado": "Une cada concepto con su función.", "pares": [["TAE", "Sirve para comparar intereses"], ["FGD", "Protege depósitos hasta un límite"], ["Bizum", "Envío de dinero con el número de móvil"], ["Prepago", "Solo gastas lo recargado"]], "explicacion": "Son cuatro herramientas del módulo que hay que saber distinguir."},
+        {"tipo": "quiz", "pregunta": "¿Cuándo es útil una tarjeta de crédito?", "opciones": ["Si pagas el total cada mes", "Si aplazas siempre", "Si no sabes cuánto gastas", "Si la usas para ahorrar"], "correcta": 0, "explicacion": "Pagando todo cada mes no pagas intereses. Si aplazas, deja de ser una comodidad."},
+        {"tipo": "texto", "md": "## Lo que viene\nEn el módulo 4 construirás tu **fondo de emergencia** y decidirás dónde guardarlo con lo que has aprendido aquí: disponibilidad, TAE con condiciones y cobertura del FGD. En el módulo 5 practicarás los fraudes con ejemplos reales."},
+        {"tipo": "ordenar", "enunciado": "Ordena cómo respondes a un «Bizum por error».", "pasos": ["Alguien te pide devolver un Bizum por error", "Compruebas en tu app si llegó algo", "Hablas con tu banco", "Devuelves solo por la vía que te confirme"], "explicacion": "Compruebas antes de mover nada, avisas al banco y solo devuelves por el camino que te indique."},
+        {"tipo": "huecos", "frase": "A los ___ años podrás abrir una cuenta a tu nombre sin representante.", "opciones": ["16", "18", "21"], "correcta": 1, "explicacion": "Con la mayoría de edad eres titular de pleno derecho."},
+        {"tipo": "texto", "md": "## Tu compromiso\nElige una acción pequeña y con fecha: revisar una comisión, comparar una cuenta o crear un sobre. Escríbela y vuelve a mirarla en 30 días. Lo que se apunta con fecha se hace; lo que se queda en la cabeza, casi nunca."},
+        {"tipo": "quiz", "pregunta": "¿Qué resume mejor el módulo?", "opciones": ["Hay que tener muchas cuentas", "El mejor banco es el que más regala", "Las tarjetas de crédito son dinero propio", "Comparar con criterios y fechas, y entender comisiones, TAE y FGD, te ahorra dinero y sustos"], "correcta": 3, "explicacion": "Conocer comisiones, TAE, FGD y condiciones te permite decidir con criterio y no por publicidad."},
+        {"tipo": "numero", "pregunta": "Lucía deja de pagar 72 € de comisiones y gana 30 € de intereses. ¿Cuántos euros mejora al año?", "respuesta": 102, "tolerancia": 0, "unidad": "€", "explicacion": "72 + 30 = 102 €."},
+        {"tipo": "quiz", "pregunta": "Hugo tiene 400 € y ahorra 30 € al mes durante 10 meses. ¿Cuánto junta?", "opciones": ["300 €", "700 €", "900 €", "430 €"], "correcta": 1, "explicacion": "30 x 10 = 300 €; 400 + 300 = 700 €."},
+        {"tipo": "vf", "afirmacion": "Un banco online puede estar adherido al FGD.", "correcta": true, "explicacion": "Lo importante es que la entidad esté adherida, no que sea online o de oficina."},
+        {"tipo": "numero", "pregunta": "Aplazas unas zapatillas de 120 € en 6 cuotas de 21 €. ¿Cuántos euros de sobrecoste?", "respuesta": 6, "tolerancia": 0, "unidad": "€", "explicacion": "6 x 21 = 126 €; 126 − 120 = 6 €."},
+        {"tipo": "reto", "enunciado": "Elige tu próxima acción con fecha.", "accion": "Escribe una frase con fecha: qué comisión revisarás, qué cuenta comparas o qué sobre creas, y cuándo lo haces. Mírala de nuevo en 30 días."}
       ]
     }
   ]
