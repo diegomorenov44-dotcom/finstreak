@@ -103,3 +103,14 @@ h1, h2, h3, h4 {
   0%, 100% { opacity: 0.3; }
   50%       { opacity: 0.8; }
 }
+
+/* Diploma: A4 apaisado sin márgenes al imprimir o guardar en PDF */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  html, body { background: #fff !important; }
+  .no-print { display: none !important; }
+  .diploma-pagina { padding: 0 !important; background: #fff !important; min-height: 0 !important; }
+  .diploma-pagina > div { max-width: none !important; }
+  .diploma { width: 297mm !important; height: 210mm !important; aspect-ratio: auto !important; }
+  .diploma * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

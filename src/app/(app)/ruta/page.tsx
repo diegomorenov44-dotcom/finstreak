@@ -1,11 +1,12 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw, Rocket } from "lucide-react";
+import { Check, Lock, Play, Zap, BookOpen, Dumbbell, Flag, Briefcase, RotateCcw, Rocket, Award } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { aplanar, cargarCurso } from "@/lib/curso/loader";
 import { minutosReales } from "@/lib/curso/ejercicios";
 import { estados } from "@/lib/curso/progreso";
+import { fechaModuloCompleto, type FilaProgreso } from "@/lib/curso/diploma";
 import AvisoEducativo from "@/components/AvisoEducativo";
 import ProgresoDiario from "@/components/ProgresoDiario";
 import { leerEstado, LECCIONES_POR_NODO } from "@/lib/curso/aprendizaje";
@@ -25,7 +26,7 @@ export default async function RutaPage() {
     return <div className="max-w-xl mx-auto px-4 py-10" style={{ color: "var(--text-secondary)" }}>El curso todavía no tiene contenido.</div>;
   }
 
-  const { data: filas } = await supabase.from("lesson_progress").select("lesson_id").eq("user_id", user.id);
+  const { data: filas } = await supabase.from("lesson_progress").select("lesson_id, completed_at, convalidada").eq("user_id", user.id);
   const hechas = new Set((filas ?? []).map((f) => f.lesson_id as string));
   const plana = aplanar(curso);
   const est = estados(plana, hechas);
@@ -35,6 +36,7 @@ export default async function RutaPage() {
   const saltables = new Set(destinos.map((d) => d.moduloId));
   const sugeridos = hechas.size < 10 ? saltosPorNivel(destinos).filter((d) => d.nivel !== "basico") : [];
   const pct = plana.length ? Math.round((hechas.size / plana.length) * 100) : 0;
+  const conDiploma = new Set(curso.modulos.filter((m) => fechaModuloCompleto(m, (filas ?? []) as FilaProgreso[])).map((m) => m.id));
 
   return (
     <div className="max-w-xl mx-auto px-4 py-8">
@@ -78,6 +80,11 @@ export default async function RutaPage() {
               <p className="text-xs font-semibold uppercase" style={{ color: "var(--text-muted)" }}>Módulo {m.n} · {NIVEL[m.nivel] ?? m.nivel} · {m.horas} h</p>
               <div className="flex items-center justify-between gap-3">
                 <h2 className="font-display font-bold text-lg" style={{ color: "var(--text-main)" }}>{m.titulo}</h2>
+                {conDiploma.has(m.id) && (
+                  <Link href={`/diploma/${m.id}`} className="shrink-0 flex items-center gap-1 rounded-full bg-accent-solid px-3 py-1 text-xs font-bold text-white">
+                    <Award className="w-3.5 h-3.5" />Ver diploma
+                  </Link>
+                )}
                 {saltables.has(m.id) && (
                   <Link href={`/ruta/saltar/${m.id}`} className="shrink-0 flex items-center gap-1 text-xs font-semibold text-accent">
                     <Rocket className="w-3.5 h-3.5" />Saltar aquí

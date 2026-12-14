@@ -39,7 +39,8 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith("/profile") ||
     request.nextUrl.pathname.startsWith("/ruta") ||
     request.nextUrl.pathname.startsWith("/repaso") ||
-    request.nextUrl.pathname.startsWith("/calculadoras");
+    request.nextUrl.pathname.startsWith("/calculadoras") ||
+    (request.nextUrl.pathname.startsWith("/diploma") && !request.nextUrl.pathname.startsWith("/diploma/muestra"));
 
   if (!user && isProtectedPage) {
     return NextResponse.redirect(new URL("/login", request.url));
