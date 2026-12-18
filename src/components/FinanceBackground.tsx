@@ -1,23 +1,9 @@
 "use client";
-import { useState } from "react";
 import { motion } from "framer-motion";
 
 export default function FinanceBackground() {
-  const [videoError, setVideoError] = useState(false);
-
   return (
     <div className="absolute inset-0 overflow-hidden">
-      {/* Video opcional — pon /public/hero-video.mp4 para activarlo */}
-      {!videoError && (
-        <video
-          className="absolute inset-0 w-full h-full object-cover opacity-25"
-          autoPlay muted loop playsInline
-          onError={() => setVideoError(true)}
-        >
-          <source src="/hero-video.mp4" type="video/mp4" />
-        </video>
-      )}
-
       {/* SVG con animaciones de gráfica financiera */}
       <svg
         className="absolute inset-0 w-full h-full opacity-40"
