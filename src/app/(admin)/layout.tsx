@@ -16,6 +16,13 @@ export default async function AdminLayout({ children }: { children: React.ReactN
 
   if (!profile?.is_admin) redirect("/dashboard");
 
+  // Pendiente de moderar en el muro de logros (fotos sin revisar y denuncias abiertas).
+  const [{ count: fotos }, { count: denuncias }] = await Promise.all([
+    supabase.from("logros").select("id", { count: "exact", head: true }).eq("foto_estado", "pendiente"),
+    supabase.from("denuncias").select("id", { count: "exact", head: true }).eq("resuelta", false),
+  ]);
+  const porModerar = (fotos ?? 0) + (denuncias ?? 0);
+
   return (
     <div className="min-h-screen bg-gray-100 flex">
       {/* Sidebar */}
@@ -41,6 +48,11 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             >
               <Icon className="w-4 h-4" />
               {label}
+              {href === "/admin/logros" && porModerar > 0 && (
+                <span className="ml-auto rounded-full bg-red-500 text-white text-xs font-bold px-2 py-0.5" aria-label={`${porModerar} por moderar`}>
+                  {porModerar}
+                </span>
+              )}
             </Link>
           ))}
         </nav>

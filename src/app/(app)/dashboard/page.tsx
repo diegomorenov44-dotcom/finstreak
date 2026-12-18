@@ -42,6 +42,16 @@ export default async function DashboardPage() {
     leerEstado(supabase),
   ]);
 
+  // Aviso solo para admins: hay fotos o denuncias del muro por revisar.
+  let porModerar = 0;
+  if (profile?.is_admin) {
+    const [{ count: fotos }, { count: denuncias }] = await Promise.all([
+      supabase.from("logros").select("id", { count: "exact", head: true }).eq("foto_estado", "pendiente"),
+      supabase.from("denuncias").select("id", { count: "exact", head: true }).eq("resuelta", false),
+    ]);
+    porModerar = (fotos ?? 0) + (denuncias ?? 0);
+  }
+
   const completedSet = new Set((completedIds ?? []).map((c) => c.challenge_id));
 
   const habitProgressMap: Record<string, number> = {};
@@ -53,6 +63,13 @@ export default async function DashboardPage() {
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
+      {porModerar > 0 && (
+        <Link href="/admin/logros" className="mb-5 flex items-center justify-between gap-3 rounded-2xl border border-red-300 bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
+          <span>🛡️ {porModerar} {porModerar === 1 ? "cosa" : "cosas"} por moderar en el muro de logros</span>
+          <span aria-hidden>→</span>
+        </Link>
+      )}
+
       {/* Header */}
       <div className="flex items-center justify-between mb-8">
         <div>
