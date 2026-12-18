@@ -33,6 +33,7 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith("/login") ||
     request.nextUrl.pathname.startsWith("/register");
 
+  // Públicas a propósito (no van aquí): /privacidad, /eliminar-cuenta (URL de Google Play) y /cuenta-eliminada.
   const isProtectedPage =
     request.nextUrl.pathname.startsWith("/dashboard") ||
     request.nextUrl.pathname.startsWith("/challenge") ||

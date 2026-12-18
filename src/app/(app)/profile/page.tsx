@@ -7,6 +7,7 @@ import XPBar from "@/components/XPBar";
 import MetaDiaria from "@/components/MetaDiaria";
 import { leerEstado } from "@/lib/curso/aprendizaje";
 import NewsletterToggle from "@/components/NewsletterToggle";
+import EliminarCuenta from "@/components/EliminarCuenta";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
 function getLevel(xp: number) {
@@ -119,6 +120,8 @@ export default async function ProfilePage() {
           </div>
         )}
       </section>
+
+      <EliminarCuenta />
     </div>
   );
 }
