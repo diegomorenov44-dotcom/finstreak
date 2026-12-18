@@ -27,7 +27,7 @@ export default function Navbar() {
     { href: "/ruta", label: "Curso", icon: Map },
     { href: "/calculadoras", label: "Calculadoras", icon: Calculator },
     { href: "/noticias", label: "Explorar", icon: Newspaper, tambien: ["/videos"] },
-    { href: "/friends", label: "Amigos", icon: Users },
+    { href: "/logros", label: "Comunidad", icon: Users, tambien: ["/friends"] },
     { href: "/profile", label: "Perfil", icon: User },
   ];
 

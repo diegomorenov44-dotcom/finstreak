@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { createClient } from "@/lib/supabase/client";
+import { Pestanas } from "../logros/LogrosClient";
 import { useRouter } from "next/navigation";
 import { Search, UserPlus, Check, X, Trophy, Flame, Zap, Medal } from "lucide-react";
 
@@ -68,6 +69,7 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
+      <Pestanas activa="amigos" />
       <h1 className="font-display font-bold text-2xl mb-2" style={{ color: "var(--text-main)" }}>
         Amigos y ranking
       </h1>

@@ -21,6 +21,13 @@ export default function PrivacidadPage() {
         <li><strong>Prueba del consentimiento:</strong> guardamos la fecha y la versión del texto que aceptaste.</li>
         <li><strong>Baja:</strong> cuando quieras, con el interruptor de tu perfil o con el enlace de baja de cada correo. Retirar el consentimiento no afecta a lo anterior.</li>
       </ul>
+      <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Muro de logros</h2>
+      <ul className="list-disc pl-6 space-y-1">
+        <li><strong>Qué guardamos:</strong> los logros que publicas (título, texto y, si quieres, una foto) y las reacciones, denuncias y bloqueos que haces.</li>
+        <li><strong>Quién lo ve:</strong> solo tus amigos aceptados. Las fotos no las ve nadie hasta que las revisa un moderador de Arquitectura Financiera.</li>
+        <li><strong>Fotos:</strong> la app las reduce y les quita la información oculta (como la ubicación) antes de subirlas. Se guardan en un almacén privado.</li>
+        <li><strong>Borrado:</strong> puedes borrar cada logro cuando quieras; al borrar la cuenta se borran todos, con sus fotos. Normas en <a className="underline" href="/normas">/normas</a>.</li>
+      </ul>
       <p>Además, al crear la cuenta recibes un correo de confirmación y bienvenida, necesario para el servicio.</p>
       <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Edad</h2>
       <p>Para registrarte debes tener al menos 14 años (edad mínima de consentimiento en España, art. 7 LOPDGDD).</p>

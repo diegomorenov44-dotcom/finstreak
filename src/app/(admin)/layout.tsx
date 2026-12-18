@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import Link from "next/link";
-import { LayoutDashboard, BookOpen, Tag, Zap, LogOut } from "lucide-react";
+import { LayoutDashboard, BookOpen, Tag, Zap, LogOut, Medal } from "lucide-react";
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const supabase = await createClient();
@@ -32,6 +32,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
             { href: "/admin/challenges", label: "Retos", icon: BookOpen },
             { href: "/admin/categories", label: "Categorías", icon: Tag },
+            { href: "/admin/logros", label: "Muro de logros", icon: Medal },
           ].map(({ href, label, icon: Icon }) => (
             <Link
               key={href}

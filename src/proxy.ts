@@ -1,7 +1,15 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { demoActivo } from "@/lib/supabase/demo";
 
 export async function proxy(request: NextRequest) {
+  // Modo demo local: hay un usuario inventado con sesión, sin pasar por Supabase.
+  if (demoActivo(request.headers.get("host"))) {
+    const p = request.nextUrl.pathname;
+    if (p.startsWith("/login") || p.startsWith("/register")) return NextResponse.redirect(new URL("/dashboard", request.url));
+    return NextResponse.next({ request });
+  }
+
   let supabaseResponse = NextResponse.next({ request });
 
   const supabase = createServerClient(
@@ -43,6 +51,7 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith("/calculadoras") ||
     request.nextUrl.pathname.startsWith("/noticias") ||
     request.nextUrl.pathname.startsWith("/videos") ||
+    request.nextUrl.pathname.startsWith("/logros") ||
     (request.nextUrl.pathname.startsWith("/diploma") && !request.nextUrl.pathname.startsWith("/diploma/muestra"));
 
   if (!user && isProtectedPage) {

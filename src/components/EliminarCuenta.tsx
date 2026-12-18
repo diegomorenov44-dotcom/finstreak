@@ -23,6 +23,12 @@ export default function EliminarCuenta() {
     setBorrando(true);
     setError(null);
     const supabase = createClient();
+    // Fotos del muro de logros: Storage no se puede vaciar desde SQL, se borran aquí antes.
+    const { data: { user } } = await supabase.auth.getUser();
+    if (user) {
+      const { data: fotos } = await supabase.storage.from("logros").list(user.id, { limit: 1000 });
+      if (fotos?.length) await supabase.storage.from("logros").remove(fotos.map((f) => `${user.id}/${f.name}`));
+    }
     const { error: err } = await supabase.rpc("eliminar_mi_cuenta");
     if (err) {
       setError("No se pudo eliminar la cuenta. Inténtalo más tarde o escríbenos (ver /eliminar-cuenta).");
