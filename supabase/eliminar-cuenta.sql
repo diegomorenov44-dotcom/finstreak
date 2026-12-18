@@ -1,4 +1,4 @@
--- Eliminación de cuenta (exigida por Google Play). NO aplicado: lo ejecuta Diego en Supabase -> SQL Editor.
+-- Eliminación de cuenta (exigida por Google Play). APLICADO en Supabase (proyecto finstreak) el 2026-12-18.
 -- Se puede aplicar en cualquier momento: si una tabla aún no existe en el remoto, se salta.
 -- El cliente llama a supabase.rpc("eliminar_mi_cuenta") y después cierra sesión.
 --
