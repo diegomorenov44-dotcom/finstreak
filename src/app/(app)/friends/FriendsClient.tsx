@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { enlaceInvitacion, textoInvitacion } from "@/lib/invitacion";
 import { createClient } from "@/lib/supabase/client";
 import { Pestanas } from "../logros/LogrosClient";
 import { useRouter } from "next/navigation";
-import { Search, UserPlus, Check, X, Trophy, Flame, Zap, Medal } from "lucide-react";
+import { Search, UserPlus, Check, X, Trophy, Flame, Zap, Medal, Share2, Link2 } from "lucide-react";
 
 interface RankingEntry {
   id: string; username: string; full_name: string | null;
@@ -36,6 +37,23 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
   const [sentSet, setSentSet] = useState(new Set(sentIds));
   const [friendSet, setFriendSet] = useState(new Set(friendIds));
   const [pending, setPending] = useState(pendingSenders);
+
+  const [copiado, setCopiado] = useState(false);
+
+  function enlace() { return enlaceInvitacion(window.location.origin, myUsername); }
+
+  async function invitar() {
+    const url = enlace();
+    const texto = textoInvitacion(url);
+    if (navigator.share) {
+      try { await navigator.share({ title: "FinStreak", text: texto }); return; } catch { /* cancelado: no abrimos nada más */ return; }
+    }
+    window.open(`https://wa.me/?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
+  }
+
+  async function copiarEnlace() {
+    try { await navigator.clipboard.writeText(enlace()); setCopiado(true); setTimeout(() => setCopiado(false), 2500); } catch { /* sin portapapeles */ }
+  }
 
   async function handleSearch() {
     if (!search.trim()) return;
@@ -275,6 +293,24 @@ export default function FriendsClient({ userId, myUsername, ranking, pendingSend
           <p className="text-center text-sm py-4" style={{ color: "var(--text-faint)" }}>
             No se encontró ningún usuario con ese nombre
           </p>
+        )}
+
+        {myUsername && (
+          <div className="mt-6 rounded-2xl border p-4 text-center" style={{ backgroundColor: "var(--card-bg)", borderColor: "var(--border-light)" }}>
+            <p className="font-semibold text-sm mb-1" style={{ color: "var(--text-main)" }}>Invita a tus amigos</p>
+            <p className="text-xs mb-3" style={{ color: "var(--text-muted)" }}>Les mandas tu enlace y, cuando entren, os añadís como amigos.</p>
+            <div className="flex gap-2 justify-center">
+              <button onClick={invitar}
+                className="flex items-center gap-1.5 text-sm bg-accent-solid hover:bg-accent-hover text-white font-semibold px-4 py-2 rounded-xl transition-colors">
+                <Share2 className="w-4 h-4" /> Invitar por WhatsApp
+              </button>
+              <button onClick={copiarEnlace}
+                className="flex items-center gap-1.5 text-sm font-semibold px-4 py-2 rounded-xl border transition-colors"
+                style={{ borderColor: "var(--border-mid)", color: "var(--text-secondary)" }}>
+                {copiado ? <Check className="w-4 h-4" /> : <Link2 className="w-4 h-4" />} {copiado ? "Copiado" : "Copiar enlace"}
+              </button>
+            </div>
+          </div>
         )}
 
         <p className="text-xs mt-4 text-center" style={{ color: "var(--text-faint)" }}>
