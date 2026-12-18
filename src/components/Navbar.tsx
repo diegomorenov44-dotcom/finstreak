@@ -6,7 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 import { createClient } from "@/lib/supabase/client";
-import { LayoutDashboard, Map, Calculator, User, LogOut, Users, Sun, Moon } from "lucide-react";
+import { LayoutDashboard, Map, Calculator, User, LogOut, Users, Sun, Moon, Newspaper } from "lucide-react";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -22,13 +22,17 @@ export default function Navbar() {
     router.refresh();
   }
 
-  const links = [
+  const links: { href: string; label: string; icon: typeof Map; tambien?: string[] }[] = [
     { href: "/dashboard", label: "Inicio", icon: LayoutDashboard },
     { href: "/ruta", label: "Curso", icon: Map },
     { href: "/calculadoras", label: "Calculadoras", icon: Calculator },
+    { href: "/noticias", label: "Explorar", icon: Newspaper, tambien: ["/videos"] },
     { href: "/friends", label: "Amigos", icon: Users },
     { href: "/profile", label: "Perfil", icon: User },
   ];
+
+  const esActivo = (href: string, tambien: string[] = []) =>
+    [href, ...tambien].some((h) => pathname === h || (h !== "/dashboard" && pathname.startsWith(h)));
 
   const isDark = theme === "dark";
 
@@ -49,12 +53,12 @@ export default function Navbar() {
         </Link>
 
         <nav className="flex flex-col gap-1 flex-1">
-          {links.map(({ href, label, icon: Icon }) => (
+          {links.map(({ href, label, icon: Icon, tambien }) => (
             <Link
               key={href}
               href={href}
               className={`flex items-center gap-3 px-4 py-3 rounded-xl font-medium transition-all ${
-                pathname === href || (href !== "/dashboard" && pathname.startsWith(href))
+                esActivo(href, tambien)
                   ? "bg-gold/15 text-gold border border-gold/20"
                   : "text-gray-400 hover:text-white hover:bg-white/5"
               }`}
@@ -90,12 +94,12 @@ export default function Navbar() {
 
       {/* Mobile bottom bar */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-navy-deep border-t border-white/10 flex items-center justify-around px-2 py-2 z-50">
-        {links.map(({ href, label, icon: Icon }) => (
+        {links.map(({ href, label, icon: Icon, tambien }) => (
           <Link
             key={href}
             href={href}
             className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-colors ${
-              pathname === href ? "text-gold" : "text-gray-400 hover:text-gray-300"
+              esActivo(href, tambien) ? "text-gold" : "text-gray-400 hover:text-gray-300"
             }`}
           >
             <Icon className="w-5 h-5" />

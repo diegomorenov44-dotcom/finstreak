@@ -1,0 +1,9 @@
+{
+  "_ayuda": "Feed de vídeos curado a mano (sin algoritmo, por los menores). Cada entrada: id = los 11 caracteres de youtube.com/shorts/ID o watch?v=ID; titulo; tema (Ahorro, Nómina, Deuda, Inversión básica, Fraudes, Hábitos...); duracionSeg (número); leccion (opcional) = id de una lección del curso, p. ej. el que aparece en /ruta/ID. Las entradas con \"ejemplo\": true NO cargan YouTube y se ocultan en producción: bórralas y pon los tuyos. Orden = orden de aparición.",
+  "videos": [
+    { "ejemplo": true, "id": "EJEMPLOID01", "titulo": "EJEMPLO: tu Short sobre el fondo de emergencia", "tema": "Ahorro", "duracionSeg": 45 },
+    { "ejemplo": true, "id": "EJEMPLOID02", "titulo": "EJEMPLO: tu Short sobre leer la nómina", "tema": "Nómina", "duracionSeg": 58 },
+    { "ejemplo": true, "id": "EJEMPLOID03", "titulo": "EJEMPLO: tu Short sobre el interés compuesto", "tema": "Inversión básica", "duracionSeg": 40 },
+    { "ejemplo": true, "id": "EJEMPLOID04", "titulo": "EJEMPLO: tu Short sobre estafas por Bizum", "tema": "Fraudes", "duracionSeg": 50 }
+  ]
+}
