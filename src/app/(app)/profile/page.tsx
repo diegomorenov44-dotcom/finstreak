@@ -11,6 +11,7 @@ import RecordatorioRacha from "@/components/RecordatorioRacha";
 import Vitrina from "@/components/Vitrina";
 import { leerInsignias } from "@/lib/insigniasServidor";
 import EliminarCuenta from "@/components/EliminarCuenta";
+import VerVideoBienvenida from "@/components/VerVideoBienvenida";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
 function getLevel(xp: number) {
@@ -127,6 +128,8 @@ export default async function ProfilePage() {
           </div>
         )}
       </section>
+
+      <VerVideoBienvenida />
 
       <EliminarCuenta />
     </div>
