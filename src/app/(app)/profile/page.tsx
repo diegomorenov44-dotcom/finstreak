@@ -7,6 +7,7 @@ import XPBar from "@/components/XPBar";
 import MetaDiaria from "@/components/MetaDiaria";
 import { leerEstado } from "@/lib/curso/aprendizaje";
 import NewsletterToggle from "@/components/NewsletterToggle";
+import RecordatorioRacha from "@/components/RecordatorioRacha";
 import EliminarCuenta from "@/components/EliminarCuenta";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
@@ -81,6 +82,8 @@ export default async function ProfilePage() {
           Protector de racha: {estado.protector ? "listo. Si un día no puedes, tu racha sigue (1 gratis por semana)." : "usado esta semana. Se recarga el lunes."}
         </p>
       )}
+
+      <RecordatorioRacha />
 
       <NewsletterToggle userId={user.id} initial={profile?.newsletter_optin === true} />
 

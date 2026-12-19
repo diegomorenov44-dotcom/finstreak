@@ -5,7 +5,7 @@
  * - Nunca toca: otros orígenes (Supabase), POST, /api, peticiones con Authorization,
  *   RSC, ni guarda HTML de páginas con sesión (solo la landing y el acceso).
  * Para publicar cambios del SW basta con subir VERSION. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE_APP = `finstreak-app-${VERSION}`;
 const CACHE_STATIC = "finstreak-static"; // hashes de Next: no caduca por versión
 const PRECACHE = ["/offline.html", "/icons/icon-192.png", "/icons/icon-512.png", "/logo-af.svg"];
@@ -81,4 +81,39 @@ self.addEventListener("fetch", (event) => {
       )
     );
   }
+});
+
+// Recordatorio de la racha (notificaciones push). El servidor manda { titulo, cuerpo, url }.
+self.addEventListener("push", (event) => {
+  let datos = {};
+  try {
+    datos = event.data ? event.data.json() : {};
+  } catch {
+    datos = { cuerpo: event.data ? event.data.text() : "" };
+  }
+  event.waitUntil(
+    self.registration.showNotification(datos.titulo || "FinStreak 🔥", {
+      body: datos.cuerpo || "Haz hoy tu lección para no perder la racha.",
+      icon: "/icons/icon-192.png",
+      badge: "/icons/icon-192.png",
+      tag: "finstreak-racha", // un aviso nuevo sustituye al anterior: nunca se acumulan
+      data: { url: datos.url || "/ruta" },
+    })
+  );
+});
+
+// Al tocar el aviso: si la app ya está abierta, se enfoca y va a la lección; si no, se abre.
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const destino = new URL((event.notification.data && event.notification.data.url) || "/ruta", self.location.origin).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((ventanas) => {
+      for (const v of ventanas) {
+        if (new URL(v.url).origin === self.location.origin && "focus" in v) {
+          return v.focus().then((f) => (f && "navigate" in f ? f.navigate(destino) : f));
+        }
+      }
+      return self.clients.openWindow(destino);
+    })
+  );
 });

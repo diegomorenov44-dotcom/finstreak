@@ -28,6 +28,8 @@ export default function PrivacidadPage() {
         <li><strong>Fotos:</strong> la app las reduce y les quita la información oculta (como la ubicación) antes de subirlas. Se guardan en un almacén privado.</li>
         <li><strong>Borrado:</strong> puedes borrar cada logro cuando quieras; al borrar la cuenta se borran todos, con sus fotos. Normas en <a className="underline" href="/normas">/normas</a>.</li>
       </ul>
+      <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Recordatorio de la racha (si lo activas)</h2>
+      <p>Si activas el recordatorio en tu perfil, guardamos el identificador que tu navegador da para enviarte avisos, solo para mandarte uno al día cuando aún no has hecho tu lección. Puedes quitarlo en el perfil cuando quieras y se borra al eliminar tu cuenta.</p>
       <p>Además, al crear la cuenta recibes un correo de confirmación y bienvenida, necesario para el servicio.</p>
       <h2 className="font-bold" style={{ color: "var(--text-main)" }}>Edad</h2>
       <p>Para registrarte debes tener al menos 14 años (edad mínima de consentimiento en España, art. 7 LOPDGDD).</p>
