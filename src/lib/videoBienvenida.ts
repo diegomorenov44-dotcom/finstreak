@@ -8,7 +8,7 @@ export const CLAVE_VIDEO = "finstreak-video-bienvenida-visto";
 export const EVENTO_VER_VIDEO = "finstreak:ver-video";
 
 export const CREDITO_MUSICA = {
-  texto: "\"Simplicity\" by Scott Buckley - CC BY 4.0 (pista recortada)",
+  texto: "\"Simplicity\" by Scott Buckley - CC BY 4.0 (pista editada: recortada a 55 s, sin un fragmento central)",
   web: "www.scottbuckley.com.au",
   url: "https://www.scottbuckley.com.au",
 };
