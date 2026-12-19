@@ -1,6 +1,6 @@
 -- =============================================
 -- FINSTREAK — Recordatorio diario de la racha (notificaciones push)
--- NO APLICADO. Requiere el OK de Diego antes de ejecutarlo en Supabase > SQL Editor.
+-- APLICADO en Supabase (proyecto finstreak) el 2026-12-19 con el OK de Diego.
 -- La app funciona sin este SQL: sin él (y sin las claves VAPID en Vercel) solo se ofrece
 -- el recordatorio por calendario.
 --

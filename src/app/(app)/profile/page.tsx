@@ -8,6 +8,8 @@ import MetaDiaria from "@/components/MetaDiaria";
 import { leerEstado } from "@/lib/curso/aprendizaje";
 import NewsletterToggle from "@/components/NewsletterToggle";
 import RecordatorioRacha from "@/components/RecordatorioRacha";
+import Vitrina from "@/components/Vitrina";
+import { leerInsignias } from "@/lib/insigniasServidor";
 import EliminarCuenta from "@/components/EliminarCuenta";
 import { Trophy, CheckCircle, Calendar } from "lucide-react";
 
@@ -21,7 +23,7 @@ export default async function ProfilePage() {
   if (!user) redirect("/login");
 
   const { data: profile } = await supabase.from("profiles").select("*").eq("id", user.id).single();
-  const estado = await leerEstado(supabase);
+  const [estado, insignias] = await Promise.all([leerEstado(supabase), leerInsignias(supabase, user.id, profile?.streak ?? 0)]);
   const { data: completedChallenges } = await supabase
     .from("user_challenges")
     .select("*, challenges(title, difficulty, xp_reward)")
@@ -75,6 +77,8 @@ export default async function ProfilePage() {
           </div>
         ))}
       </div>
+
+      {insignias && <Vitrina estado={insignias} />}
 
       {estado && <MetaDiaria inicial={estado.meta} />}
       {estado && (
