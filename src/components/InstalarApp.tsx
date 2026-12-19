@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { Download, X } from "lucide-react";
+import PasosIphone from "@/components/PasosIphone";
+import { navegadorIos, type NavegadorIos } from "@/lib/instalarIos";
 
 type EventoInstalar = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 
@@ -14,11 +16,6 @@ function yaInstalada() {
   );
 }
 
-function esIos() {
-  const ua = navigator.userAgent;
-  return /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);
-}
-
 /** Navegador interno de Instagram, Facebook, TikTok…: desde ahí no se puede instalar. */
 function esNavegadorInterno() {
   return /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|BytedanceWebview/i.test(navigator.userAgent);
@@ -27,7 +24,8 @@ function esNavegadorInterno() {
 /** Botón «Instalar app»: Chrome/Android con beforeinstallprompt; iPhone con un aviso. */
 export default function InstalarApp({ className = "" }: { className?: string }) {
   const [evento, setEvento] = useState<EventoInstalar | null>(null);
-  const [ios, setIos] = useState(false);
+  const [ios, setIos] = useState<NavegadorIos | null>(null);
+  const [pasos, setPasos] = useState(false);
   const [interno, setInterno] = useState(false);
   const [oculto, setOculto] = useState(true); // oculto hasta comprobar en el cliente
 
@@ -45,7 +43,7 @@ export default function InstalarApp({ className = "" }: { className?: string }) 
     window.addEventListener("beforeinstallprompt", alAbrir);
     window.addEventListener("appinstalled", alInstalar);
     queueMicrotask(() => {
-      setIos(esIos());
+      setIos(navegadorIos(navigator.userAgent, navigator.maxTouchPoints));
       setInterno(esNavegadorInterno());
       setOculto(descartada || instalada);
     });
@@ -78,20 +76,21 @@ export default function InstalarApp({ className = "" }: { className?: string }) 
       aria-label="Instalar app"
     >
       <Download className="w-5 h-5 text-gold shrink-0" />
-      {interno ? (
-        <span className="flex-1">
-          Para instalar la app, ábrela en tu navegador: pulsa {ios ? "··· → «Abrir en el navegador externo»" : "⋮ → «Abrir en Chrome»"}.
-        </span>
+      {ios ? (
+        <button onClick={() => setPasos(true)} className="font-semibold text-gold hover:underline text-left flex-1">
+          Instalar en el iPhone
+        </button>
+      ) : interno ? (
+        <span className="flex-1">Para instalar la app, ábrela en tu navegador: pulsa ⋮ → «Abrir en Chrome».</span>
       ) : evento ? (
         <button onClick={instalar} className="font-semibold text-gold hover:underline text-left flex-1">
           Instalar app
         </button>
-      ) : (
-        <span className="flex-1">Pulsa Compartir → Añadir a pantalla de inicio</span>
-      )}
+      ) : null}
       <button onClick={descartar} aria-label="Descartar" className="opacity-60 hover:opacity-100">
         <X className="w-4 h-4" />
       </button>
+      {pasos && ios && <PasosIphone nav={ios} onCerrar={() => setPasos(false)} />}
     </div>
   );
 }
